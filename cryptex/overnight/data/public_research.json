@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-28T20:40:39.732634+00:00",
+  "checked_at": "2026-11-28T21:40:45.940652+00:00",
   "scouts": [
     {
       "source": "CRYPTODESK",
@@ -40,8 +40,9 @@
     {
       "source": "SEARCH_RADAR",
       "purpose": "public indexed crypto headlines",
-      "status": "OK",
-      "items": 18
+      "status": "UNAVAILABLE",
+      "items": 0,
+      "error": "HTTPError:HTTP Error 503: Service Unavailable"
     },
     {
       "source": "PUBLIC_FORUM",
@@ -2807,6 +2808,6 @@
   "access": "public sources only; legal disclosures only",
   "policy": "News is research-only; no news-triggered real-money or paper trades",
   "classifier": "transparent untrained keyword baseline, NOT an AI model",
-  "sources_up": 7,
+  "sources_up": 6,
   "sources_total": 8
 }
