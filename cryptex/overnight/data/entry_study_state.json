@@ -1,18 +1,20 @@
 {
   "schema": 2,
   "mode": "PAPER_ONLY",
-  "last_ts": 1795948200,
+  "last_ts": 1795948500,
   "first_ts": 1793488500,
-  "observed_candles": 6824,
-  "signals": [
+  "observed_candles": 6825,
+  "signals": [],
+  "open": [
     {
       "gate": "LOW_HURDLE_CONTROL",
       "symbol": "XLM",
       "signal_ts": 1795948200,
-      "observed_move": 0.005905
+      "entry_ts": 1795948500,
+      "entry_mid": 0.120434,
+      "exit_ts": 1795950300
     }
   ],
-  "open": [],
   "trades": [
     {
       "gate": "LOW_HURDLE_CONTROL",
@@ -15502,34 +15504,34 @@
   "censored_exits": 50,
   "diagnostics": {
     "V4_TAKER_STRICT": {
-      "bars": 6712,
-      "liquid_candidates": 65814,
-      "move_below_gate": 65643,
-      "volume_below_gate": 50099,
+      "bars": 6713,
+      "liquid_candidates": 65824,
+      "move_below_gate": 65653,
+      "volume_below_gate": 50109,
       "qualified": 121,
       "queued": 35
     },
     "COST_AWARE": {
-      "bars": 6712,
-      "liquid_candidates": 65814,
-      "move_below_gate": 65616,
-      "volume_below_gate": 49387,
+      "bars": 6713,
+      "liquid_candidates": 65824,
+      "move_below_gate": 65626,
+      "volume_below_gate": 49397,
       "qualified": 141,
       "queued": 45
     },
     "BALANCED_TEST": {
-      "bars": 6712,
-      "liquid_candidates": 65814,
-      "move_below_gate": 64947,
-      "volume_below_gate": 49387,
+      "bars": 6713,
+      "liquid_candidates": 65824,
+      "move_below_gate": 64957,
+      "volume_below_gate": 49397,
       "qualified": 486,
       "queued": 221
     },
     "LOW_HURDLE_CONTROL": {
-      "bars": 6712,
-      "liquid_candidates": 65814,
-      "move_below_gate": 60083,
-      "volume_below_gate": 48624,
+      "bars": 6713,
+      "liquid_candidates": 65824,
+      "move_below_gate": 60093,
+      "volume_below_gate": 48634,
       "qualified": 2141,
       "queued": 1045
     }
@@ -15557,6 +15559,22 @@
       "signal_ts": 1795932000,
       "entry_ts": 1795932300,
       "entry_mid": 2.9533,
+      "hold_bars": 288
+    },
+    {
+      "gate": "LOW_HURDLE_CONTROL",
+      "symbol": "XLM",
+      "signal_ts": 1795948200,
+      "entry_ts": 1795948500,
+      "entry_mid": 0.120434,
+      "hold_bars": 48
+    },
+    {
+      "gate": "LOW_HURDLE_CONTROL",
+      "symbol": "XLM",
+      "signal_ts": 1795948200,
+      "entry_ts": 1795948500,
+      "entry_mid": 0.120434,
       "hold_bars": 288
     }
   ],
