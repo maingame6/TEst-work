@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T12:51:59.840534+00:00",
+  "generated_at": "2026-11-29T17:45:20.854054+00:00",
   "mode": "PAPER_ONLY",
   "scanner": "CCXT FIVE VENUE CLOSED-CANDLE HISTORY",
   "not_real_orders": true,
@@ -8,10 +8,10 @@
   "unique_tested_venue_pairs": 4257,
   "unique_exchange_market_metadata_checked": 4257,
   "unique_ohlcv_requested": 4257,
-  "unique_ohlcv_validated_pairs": 4078,
-  "markets_with_any_historical_signal": 243,
+  "unique_ohlcv_validated_pairs": 4080,
+  "markets_with_any_historical_signal": 246,
   "coverage_pct": 100.0,
-  "batches": 152,
+  "batches": 153,
   "venues": {
     "kraken": {
       "discovered": 1210,
@@ -21,17 +21,17 @@
       "validated_ohlcv_distinct": 1210,
       "last_attempt_valid": 1210,
       "latest_failed": 0,
-      "next_cursor": 900
+      "next_cursor": 906
     },
     "coinbase": {
       "discovered": 852,
       "attempted_distinct": 852,
       "metadata_checked_distinct": 852,
       "ohlcv_requested_distinct": 852,
-      "validated_ohlcv_distinct": 673,
-      "last_attempt_valid": 672,
-      "latest_failed": 180,
-      "next_cursor": 215
+      "validated_ohlcv_distinct": 675,
+      "last_attempt_valid": 674,
+      "latest_failed": 178,
+      "next_cursor": 300
     },
     "bitstamp": {
       "discovered": 237,
@@ -41,7 +41,7 @@
       "validated_ohlcv_distinct": 237,
       "last_attempt_valid": 237,
       "latest_failed": 0,
-      "next_cursor": 54
+      "next_cursor": 59
     },
     "okx": {
       "discovered": 1078,
@@ -51,7 +51,7 @@
       "validated_ohlcv_distinct": 1078,
       "last_attempt_valid": 1078,
       "latest_failed": 0,
-      "next_cursor": 384
+      "next_cursor": 387
     },
     "kucoin": {
       "discovered": 880,
@@ -61,30 +61,30 @@
       "validated_ohlcv_distinct": 880,
       "last_attempt_valid": 880,
       "latest_failed": 0,
-      "next_cursor": 790
+      "next_cursor": 793
     }
   },
   "strategies": {
     "momentum_05": {
-      "historical_samples": 417,
-      "net_winners": 34,
-      "gross_up_net_down": 138,
-      "weighted_mean_net_pct": -2.740513,
-      "markets_with_samples": 197
+      "historical_samples": 451,
+      "net_winners": 36,
+      "gross_up_net_down": 144,
+      "weighted_mean_net_pct": -2.543291,
+      "markets_with_samples": 201
     },
     "cost_aware_momentum": {
-      "historical_samples": 108,
-      "net_winners": 19,
+      "historical_samples": 116,
+      "net_winners": 21,
       "gross_up_net_down": 16,
-      "weighted_mean_net_pct": -3.16398,
-      "markets_with_samples": 63
+      "weighted_mean_net_pct": -2.491373,
+      "markets_with_samples": 71
     },
     "breakout": {
-      "historical_samples": 431,
-      "net_winners": 31,
-      "gross_up_net_down": 147,
-      "weighted_mean_net_pct": -2.421719,
-      "markets_with_samples": 215
+      "historical_samples": 474,
+      "net_winners": 33,
+      "gross_up_net_down": 157,
+      "weighted_mean_net_pct": -2.247827,
+      "markets_with_samples": 218
     },
     "dip_recovery": {
       "historical_samples": 111,
@@ -127,15 +127,15 @@
   "simulation_limitations": "Signals use historical closed 5m bars, next completed-bar simulated entries, six-bar holds, no missing candles. Overlapping venues/correlated assets and historical-only evaluation do not prove profitability. No funding, FX-conversion, withdrawal, price-impact or exchange outage guarantee. This is not real-time execution.",
   "last_batch": {
     "attempted": 102,
-    "validated": 22,
-    "unavailable": 80
+    "validated": 24,
+    "unavailable": 78
   },
-  "latest_unavailable_pairs": 180,
+  "latest_unavailable_pairs": 178,
   "current_spread_snapshots": 110,
   "spread_usage": "Spread snapshots are contemporary diagnostics only; never retroactively applied to historical candles.",
   "forward_observation_lab": {
-    "markets_observed": 561,
-    "forward_observations": 2921,
+    "markets_observed": 563,
+    "forward_observations": 2945,
     "completed": 2,
     "sample_frequency_note": "This is NOT every-five-minute cross-exchange execution."
   }
