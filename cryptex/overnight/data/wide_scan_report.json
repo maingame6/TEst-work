@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T00:34:10.648994+00:00",
+  "generated_at": "2026-11-29T03:57:33.486843+00:00",
   "mode": "PAPER_ONLY",
   "scanner": "CCXT FIVE VENUE CLOSED-CANDLE HISTORY",
   "not_real_orders": true,
@@ -11,7 +11,7 @@
   "unique_ohlcv_validated_pairs": 4076,
   "markets_with_any_historical_signal": 241,
   "coverage_pct": 100.0,
-  "batches": 149,
+  "batches": 150,
   "venues": {
     "kraken": {
       "discovered": 1210,
@@ -21,7 +21,7 @@
       "validated_ohlcv_distinct": 1210,
       "last_attempt_valid": 1210,
       "latest_failed": 0,
-      "next_cursor": 882
+      "next_cursor": 888
     },
     "coinbase": {
       "discovered": 852,
@@ -31,7 +31,7 @@
       "validated_ohlcv_distinct": 671,
       "last_attempt_valid": 670,
       "latest_failed": 182,
-      "next_cursor": 812
+      "next_cursor": 45
     },
     "bitstamp": {
       "discovered": 237,
@@ -41,7 +41,7 @@
       "validated_ohlcv_distinct": 237,
       "last_attempt_valid": 237,
       "latest_failed": 0,
-      "next_cursor": 39
+      "next_cursor": 44
     },
     "okx": {
       "discovered": 1078,
@@ -51,7 +51,7 @@
       "validated_ohlcv_distinct": 1078,
       "last_attempt_valid": 1078,
       "latest_failed": 0,
-      "next_cursor": 375
+      "next_cursor": 378
     },
     "kucoin": {
       "discovered": 880,
@@ -61,7 +61,7 @@
       "validated_ohlcv_distinct": 880,
       "last_attempt_valid": 880,
       "latest_failed": 0,
-      "next_cursor": 781
+      "next_cursor": 784
     }
   },
   "strategies": {
@@ -80,10 +80,10 @@
       "markets_with_samples": 63
     },
     "breakout": {
-      "historical_samples": 423,
+      "historical_samples": 418,
       "net_winners": 31,
-      "gross_up_net_down": 134,
-      "weighted_mean_net_pct": -2.440129,
+      "gross_up_net_down": 129,
+      "weighted_mean_net_pct": -2.447864,
       "markets_with_samples": 213
     },
     "dip_recovery": {
@@ -135,7 +135,7 @@
   "spread_usage": "Spread snapshots are contemporary diagnostics only; never retroactively applied to historical candles.",
   "forward_observation_lab": {
     "markets_observed": 559,
-    "forward_observations": 2853,
+    "forward_observations": 2875,
     "completed": 2,
     "sample_frequency_note": "This is NOT every-five-minute cross-exchange execution."
   }
