@@ -2,9 +2,9 @@
 
 **PAPER RESEARCH ONLY. No orders and no changes to the $210 experiment.**
 
-Recorded 3504 symbol-hours, 4068 missing.
+Recorded 3516 symbol-hours, 4068 missing.
 Research-only: 28 signal families x 3 windows = 84 fixed candidates across 12 symbols.
-Closed 4217 hypothetical outcomes; censored 8705.
+Closed 4220 hypothetical outcomes; censored 8705.
 Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 
 | Candidate | Closed | Wins after fees | Mean net % | Stress net % | Holdout |
@@ -12,7 +12,7 @@ Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 | adx_uptrend_16 | 69 | 18 | -2.6167 | -3.1024 | 69 |
 | adx_uptrend_32 | 40 | 8 | -3.0525 | -3.5360 | 40 |
 | adx_uptrend_8 | 76 | 15 | -2.5509 | -3.0370 | 76 |
-| aroon_uptrend_16 | 51 | 5 | -3.9583 | -4.4373 | 51 |
+| aroon_uptrend_16 | 52 | 5 | -3.9630 | -4.4420 | 52 |
 | aroon_uptrend_32 | 43 | 6 | -3.3313 | -3.8134 | 43 |
 | aroon_uptrend_8 | 58 | 11 | -2.4429 | -2.9294 | 58 |
 | atr_pullback_16 | 72 | 16 | -2.9283 | -3.4125 | 72 |
@@ -28,7 +28,7 @@ Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 | cci_rebound_32 | 48 | 5 | -3.6171 | -4.0979 | 48 |
 | cci_rebound_8 | 71 | 14 | -3.0220 | -3.5057 | 71 |
 | cci_trend_16 | 51 | 3 | -2.6557 | -3.1412 | 51 |
-| cci_trend_32 | 34 | 2 | -3.0469 | -3.5305 | 34 |
+| cci_trend_32 | 35 | 2 | -3.0800 | -3.5634 | 35 |
 | cci_trend_8 | 59 | 5 | -2.4608 | -2.9473 | 59 |
 | cmf_accumulation_16 | 48 | 6 | -2.6238 | -3.1094 | 48 |
 | cmf_accumulation_32 | 35 | 5 | -3.5792 | -4.0601 | 35 |
@@ -38,7 +38,7 @@ Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 | donchian_breakout_8 | 46 | 2 | -3.5228 | -4.0040 | 46 |
 | efficiency_trend_16 | 38 | 3 | -4.3765 | -4.8534 | 38 |
 | efficiency_trend_32 | 21 | 2 | -4.3902 | -4.8671 | 21 |
-| efficiency_trend_8 | 56 | 9 | -3.1445 | -3.6275 | 56 |
+| efficiency_trend_8 | 57 | 9 | -3.1631 | -3.6461 | 57 |
 | ema_trend_16 | 52 | 12 | -3.1503 | -3.6333 | 52 |
 | ema_trend_32 | 31 | 5 | -4.3170 | -4.7942 | 31 |
 | ema_trend_8 | 54 | 14 | -2.2560 | -2.7435 | 54 |
