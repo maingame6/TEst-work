@@ -1,35 +1,10 @@
 {
   "schema": 2,
   "mode": "PAPER_ONLY",
-  "last_ts": 1795995300,
+  "last_ts": 1795995600,
   "first_ts": 1793488500,
-  "observed_candles": 6981,
-  "signals": [
-    {
-      "gate": "BALANCED_TEST",
-      "symbol": "NEAR",
-      "signal_ts": 1795995300,
-      "observed_move": 0.01783917
-    },
-    {
-      "gate": "BALANCED_TEST",
-      "symbol": "SOL",
-      "signal_ts": 1795995300,
-      "observed_move": 0.01427552
-    },
-    {
-      "gate": "BALANCED_TEST",
-      "symbol": "SUI",
-      "signal_ts": 1795995300,
-      "observed_move": 0.0124108
-    },
-    {
-      "gate": "BALANCED_TEST",
-      "symbol": "BTC",
-      "signal_ts": 1795995300,
-      "observed_move": 0.01234326
-    }
-  ],
+  "observed_candles": 6982,
+  "signals": [],
   "open": [
     {
       "gate": "LOW_HURDLE_CONTROL",
@@ -70,6 +45,38 @@
       "entry_ts": 1795995300,
       "entry_mid": 0.93484,
       "exit_ts": 1795997100
+    },
+    {
+      "gate": "BALANCED_TEST",
+      "symbol": "NEAR",
+      "signal_ts": 1795995300,
+      "entry_ts": 1795995600,
+      "entry_mid": 2.945,
+      "exit_ts": 1795997400
+    },
+    {
+      "gate": "BALANCED_TEST",
+      "symbol": "SOL",
+      "signal_ts": 1795995300,
+      "entry_ts": 1795995600,
+      "entry_mid": 71.17,
+      "exit_ts": 1795997400
+    },
+    {
+      "gate": "BALANCED_TEST",
+      "symbol": "SUI",
+      "signal_ts": 1795995300,
+      "entry_ts": 1795995600,
+      "entry_mid": 0.6536,
+      "exit_ts": 1795997400
+    },
+    {
+      "gate": "BALANCED_TEST",
+      "symbol": "BTC",
+      "signal_ts": 1795995300,
+      "entry_ts": 1795995600,
+      "entry_mid": 59838.4,
+      "exit_ts": 1795997400
     }
   ],
   "trades": [
@@ -16016,35 +16023,35 @@
   "censored_exits": 50,
   "diagnostics": {
     "V4_TAKER_STRICT": {
-      "bars": 6869,
-      "liquid_candidates": 67307,
-      "move_below_gate": 67136,
-      "volume_below_gate": 51258,
+      "bars": 6870,
+      "liquid_candidates": 67318,
+      "move_below_gate": 67147,
+      "volume_below_gate": 51267,
       "qualified": 121,
       "queued": 35
     },
     "COST_AWARE": {
-      "bars": 6869,
-      "liquid_candidates": 67307,
-      "move_below_gate": 67107,
-      "volume_below_gate": 50532,
+      "bars": 6870,
+      "liquid_candidates": 67318,
+      "move_below_gate": 67118,
+      "volume_below_gate": 50541,
       "qualified": 142,
       "queued": 46
     },
     "BALANCED_TEST": {
-      "bars": 6869,
-      "liquid_candidates": 67307,
-      "move_below_gate": 66400,
-      "volume_below_gate": 50532,
+      "bars": 6870,
+      "liquid_candidates": 67318,
+      "move_below_gate": 66408,
+      "volume_below_gate": 50541,
       "qualified": 516,
       "queued": 231
     },
     "LOW_HURDLE_CONTROL": {
-      "bars": 6869,
-      "liquid_candidates": 67307,
+      "bars": 6870,
+      "liquid_candidates": 67318,
       "move_below_gate": 61428,
-      "volume_below_gate": 49758,
-      "qualified": 2224,
+      "volume_below_gate": 49767,
+      "qualified": 2226,
       "queued": 1077
     }
   },
@@ -16256,6 +16263,62 @@
       "entry_ts": 1795995300,
       "entry_mid": 0.93484,
       "hold_bars": 48
+    },
+    {
+      "gate": "BALANCED_TEST",
+      "symbol": "NEAR",
+      "signal_ts": 1795995300,
+      "entry_ts": 1795995600,
+      "entry_mid": 2.945,
+      "hold_bars": 48
+    },
+    {
+      "gate": "BALANCED_TEST",
+      "symbol": "SOL",
+      "signal_ts": 1795995300,
+      "entry_ts": 1795995600,
+      "entry_mid": 71.17,
+      "hold_bars": 48
+    },
+    {
+      "gate": "BALANCED_TEST",
+      "symbol": "SOL",
+      "signal_ts": 1795995300,
+      "entry_ts": 1795995600,
+      "entry_mid": 71.17,
+      "hold_bars": 288
+    },
+    {
+      "gate": "BALANCED_TEST",
+      "symbol": "SUI",
+      "signal_ts": 1795995300,
+      "entry_ts": 1795995600,
+      "entry_mid": 0.6536,
+      "hold_bars": 48
+    },
+    {
+      "gate": "BALANCED_TEST",
+      "symbol": "SUI",
+      "signal_ts": 1795995300,
+      "entry_ts": 1795995600,
+      "entry_mid": 0.6536,
+      "hold_bars": 288
+    },
+    {
+      "gate": "BALANCED_TEST",
+      "symbol": "BTC",
+      "signal_ts": 1795995300,
+      "entry_ts": 1795995600,
+      "entry_mid": 59838.4,
+      "hold_bars": 48
+    },
+    {
+      "gate": "BALANCED_TEST",
+      "symbol": "BTC",
+      "signal_ts": 1795995300,
+      "entry_ts": 1795995600,
+      "entry_mid": 59838.4,
+      "hold_bars": 288
     }
   ],
   "horizon_trades": [
