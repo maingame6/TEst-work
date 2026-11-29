@@ -2,7 +2,7 @@
 
 **These are historic, per-venue 5-minute candle evaluations; no real orders and no changes to the original $210 PAPER ledger.**
 
-Last batch: 2026-11-28T23:46:43.021022+00:00; scanning cycles: 148.
+Last batch: 2026-11-29T00:34:10.648994+00:00; scanning cycles: 149.
 Discovered: 4257 distinct venue/pair listings.
 Selected in scan batches: **4257**.
 Checked against exchange metadata: **4257**.

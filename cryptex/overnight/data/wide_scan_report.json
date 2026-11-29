@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T23:46:43.021022+00:00",
+  "generated_at": "2026-11-29T00:34:10.648994+00:00",
   "mode": "PAPER_ONLY",
   "scanner": "CCXT FIVE VENUE CLOSED-CANDLE HISTORY",
   "not_real_orders": true,
@@ -11,7 +11,7 @@
   "unique_ohlcv_validated_pairs": 4076,
   "markets_with_any_historical_signal": 241,
   "coverage_pct": 100.0,
-  "batches": 148,
+  "batches": 149,
   "venues": {
     "kraken": {
       "discovered": 1210,
@@ -21,7 +21,7 @@
       "validated_ohlcv_distinct": 1210,
       "last_attempt_valid": 1210,
       "latest_failed": 0,
-      "next_cursor": 876
+      "next_cursor": 882
     },
     "coinbase": {
       "discovered": 852,
@@ -31,7 +31,7 @@
       "validated_ohlcv_distinct": 671,
       "last_attempt_valid": 670,
       "latest_failed": 182,
-      "next_cursor": 727
+      "next_cursor": 812
     },
     "bitstamp": {
       "discovered": 237,
@@ -41,7 +41,7 @@
       "validated_ohlcv_distinct": 237,
       "last_attempt_valid": 237,
       "latest_failed": 0,
-      "next_cursor": 34
+      "next_cursor": 39
     },
     "okx": {
       "discovered": 1078,
@@ -51,7 +51,7 @@
       "validated_ohlcv_distinct": 1078,
       "last_attempt_valid": 1078,
       "latest_failed": 0,
-      "next_cursor": 372
+      "next_cursor": 375
     },
     "kucoin": {
       "discovered": 880,
@@ -61,7 +61,7 @@
       "validated_ohlcv_distinct": 880,
       "last_attempt_valid": 880,
       "latest_failed": 0,
-      "next_cursor": 778
+      "next_cursor": 781
     }
   },
   "strategies": {
@@ -135,7 +135,7 @@
   "spread_usage": "Spread snapshots are contemporary diagnostics only; never retroactively applied to historical candles.",
   "forward_observation_lab": {
     "markets_observed": 559,
-    "forward_observations": 2831,
+    "forward_observations": 2853,
     "completed": 2,
     "sample_frequency_note": "This is NOT every-five-minute cross-exchange execution."
   }
