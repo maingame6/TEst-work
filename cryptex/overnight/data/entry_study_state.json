@@ -1,10 +1,23 @@
 {
   "schema": 2,
   "mode": "PAPER_ONLY",
-  "last_ts": 1796000700,
+  "last_ts": 1796001000,
   "first_ts": 1793488500,
-  "observed_candles": 6999,
-  "signals": [],
+  "observed_candles": 7000,
+  "signals": [
+    {
+      "gate": "BALANCED_TEST",
+      "symbol": "PEPE",
+      "signal_ts": 1796001000,
+      "observed_move": 0.0128498
+    },
+    {
+      "gate": "LOW_HURDLE_CONTROL",
+      "symbol": "PEPE",
+      "signal_ts": 1796001000,
+      "observed_move": 0.0128498
+    }
+  ],
   "open": [
     {
       "gate": "LOW_HURDLE_CONTROL",
@@ -16076,36 +16089,36 @@
   "censored_exits": 50,
   "diagnostics": {
     "V4_TAKER_STRICT": {
-      "bars": 6887,
-      "liquid_candidates": 67477,
-      "move_below_gate": 67306,
-      "volume_below_gate": 51399,
+      "bars": 6888,
+      "liquid_candidates": 67484,
+      "move_below_gate": 67313,
+      "volume_below_gate": 51405,
       "qualified": 121,
       "queued": 35
     },
     "COST_AWARE": {
-      "bars": 6887,
-      "liquid_candidates": 67477,
-      "move_below_gate": 67277,
-      "volume_below_gate": 50672,
+      "bars": 6888,
+      "liquid_candidates": 67484,
+      "move_below_gate": 67284,
+      "volume_below_gate": 50678,
       "qualified": 142,
       "queued": 46
     },
     "BALANCED_TEST": {
-      "bars": 6887,
-      "liquid_candidates": 67477,
-      "move_below_gate": 66567,
-      "volume_below_gate": 50672,
-      "qualified": 516,
-      "queued": 231
+      "bars": 6888,
+      "liquid_candidates": 67484,
+      "move_below_gate": 66573,
+      "volume_below_gate": 50678,
+      "qualified": 517,
+      "queued": 232
     },
     "LOW_HURDLE_CONTROL": {
-      "bars": 6887,
-      "liquid_candidates": 67477,
-      "move_below_gate": 61577,
-      "volume_below_gate": 49898,
-      "qualified": 2229,
-      "queued": 1078
+      "bars": 6888,
+      "liquid_candidates": 67484,
+      "move_below_gate": 61583,
+      "volume_below_gate": 49904,
+      "qualified": 2230,
+      "queued": 1079
     }
   },
   "horizon_open": [
