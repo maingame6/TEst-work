@@ -1,9 +1,9 @@
 {
   "schema": 2,
   "mode": "PAPER_ONLY",
-  "last_ts": 1796036400,
+  "last_ts": 1796036700,
   "first_ts": 1793488500,
-  "observed_candles": 7118,
+  "observed_candles": 7119,
   "signals": [],
   "open": [],
   "trades": [
@@ -16288,55 +16288,39 @@
   "censored_exits": 50,
   "diagnostics": {
     "V4_TAKER_STRICT": {
-      "bars": 7006,
-      "liquid_candidates": 68172,
-      "move_below_gate": 68001,
-      "volume_below_gate": 51937,
+      "bars": 7007,
+      "liquid_candidates": 68178,
+      "move_below_gate": 68007,
+      "volume_below_gate": 51941,
       "qualified": 121,
       "queued": 35
     },
     "COST_AWARE": {
-      "bars": 7006,
-      "liquid_candidates": 68172,
-      "move_below_gate": 67972,
-      "volume_below_gate": 51201,
+      "bars": 7007,
+      "liquid_candidates": 68178,
+      "move_below_gate": 67978,
+      "volume_below_gate": 51205,
       "qualified": 142,
       "queued": 46
     },
     "BALANCED_TEST": {
-      "bars": 7006,
-      "liquid_candidates": 68172,
-      "move_below_gate": 67261,
-      "volume_below_gate": 51201,
+      "bars": 7007,
+      "liquid_candidates": 68178,
+      "move_below_gate": 67267,
+      "volume_below_gate": 51205,
       "qualified": 517,
       "queued": 232
     },
     "LOW_HURDLE_CONTROL": {
-      "bars": 7006,
-      "liquid_candidates": 68172,
-      "move_below_gate": 62231,
-      "volume_below_gate": 50420,
+      "bars": 7007,
+      "liquid_candidates": 68178,
+      "move_below_gate": 62237,
+      "volume_below_gate": 50424,
       "qualified": 2247,
       "queued": 1093
     }
   },
   "horizon_open": [
-    {
-      "gate": "LOW_HURDLE_CONTROL",
-      "symbol": "XRP",
-      "signal_ts": 1795950000,
-      "entry_ts": 1795950300,
-      "entry_mid": 0.91856,
-      "hold_bars": 288
-    },
-    {
-      "gate": "LOW_HURDLE_CONTROL",
-      "symbol": "BTC",
-      "signal_ts": 1795950000,
-      "entry_ts": 1795950300,
-      "entry_mid": 58648.4,
-      "hold_bars": 288
-    },
     {
       "gate": "LOW_HURDLE_CONTROL",
       "symbol": "ETH",
@@ -26002,6 +25986,30 @@
       "gross_return": 0.0216384078,
       "net_return": 0.0004073519,
       "stress_net_return": -0.0045822732
+    },
+    {
+      "gate": "LOW_HURDLE_CONTROL",
+      "symbol": "XRP",
+      "signal_ts": 1795950000,
+      "entry_ts": 1795950300,
+      "exit_ts": 1796036700,
+      "hold_bars": 288,
+      "paper": true,
+      "gross_return": 0.0248214597,
+      "net_return": 0.0035242556,
+      "stress_net_return": -0.0014809153
+    },
+    {
+      "gate": "LOW_HURDLE_CONTROL",
+      "symbol": "BTC",
+      "signal_ts": 1795950000,
+      "entry_ts": 1795950300,
+      "exit_ts": 1796036700,
+      "hold_bars": 288,
+      "paper": true,
+      "gross_return": 0.0177515499,
+      "net_return": -0.0033987317,
+      "stress_net_return": -0.0083693735
     }
   ],
   "horizon_censored": 626
