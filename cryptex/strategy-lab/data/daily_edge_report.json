@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-11-23T08:56:57.641803+00:00",
+  "generated_at": "2026-11-30T09:45:55.507461+00:00",
   "mode": "PAPER_ONLY",
   "real_orders": false,
   "funds_used": 0,
   "independent_of_210_paper_wallets": true,
   "source": "KRAKEN_PUBLIC_DAILY_OHLC_HISTORICAL_ONLY",
-  "source_first_date": "2024-12-03",
-  "source_last_complete_date": "2026-11-22",
+  "source_first_date": "2024-12-10",
+  "source_last_complete_date": "2026-11-29",
   "common_daily_bars": 720,
   "config_hash": "523b26683da6f2f98cf9580c1234e0bc14232c243ac47444819e49712cb0e0fa",
   "locked_config": {
@@ -92,9 +92,9 @@
       "periods": {
         "development_2025": {
           "base": {
-            "net_return_pct": 4.38812,
+            "net_return_pct": 4.78306,
             "max_drawdown_pct": -12.24465,
-            "days": 193,
+            "days": 186,
             "roundtrips_including_end_mark": 1,
             "realized_exits": 1,
             "after_cost_winners": 1,
@@ -102,12 +102,12 @@
             "profitable_months": 2,
             "months": 7,
             "last_date": "2025-12-31",
-            "return_volatility_daily_pct": 1.29512
+            "return_volatility_daily_pct": 1.29179
           },
           "stress": {
-            "net_return_pct": 3.86747,
+            "net_return_pct": 4.26044,
             "max_drawdown_pct": -12.24465,
-            "days": 193,
+            "days": 186,
             "roundtrips_including_end_mark": 1,
             "realized_exits": 1,
             "after_cost_winners": 1,
@@ -115,13 +115,13 @@
             "profitable_months": 2,
             "months": 7,
             "last_date": "2025-12-31",
-            "return_volatility_daily_pct": 1.29748
+            "return_volatility_daily_pct": 1.29063
           },
           "underlying_trades": [
             {
               "at": "2025-10-15",
               "symbol": "BTC",
-              "net_return_pct": 4.388119710149696
+              "net_return_pct": 4.783056035395261
             }
           ]
         },
@@ -129,28 +129,28 @@
           "base": {
             "net_return_pct": -25.58595,
             "max_drawdown_pct": -27.26442,
-            "days": 326,
+            "days": 333,
             "roundtrips_including_end_mark": 2,
             "realized_exits": 2,
             "after_cost_winners": 0,
             "turnover_sides": 4,
             "profitable_months": 1,
             "months": 11,
-            "last_date": "2026-11-22",
-            "return_volatility_daily_pct": 1.08628
+            "last_date": "2026-11-29",
+            "return_volatility_daily_pct": 1.07487
           },
           "stress": {
             "net_return_pct": -26.32639,
             "max_drawdown_pct": -27.26442,
-            "days": 326,
+            "days": 333,
             "roundtrips_including_end_mark": 2,
             "realized_exits": 2,
             "after_cost_winners": 0,
             "turnover_sides": 4,
             "profitable_months": 1,
             "months": 11,
-            "last_date": "2026-11-22",
-            "return_volatility_daily_pct": 1.09259
+            "last_date": "2026-11-29",
+            "return_volatility_daily_pct": 1.08112
           },
           "underlying_trades": [
             {
@@ -186,7 +186,7 @@
           "base": {
             "net_return_pct": -7.48178,
             "max_drawdown_pct": -18.28456,
-            "days": 193,
+            "days": 186,
             "roundtrips_including_end_mark": 2,
             "realized_exits": 2,
             "after_cost_winners": 1,
@@ -194,12 +194,12 @@
             "profitable_months": 1,
             "months": 7,
             "last_date": "2025-12-31",
-            "return_volatility_daily_pct": 0.94044
+            "return_volatility_daily_pct": 0.95795
           },
           "stress": {
             "net_return_pct": -8.40237,
             "max_drawdown_pct": -18.69212,
-            "days": 193,
+            "days": 186,
             "roundtrips_including_end_mark": 2,
             "realized_exits": 2,
             "after_cost_winners": 1,
@@ -207,7 +207,7 @@
             "profitable_months": 1,
             "months": 7,
             "last_date": "2025-12-31",
-            "return_volatility_daily_pct": 0.94286
+            "return_volatility_daily_pct": 0.96041
           },
           "underlying_trades": [
             {
@@ -226,28 +226,28 @@
           "base": {
             "net_return_pct": -0.20614,
             "max_drawdown_pct": -15.96353,
-            "days": 326,
+            "days": 333,
             "roundtrips_including_end_mark": 3,
             "realized_exits": 3,
             "after_cost_winners": 1,
             "turnover_sides": 6,
             "profitable_months": 3,
             "months": 11,
-            "last_date": "2026-11-22",
-            "return_volatility_daily_pct": 1.06616
+            "last_date": "2026-11-29",
+            "return_volatility_daily_pct": 1.0549
           },
           "stress": {
             "net_return_pct": -1.6919,
             "max_drawdown_pct": -16.79972,
-            "days": 326,
+            "days": 333,
             "roundtrips_including_end_mark": 3,
             "realized_exits": 3,
             "after_cost_winners": 1,
             "turnover_sides": 6,
             "profitable_months": 3,
             "months": 11,
-            "last_date": "2026-11-22",
-            "return_volatility_daily_pct": 1.07011
+            "last_date": "2026-11-29",
+            "return_volatility_daily_pct": 1.0588
           },
           "underlying_trades": [
             {
@@ -288,7 +288,7 @@
           "base": {
             "net_return_pct": 51.9808,
             "max_drawdown_pct": -22.14819,
-            "days": 193,
+            "days": 186,
             "roundtrips_including_end_mark": 3,
             "realized_exits": 3,
             "after_cost_winners": 2,
@@ -296,12 +296,12 @@
             "profitable_months": 2,
             "months": 7,
             "last_date": "2025-12-31",
-            "return_volatility_daily_pct": 2.71683
+            "return_volatility_daily_pct": 2.76703
           },
           "stress": {
             "net_return_pct": 49.71807,
             "max_drawdown_pct": -22.14819,
-            "days": 193,
+            "days": 186,
             "roundtrips_including_end_mark": 3,
             "realized_exits": 3,
             "after_cost_winners": 2,
@@ -309,7 +309,7 @@
             "profitable_months": 2,
             "months": 7,
             "last_date": "2025-12-31",
-            "return_volatility_daily_pct": 2.71652
+            "return_volatility_daily_pct": 2.76674
           },
           "underlying_trades": [
             {
@@ -333,28 +333,28 @@
           "base": {
             "net_return_pct": 0.60271,
             "max_drawdown_pct": -25.4967,
-            "days": 326,
+            "days": 333,
             "roundtrips_including_end_mark": 6,
             "realized_exits": 6,
             "after_cost_winners": 2,
             "turnover_sides": 12,
             "profitable_months": 2,
             "months": 11,
-            "last_date": "2026-11-22",
-            "return_volatility_daily_pct": 1.87137
+            "last_date": "2026-11-29",
+            "return_volatility_daily_pct": 1.8516
           },
           "stress": {
             "net_return_pct": -2.37059,
             "max_drawdown_pct": -26.97198,
-            "days": 326,
+            "days": 333,
             "roundtrips_including_end_mark": 6,
             "realized_exits": 6,
             "after_cost_winners": 2,
             "turnover_sides": 12,
             "profitable_months": 2,
             "months": 11,
-            "last_date": "2026-11-22",
-            "return_volatility_daily_pct": 1.87858
+            "last_date": "2026-11-29",
+            "return_volatility_daily_pct": 1.85873
           },
           "underlying_trades": [
             {
@@ -408,9 +408,9 @@
       "periods": {
         "development_2025": {
           "base": {
-            "net_return_pct": 17.0586,
+            "net_return_pct": 17.50148,
             "max_drawdown_pct": -35.60487,
-            "days": 193,
+            "days": 186,
             "roundtrips_including_end_mark": 3,
             "realized_exits": 3,
             "after_cost_winners": 2,
@@ -418,12 +418,12 @@
             "profitable_months": 2,
             "months": 7,
             "last_date": "2025-12-31",
-            "return_volatility_daily_pct": 3.04988
+            "return_volatility_daily_pct": 3.09502
           },
           "stress": {
-            "net_return_pct": 15.3158,
+            "net_return_pct": 15.75208,
             "max_drawdown_pct": -35.92605,
-            "days": 193,
+            "days": 186,
             "roundtrips_including_end_mark": 3,
             "realized_exits": 3,
             "after_cost_winners": 2,
@@ -431,23 +431,23 @@
             "profitable_months": 2,
             "months": 7,
             "last_date": "2025-12-31",
-            "return_volatility_daily_pct": 3.05014
+            "return_volatility_daily_pct": 3.0938
           },
           "underlying_trades": [
             {
               "at": "2025-07-09",
               "symbol": "BTC",
-              "net_return_pct": 0.5355727865382187
+              "net_return_pct": 0.9159335956323789
             },
             {
               "at": "2025-10-29",
               "symbol": "ETH",
-              "net_return_pct": 48.998833636861086
+              "net_return_pct": 48.998833636861065
             },
             {
               "at": "2025-11-05",
               "symbol": "SOL",
-              "net_return_pct": -21.855087363962422
+              "net_return_pct": -21.85508736396241
             }
           ]
         },
@@ -455,28 +455,28 @@
           "base": {
             "net_return_pct": -38.97656,
             "max_drawdown_pct": -46.90961,
-            "days": 326,
+            "days": 333,
             "roundtrips_including_end_mark": 6,
             "realized_exits": 6,
             "after_cost_winners": 2,
             "turnover_sides": 12,
             "profitable_months": 2,
             "months": 11,
-            "last_date": "2026-11-22",
-            "return_volatility_daily_pct": 1.57234
+            "last_date": "2026-11-29",
+            "return_volatility_daily_pct": 1.55586
           },
           "stress": {
             "net_return_pct": -40.7801,
             "max_drawdown_pct": -47.70003,
-            "days": 326,
+            "days": 333,
             "roundtrips_including_end_mark": 6,
             "realized_exits": 6,
             "after_cost_winners": 2,
             "turnover_sides": 12,
             "profitable_months": 2,
             "months": 11,
-            "last_date": "2026-11-22",
-            "return_volatility_daily_pct": 1.58773
+            "last_date": "2026-11-29",
+            "return_volatility_daily_pct": 1.57109
           },
           "underlying_trades": [
             {
@@ -530,9 +530,9 @@
       "periods": {
         "development_2025": {
           "base": {
-            "net_return_pct": -10.12029,
+            "net_return_pct": -8.53323,
             "max_drawdown_pct": -45.7338,
-            "days": 193,
+            "days": 186,
             "roundtrips_including_end_mark": 9,
             "realized_exits": 9,
             "after_cost_winners": 3,
@@ -540,12 +540,12 @@
             "profitable_months": 2,
             "months": 7,
             "last_date": "2025-12-31",
-            "return_volatility_daily_pct": 3.23036
+            "return_volatility_daily_pct": 3.24613
           },
           "stress": {
-            "net_return_pct": -14.07528,
+            "net_return_pct": -12.55805,
             "max_drawdown_pct": -47.33763,
-            "days": 193,
+            "days": 186,
             "roundtrips_including_end_mark": 9,
             "realized_exits": 9,
             "after_cost_winners": 3,
@@ -553,13 +553,13 @@
             "profitable_months": 2,
             "months": 7,
             "last_date": "2025-12-31",
-            "return_volatility_daily_pct": 3.23855
+            "return_volatility_daily_pct": 3.24809
           },
           "underlying_trades": [
             {
               "at": "2025-07-23",
               "symbol": "ETH",
-              "net_return_pct": 49.94975066011085
+              "net_return_pct": 52.59750663246112
             },
             {
               "at": "2025-07-30",
@@ -584,7 +584,7 @@
             {
               "at": "2025-09-17",
               "symbol": "LINK",
-              "net_return_pct": -2.051370736493674
+              "net_return_pct": -2.051370736493663
             },
             {
               "at": "2025-09-24",
@@ -594,7 +594,7 @@
             {
               "at": "2025-10-08",
               "symbol": "LINK",
-              "net_return_pct": -0.730752868664919
+              "net_return_pct": -0.7307528686648967
             },
             {
               "at": "2025-10-22",
@@ -607,28 +607,28 @@
           "base": {
             "net_return_pct": -34.2595,
             "max_drawdown_pct": -34.46242,
-            "days": 326,
+            "days": 333,
             "roundtrips_including_end_mark": 11,
             "realized_exits": 11,
             "after_cost_winners": 3,
             "turnover_sides": 22,
             "profitable_months": 2,
             "months": 11,
-            "last_date": "2026-11-22",
-            "return_volatility_daily_pct": 1.88028
+            "last_date": "2026-11-29",
+            "return_volatility_daily_pct": 1.86048
           },
           "stress": {
             "net_return_pct": -37.77764,
             "max_drawdown_pct": -37.96971,
-            "days": 326,
+            "days": 333,
             "roundtrips_including_end_mark": 11,
             "realized_exits": 11,
             "after_cost_winners": 3,
             "turnover_sides": 22,
             "profitable_months": 2,
             "months": 11,
-            "last_date": "2026-11-22",
-            "return_volatility_daily_pct": 1.89211
+            "last_date": "2026-11-29",
+            "return_volatility_daily_pct": 1.8722
           },
           "underlying_trades": [
             {
@@ -707,9 +707,9 @@
       "periods": {
         "development_2025": {
           "base": {
-            "net_return_pct": 23.69365,
+            "net_return_pct": 24.16162,
             "max_drawdown_pct": -31.95487,
-            "days": 193,
+            "days": 186,
             "roundtrips_including_end_mark": 2,
             "realized_exits": 2,
             "after_cost_winners": 2,
@@ -717,12 +717,12 @@
             "profitable_months": 2,
             "months": 7,
             "last_date": "2025-12-31",
-            "return_volatility_daily_pct": 2.99604
+            "return_volatility_daily_pct": 3.0399
           },
           "stress": {
-            "net_return_pct": 22.46286,
+            "net_return_pct": 22.92618,
             "max_drawdown_pct": -31.95487,
-            "days": 193,
+            "days": 186,
             "roundtrips_including_end_mark": 2,
             "realized_exits": 2,
             "after_cost_winners": 2,
@@ -730,13 +730,13 @@
             "profitable_months": 2,
             "months": 7,
             "last_date": "2025-12-31",
-            "return_volatility_daily_pct": 2.99421
+            "return_volatility_daily_pct": 3.03651
           },
           "underlying_trades": [
             {
               "at": "2025-07-09",
               "symbol": "BTC",
-              "net_return_pct": 0.5355727865382187
+              "net_return_pct": 0.9159335956323789
             },
             {
               "at": "2025-11-05",
@@ -749,28 +749,28 @@
           "base": {
             "net_return_pct": -39.95662,
             "max_drawdown_pct": -47.42384,
-            "days": 326,
+            "days": 333,
             "roundtrips_including_end_mark": 7,
             "realized_exits": 7,
             "after_cost_winners": 3,
             "turnover_sides": 14,
             "profitable_months": 2,
             "months": 11,
-            "last_date": "2026-11-22",
-            "return_volatility_daily_pct": 1.81791
+            "last_date": "2026-11-29",
+            "return_volatility_daily_pct": 1.79881
           },
           "stress": {
             "net_return_pct": -42.02182,
             "max_drawdown_pct": -48.74739,
-            "days": 326,
+            "days": 333,
             "roundtrips_including_end_mark": 7,
             "realized_exits": 7,
             "after_cost_winners": 3,
             "turnover_sides": 14,
             "profitable_months": 1,
             "months": 11,
-            "last_date": "2026-11-22",
-            "return_volatility_daily_pct": 1.83125
+            "last_date": "2026-11-29",
+            "return_volatility_daily_pct": 1.81202
           },
           "underlying_trades": [
             {
@@ -829,9 +829,9 @@
       "periods": {
         "development_2025": {
           "base": {
-            "net_return_pct": 44.51439,
+            "net_return_pct": 47.06617,
             "max_drawdown_pct": -28.38379,
-            "days": 193,
+            "days": 186,
             "roundtrips_including_end_mark": 2,
             "realized_exits": 2,
             "after_cost_winners": 1,
@@ -839,12 +839,12 @@
             "profitable_months": 2,
             "months": 7,
             "last_date": "2025-12-31",
-            "return_volatility_daily_pct": 3.05781
+            "return_volatility_daily_pct": 3.06681
           },
           "stress": {
-            "net_return_pct": 43.07642,
+            "net_return_pct": 45.60281,
             "max_drawdown_pct": -28.74098,
-            "days": 193,
+            "days": 186,
             "roundtrips_including_end_mark": 2,
             "realized_exits": 2,
             "after_cost_winners": 1,
@@ -852,18 +852,18 @@
             "profitable_months": 2,
             "months": 7,
             "last_date": "2025-12-31",
-            "return_volatility_daily_pct": 3.05759
+            "return_volatility_daily_pct": 3.05967
           },
           "underlying_trades": [
             {
               "at": "2025-10-01",
               "symbol": "ETH",
-              "net_return_pct": 65.86609291777796
+              "net_return_pct": 68.79489364068765
             },
             {
               "at": "2025-10-22",
               "symbol": "SOL",
-              "net_return_pct": -12.872858655673191
+              "net_return_pct": -12.872858655673202
             }
           ]
         },
@@ -871,28 +871,28 @@
           "base": {
             "net_return_pct": -33.8497,
             "max_drawdown_pct": -34.05389,
-            "days": 326,
+            "days": 333,
             "roundtrips_including_end_mark": 5,
             "realized_exits": 5,
             "after_cost_winners": 1,
             "turnover_sides": 10,
             "profitable_months": 2,
             "months": 11,
-            "last_date": "2026-11-22",
-            "return_volatility_daily_pct": 1.39223
+            "last_date": "2026-11-29",
+            "return_volatility_daily_pct": 1.37762
           },
           "stress": {
             "net_return_pct": -35.48298,
             "max_drawdown_pct": -35.68213,
-            "days": 326,
+            "days": 333,
             "roundtrips_including_end_mark": 5,
             "realized_exits": 5,
             "after_cost_winners": 1,
             "turnover_sides": 10,
             "profitable_months": 2,
             "months": 11,
-            "last_date": "2026-11-22",
-            "return_volatility_daily_pct": 1.40454
+            "last_date": "2026-11-29",
+            "return_volatility_daily_pct": 1.38981
           },
           "underlying_trades": [
             {
@@ -934,17 +934,17 @@
   "benchmarks": {
     "development_2025": {
       "BTC_BUY_HOLD": {
-        "net_return_pct": -16.12412,
+        "net_return_pct": -20.16618,
         "max_drawdown_pct": -32.1293,
-        "days": 193,
+        "days": 186,
         "roundtrips_including_end_mark": 1,
         "realized_exits": 0,
         "after_cost_winners": 0,
         "turnover_sides": 1,
-        "profitable_months": 3,
+        "profitable_months": 2,
         "months": 7,
         "last_date": "2025-12-31",
-        "return_volatility_daily_pct": 1.88282
+        "return_volatility_daily_pct": 1.87264
       },
       "CASH": {
         "net_return_pct": 0.0,
@@ -955,22 +955,22 @@
     },
     "heldout_2026": {
       "BTC_BUY_HOLD": {
-        "net_return_pct": -31.54427,
+        "net_return_pct": -32.90532,
         "max_drawdown_pct": -39.61631,
-        "days": 326,
+        "days": 333,
         "roundtrips_including_end_mark": 1,
         "realized_exits": 0,
         "after_cost_winners": 0,
         "turnover_sides": 1,
         "profitable_months": 5,
         "months": 11,
-        "last_date": "2026-11-22",
-        "return_volatility_daily_pct": 2.36502
+        "last_date": "2026-11-29",
+        "return_volatility_daily_pct": 2.34624
       },
       "CASH": {
         "net_return_pct": 0.0,
         "max_drawdown_pct": 0,
-        "days": 326,
+        "days": 333,
         "roundtrips_including_end_mark": 0
       }
     }
@@ -978,5 +978,5 @@
   "tested_families_count": 7,
   "automatic_promotion": false,
   "limitation": "Historical paper backtest, not independently replicated prospective live results. Missing spreads, latency, and unexecuted size may worsen returns.",
-  "source_file_sha256": "08149a33c10a60fc89bf4d28b6d05423d4251e9dd2a91f262a6c8e677c169d5e"
+  "source_file_sha256": "45a322dc3a8c496bff86623c326850a71e863fca37552e6a61fefe443e86b933"
 }
