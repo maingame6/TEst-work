@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T03:30:37.453788+00:00",
+  "generated_at": "2026-11-30T03:35:39.755047+00:00",
   "session": "2026-11-29",
   "session_start": "2026-11-29T21:00:40.894028+00:00",
   "status": "IN_PROGRESS",
@@ -84,7 +84,7 @@
       "session_net": 0,
       "holding": null,
       "pending": null,
-      "decision": "HOLD XLM"
+      "decision": "HOLD AVAX"
     },
     {
       "name": "SHOCKWAVE",
@@ -110,7 +110,7 @@
       "session_net": 0,
       "holding": null,
       "pending": null,
-      "decision": "HOLD XLM"
+      "decision": "HOLD NEAR"
     },
     {
       "name": "LEAN_EVENT",
@@ -136,7 +136,7 @@
       "session_net": 0,
       "holding": null,
       "pending": null,
-      "decision": "HOLD XLM"
+      "decision": "HOLD AVAX"
     },
     {
       "name": "QLIB_STYLE",
@@ -149,7 +149,7 @@
       "session_net": 0,
       "holding": null,
       "pending": null,
-      "decision": "HOLD XLM"
+      "decision": "HOLD AVAX"
     },
     {
       "name": "NAUTILUS_REGIME",
@@ -162,7 +162,7 @@
       "session_net": 0,
       "holding": null,
       "pending": null,
-      "decision": "HOLD BTC"
+      "decision": "HOLD AVAX"
     },
     {
       "name": "FREQTRADE_STYLE",
@@ -175,7 +175,7 @@
       "session_net": 0,
       "holding": null,
       "pending": null,
-      "decision": "HOLD XLM"
+      "decision": "HOLD AVAX"
     },
     {
       "name": "ERROR_CODE_CONSENSUS",
@@ -188,7 +188,7 @@
       "session_net": 0,
       "holding": null,
       "pending": null,
-      "decision": "HOLD XLM"
+      "decision": "HOLD XRP"
     },
     {
       "name": "FLUID_VISCOSITY",
@@ -201,7 +201,7 @@
       "session_net": 0,
       "holding": null,
       "pending": null,
-      "decision": "HOLD XLM"
+      "decision": "HOLD BTC"
     },
     {
       "name": "MEME HUNTER",
@@ -340,8 +340,8 @@
       "symbol": "PEPE",
       "since": "2026-11-29T21:00:40.894028+00:00",
       "start": 3.503e-06,
-      "latest": 3.539e-06,
-      "change_pct": 1.0277
+      "latest": 3.542e-06,
+      "change_pct": 1.1133
     },
     {
       "symbol": "FLOKI",
@@ -351,53 +351,74 @@
       "change_pct": 0.4954
     },
     {
-      "symbol": "ADA",
-      "since": "2026-11-29T21:00:40.894028+00:00",
-      "start": 0.144448,
-      "latest": 0.144949,
-      "change_pct": 0.3468
-    },
-    {
       "symbol": "AAVE",
       "since": "2026-11-29T21:00:40.894028+00:00",
       "start": 92.38,
-      "latest": 92.65,
-      "change_pct": 0.2923
-    },
-    {
-      "symbol": "WIF",
-      "since": "2026-11-29T21:00:40.894028+00:00",
-      "start": 0.1379,
-      "latest": 0.1383,
-      "change_pct": 0.2901
+      "latest": 92.76,
+      "change_pct": 0.4113
     },
     {
       "symbol": "ETH",
       "since": "2026-11-29T21:00:40.894028+00:00",
       "start": 1663.7,
-      "latest": 1666.23,
-      "change_pct": 0.1521
+      "latest": 1667.62,
+      "change_pct": 0.2356
     },
     {
       "symbol": "BNB",
       "since": "2026-11-29T21:00:40.894028+00:00",
       "start": 556.7,
-      "latest": 557.47,
-      "change_pct": 0.1383
+      "latest": 557.92,
+      "change_pct": 0.2191
     },
     {
       "symbol": "BTC",
       "since": "2026-11-29T21:00:40.894028+00:00",
       "start": 60171.7,
-      "latest": 60225.2,
-      "change_pct": 0.0889
+      "latest": 60284.2,
+      "change_pct": 0.187
+    },
+    {
+      "symbol": "WIF",
+      "since": "2026-11-29T21:00:40.894028+00:00",
+      "start": 0.1379,
+      "latest": 0.1381,
+      "change_pct": 0.145
+    },
+    {
+      "symbol": "ADA",
+      "since": "2026-11-29T21:00:40.894028+00:00",
+      "start": 0.144448,
+      "latest": 0.144436,
+      "change_pct": -0.0083
+    },
+    {
+      "symbol": "SOL",
+      "since": "2026-11-29T21:00:40.894028+00:00",
+      "start": 71.88,
+      "latest": 71.77,
+      "change_pct": -0.153
+    },
+    {
+      "symbol": "NEAR",
+      "since": "2026-11-29T21:00:40.894028+00:00",
+      "start": 2.9844,
+      "latest": 2.9796,
+      "change_pct": -0.1608
     },
     {
       "symbol": "UNI",
       "since": "2026-11-29T21:00:40.894028+00:00",
       "start": 4.6898,
-      "latest": 4.682,
-      "change_pct": -0.1663
+      "latest": 4.6815,
+      "change_pct": -0.177
+    },
+    {
+      "symbol": "XRP",
+      "since": "2026-11-29T21:00:40.894028+00:00",
+      "start": 0.94383,
+      "latest": 0.94208,
+      "change_pct": -0.1854
     },
     {
       "symbol": "TON",
@@ -407,53 +428,18 @@
       "change_pct": -0.2049
     },
     {
-      "symbol": "SOL",
-      "since": "2026-11-29T21:00:40.894028+00:00",
-      "start": 71.88,
-      "latest": 71.7,
-      "change_pct": -0.2504
-    },
-    {
-      "symbol": "SHIB",
-      "since": "2026-11-29T21:00:40.894028+00:00",
-      "start": 3.622e-06,
-      "latest": 3.611e-06,
-      "change_pct": -0.3037
-    },
-    {
       "symbol": "DOGE",
       "since": "2026-11-29T21:00:40.894028+00:00",
       "start": 0.0577899,
-      "latest": 0.057612,
-      "change_pct": -0.3078
-    },
-    {
-      "symbol": "NEAR",
-      "since": "2026-11-29T21:00:40.894028+00:00",
-      "start": 2.9844,
-      "latest": 2.9745,
-      "change_pct": -0.3317
-    },
-    {
-      "symbol": "XRP",
-      "since": "2026-11-29T21:00:40.894028+00:00",
-      "start": 0.94383,
-      "latest": 0.94039,
-      "change_pct": -0.3645
+      "latest": 0.0576091,
+      "change_pct": -0.3129
     },
     {
       "symbol": "TRX",
       "since": "2026-11-29T21:00:40.894028+00:00",
       "start": 0.298857,
-      "latest": 0.29773,
-      "change_pct": -0.3771
-    },
-    {
-      "symbol": "XLM",
-      "since": "2026-11-29T21:00:40.894028+00:00",
-      "start": 0.12296,
-      "latest": 0.122389,
-      "change_pct": -0.4644
+      "latest": 0.297696,
+      "change_pct": -0.3885
     },
     {
       "symbol": "AVAX",
@@ -463,25 +449,32 @@
       "change_pct": -0.4951
     },
     {
-      "symbol": "DOT",
-      "since": "2026-11-29T21:00:40.894028+00:00",
-      "start": 0.637,
-      "latest": 0.6337,
-      "change_pct": -0.5181
-    },
-    {
       "symbol": "SUI",
       "since": "2026-11-29T21:00:40.894028+00:00",
       "start": 0.6603,
-      "latest": 0.6564,
-      "change_pct": -0.5906
+      "latest": 0.6567,
+      "change_pct": -0.5452
     },
     {
-      "symbol": "LINK",
+      "symbol": "SHIB",
       "since": "2026-11-29T21:00:40.894028+00:00",
-      "start": 9.24699,
-      "latest": 9.18238,
-      "change_pct": -0.6987
+      "start": 3.622e-06,
+      "latest": 3.602e-06,
+      "change_pct": -0.5522
+    },
+    {
+      "symbol": "XLM",
+      "since": "2026-11-29T21:00:40.894028+00:00",
+      "start": 0.12296,
+      "latest": 0.12218,
+      "change_pct": -0.6344
+    },
+    {
+      "symbol": "DOT",
+      "since": "2026-11-29T21:00:40.894028+00:00",
+      "start": 0.637,
+      "latest": 0.6328,
+      "change_pct": -0.6593
     },
     {
       "symbol": "BONK",
@@ -489,6 +482,13 @@
       "start": 2.087e-06,
       "latest": 2.072e-06,
       "change_pct": -0.7187
+    },
+    {
+      "symbol": "LINK",
+      "since": "2026-11-29T21:00:40.894028+00:00",
+      "start": 9.24699,
+      "latest": 9.167,
+      "change_pct": -0.865
     },
     {
       "symbol": "LTC",
@@ -501,12 +501,12 @@
       "symbol": "BCH",
       "since": "2026-11-29T21:00:40.894028+00:00",
       "start": 214.8,
-      "latest": 211.51,
-      "change_pct": -1.5317
+      "latest": 211.96,
+      "change_pct": -1.3222
     }
   ],
   "equity_curve": {
-    "samples": 79,
+    "samples": 80,
     "low": 194.294439,
     "high": 194.294439,
     "observed_drawdown_pct": 0.0,
@@ -518,33 +518,33 @@
       "status": "PAPER_ONLY",
       "started_at": "2026-10-30T22:21:37.361980+00:00",
       "entry_mid": 76586.0,
-      "current_mid": 60225.2,
+      "current_mid": 60284.2,
       "start": 10.0,
-      "equity": 7.750293,
-      "pnl": -2.249707,
-      "return_pct": -22.4971,
+      "equity": 7.757885,
+      "pnl": -2.242115,
+      "return_pct": -22.4211,
       "holding": "buy-and-hold; hypothetical sale costs included"
     },
     "ETH": {
       "status": "PAPER_ONLY",
       "started_at": "2026-10-30T22:21:37.361980+00:00",
       "entry_mid": 2230.44,
-      "current_mid": 1666.23,
+      "current_mid": 1667.62,
       "start": 10.0,
-      "equity": 7.362641,
-      "pnl": -2.637359,
-      "return_pct": -26.3736,
+      "equity": 7.368783,
+      "pnl": -2.631217,
+      "return_pct": -26.3122,
       "holding": "buy-and-hold; hypothetical sale costs included"
     },
     "SOL": {
       "status": "PAPER_ONLY",
       "started_at": "2026-10-30T22:21:37.361980+00:00",
       "entry_mid": 95.3,
-      "current_mid": 71.7,
+      "current_mid": 71.77,
       "start": 10.0,
-      "equity": 7.415074,
-      "pnl": -2.584926,
-      "return_pct": -25.8493,
+      "equity": 7.422313,
+      "pnl": -2.577687,
+      "return_pct": -25.7769,
       "holding": "buy-and-hold; hypothetical sale costs included"
     }
   },
@@ -892,7 +892,7 @@
     "observed": 71,
     "confirmed": 71,
     "polled_at": "2026-11-30T02:55:49.084974+00:00",
-    "age_minutes": 34.81,
+    "age_minutes": 39.84,
     "sectors": {
       "Majors": {
         "requested": 14,
@@ -1442,62 +1442,62 @@
     "rule_based_review_capacity": 640,
     "latest": {
       "GAMBLER": {
-        "support": 20,
-        "opposition": 16,
+        "support": 19,
+        "opposition": 10,
         "vetoes": 0,
         "action": "HOLD"
       },
       "HOUSE": {
-        "support": 20,
-        "opposition": 16,
+        "support": 11,
+        "opposition": 18,
         "vetoes": 0,
         "action": "HOLD"
       },
       "SPY": {
-        "support": 18,
-        "opposition": 22,
+        "support": 19,
+        "opposition": 12,
         "vetoes": 0,
         "action": "HOLD"
       },
       "MEME HUNTER": {
-        "support": 19,
-        "opposition": 16,
+        "support": 22,
+        "opposition": 14,
         "vetoes": 1,
         "action": "HOLD"
       },
       "BREAKOUT": {
-        "support": 20,
-        "opposition": 16,
+        "support": 19,
+        "opposition": 10,
         "vetoes": 0,
         "action": "HOLD"
       },
       "CONTRARIAN": {
-        "support": 20,
-        "opposition": 16,
+        "support": 11,
+        "opposition": 18,
         "vetoes": 0,
         "action": "HOLD"
       },
       "ROTATOR": {
-        "support": 20,
-        "opposition": 16,
+        "support": 19,
+        "opposition": 10,
         "vetoes": 0,
         "action": "HOLD"
       },
       "VORTEX": {
-        "support": 20,
-        "opposition": 16,
+        "support": 19,
+        "opposition": 10,
         "vetoes": 0,
         "action": "HOLD"
       },
       "FRACTAL": {
-        "support": 20,
-        "opposition": 16,
+        "support": 19,
+        "opposition": 10,
         "vetoes": 0,
         "action": "HOLD"
       },
       "SHOCKWAVE": {
-        "support": 19,
-        "opposition": 16,
+        "support": 22,
+        "opposition": 14,
         "vetoes": 1,
         "action": "HOLD"
       }
@@ -1511,7 +1511,7 @@
   "health": {
     "trigger": "workflow_dispatch",
     "cron_verified": true,
-    "run_id": "46347466271",
+    "run_id": "46347988799",
     "data": {
       "main_stale": false,
       "research_stale": false,
