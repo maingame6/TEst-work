@@ -2,9 +2,9 @@
 
 **PAPER RESEARCH ONLY. No orders and no changes to the $210 experiment.**
 
-Recorded 3840 symbol-hours, 4068 missing.
+Recorded 3852 symbol-hours, 4068 missing.
 Research-only: 28 signal families x 3 windows = 84 fixed candidates across 12 symbols.
-Closed 4665 hypothetical outcomes; censored 8705.
+Closed 4668 hypothetical outcomes; censored 8705.
 Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 
 | Candidate | Closed | Wins after fees | Mean net % | Stress net % | Holdout |
@@ -27,7 +27,7 @@ Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 | cci_rebound_16 | 79 | 16 | -2.6879 | -3.1732 | 79 |
 | cci_rebound_32 | 59 | 5 | -3.2119 | -3.6947 | 59 |
 | cci_rebound_8 | 83 | 15 | -2.8499 | -3.3344 | 83 |
-| cci_trend_16 | 55 | 3 | -2.5738 | -3.0597 | 55 |
+| cci_trend_16 | 56 | 3 | -2.5488 | -3.0349 | 56 |
 | cci_trend_32 | 36 | 2 | -3.0566 | -3.5401 | 36 |
 | cci_trend_8 | 69 | 5 | -2.4001 | -2.8869 | 69 |
 | cmf_accumulation_16 | 53 | 6 | -2.4905 | -2.9769 | 53 |
@@ -41,7 +41,7 @@ Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 | efficiency_trend_8 | 59 | 9 | -3.1744 | -3.6574 | 59 |
 | ema_trend_16 | 53 | 12 | -3.1523 | -3.6353 | 53 |
 | ema_trend_32 | 33 | 5 | -4.1956 | -4.6734 | 33 |
-| ema_trend_8 | 55 | 14 | -2.2404 | -2.7280 | 55 |
+| ema_trend_8 | 56 | 14 | -2.2674 | -2.7548 | 56 |
 | keltner_breakout_16 | 31 | 1 | -4.4649 | -4.9414 | 31 |
 | keltner_breakout_32 | 28 | 2 | -4.0845 | -4.5629 | 28 |
 | keltner_breakout_8 | 14 | 0 | -7.2415 | -7.7041 | 14 |
@@ -66,7 +66,7 @@ Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 | roc_acceleration_16 | 65 | 13 | -2.5346 | -3.0207 | 65 |
 | roc_acceleration_32 | 56 | 7 | -2.9648 | -3.4487 | 56 |
 | roc_acceleration_8 | 77 | 11 | -2.7647 | -3.2497 | 77 |
-| rsi_rebound_16 | 69 | 14 | -3.0532 | -3.5367 | 69 |
+| rsi_rebound_16 | 70 | 14 | -3.0444 | -3.5280 | 70 |
 | rsi_rebound_32 | 49 | 5 | -3.3848 | -3.8667 | 49 |
 | rsi_rebound_8 | 81 | 16 | -2.5335 | -3.0196 | 81 |
 | rsi_trend_16 | 75 | 15 | -2.7463 | -3.2313 | 75 |
