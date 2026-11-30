@@ -1,12 +1,12 @@
 {
-  "at": "2026-11-30T15:16:45.732496+00:00",
+  "at": "2026-11-30T15:32:03.166676+00:00",
   "frozen_at": "2026-11-01T19:30:00+00:00",
   "schema": 1,
   "mode": "PAPER_ONLY",
   "real_orders": false,
   "portfolio_ledger_changes": false,
   "independent_research": true,
-  "holdout_window_days": 28.8241,
+  "holdout_window_days": 28.8348,
   "signal_method": "15m snapshot-to-snapshot book mid momentum; NOT the original three-5m-candle V4 signal",
   "execution_method": "entry at next observed 15m book estimated ask VWAP; exit four consecutive snapshots later at estimated bid VWAP; estimated costs, NOT verified fills",
   "fee_assumptions_per_side": {
@@ -39,11 +39,11 @@
   "state": {
     "freeze": "2026-11-01T19:30:00+00:00",
     "counters": {
-      "snapshots": 33180,
-      "stale_or_bad": 227,
+      "snapshots": 33195,
+      "stale_or_bad": 228,
       "entry_censored": 20,
-      "exit_censored": 40,
-      "signal_candidates": 32303,
+      "exit_censored": 42,
+      "signal_candidates": 32317,
       "gaps": 435,
       "gap_too_short": 0,
       "gap_too_long": 285
@@ -51,21 +51,21 @@
   },
   "book_interval_quality": {
     "distinct_spot_pairs_seen": 15,
-    "observations_saved_since_freeze": 33180,
-    "adjacent_observed_transitions": 33165,
-    "continuous_adjacent_transitions": 32730,
+    "observations_saved_since_freeze": 33195,
+    "adjacent_observed_transitions": 33180,
+    "continuous_adjacent_transitions": 32745,
     "broken_adjacent_transitions": 435,
     "too_soon_transitions_since_classification": 0,
     "too_late_transitions_since_classification": 285,
     "older_unclassified_transitions": 150,
-    "continuous_fraction_of_observed_transitions": 0.98688,
-    "qualified_momentum_comparisons": 32303,
-    "invalid_books_seen": 227,
+    "continuous_fraction_of_observed_transitions": 0.98689,
+    "qualified_momentum_comparisons": 32317,
+    "invalid_books_seen": 228,
     "meaning": "Pair-by-pair 15-minute experiment feed continuity, NOT how many historical 5m candles were available or genuine execution opportunity. Missing times cannot be backfilled."
   },
   "pending_entries": 0,
-  "open_hypotheses": 23,
-  "recorded_censored_cohorts": 60,
+  "open_hypotheses": 21,
+  "recorded_censored_cohorts": 62,
   "completed_research_hypotheses": 1256,
   "gates": {
     "STRICT_232BPS": {
@@ -123,7 +123,7 @@
   },
   "paired_holdout_comparison": {
     "holdout_starts": "2026-11-04T19:30:00+00:00",
-    "heldout_days_since_start": 25.8241,
+    "heldout_days_since_start": 25.8348,
     "control_eligible_cohorts": 985,
     "comparable_completed_cohorts": 985,
     "groups": {
