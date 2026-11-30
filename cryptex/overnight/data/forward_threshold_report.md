@@ -11,10 +11,10 @@ Frozen at 2026-11-01T19:30:00+00:00
 | BALANCED_120BPS | 1.2% | 139 | -2.31376% | -2.80098% | No |
 | CONTROL_50BPS | 0.5% | 1082 | -1.9822% | -2.47107% | No |
 
-Censored entries: 20
+Censored entries: 21
 Censored exits: 42
 Gaps: 435
-Consecutive observed market-pair intervals: 32850 of 33285 observed transitions. These are NOT missing five-minute Kraken candles.
+Consecutive observed market-pair intervals: 32865 of 33300 observed transitions. These are NOT missing five-minute Kraken candles.
 
 Cash benchmark: zero assumed. Matched buy/hold and statistically robust comparison NOT YET verified.
 Fees are published-spot-tier or labeled assumptions; actual fills unverified.
