@@ -1,9 +1,9 @@
 {
   "schema": 2,
   "mode": "PAPER_ONLY",
-  "last_ts": 1796029500,
+  "last_ts": 1796029800,
   "first_ts": 1793488500,
-  "observed_candles": 7095,
+  "observed_candles": 7096,
   "signals": [],
   "open": [],
   "trades": [
@@ -16236,34 +16236,34 @@
   "censored_exits": 50,
   "diagnostics": {
     "V4_TAKER_STRICT": {
-      "bars": 6983,
-      "liquid_candidates": 68027,
-      "move_below_gate": 67856,
-      "volume_below_gate": 51823,
+      "bars": 6984,
+      "liquid_candidates": 68032,
+      "move_below_gate": 67861,
+      "volume_below_gate": 51825,
       "qualified": 121,
       "queued": 35
     },
     "COST_AWARE": {
-      "bars": 6983,
-      "liquid_candidates": 68027,
-      "move_below_gate": 67827,
-      "volume_below_gate": 51089,
+      "bars": 6984,
+      "liquid_candidates": 68032,
+      "move_below_gate": 67832,
+      "volume_below_gate": 51091,
       "qualified": 142,
       "queued": 46
     },
     "BALANCED_TEST": {
-      "bars": 6983,
-      "liquid_candidates": 68027,
-      "move_below_gate": 67116,
-      "volume_below_gate": 51089,
+      "bars": 6984,
+      "liquid_candidates": 68032,
+      "move_below_gate": 67121,
+      "volume_below_gate": 51091,
       "qualified": 517,
       "queued": 232
     },
     "LOW_HURDLE_CONTROL": {
-      "bars": 6983,
-      "liquid_candidates": 68027,
-      "move_below_gate": 62098,
-      "volume_below_gate": 50310,
+      "bars": 6984,
+      "liquid_candidates": 68032,
+      "move_below_gate": 62103,
+      "volume_below_gate": 50311,
       "qualified": 2243,
       "queued": 1089
     }
@@ -16436,22 +16436,6 @@
       "entry_ts": 1795995600,
       "entry_mid": 59838.4,
       "hold_bars": 288
-    },
-    {
-      "gate": "LOW_HURDLE_CONTROL",
-      "symbol": "SUI",
-      "signal_ts": 1796015100,
-      "entry_ts": 1796015400,
-      "entry_mid": 0.6583,
-      "hold_bars": 48
-    },
-    {
-      "gate": "LOW_HURDLE_CONTROL",
-      "symbol": "ETH",
-      "signal_ts": 1796015100,
-      "entry_ts": 1796015400,
-      "entry_mid": 1679.45,
-      "hold_bars": 48
     }
   ],
   "horizon_trades": [
@@ -25898,6 +25882,30 @@
       "gross_return": 0.0097179426,
       "net_return": -0.0112653895,
       "stress_net_return": -0.0161967957
+    },
+    {
+      "gate": "LOW_HURDLE_CONTROL",
+      "symbol": "SUI",
+      "signal_ts": 1796015100,
+      "entry_ts": 1796015400,
+      "exit_ts": 1796029800,
+      "hold_bars": 48,
+      "paper": true,
+      "gross_return": -0.0069876956,
+      "net_return": -0.0276238615,
+      "stress_net_return": -0.0324736783
+    },
+    {
+      "gate": "LOW_HURDLE_CONTROL",
+      "symbol": "ETH",
+      "signal_ts": 1796015100,
+      "entry_ts": 1796015400,
+      "exit_ts": 1796029800,
+      "hold_bars": 48,
+      "paper": true,
+      "gross_return": -0.0167376224,
+      "net_return": -0.0371711714,
+      "stress_net_return": -0.0419733701
     }
   ],
   "horizon_censored": 626
