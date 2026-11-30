@@ -2,7 +2,7 @@
 
 **PAPER ONLY; isolated shadow measurement, not the $210 portfolio.**
 
-Last observed closed candle: 1796064900; captured candles: 7213.
+Last observed closed candle: 1796065200; captured candles: 7214.
 Missed fills: 120; censored exits: 50.
 
 Base cost: **0.80% Kraken Tier-1 taker fee + 0.25% estimated slippage per side**; stress: 0.80% fee + 0.50% slippage per side.
@@ -17,10 +17,10 @@ Base cost: **0.80% Kraken Tier-1 taker fee + 0.25% estimated slippage per side**
 ## V4 gate diagnostics (from instrumentation onward; never reconstructed)
 | Gate | Qualified candidates | Below move threshold | Below volume threshold | Queued signals | Heldout closes | Heldout avg net | Max drawdown (unit-stake) |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| V4_TAKER_STRICT | 121 | 68992 | 52676 | 35 | 30 | -1.9349% | 45.935% |
-| COST_AWARE | 142 | 68963 | 51933 | 46 | 38 | -2.0883% | 56.455% |
-| BALANCED_TEST | 520 | 68248 | 51933 | 235 | 180 | -2.1217% | 98.800% |
-| LOW_HURDLE_CONTROL | 2289 | 63118 | 51141 | 1116 | 915 | -2.0888% | 100.000% |
+| V4_TAKER_STRICT | 121 | 69001 | 52683 | 35 | 30 | -1.9349% | 45.935% |
+| COST_AWARE | 142 | 68972 | 51940 | 46 | 38 | -2.0883% | 56.455% |
+| BALANCED_TEST | 520 | 68257 | 51940 | 235 | 180 | -2.1217% | 98.800% |
+| LOW_HURDLE_CONTROL | 2289 | 63127 | 51148 | 1116 | 915 | -2.0888% | 100.000% |
 
 ## Fixed-duration counterfactual research (30m versus 4h and 24h)
 Only exact same-signal pairs are eligible; heldout begins at the frozen +72h timestamp.
@@ -36,7 +36,7 @@ Gaps censor long holds. Figures below are not independent across correlated symb
 | BALANCED_TEST | 4h | 126 | 35 | -1.691% | +0.344% |
 | BALANCED_TEST | 24h | 50 | 8 | -2.464% | -0.627% |
 | LOW_HURDLE_CONTROL | 4h | 451 | 76 | -2.241% | -0.064% |
-| LOW_HURDLE_CONTROL | 24h | 124 | 11 | -2.664% | -0.403% |
+| LOW_HURDLE_CONTROL | 24h | 125 | 11 | -2.664% | -0.403% |
 
 A gate only places a *research candidate*, entered on a later observed candle.
 No trade or price is backfilled. No automatic rollout to real or $210 paper strategies.
