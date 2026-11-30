@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-30T14:25:44.790392+00:00",
+  "checked_at": "2026-11-30T15:31:01.285907+00:00",
   "scouts": [
     {
       "source": "CRYPTODESK",
@@ -40,8 +40,9 @@
     {
       "source": "SEARCH_RADAR",
       "purpose": "public indexed crypto headlines",
-      "status": "OK",
-      "items": 18
+      "status": "UNAVAILABLE",
+      "items": 0,
+      "error": "HTTPError:HTTP Error 429: Too Many Requests"
     },
     {
       "source": "PUBLIC_FORUM",
@@ -52,6 +53,61 @@
     }
   ],
   "articles": [
+    {
+      "id": "f08a7e9d48cac44c",
+      "source": "CRYPTODESK",
+      "title": "Malaysia’s first spot bitcoin ETF gives retail investors a Shariah-compliant way to buy in",
+      "url": "https://www.coindesk.com/business/2026/11/30/malaysia-s-first-spot-bitcoin-etf-gives-retail-investors-a-shariah-compliant-way-to-buy-in",
+      "published_at": "2026-11-30T15:25:16+00:00",
+      "first_observed_at": "2026-11-30T15:31:01.285907+00:00",
+      "sentiment": "NEUTRAL",
+      "score": 0,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
+    {
+      "id": "35cab9c7f68c490e",
+      "source": "CRYPTODESK",
+      "title": "Crypto powers daily payments across Latin America, frequently without users knowing",
+      "url": "https://www.coindesk.com/business/2026/11/30/crypto-powers-daily-payments-across-latin-america-frequently-without-users-knowing",
+      "published_at": "2026-11-30T15:08:11+00:00",
+      "first_observed_at": "2026-11-30T15:31:01.285907+00:00",
+      "sentiment": "NEUTRAL",
+      "score": 0,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
+    {
+      "id": "64a8beb1f0090ba6",
+      "source": "CRYPTODESK",
+      "title": "Live updates: Bitcoin slips below $59,000, eyeing almost a 25% loss for November",
+      "url": "https://www.coindesk.com/tech/2026/11/30/live-news-tech-futures-rise-premarket-as-bitcoin-holds-near-usd59-000",
+      "published_at": "2026-11-30T12:10:44+00:00",
+      "first_observed_at": "2026-11-30T15:31:01.285907+00:00",
+      "sentiment": "NEUTRAL",
+      "score": 0,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
+    {
+      "id": "8102f92606a4b57a",
+      "source": "THE_BLOCK",
+      "title": "Bitmine adds 7,640 ETH as Tom Lee warns AI threats could speed blockchain shift",
+      "url": "https://www.theblock.co/news/business/2026-11-30-bitmine-adds-7640-eth-tom-lee-warns-ai-threats-speed-blockchain-shift-448095",
+      "published_at": "2026-11-30T14:47:51+00:00",
+      "first_observed_at": "2026-11-30T15:31:01.285907+00:00",
+      "sentiment": "NEUTRAL",
+      "score": 0,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
+    {
+      "id": "5ab3e6ce684bec13",
+      "source": "THE_BLOCK",
+      "title": "China, Japan, South Korea and ASEAN to form working group on digital payments, crypto regulation",
+      "url": "https://www.theblock.co/news/regulation/2026-11-26-china-japan-south-korea-asean-digital-payments-447029",
+      "published_at": "2026-11-27T04:18:40+00:00",
+      "first_observed_at": "2026-11-30T15:31:01.285907+00:00",
+      "sentiment": "NEUTRAL",
+      "score": 0,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
     {
       "id": "0a8d448e6ccbcd8c",
       "source": "CRYPTODESK",
@@ -2746,67 +2802,12 @@
       "sentiment": "NEUTRAL",
       "score": 0,
       "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "110329d7abd8fd80",
-      "source": "SEARCH_RADAR",
-      "title": "Bitcoin BTC (BTC-AUD) Live Price, News, Chart and Price History - Yahoo Finance Singapore",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBmMl9SM3BDR2RlMDBCMEJUQ3FfbDFGMmJVZUJYaEt1QjkxaWRtdHZLbVVjVFdhSDZrdmx6dmFHNVgwOGU3a19YNzNkLXJycDIxTHhrc2pB?oc=5",
-      "published_at": "2026-11-28T21:28:16+00:00",
-      "first_observed_at": "2026-11-29T03:56:12.629184+00:00",
-      "sentiment": "NEUTRAL",
-      "score": 0,
-      "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "db98eacfcfab9cae",
-      "source": "SEARCH_RADAR",
-      "title": "Bitcoin BTC (BTC-GBP) Live Price, News, Chart and Price History - Yahoo Finance UK",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1zOXhWYnFSZU1uck5wa0syMkI5bGNtLWZaM3JmNzVYdWpieHRMVGExNm9naGVFc0IxTldSelROMTNDWVN1YzJxSzh4Mkc2dzFtdjJ5UGtn?oc=5",
-      "published_at": "2026-11-28T18:07:34+00:00",
-      "first_observed_at": "2026-11-29T03:56:12.629184+00:00",
-      "sentiment": "NEUTRAL",
-      "score": 0,
-      "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "43cd633b5301847b",
-      "source": "CRYPTODESK",
-      "title": "Ethereum's much-awaited Glamsterdam upgrade cleared for December test. Here's what to know",
-      "url": "https://www.coindesk.com/tech/2026/11/27/ethereum-s-much-awaited-glamsterdam-upgrade-cleared-for-december-test-here-s-what-to-know",
-      "published_at": "2026-11-27T04:29:47+00:00",
-      "first_observed_at": "2026-11-29T02:50:40.609882+00:00",
-      "sentiment": "NEUTRAL",
-      "score": 0,
-      "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "a2ee54aead0090e9",
-      "source": "COINTELEGRAPH",
-      "title": "Japan’s crypto security group taps SEAL to speed up hack response",
-      "url": "https://cointelegraph.com/news/japans-crypto-security-group-taps-seal-to-speed-up-hack-response?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published_at": "2026-11-27T05:22:36+00:00",
-      "first_observed_at": "2026-11-29T02:50:40.609882+00:00",
-      "sentiment": "NEGATIVE",
-      "score": -1,
-      "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "4e45b1ce766e54e2",
-      "source": "SEARCH_RADAR",
-      "title": "Peter Schiff: \"Plenty of Reasons to Sell Bitcoin and Ethereum\"... 8-9 Straight Days of ETF Outflows - BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE91ZkVQazJUc08wWWlLdHFyVUwtTHN4UjJpUnhpelNjRjdpOUg2NUc5NE1LUWh1d2xGQ045bVNXN09RMGszTmtvZldSeDBKRERYeWxSREVXS1pYeGdKckNnZVZjRmxTVUszOUpPOUN1aXhYRW1jMkE?oc=5",
-      "published_at": "2026-11-29T02:05:00+00:00",
-      "first_observed_at": "2026-11-29T02:50:40.609882+00:00",
-      "sentiment": "NEUTRAL",
-      "score": 0,
-      "classifier": "transparent keyword baseline; uncalibrated"
     }
   ],
   "paper_only": true,
   "access": "public sources only; legal disclosures only",
   "policy": "News is research-only; no news-triggered real-money or paper trades",
   "classifier": "transparent untrained keyword baseline, NOT an AI model",
-  "sources_up": 7,
+  "sources_up": 6,
   "sources_total": 8
 }
