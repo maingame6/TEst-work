@@ -2,7 +2,7 @@
 
 **PAPER ONLY. All balances, profits and orders are simulated; no exchange execution.**
 
-Recorded: 2026-11-30T06:00:40.543211+00:00 | Dublin overnight session: 2026-11-29
+Recorded: 2026-11-30T06:05:44.262339+00:00 | Dublin overnight session: 2026-11-29
 Morning checkpoint: **IN_PROGRESS**. Not the final morning balance yet.
 
 ## 1. The money
@@ -66,103 +66,103 @@ Positive gross trades 0 versus after-cost winners 0. Trading frequently is NOT p
 
 | Asset | Actual baseline time | First price | Latest price | Observed change |
 |---|---|---:|---:|---:|
-| ETH | 2026-11-29T21:00:40.894028+00:00 | 1663.7 | 1672.26 | +0.51% |
-| PEPE | 2026-11-29T21:00:40.894028+00:00 | 3.503e-06 | 3.52e-06 | +0.49% |
-| AAVE | 2026-11-29T21:00:40.894028+00:00 | 92.38 | 92.52 | +0.15% |
+| PEPE | 2026-11-29T21:00:40.894028+00:00 | 3.503e-06 | 3.528e-06 | +0.71% |
+| ETH | 2026-11-29T21:00:40.894028+00:00 | 1663.7 | 1670.45 | +0.41% |
+| AAVE | 2026-11-29T21:00:40.894028+00:00 | 92.38 | 92.53 | +0.16% |
 | FLOKI | 2026-11-29T21:00:40.894028+00:00 | 1.615e-05 | 1.617e-05 | +0.12% |
 | NEAR | 2026-11-29T21:00:40.894028+00:00 | 2.9844 | 2.9828 | -0.05% |
-| WIF | 2026-11-29T21:00:40.894028+00:00 | 0.1379 | 0.1378 | -0.07% |
-| ADA | 2026-11-29T21:00:40.894028+00:00 | 0.144448 | 0.144326 | -0.08% |
 | TON | 2026-11-29T21:00:40.894028+00:00 | 0.976 | 0.975 | -0.10% |
-| SOL | 2026-11-29T21:00:40.894028+00:00 | 71.88 | 71.77 | -0.15% |
-| BONK | 2026-11-29T21:00:40.894028+00:00 | 2.087e-06 | 2.083e-06 | -0.19% |
-| XRP | 2026-11-29T21:00:40.894028+00:00 | 0.94383 | 0.94198 | -0.20% |
-| TRX | 2026-11-29T21:00:40.894028+00:00 | 0.298857 | 0.298216 | -0.21% |
-| BTC | 2026-11-29T21:00:40.894028+00:00 | 60171.7 | 60040.2 | -0.22% |
-| DOGE | 2026-11-29T21:00:40.894028+00:00 | 0.0577899 | 0.0576347 | -0.27% |
-| BNB | 2026-11-29T21:00:40.894028+00:00 | 556.7 | 554.9 | -0.32% |
-| UNI | 2026-11-29T21:00:40.894028+00:00 | 4.6898 | 4.6692 | -0.44% |
-| SHIB | 2026-11-29T21:00:40.894028+00:00 | 3.622e-06 | 3.605e-06 | -0.47% |
-| SUI | 2026-11-29T21:00:40.894028+00:00 | 0.6603 | 0.6563 | -0.61% |
-| DOT | 2026-11-29T21:00:40.894028+00:00 | 0.637 | 0.6328 | -0.66% |
-| AVAX | 2026-11-29T21:00:40.894028+00:00 | 6.463 | 6.416 | -0.73% |
-| XLM | 2026-11-29T21:00:40.894028+00:00 | 0.12296 | 0.121594 | -1.11% |
-| LINK | 2026-11-29T21:00:40.894028+00:00 | 9.24699 | 9.12 | -1.37% |
-| LTC | 2026-11-29T21:00:40.894028+00:00 | 44.12 | 43.48 | -1.45% |
-| BCH | 2026-11-29T21:00:40.894028+00:00 | 214.8 | 209.48 | -2.48% |
+| TRX | 2026-11-29T21:00:40.894028+00:00 | 0.298857 | 0.298199 | -0.22% |
+| ADA | 2026-11-29T21:00:40.894028+00:00 | 0.144448 | 0.144121 | -0.23% |
+| SOL | 2026-11-29T21:00:40.894028+00:00 | 71.88 | 71.7 | -0.25% |
+| XRP | 2026-11-29T21:00:40.894028+00:00 | 0.94383 | 0.94132 | -0.27% |
+| BTC | 2026-11-29T21:00:40.894028+00:00 | 60171.7 | 59967.9 | -0.34% |
+| WIF | 2026-11-29T21:00:40.894028+00:00 | 0.1379 | 0.1374 | -0.36% |
+| BONK | 2026-11-29T21:00:40.894028+00:00 | 2.087e-06 | 2.079e-06 | -0.38% |
+| BNB | 2026-11-29T21:00:40.894028+00:00 | 556.7 | 554.16 | -0.46% |
+| UNI | 2026-11-29T21:00:40.894028+00:00 | 4.6898 | 4.6679 | -0.47% |
+| DOGE | 2026-11-29T21:00:40.894028+00:00 | 0.0577899 | 0.0575197 | -0.47% |
+| SHIB | 2026-11-29T21:00:40.894028+00:00 | 3.622e-06 | 3.604e-06 | -0.50% |
+| DOT | 2026-11-29T21:00:40.894028+00:00 | 0.637 | 0.6327 | -0.68% |
+| SUI | 2026-11-29T21:00:40.894028+00:00 | 0.6603 | 0.6555 | -0.73% |
+| AVAX | 2026-11-29T21:00:40.894028+00:00 | 6.463 | 6.4 | -0.97% |
+| XLM | 2026-11-29T21:00:40.894028+00:00 | 0.12296 | 0.1216 | -1.11% |
+| LTC | 2026-11-29T21:00:40.894028+00:00 | 44.12 | 43.4 | -1.63% |
+| LINK | 2026-11-29T21:00:40.894028+00:00 | 9.24699 | 9.09586 | -1.63% |
+| BCH | 2026-11-29T21:00:40.894028+00:00 | 214.8 | 209.14 | -2.63% |
 
-Observed paper equity samples: 109. Observed range $194.294439–$194.294439, sampled maximum drawdown 0.0%, largest recorded gap 5.4 minutes.
+Observed paper equity samples: 110. Observed range $194.294439–$194.294439, sampled maximum drawdown 0.0%, largest recorded gap 5.4 minutes.
 
 Benchmarks are comparison-only and excluded from the $210 bankroll.
-- BTC: $10 fake reference now $7.7265; since 2026-10-30T22:21:37.361980+00:00, including estimated buy and sale costs.
-- ETH: $10 fake reference now $7.3893; since 2026-10-30T22:21:37.361980+00:00, including estimated buy and sale costs.
-- SOL: $10 fake reference now $7.4223; since 2026-10-30T22:21:37.361980+00:00, including estimated buy and sale costs.
+- BTC: $10 fake reference now $7.7172; since 2026-10-30T22:21:37.361980+00:00, including estimated buy and sale costs.
+- ETH: $10 fake reference now $7.3813; since 2026-10-30T22:21:37.361980+00:00, including estimated buy and sale costs.
+- SOL: $10 fake reference now $7.4151; since 2026-10-30T22:21:37.361980+00:00, including estimated buy and sale costs.
 
 ## 5. Broad market radar — monitoring only, NOT new trades
 
 Kraken USD spot market discovery covers majors, L1, DeFi, AI/data, L2/gaming, memes, stablecoin pairs, tokenised-gold proxies and FX references.
-Status FRESH; requested 72, confirmed 71, observed 71; source polled 2026-11-30T05:00:48.058590+00:00; age 59.87 minutes.
+Status FRESH; requested 72, confirmed 71, observed 71; source polled 2026-11-30T06:05:44.262339+00:00; age 0.0 minutes.
 **This does not expand the bounded 24-asset simulated execution universe.**
 Mover percentages compare with Kraken's **UTC opening price**, not a rolling 24-hour change. 24h turnover is an approximation of last price multiplied by 24h base volume.
 
-Crypto breadth: 51 rising, 11 falling; 80.95% positive vs UTC open.
+Crypto breadth: 39 rising, 23 falling; 61.9% positive vs UTC open.
 
 ### Sector coverage and breadth
 
 | Sector | Available/requested | Up | Down | Median vs UTC open |
 |---|---:|---:|---:|---:|
-| Majors | 14/14 | 12 | 2 | +0.35% |
-| Layer1 & infrastructure | 15/15 | 10 | 4 | +0.35% |
-| DeFi & exchanges | 12/13 | 10 | 2 | +0.69% |
-| AI & data | 6/6 | 6 | 0 | +0.57% |
-| Layer2 & gaming | 11/11 | 8 | 3 | +0.61% |
-| Meme & speculative | 5/5 | 5 | 0 | +1.02% |
-| Stablecoins | 3/3 | 2 | 0 | +0.00% |
-| Tokenised gold proxies | 2/2 | 0 | 2 | -0.48% |
-| Fiat references | 3/3 | 1 | 2 | -0.03% |
+| Majors | 14/14 | 9 | 5 | +0.04% |
+| Layer1 & infrastructure | 15/15 | 6 | 9 | -0.02% |
+| DeFi & exchanges | 12/13 | 8 | 3 | +0.29% |
+| AI & data | 6/6 | 4 | 2 | +0.27% |
+| Layer2 & gaming | 11/11 | 7 | 4 | +0.47% |
+| Meme & speculative | 5/5 | 5 | 0 | +0.68% |
+| Stablecoins | 3/3 | 3 | 0 | +0.00% |
+| Tokenised gold proxies | 2/2 | 0 | 2 | -0.85% |
+| Fiat references | 3/3 | 0 | 3 | -0.09% |
 
 ### Biggest risers
 
 | Symbol | Sector | Change since UTC open | Bid/ask spread (bps) | Approx 24h turnover USD |
 |---|---|---:|---:|---:|
-| AAVE | DeFi & exchanges | +1.82% | 5.35 | $1,007,076 |
-| XTZ | Layer1 & infrastructure | +1.76% | 8.87 | $166,611 |
-| ETH | Majors | +1.58% | 0.06 | $62,846,972 |
-| ATOM | Layer1 & infrastructure | +1.51% | 15.26 | $248,942 |
-| PEPE | Meme & speculative | +1.50% | 5.67 | $2,170,353 |
-| XMR | Layer1 & infrastructure | +1.29% | 0.73 | $4,550,171 |
-| GRT | AI & data | +1.18% | 36.61 | $73,603 |
-| IMX | Layer2 & gaming | +1.12% | 33.20 | $30,984 |
+| PEPE | Meme & speculative | +1.64% | 5.67 | $2,206,094 |
+| GALA | Layer2 & gaming | +1.56% | 22.02 | $86,015 |
+| ATOM | Layer1 & infrastructure | +1.44% | 16.18 | $245,028 |
+| ENA | DeFi & exchanges | +1.01% | 9.98 | $1,060,700 |
+| AAVE | DeFi & exchanges | +1.00% | 7.58 | $1,036,859 |
+| ETH | Majors | +0.99% | 0.06 | $63,841,802 |
+| AXS | Layer2 & gaming | +0.98% | 32.52 | $8,022 |
+| NEAR | Layer1 & infrastructure | +0.95% | 2.68 | $6,395,492 |
 
 ### Biggest decliners
 
 | Symbol | Sector | Change since UTC open | Bid/ask spread (bps) | Approx 24h turnover USD |
 |---|---|---:|---:|---:|
-| SEI | Layer1 & infrastructure | -2.79% | 5.46 | $559,817 |
-| OP | Layer2 & gaming | -1.72% | 14.57 | $282,124 |
-| HBAR | Layer1 & infrastructure | -1.06% | 3.87 | $622,355 |
-| ALGO | Layer1 & infrastructure | -0.71% | 7.69 | $604,896 |
-| ZRO | Layer2 & gaming | -0.61% | 17.65 | $992,466 |
-| SAND | Layer2 & gaming | -0.60% | 30.26 | $83,655 |
-| INJ | DeFi & exchanges | -0.58% | 4.95 | $1,083,229 |
-| TON | Layer1 & infrastructure | -0.51% | 10.26 | $310,939 |
+| SEI | Layer1 & infrastructure | -2.58% | 10.91 | $538,096 |
+| ZRO | Layer2 & gaming | -2.02% | 17.92 | $919,943 |
+| INJ | DeFi & exchanges | -1.64% | 5.02 | $1,101,719 |
+| OP | Layer2 & gaming | -1.58% | 14.59 | $268,750 |
+| ALGO | Layer1 & infrastructure | -1.20% | 9.04 | $598,869 |
+| HBAR | Layer1 & infrastructure | -0.88% | 1.94 | $610,546 |
+| STX | Layer1 & infrastructure | -0.69% | 7.73 | $175,138 |
+| ARB | Layer2 & gaming | -0.64% | 18.35 | $698,446 |
 
 ### Highest estimated 24h turnover
 
 | Symbol | Sector | Change since UTC open | Bid/ask spread (bps) | Approx 24h turnover USD |
 |---|---|---:|---:|---:|
-| BTC | Majors | +0.64% | 0.02 | $270,617,271 |
-| ETH | Majors | +1.58% | 0.06 | $62,846,972 |
-| SOL | Majors | +0.95% | 1.39 | $19,678,718 |
-| XRP | Majors | +0.70% | 0.95 | $16,906,217 |
-| NEAR | Layer1 & infrastructure | +1.07% | 3.68 | $6,510,050 |
-| XMR | Layer1 & infrastructure | +1.29% | 0.73 | $4,550,171 |
-| SUI | Layer1 & infrastructure | +0.35% | 1.52 | $4,285,151 |
-| TAO | AI & data | +0.00% | 5.42 | $3,995,845 |
+| BTC | Majors | +0.02% | 0.02 | $276,307,393 |
+| ETH | Majors | +0.99% | 0.06 | $63,841,802 |
+| SOL | Majors | +0.56% | 1.39 | $19,924,951 |
+| XRP | Majors | +0.41% | 0.11 | $17,284,015 |
+| NEAR | Layer1 & infrastructure | +0.95% | 2.68 | $6,395,492 |
+| XMR | Layer1 & infrastructure | -0.50% | 1.73 | $4,829,478 |
+| SUI | Layer1 & infrastructure | -0.02% | 1.52 | $4,269,377 |
+| TAO | AI & data | -0.45% | 5.88 | $4,058,812 |
 
 ### Independent global market backdrop (CoinGecko)
 
-Crypto market cap $2,063,858,864,124; aggregate 24h volume $59,025,660,600; BTC market-cap dominance 58.65660764496693%; global crypto cap 24h move -2.5657474966709057%.
+Crypto market cap $2,058,545,136,349; aggregate 24h volume $59,566,422,391; BTC market-cap dominance 58.601871968694994%; global crypto cap 24h move -3.220324191781846%.
 
 Quote last-trade age is not provided by the Kraken ticker endpoint: timestamps record when we retrieved the quote, not when the underlying trade happened.
 Public market-data archive: market_radar.json and market_radar_snapshots.csv.
@@ -219,10 +219,13 @@ Validated direct USD market quotes: 627; source status OK. One Kraken public fet
 
 ## 6. Public news and research findings
 
-Last public-source poll: 2026-11-30T05:00:44.647759+00:00. Available 7/8 research scouts.
-49 headline(s) first observed within the session. Weak **keyword-only**, uncalibrated sentiment: {'NEUTRAL': 47, 'POSITIVE': 2}.
+Last public-source poll: 2026-11-30T06:05:40.239831+00:00. Available 7/8 research scouts.
+52 headline(s) first observed within the session. Weak **keyword-only**, uncalibrated sentiment: {'NEUTRAL': 50, 'POSITIVE': 2}.
 These are unverified third-party headlines, NOT insider information or automatic trade triggers.
 
+- [Bitcoin climbs back above $60,000 as AI stocks rebound - Crypto Briefing](https://news.google.com/rss/articles/CBMiekFVX3lxTE44Nm5vaDI4LU5NcTdpakdSLXNDWk5LWnVTVlMzY0tuV1g4NWctY3FSU3FmS3h3SlRXLXFUaFNpMnNDMXA4OGJSdXoyZnZ0dV8yQTkxV05YbVlXUGxkdHUxX3dPOHVTUFpySjdmN1hSWVVZUUVxRzIwVWp3?oc=5) — SEARCH_RADAR (seen 2026-11-30T06:05:40.239831+00:00, keyword NEUTRAL)
+- [Ethereum Futures Volume Doubles to $27.7 Billion: Is ETH Finally Recovering? - TradingView](https://news.google.com/rss/articles/CBMiywFBVV95cUxNUVBFakJVMnRKd21kbzBGV2hBdXl6cWNzbnI3bmVnUEpta0ZkWEpNQTlTNUhpcGo2dFlUZHYtcEFjRjdSVDExT2pfWGVGZ0hEREtPMjUtUnFZZFIzUTZkdzFackdfY2lYWmE3dkJ2eHVoMGZnMFhTZ285V08yR2V0bXBWTmU0RlE2SkZNSlBoYXVyeDVBVE9DejRoaUpIcWU4azluVnVXRlhRM2wteWRORkpkUkRGVWtBQm1ZeTFMZF9lckw5TkZKUm9raw?oc=5) — SEARCH_RADAR (seen 2026-11-30T06:05:40.239831+00:00, keyword NEUTRAL)
+- [SHRINCS Bitcoin Signature: 131 Pages, Zero Activations - shattered.io](https://news.google.com/rss/articles/CBMimAFBVV95cUxQcENidzgtdklXSi01VFQwVnUzREtOZjJ4SXdtaGEteEVuX1JuVmFtRExnRUpjUWJsQnMyRko0SGRtTkJVeU91bnFId21nazFMVE45M19SZDF3R3Nudy1vVU1qZUpSbG41d2RhZHRWMWNTdkkxRHA3N2dKX0JfOFNxTGNtRlpFSUM0WWNTV1Y1SjdOSC1PTkxZVQ?oc=5) — SEARCH_RADAR (seen 2026-11-30T06:05:40.239831+00:00, keyword NEUTRAL)
 - [Bitcoin climbs back above $60,000 as AI rebound lifts Asian stocks](https://www.coindesk.com/markets/2026/11/30/bitcoin-climbs-back-above-usd60-000-as-ai-rebound-lifts-asian-stocks) — CRYPTODESK (seen 2026-11-30T05:00:44.647759+00:00, keyword NEUTRAL)
 - [Europe’s only spot bitcoin ETF starts trading in Switzerland, BIT says](https://www.theblock.co/news/markets/2026-11-26-swiss-bitcoin-etf-bbit-begins-trading-europes-only-446724) — THE_BLOCK (seen 2026-11-30T05:00:44.647759+00:00, keyword NEUTRAL)
 - [BTC, ETH, SOL price news: Bitcoin climbs back above $60,000 - CoinDesk](https://news.google.com/rss/articles/CBMisgFBVV95cUxOZmFPUmtwYVVxQUMwTDdEN2JDYXpGR0d6cjljeEkyZ3BRaEV6Ym1BN2Q4QmFZc19SbXNkR1ZmM2N6bUNEV0FKLWpYQmVmejlqdEhncGw5ZENJeVVob1NENDZPYVhRWFo2eHFCemsxNldyMlZTd21ROVN0SGZSUVhTNzNCYURDbkFHbWI3aG5ydWlEOEhObENLcncyVVN4WHM3VGVrQmE5a2NCZXR1OElCQzJB?oc=5) — SEARCH_RADAR (seen 2026-11-30T05:00:44.647759+00:00, keyword NEUTRAL)
@@ -232,9 +235,6 @@ These are unverified third-party headlines, NOT insider information or automatic
 - [Senate Democrats Blocked Plan to Protect Bitcoin From Quantum Attacks - BeInCrypto](https://news.google.com/rss/articles/CBMif0FVX3lxTE5od3RteEVBQ1A2VE8zbjNycVhEZUhhLUplYVRSN0ZpbmNSUkpGQVB1ZFIyMHN2LU1TWEJ5R0FmcXRTRENjWDhqbHIxVEs2eXFNRFVDVXNScUtQUUI2ZnBjdkFuMzRqVE1wdWlna2VXUktUYlVnR21FMDZnaGZRbWc?oc=5) — SEARCH_RADAR (seen 2026-11-30T04:00:42.759703+00:00, keyword NEUTRAL)
 - [Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC, ETH and XRP attempt to stabilize as recovery remains fragile - FXStreet](https://news.google.com/rss/articles/CBMigAJBVV95cUxQQjRDY1NtQmdTNTRkdTV1djZxdUMwc0xMbXdfZThVcTVuOWc3S3AyNmZVVkFvOFA4RFNkLWtQaGhpWk8tVFo5a2QybXRpQkxzNGdpOUJodFRRTXVPdTFHUjZEZUZvZG5aNTRjbHFXQ25UaUp1UWlxQnNoQnFlZkVndHhmU0NyN0wtV1I3R3g2QjJVX2lUY1p6SXluWWtIWnBvMVotaDBvM0hRMEFTOUVBX296UEtEZ2ZUU2duWjZpZzN0VVcxUDZpUVVMUkg3OHhFVmEtbmFYRzZIemRleFo0b3U4VlVzT2hYazQ5bXVPVFhJTmRMYWJrM3UzZGlhX2lm?oc=5) — SEARCH_RADAR (seen 2026-11-30T04:00:42.759703+00:00, keyword NEUTRAL)
 - [On the Chain: Bitcoin reclaims US$60,000 as November ETF withdrawals hit record US$5.78 billion - Proactive financial news](https://news.google.com/rss/articles/CBMi-AFBVV95cUxQdTc1SldKaEE2aVdJNEY5d3hQUEcxN2xZeDhMNC1sbGdXN013aXNqZ0g3V2VnblRyYXcyOXBNLUlkVnRaUlFja2ZsMlNTWDZHczlOOWNyS2wwb1ZkUDI4NnBXVzZ6aEk2Vjl0NnhqQ2pSSE9GTXViQkVnM3FyclpDMWlnWWtxWThaTHlNUG91OGNQNDU0b0ZOeVZzRC1tT0N1YW8zYW5taXZEaExNUjNUQnJvRThuMTZJdXpmNmlLRjJXZExuTzlPbnQ4QjJodmpqYjV2akd6TXRlcHZTNUtxRWlmc3h0UU5DU3hOblJVQWZoNTM1N1c3Wg?oc=5) — SEARCH_RADAR (seen 2026-11-30T04:00:42.759703+00:00, keyword NEUTRAL)
-- [Fidelity files for Chainlink ETF, Musk’s X wins ruling in alleged bitcoin content-farm case, and more](https://www.theblock.co/newsletters/the-daily/2026-11-26-fidelity-chainlink-etf-musk-x-ruling-alleged-bitcoin-content-farm-case-more-crypto-news-446755) — THE_BLOCK (seen 2026-11-30T02:55:46.543377+00:00, keyword NEUTRAL)
-- [Bitcoin, Ethereum, XRP, Dogecoin Gain, but ‘Extreme Fear’ Persists: Analyst Explains Why BTC on the ‘Verg - Benzinga](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQc05UZi1ZUEU3YzRqbnZJZG1fTnlQYl8yUHhOX1FtRmlLZW9md3QzeWZsNjFYTmtZaDZLZGJPMHNRSTU5MEhDdm1VRGV1RWZQT1RaUG1OX0pGcG5jZGhLOHNtbUV5TkllbjFNRF81aERWYkNBSDA0WWJ3N2NMbHFTMXJWbE02alVjTHNrdHg3NnN6SGtLQmgwYXh2c1hrX1BZZUowYXAxVDdCLTA?oc=5) — SEARCH_RADAR (seen 2026-11-30T02:55:46.543377+00:00, keyword NEUTRAL)
-- [Bitcoin Rises, Remains Below $60,000 -- Market Talk - Moomoo](https://news.google.com/rss/articles/CBMikwFBVV95cUxNaFBzUXdrQUZXbUdpem05a0dKVDVTSTc4c0k5NXhHc0premhTcG1lcGxlam9HNDVCVVB5VDB6b3kwc3RYWjBoZHlZa1FjbVoxX2IwbDhUbmpQeUEySWRpV1FKYzVHSzRzRnJUVTFQWk1pcWZNOEhTdHJwVjRiMU5oRjlZajdmRm9nR1J3OXExZnJJWlU?oc=5) — SEARCH_RADAR (seen 2026-11-30T02:55:46.543377+00:00, keyword NEUTRAL)
 Unavailable feeds: PUBLIC_FORUM
 
 ## 7. Specialist consensus and risk
@@ -242,19 +242,19 @@ Unavailable feeds: PUBLIC_FORUM
 The 640 specialists are correlated, transparent rule reviews across the ten parent traders, not separately trained language models.
 | Parent | Action | Support | Opposition | Vetoes |
 |---|---|---:|---:|---:|
-| GAMBLER | HOLD | 6 | 22 | 0 |
-| HOUSE | HOLD | 28 | 0 | 0 |
-| SPY | HOLD | 4 | 23 | 1 |
-| MEME HUNTER | HOLD | 4 | 14 | 2 |
-| BREAKOUT | HOLD | 6 | 22 | 0 |
-| CONTRARIAN | HOLD | 28 | 0 | 0 |
-| ROTATOR | HOLD | 6 | 22 | 0 |
-| VORTEX | HOLD | 6 | 22 | 0 |
-| FRACTAL | HOLD | 6 | 22 | 0 |
-| SHOCKWAVE | HOLD | 4 | 14 | 2 |
+| GAMBLER | HOLD | 4 | 28 | 0 |
+| HOUSE | HOLD | 29 | 3 | 0 |
+| SPY | HOLD | 4 | 26 | 0 |
+| MEME HUNTER | HOLD | 4 | 25 | 1 |
+| BREAKOUT | HOLD | 4 | 28 | 0 |
+| CONTRARIAN | HOLD | 29 | 3 | 0 |
+| ROTATOR | HOLD | 4 | 28 | 0 |
+| VORTEX | HOLD | 4 | 28 | 0 |
+| FRACTAL | HOLD | 4 | 28 | 0 |
+| SHOCKWAVE | HOLD | 4 | 25 | 1 |
 
 Main paper risk limit: HALTED. Shadow risk limit: not triggered.
-Last trigger workflow_dispatch; run 46363308438. Native 5-minute cron independently verified: YES.
+Last trigger workflow_dispatch; run 46363883148. Native 5-minute cron independently verified: YES.
 Market-data flags: {'main_stale': False, 'research_stale': False, 'missing_quotes': False, 'time_misaligned': False, 'main_status': 'HEALTHY: paper trading on completed Kraken candles', 'research_status': 'OK'}. Missing 5-minute candles cannot be manufactured. GitHub jobs can be late or skipped.
 
 ## 8. Research distillation gate — do not deploy a winner yet
