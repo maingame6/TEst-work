@@ -2,9 +2,9 @@
 
 **PAPER RESEARCH ONLY. No orders and no changes to the $210 experiment.**
 
-Recorded 3852 symbol-hours, 4068 missing.
+Recorded 3864 symbol-hours, 4068 missing.
 Research-only: 28 signal families x 3 windows = 84 fixed candidates across 12 symbols.
-Closed 4668 hypothetical outcomes; censored 8705.
+Closed 4671 hypothetical outcomes; censored 8705.
 Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 
 | Candidate | Closed | Wins after fees | Mean net % | Stress net % | Holdout |
@@ -60,7 +60,7 @@ Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 | momentum_16 | 53 | 6 | -3.2220 | -3.7047 | 53 |
 | momentum_32 | 45 | 11 | -1.8843 | -2.3736 | 45 |
 | momentum_8 | 58 | 11 | -3.1235 | -3.6067 | 58 |
-| obv_confirmation_16 | 72 | 7 | -2.8094 | -3.2941 | 72 |
+| obv_confirmation_16 | 73 | 8 | -2.7687 | -3.2536 | 73 |
 | obv_confirmation_32 | 57 | 14 | -3.0462 | -3.5298 | 57 |
 | obv_confirmation_8 | 70 | 5 | -2.8969 | -3.3812 | 70 |
 | roc_acceleration_16 | 65 | 13 | -2.5346 | -3.0207 | 65 |
@@ -74,14 +74,14 @@ Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 | rsi_trend_8 | 77 | 14 | -2.1675 | -2.6554 | 77 |
 | sma_trend_16 | 57 | 9 | -3.0138 | -3.4975 | 57 |
 | sma_trend_32 | 37 | 3 | -4.1428 | -4.6209 | 37 |
-| sma_trend_8 | 59 | 12 | -2.6912 | -3.1765 | 59 |
+| sma_trend_8 | 60 | 12 | -2.7039 | -3.1892 | 60 |
 | squeeze_breakout_16 | 45 | 2 | -3.3020 | -3.7843 | 45 |
 | squeeze_breakout_32 | 25 | 1 | -4.6043 | -5.0800 | 25 |
 | squeeze_breakout_8 | 57 | 3 | -2.8162 | -3.3009 | 57 |
 | stochastic_rebound_16 | 59 | 13 | -3.0477 | -3.5312 | 59 |
 | stochastic_rebound_32 | 53 | 7 | -3.4924 | -3.9737 | 53 |
 | stochastic_rebound_8 | 47 | 12 | -2.8050 | -3.2897 | 47 |
-| vol_target_momentum_16 | 61 | 12 | -2.7366 | -3.2217 | 61 |
+| vol_target_momentum_16 | 62 | 13 | -2.6899 | -3.1752 | 62 |
 | vol_target_momentum_32 | 53 | 9 | -2.4700 | -2.9565 | 53 |
 | vol_target_momentum_8 | 63 | 11 | -2.8711 | -3.3555 | 63 |
 | volume_breakout_16 | 41 | 4 | -3.2246 | -3.7073 | 41 |
