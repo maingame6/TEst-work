@@ -2,16 +2,16 @@
 
 **PAPER RESEARCH ONLY. No orders and no changes to the $210 experiment.**
 
-Recorded 3972 symbol-hours, 4068 missing.
+Recorded 3984 symbol-hours, 4068 missing.
 Research-only: 28 signal families x 3 windows = 84 fixed candidates across 12 symbols.
-Closed 4928 hypothetical outcomes; censored 8705.
+Closed 4950 hypothetical outcomes; censored 8705.
 Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 
 | Candidate | Closed | Wins after fees | Mean net % | Stress net % | Holdout |
 |---|---:|---:|---:|---:|---:|
 | adx_uptrend_16 | 80 | 19 | -2.5159 | -3.0021 | 80 |
 | adx_uptrend_32 | 47 | 8 | -3.1078 | -3.5911 | 47 |
-| adx_uptrend_8 | 88 | 15 | -2.5256 | -3.0118 | 88 |
+| adx_uptrend_8 | 89 | 15 | -2.5489 | -3.0350 | 89 |
 | aroon_uptrend_16 | 55 | 5 | -3.8604 | -4.3399 | 55 |
 | aroon_uptrend_32 | 44 | 6 | -3.3064 | -3.7887 | 44 |
 | aroon_uptrend_8 | 70 | 11 | -2.3813 | -2.8682 | 70 |
@@ -30,7 +30,7 @@ Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 | cci_trend_16 | 60 | 3 | -2.6185 | -3.1042 | 60 |
 | cci_trend_32 | 43 | 2 | -3.1554 | -3.6384 | 43 |
 | cci_trend_8 | 71 | 5 | -2.4067 | -2.8935 | 71 |
-| cmf_accumulation_16 | 55 | 6 | -2.4871 | -2.9734 | 55 |
+| cmf_accumulation_16 | 56 | 6 | -2.5474 | -3.0335 | 56 |
 | cmf_accumulation_32 | 40 | 5 | -3.5234 | -4.0046 | 40 |
 | cmf_accumulation_8 | 74 | 11 | -2.6833 | -3.1687 | 74 |
 | donchian_breakout_16 | 39 | 1 | -3.5316 | -4.0127 | 39 |
@@ -38,10 +38,10 @@ Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 | donchian_breakout_8 | 53 | 3 | -3.2910 | -3.7733 | 53 |
 | efficiency_trend_16 | 39 | 3 | -4.3472 | -4.8243 | 39 |
 | efficiency_trend_32 | 21 | 2 | -4.3902 | -4.8671 | 21 |
-| efficiency_trend_8 | 68 | 9 | -3.1618 | -3.6448 | 68 |
-| ema_trend_16 | 55 | 12 | -3.1243 | -3.6075 | 55 |
+| efficiency_trend_8 | 69 | 9 | -3.1757 | -3.6586 | 69 |
+| ema_trend_16 | 56 | 12 | -3.1578 | -3.6408 | 56 |
 | ema_trend_32 | 35 | 5 | -4.1532 | -4.6313 | 35 |
-| ema_trend_8 | 63 | 14 | -2.4226 | -2.9093 | 63 |
+| ema_trend_8 | 64 | 14 | -2.4470 | -2.9336 | 64 |
 | keltner_breakout_16 | 32 | 1 | -4.3848 | -4.8617 | 32 |
 | keltner_breakout_32 | 30 | 2 | -4.0065 | -4.4853 | 30 |
 | keltner_breakout_8 | 14 | 0 | -7.2415 | -7.7041 | 14 |
@@ -51,15 +51,15 @@ Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 | macd_acceleration_16 | 64 | 6 | -3.0444 | -3.5280 | 64 |
 | macd_acceleration_32 | 64 | 6 | -3.0444 | -3.5280 | 64 |
 | macd_acceleration_8 | 64 | 6 | -3.0444 | -3.5280 | 64 |
-| macd_trend_16 | 63 | 8 | -2.9435 | -3.4275 | 63 |
-| macd_trend_32 | 63 | 8 | -2.9435 | -3.4275 | 63 |
-| macd_trend_8 | 63 | 8 | -2.9435 | -3.4275 | 63 |
+| macd_trend_16 | 66 | 8 | -3.0244 | -3.5080 | 66 |
+| macd_trend_32 | 66 | 8 | -3.0244 | -3.5080 | 66 |
+| macd_trend_8 | 66 | 8 | -3.0244 | -3.5080 | 66 |
 | mfi_recovery_16 | 66 | 12 | -2.6026 | -3.0884 | 66 |
 | mfi_recovery_32 | 51 | 10 | -2.6944 | -3.1798 | 51 |
 | mfi_recovery_8 | 82 | 16 | -2.6750 | -3.1605 | 82 |
 | momentum_16 | 55 | 6 | -3.2052 | -3.6880 | 55 |
 | momentum_32 | 47 | 11 | -1.9277 | -2.4169 | 47 |
-| momentum_8 | 61 | 11 | -3.1010 | -3.5843 | 61 |
+| momentum_8 | 65 | 11 | -3.1869 | -3.6698 | 65 |
 | obv_confirmation_16 | 76 | 8 | -2.7974 | -3.2822 | 76 |
 | obv_confirmation_32 | 62 | 14 | -3.0973 | -3.5806 | 62 |
 | obv_confirmation_8 | 74 | 5 | -2.9064 | -3.3906 | 74 |
@@ -72,9 +72,9 @@ Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 | rsi_trend_16 | 80 | 15 | -2.7801 | -3.2649 | 80 |
 | rsi_trend_32 | 60 | 10 | -2.6472 | -3.1328 | 60 |
 | rsi_trend_8 | 78 | 14 | -2.1829 | -2.6708 | 78 |
-| sma_trend_16 | 57 | 9 | -3.0138 | -3.4975 | 57 |
+| sma_trend_16 | 58 | 9 | -3.0480 | -3.5315 | 58 |
 | sma_trend_32 | 37 | 3 | -4.1428 | -4.6209 | 37 |
-| sma_trend_8 | 63 | 12 | -2.7376 | -3.2228 | 63 |
+| sma_trend_8 | 66 | 12 | -2.8279 | -3.3126 | 66 |
 | squeeze_breakout_16 | 50 | 2 | -3.3373 | -3.8194 | 50 |
 | squeeze_breakout_32 | 27 | 1 | -4.4676 | -4.9441 | 27 |
 | squeeze_breakout_8 | 61 | 3 | -2.8965 | -3.3809 | 61 |
