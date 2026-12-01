@@ -2,9 +2,9 @@
 
 **PAPER RESEARCH ONLY. No orders and no changes to the $210 experiment.**
 
-Recorded 4284 symbol-hours, 4068 missing.
+Recorded 4296 symbol-hours, 4068 missing.
 Research-only: 28 signal families x 3 windows = 84 fixed candidates across 12 symbols.
-Closed 5412 hypothetical outcomes; censored 8705.
+Closed 5417 hypothetical outcomes; censored 8705.
 Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 
 | Candidate | Closed | Wins after fees | Mean net % | Stress net % | Holdout |
@@ -12,8 +12,8 @@ Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 | adx_uptrend_16 | 84 | 22 | -2.3439 | -2.8309 | 84 |
 | adx_uptrend_32 | 51 | 9 | -3.0316 | -3.5152 | 51 |
 | adx_uptrend_8 | 98 | 21 | -2.2895 | -2.7768 | 98 |
-| aroon_uptrend_16 | 64 | 6 | -3.5343 | -4.0154 | 64 |
-| aroon_uptrend_32 | 47 | 8 | -3.1231 | -3.6063 | 47 |
+| aroon_uptrend_16 | 65 | 7 | -3.4260 | -3.9077 | 65 |
+| aroon_uptrend_32 | 48 | 9 | -2.9851 | -3.4689 | 48 |
 | aroon_uptrend_8 | 74 | 13 | -2.3713 | -2.8582 | 74 |
 | atr_pullback_16 | 97 | 26 | -2.2755 | -2.7629 | 97 |
 | atr_pullback_32 | 88 | 24 | -2.2574 | -2.7449 | 88 |
@@ -55,18 +55,18 @@ Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 | macd_trend_32 | 71 | 10 | -2.8605 | -3.3450 | 71 |
 | macd_trend_8 | 71 | 10 | -2.8605 | -3.3450 | 71 |
 | mfi_recovery_16 | 74 | 19 | -2.1950 | -2.6828 | 74 |
-| mfi_recovery_32 | 53 | 12 | -2.5873 | -3.0731 | 53 |
+| mfi_recovery_32 | 54 | 13 | -2.5123 | -2.9985 | 54 |
 | mfi_recovery_8 | 93 | 24 | -2.2542 | -2.7417 | 93 |
 | momentum_16 | 63 | 11 | -2.8241 | -3.3087 | 63 |
 | momentum_32 | 56 | 16 | -1.6616 | -2.1521 | 56 |
 | momentum_8 | 69 | 11 | -3.2168 | -3.6995 | 69 |
 | obv_confirmation_16 | 83 | 15 | -2.3996 | -2.8864 | 83 |
-| obv_confirmation_32 | 70 | 20 | -2.5996 | -3.0854 | 70 |
+| obv_confirmation_32 | 71 | 21 | -2.5570 | -3.0430 | 71 |
 | obv_confirmation_8 | 85 | 12 | -2.4721 | -2.9585 | 85 |
 | roc_acceleration_16 | 77 | 16 | -2.3246 | -2.8118 | 77 |
 | roc_acceleration_32 | 70 | 10 | -2.8373 | -3.3219 | 70 |
 | roc_acceleration_8 | 86 | 17 | -2.4688 | -2.9552 | 86 |
-| rsi_rebound_16 | 82 | 20 | -2.6179 | -3.1036 | 82 |
+| rsi_rebound_16 | 83 | 21 | -2.5688 | -3.0547 | 83 |
 | rsi_rebound_32 | 56 | 5 | -3.1259 | -3.6091 | 56 |
 | rsi_rebound_8 | 94 | 24 | -2.1674 | -2.6553 | 94 |
 | rsi_trend_16 | 86 | 18 | -2.5721 | -3.0580 | 86 |
