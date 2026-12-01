@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-01T19:50:40.211532+00:00",
+  "checked_at": "2026-12-01T20:50:40.825991+00:00",
   "scouts": [
     {
       "source": "CRYPTODESK",
@@ -17,7 +17,7 @@
       "source": "THE_BLOCK",
       "purpose": "crypto sector reporting",
       "status": "OK",
-      "items": 12
+      "items": 13
     },
     {
       "source": "EXCHANGE_BLOG",
@@ -40,9 +40,8 @@
     {
       "source": "SEARCH_RADAR",
       "purpose": "public indexed crypto headlines",
-      "status": "UNAVAILABLE",
-      "items": 0,
-      "error": "HTTPError:HTTP Error 429: Too Many Requests"
+      "status": "OK",
+      "items": 18
     },
     {
       "source": "PUBLIC_FORUM",
@@ -53,6 +52,138 @@
     }
   ],
   "articles": [
+    {
+      "id": "7a76f20081511796",
+      "source": "CRYPTODESK",
+      "title": "Live updates: Bitcoin rises to $60,000 in tepid bounce after November tumble",
+      "url": "https://www.coindesk.com/tech/2026/12/01/live-updates-bitcoin-bounces-after-disastrous-november",
+      "published_at": "2026-12-01T12:51:11+00:00",
+      "first_observed_at": "2026-12-01T20:50:40.825991+00:00",
+      "sentiment": "NEUTRAL",
+      "score": 0,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
+    {
+      "id": "6e03d9635af34139",
+      "source": "COINTELEGRAPH",
+      "title": "New CFTC picks, old hurdles: Can bipartisan leadership deliver for crypto?",
+      "url": "https://cointelegraph.com/news/cftcs-new-commissioner-picks-mean-crypto-regulation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published_at": "2026-12-01T20:23:20+00:00",
+      "first_observed_at": "2026-12-01T20:50:40.825991+00:00",
+      "sentiment": "NEUTRAL",
+      "score": 0,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
+    {
+      "id": "d8620562215ba6d9",
+      "source": "THE_BLOCK",
+      "title": "Senate panel advances Trump’s SEC nominees Johnson and Levine to full Senate vote",
+      "url": "https://www.theblock.co/news/regulation/2026-12-01-senate-panel-advances-trump-sec-nominees-johnson-levine-full-senate-vote-448324",
+      "published_at": "2026-12-01T20:32:43+00:00",
+      "first_observed_at": "2026-12-01T20:50:40.825991+00:00",
+      "sentiment": "NEUTRAL",
+      "score": 0,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
+    {
+      "id": "cce3004cbeb59464",
+      "source": "SEARCH_RADAR",
+      "title": "What's More Likely for Bitcoin in 2027: Falling to $20,000 or Rising Back Up to $100,000? - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPbGxGcUk5b2xSOXAtTGY2WEZSbklQRFNSdXZncjBybXpjU3V1V1VLZzhuWWVyT0RWNlZSNUNnMGx3MVJEaGxYQUszTkpXTF9nTkpEVk1uc29EN1dRSWlUX3JxOEJ2MUw5OW4tT3BRYzM0R3VHZlRUN2FpTjV3S2RNS0tjb1I0Z1RPSmp6R2ljc0RPVmFOVXZkWGR5SXp0VXpwdmJPQnNhVW9SYXlsQmFhMUdNdzFEc3V4TER0YjdYakJsMTZHN3Jn?oc=5",
+      "published_at": "2026-12-01T20:03:01+00:00",
+      "first_observed_at": "2026-12-01T20:50:40.825991+00:00",
+      "sentiment": "NEUTRAL",
+      "score": 0,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
+    {
+      "id": "f012439f4e9feb1e",
+      "source": "SEARCH_RADAR",
+      "title": "American Bitcoin shares jump on $460 million Hut 8 mining-site deal - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQ1VNMDBESDZDSmdYZ2hET3FQU0drWnhWdThIckZ1YnRHYm9hampRSWdMc2dtQnJOdmpBdERieXIxQXpwOXlFWkFZa0NqRkVwZzFXSjNkRUhHZ2VBd0xBT0NFNmNxRG1ERzd0c1pQU1FySm9FU1lZVi1qOW5xTEpxNGd1dTBTcElYeFRDUGFJTHkxRGFXVjUxODJzZ0ZXWGZVLXR4aFVFVzNrMXR3?oc=5",
+      "published_at": "2026-12-01T13:01:55+00:00",
+      "first_observed_at": "2026-12-01T20:50:40.825991+00:00",
+      "sentiment": "NEUTRAL",
+      "score": 0,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
+    {
+      "id": "2682de40cd5bf893",
+      "source": "SEARCH_RADAR",
+      "title": "Binance dusts thousands of bitcoin addresses with court orders tied to $6.4 billion hack - The Block",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNUm9qcUhtWmxpelItNlpycTI5YS1SSXJ2Wk55a2FqQWVVNmYzbDQ5SUk1UU9naVdXLVBJZlNEZjFKczFIYk03X1JnTWV2WUVMZjhlVmtxUkR0ZWp5XzNUSjFDMnBkWVViQU1mNS1RNHRJemhGY1NLUFc2Y2F2ZWM3UmFWbTV6aXlraEtXM1JXTlBTdE9Ub1Z4Q1dFZkNPbFBKS21qaUFIWFVpSmZRQVI1Rk9MZUN2ejFFVVRiWFlhVUFEaEVnZEFJc1Y2NnkzMFE?oc=5",
+      "published_at": "2026-12-01T18:50:00+00:00",
+      "first_observed_at": "2026-12-01T20:50:40.825991+00:00",
+      "sentiment": "NEGATIVE",
+      "score": -1,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
+    {
+      "id": "12c8841e10a05a37",
+      "source": "SEARCH_RADAR",
+      "title": "Russia Won’t Add Bitcoin to Its National Reserves, Finance Minister Says - Bitcoin Magazine",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5BWHJTdlU4dElfWWhtMkRVN04zcEJXUVdneTlhNFNLcFQ4bTVrZVRnbXJIbGwtX2MyOXdxWFFWWGJyS09uaVptUVRXdG03RURjdDFuQlVNV1E4OEE3M2hiTGV2S2pyTURRTmJMSXFDeVM3Ry1BNVM4?oc=5",
+      "published_at": "2026-12-01T19:48:28+00:00",
+      "first_observed_at": "2026-12-01T20:50:40.825991+00:00",
+      "sentiment": "NEUTRAL",
+      "score": 0,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
+    {
+      "id": "20ea9f751dcbc20e",
+      "source": "SEARCH_RADAR",
+      "title": "Why Bitcoin Is Bouncing Back Today - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYjJodnZsMWNEVGktME02d0VqQXE3eEdkVDVJUk41OGJpdW0yelVEa25VMG9CZ3FCMkw2c211cVZSNTVMN1QxTHI0LUpxWTJMOEhhVHd3bXQ3dThraWlCOWFmXzV5ck9iQ1dJTzdTR3JnNGVMZ0twTmxOd2hiRmJsQ0pLOGZUUGVuLVJZTXhyQ180TThzd3BIVlBmWGQ?oc=5",
+      "published_at": "2026-12-01T18:25:02+00:00",
+      "first_observed_at": "2026-12-01T20:50:40.825991+00:00",
+      "sentiment": "NEUTRAL",
+      "score": 0,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
+    {
+      "id": "1ffcc6f4582cb2b1",
+      "source": "SEARCH_RADAR",
+      "title": "Two Trump-Linked Crypto Firms Soar After AI Restructuring Deal - Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPV3dBNEpHRS1iQUttX29SX3lDcWotRmNjSmphMjlGMGtGY0U3NHhuMVQxNl9TMTVmMi1LZk03Ymh4cnRCdHU1aWlNb0IybkZoZDAyUzdSQVRUUW5Ob29ySnhOSDFJMFFZb09DTVEtdFdzdnNEVjNvOFJ0RTI3c3dIbWdxYTV5cExVUUdMcWZXRllCMXRDWTUzclZoYkh0YjFadzdpTXlSMTJST0hiWU5kdW52SQ?oc=5",
+      "published_at": "2026-12-01T19:11:41+00:00",
+      "first_observed_at": "2026-12-01T20:50:40.825991+00:00",
+      "sentiment": "NEUTRAL",
+      "score": 0,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
+    {
+      "id": "d9a276b2bf1b4f6c",
+      "source": "SEARCH_RADAR",
+      "title": "Bitcoin Rises From the Ashes on the Back of AI - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPN2tCNzdlaWt2LTdiMkN4d0lESUVfNDlwZkRpdEZCcC1tSk9JQTZNT3RoYnBYR3huWkYtTENrWmJZVzVFaUJReElrOFZsam00MS03WWpKX093ZkRsU0ZNRU1taGVaM2FOS3lZb1o4WHR5ODhQckd0SVVhTmtQRWNwR3pQRFVidjVSbkF1OFhIWFdoN0ZhU2I0?oc=5",
+      "published_at": "2026-12-01T18:37:12+00:00",
+      "first_observed_at": "2026-12-01T20:50:40.825991+00:00",
+      "sentiment": "NEUTRAL",
+      "score": 0,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
+    {
+      "id": "08da41e434794ae9",
+      "source": "SEARCH_RADAR",
+      "title": "Bitcoin Miners Are Chasing AI Money. They Are Also Keeping Their Mining Gear. - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZXVhVGphb205bkQzSlJfQWlJRDd4NTNQandPb1R3dC1pT2xaVVZBZ3BVNVJFTzZMSlZ4MFpEaF9ZcnBLeTNnVUw4Ull0ajJaaVUzNlRlMlBQeUU0NW1ITE9IQXp6UG1oajFWZFhvWkdfYzd1S2pNR0ZPYnpJWnprb3lqeFJKSEJ4aExTSlVOYVB0LV9sMUUxVW16dlk?oc=5",
+      "published_at": "2026-12-01T19:47:01+00:00",
+      "first_observed_at": "2026-12-01T20:50:40.825991+00:00",
+      "sentiment": "NEUTRAL",
+      "score": 0,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
+    {
+      "id": "5aa4c73d13cb0e5f",
+      "source": "SEARCH_RADAR",
+      "title": "What Bitcoin Did the Month After Each of Its 5 Worst Months - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcktOY0s2YlJpSDZCZnRNaG11V2s3MF9haXJfdGVlV0JTMHFzUEZtOTVuMVJMNHZfOHJla3ZBcTRBOElwT1hkWllnZGpVaGZ5MjN3Z3dOYkdma2FhZEhtSDBkY2RKdzNRekQzdm9xX3VCaHVpU1dQR2xtYWdaVzIyRElQSWI0d25ZZXZtbmp4SE1FTEQ1?oc=5",
+      "published_at": "2026-12-01T20:13:44+00:00",
+      "first_observed_at": "2026-12-01T20:50:40.825991+00:00",
+      "sentiment": "NEUTRAL",
+      "score": 0,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
     {
       "id": "6e0fad2002bec3d5",
       "source": "THE_BLOCK",
@@ -2670,144 +2801,12 @@
       "sentiment": "NEUTRAL",
       "score": 0,
       "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "f08a7e9d48cac44c",
-      "source": "CRYPTODESK",
-      "title": "Malaysia’s first spot bitcoin ETF gives retail investors a Shariah-compliant way to buy in",
-      "url": "https://www.coindesk.com/business/2026/11/30/malaysia-s-first-spot-bitcoin-etf-gives-retail-investors-a-shariah-compliant-way-to-buy-in",
-      "published_at": "2026-11-30T15:25:16+00:00",
-      "first_observed_at": "2026-11-30T15:31:01.285907+00:00",
-      "sentiment": "NEUTRAL",
-      "score": 0,
-      "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "35cab9c7f68c490e",
-      "source": "CRYPTODESK",
-      "title": "Crypto powers daily payments across Latin America, frequently without users knowing",
-      "url": "https://www.coindesk.com/business/2026/11/30/crypto-powers-daily-payments-across-latin-america-frequently-without-users-knowing",
-      "published_at": "2026-11-30T15:08:11+00:00",
-      "first_observed_at": "2026-11-30T15:31:01.285907+00:00",
-      "sentiment": "NEUTRAL",
-      "score": 0,
-      "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "64a8beb1f0090ba6",
-      "source": "CRYPTODESK",
-      "title": "Live updates: Bitcoin slips below $59,000, eyeing almost a 25% loss for November",
-      "url": "https://www.coindesk.com/tech/2026/11/30/live-news-tech-futures-rise-premarket-as-bitcoin-holds-near-usd59-000",
-      "published_at": "2026-11-30T12:10:44+00:00",
-      "first_observed_at": "2026-11-30T15:31:01.285907+00:00",
-      "sentiment": "NEUTRAL",
-      "score": 0,
-      "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "8102f92606a4b57a",
-      "source": "THE_BLOCK",
-      "title": "Bitmine adds 7,640 ETH as Tom Lee warns AI threats could speed blockchain shift",
-      "url": "https://www.theblock.co/news/business/2026-11-30-bitmine-adds-7640-eth-tom-lee-warns-ai-threats-speed-blockchain-shift-448095",
-      "published_at": "2026-11-30T14:47:51+00:00",
-      "first_observed_at": "2026-11-30T15:31:01.285907+00:00",
-      "sentiment": "NEUTRAL",
-      "score": 0,
-      "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "5ab3e6ce684bec13",
-      "source": "THE_BLOCK",
-      "title": "China, Japan, South Korea and ASEAN to form working group on digital payments, crypto regulation",
-      "url": "https://www.theblock.co/news/regulation/2026-11-26-china-japan-south-korea-asean-digital-payments-447029",
-      "published_at": "2026-11-27T04:18:40+00:00",
-      "first_observed_at": "2026-11-30T15:31:01.285907+00:00",
-      "sentiment": "NEUTRAL",
-      "score": 0,
-      "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "0a8d448e6ccbcd8c",
-      "source": "CRYPTODESK",
-      "title": "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
-      "url": "https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization",
-      "published_at": "2026-11-28T19:06:11+00:00",
-      "first_observed_at": "2026-11-30T14:25:44.790392+00:00",
-      "sentiment": "NEUTRAL",
-      "score": 0,
-      "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "1a8e63608a7babfe",
-      "source": "COINTELEGRAPH",
-      "title": "Strategy buys 1,195 Bitcoin ahead of MSCI index removal",
-      "url": "https://cointelegraph.com/news/strategy-buy-1195-bitcoin-msci-index-removal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published_at": "2026-11-30T13:21:58+00:00",
-      "first_observed_at": "2026-11-30T14:25:44.790392+00:00",
-      "sentiment": "NEUTRAL",
-      "score": 0,
-      "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "dc39d077b0a83e39",
-      "source": "THE_BLOCK",
-      "title": "Cryptographer says forthcoming Anthropic result does not appear to affect Bitcoin or Ethereum",
-      "url": "https://www.theblock.co/news/ecosystems/2026-11-30-cryptographer-says-forthcoming-anthropic-result-does-not-appear-to-affect-bitcoin-or-ethereum-448079",
-      "published_at": "2026-11-30T14:18:05+00:00",
-      "first_observed_at": "2026-11-30T14:25:44.790392+00:00",
-      "sentiment": "NEUTRAL",
-      "score": 0,
-      "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "1591bb7c3cd50f47",
-      "source": "THE_BLOCK",
-      "title": "JPMorgan flags bitcoin ‘capitulation,’ Democrats push back on SEC’s crypto plans, and more",
-      "url": "https://www.theblock.co/newsletters/the-daily/2026-11-26-jpmorgan-bitcoin-capitulation-democrats-sec-crypto-plans-more-news-447025",
-      "published_at": "2026-11-27T02:20:00+00:00",
-      "first_observed_at": "2026-11-30T14:25:44.790392+00:00",
-      "sentiment": "NEUTRAL",
-      "score": 0,
-      "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "6f56a73d388d61d9",
-      "source": "SEARCH_RADAR",
-      "title": "Current price of Ethereum for Nov. 30, 2026 - Fortune",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBxWC1aNkFJbVYwNF9pQ2NzQ2N2ZG9CdFRoRTRvWElIXzJIelJINDJGcnVCYzlld3JLbTJ6ZGFERFFGODJtNDN1X25zZjNIQnpPdTVfQkNIWlM5TEVVZFc1bU1OU0pvU0lB?oc=5",
-      "published_at": "2026-11-30T13:15:00+00:00",
-      "first_observed_at": "2026-11-30T14:25:44.790392+00:00",
-      "sentiment": "NEUTRAL",
-      "score": 0,
-      "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "d6e5b6d6f8b0e808",
-      "source": "SEARCH_RADAR",
-      "title": "Bitcoin Is Struggling but Coinbase Has Found Other Ways to Grow - Barron's",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9vVXVNaUtlWWlMcTJkQzE3SVZqZ29KUXdkb2M4UzRMQjlBdjRZM2xLTUFSdXVINDJLOFBNOU5YMzRCTzhLVUY1SXJocHlYby1RUkV6d0phYnJEQXM3WkZuUkdSOGpRQWRyeXdHUTRJZjBPODNDMHJPQTdxTGU?oc=5",
-      "published_at": "2026-11-30T13:49:00+00:00",
-      "first_observed_at": "2026-11-30T14:25:44.790392+00:00",
-      "sentiment": "NEUTRAL",
-      "score": 0,
-      "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "2ae9d083a3d5e04f",
-      "source": "SEARCH_RADAR",
-      "title": "Bitcoin Loses $350 Billion in Crypto’s Worst Month Since 2022 - PYMNTS.com",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQVlDd0dvSHlqMEt6al9nZlR3cWZtSkJnRmxfUGhmSWFRdU5Nbm81a0NqZld3SF9OMXVEVnRhLS1EVm41dms2dnFQY1FKeGVwYXNfWmMtS05DbktQTzZwMWl2TXE1ZU94dzZDV2lraFphYUlvTnZkSTdmUkhwdnd1M1JRVE52UXBKNDYwdUhsbXV5M1dBTlRtWXlmWVlkUHpFd2h2V1ZR?oc=5",
-      "published_at": "2026-11-30T13:39:14+00:00",
-      "first_observed_at": "2026-11-30T14:25:44.790392+00:00",
-      "sentiment": "NEUTRAL",
-      "score": 0,
-      "classifier": "transparent keyword baseline; uncalibrated"
     }
   ],
   "paper_only": true,
   "access": "public sources only; legal disclosures only",
   "policy": "News is research-only; no news-triggered real-money or paper trades",
   "classifier": "transparent untrained keyword baseline, NOT an AI model",
-  "sources_up": 6,
+  "sources_up": 7,
   "sources_total": 8
 }
