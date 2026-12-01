@@ -1,24 +1,28 @@
 {
   "schema": 2,
   "mode": "PAPER_ONLY",
-  "last_ts": 1796094600,
+  "last_ts": 1796094900,
   "first_ts": 1793488500,
-  "observed_candles": 7312,
-  "signals": [
+  "observed_candles": 7313,
+  "signals": [],
+  "open": [
     {
       "gate": "BALANCED_TEST",
       "symbol": "NEAR",
       "signal_ts": 1796094600,
-      "observed_move": 0.01231535
+      "entry_ts": 1796094900,
+      "entry_mid": 3.2733,
+      "exit_ts": 1796096700
     },
     {
       "gate": "LOW_HURDLE_CONTROL",
       "symbol": "NEAR",
       "signal_ts": 1796094600,
-      "observed_move": 0.01231535
+      "entry_ts": 1796094900,
+      "entry_mid": 3.2733,
+      "exit_ts": 1796096700
     }
   ],
-  "open": [],
   "trades": [
     {
       "gate": "LOW_HURDLE_CONTROL",
@@ -17081,34 +17085,34 @@
   "censored_exits": 50,
   "diagnostics": {
     "V4_TAKER_STRICT": {
-      "bars": 7200,
-      "liquid_candidates": 70303,
-      "move_below_gate": 70129,
-      "volume_below_gate": 53541,
+      "bars": 7201,
+      "liquid_candidates": 70313,
+      "move_below_gate": 70139,
+      "volume_below_gate": 53551,
       "qualified": 123,
       "queued": 36
     },
     "COST_AWARE": {
-      "bars": 7200,
-      "liquid_candidates": 70303,
-      "move_below_gate": 70099,
-      "volume_below_gate": 52793,
+      "bars": 7201,
+      "liquid_candidates": 70313,
+      "move_below_gate": 70109,
+      "volume_below_gate": 52803,
       "qualified": 145,
       "queued": 47
     },
     "BALANCED_TEST": {
-      "bars": 7200,
-      "liquid_candidates": 70303,
-      "move_below_gate": 69360,
-      "volume_below_gate": 52793,
+      "bars": 7201,
+      "liquid_candidates": 70313,
+      "move_below_gate": 69370,
+      "volume_below_gate": 52803,
       "qualified": 535,
       "queued": 243
     },
     "LOW_HURDLE_CONTROL": {
-      "bars": 7200,
-      "liquid_candidates": 70303,
-      "move_below_gate": 64059,
-      "volume_below_gate": 51988,
+      "bars": 7201,
+      "liquid_candidates": 70313,
+      "move_below_gate": 64069,
+      "volume_below_gate": 51998,
       "qualified": 2376,
       "queued": 1142
     }
