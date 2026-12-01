@@ -2,9 +2,9 @@
 
 **PAPER RESEARCH ONLY. No orders and no changes to the $210 experiment.**
 
-Recorded 4032 symbol-hours, 4068 missing.
+Recorded 4044 symbol-hours, 4068 missing.
 Research-only: 28 signal families x 3 windows = 84 fixed candidates across 12 symbols.
-Closed 5038 hypothetical outcomes; censored 8705.
+Closed 5041 hypothetical outcomes; censored 8705.
 Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 
 | Candidate | Closed | Wins after fees | Mean net % | Stress net % | Holdout |
@@ -51,9 +51,9 @@ Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 | macd_acceleration_16 | 64 | 6 | -3.0444 | -3.5280 | 64 |
 | macd_acceleration_32 | 64 | 6 | -3.0444 | -3.5280 | 64 |
 | macd_acceleration_8 | 64 | 6 | -3.0444 | -3.5280 | 64 |
-| macd_trend_16 | 68 | 8 | -3.0231 | -3.5068 | 68 |
-| macd_trend_32 | 68 | 8 | -3.0231 | -3.5068 | 68 |
-| macd_trend_8 | 68 | 8 | -3.0231 | -3.5068 | 68 |
+| macd_trend_16 | 69 | 8 | -2.9970 | -3.4808 | 69 |
+| macd_trend_32 | 69 | 8 | -2.9970 | -3.4808 | 69 |
+| macd_trend_8 | 69 | 8 | -2.9970 | -3.4808 | 69 |
 | mfi_recovery_16 | 66 | 12 | -2.6026 | -3.0884 | 66 |
 | mfi_recovery_32 | 51 | 10 | -2.6944 | -3.1798 | 51 |
 | mfi_recovery_8 | 82 | 16 | -2.6750 | -3.1605 | 82 |
