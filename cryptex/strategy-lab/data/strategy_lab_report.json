@@ -4,7 +4,7 @@
   "real_orders": false,
   "independent_of_210_paper_wallets": true,
   "writer_access": false,
-  "generated_at": "2026-12-01T01:11:12.306408+00:00",
+  "generated_at": "2026-12-01T02:11:14.305232+00:00",
   "config_hash": "43936e93e138e0b1db1c2c09da43d7aa28bf38f33625589802fbccb6a9a65f5e",
   "family_count": 28,
   "candidate_count": 84,
@@ -23,29 +23,29 @@
     "XLM"
   ],
   "latest_observed_hour_ts_by_symbol": {
-    "BTC": 1796083200,
-    "ETH": 1796083200,
-    "SOL": 1796083200,
-    "XRP": 1796083200,
-    "ADA": 1796083200,
-    "DOGE": 1796083200,
-    "LTC": 1796083200,
-    "LINK": 1796083200,
-    "BCH": 1796083200,
-    "DOT": 1796083200,
-    "AVAX": 1796083200,
-    "XLM": 1796083200
+    "BTC": 1796086800,
+    "ETH": 1796086800,
+    "SOL": 1796086800,
+    "XRP": 1796086800,
+    "ADA": 1796086800,
+    "DOGE": 1796086800,
+    "LTC": 1796086800,
+    "LINK": 1796086800,
+    "BCH": 1796086800,
+    "DOT": 1796086800,
+    "AVAX": 1796086800,
+    "XLM": 1796086800
   },
   "indicator_count": 47,
-  "observed_symbol_hours": 4056,
+  "observed_symbol_hours": 4068,
   "missing_symbol_hours": 4068,
-  "observation_coverage_pct": 49.9261,
-  "closed_hypotheses": 5122,
+  "observation_coverage_pct": 50.0,
+  "closed_hypotheses": 5126,
   "censored_hypotheses": 8705,
-  "open_hypotheses": 526,
-  "queued_hypotheses": 28,
-  "signals": 14381,
-  "days_observed": 28.15,
+  "open_hypotheses": 550,
+  "queued_hypotheses": 18,
+  "signals": 14399,
+  "days_observed": 28.191,
   "heldout_starts_at": "2026-11-10T00:00:00+00:00",
   "review_minimum_closes_per_candidate": 60,
   "review_minimum_days": 30,
@@ -69,12 +69,12 @@
       "eligible_to_promote": false
     },
     "sma_trend_16": {
-      "closed": 61,
-      "holdout_closed": 61,
+      "closed": 62,
+      "holdout_closed": 62,
       "wins_after_cost": 9,
-      "mean_after_cost_pct": -3.04111,
-      "mean_stress_pct": -3.5247,
-      "mean_heldout_pct": -3.04111,
+      "mean_after_cost_pct": -3.02091,
+      "mean_stress_pct": -3.5046,
+      "mean_heldout_pct": -3.02091,
       "eligible_to_promote": false
     },
     "sma_trend_32": {
@@ -123,12 +123,12 @@
       "eligible_to_promote": false
     },
     "momentum_16": {
-      "closed": 57,
-      "holdout_closed": 57,
-      "wins_after_cost": 6,
-      "mean_after_cost_pct": -3.28047,
-      "mean_stress_pct": -3.76286,
-      "mean_heldout_pct": -3.28047,
+      "closed": 58,
+      "holdout_closed": 58,
+      "wins_after_cost": 7,
+      "mean_after_cost_pct": -3.20692,
+      "mean_stress_pct": -3.68968,
+      "mean_heldout_pct": -3.20692,
       "eligible_to_promote": false
     },
     "momentum_32": {
@@ -717,12 +717,12 @@
       "eligible_to_promote": false
     },
     "cmf_accumulation_16": {
-      "closed": 57,
-      "holdout_closed": 57,
+      "closed": 58,
+      "holdout_closed": 58,
       "wins_after_cost": 6,
-      "mean_after_cost_pct": -2.58432,
-      "mean_stress_pct": -3.07019,
-      "mean_heldout_pct": -2.58432,
+      "mean_after_cost_pct": -2.57037,
+      "mean_stress_pct": -3.05631,
+      "mean_heldout_pct": -2.57037,
       "eligible_to_promote": false
     },
     "cmf_accumulation_32": {
@@ -780,12 +780,12 @@
       "eligible_to_promote": false
     },
     "roc_acceleration_32": {
-      "closed": 66,
-      "holdout_closed": 66,
+      "closed": 67,
+      "holdout_closed": 67,
       "wins_after_cost": 7,
-      "mean_after_cost_pct": -3.08585,
-      "mean_stress_pct": -3.56922,
-      "mean_heldout_pct": -3.08585,
+      "mean_after_cost_pct": -3.05835,
+      "mean_stress_pct": -3.54185,
+      "mean_heldout_pct": -3.05835,
       "eligible_to_promote": false
     },
     "low_vol_trend_8": {
@@ -832,7 +832,7 @@
   ],
   "failed_symbols": {},
   "source": "Kraken public OHLC 60; no private APIs",
-  "archived_hourly_records": 4044,
-  "archive_hash_chain_head": "bb3c5c3322a10e505ecfc4558864437dd330ac1e336582b3cfd95b2e00426733",
+  "archived_hourly_records": 4056,
+  "archive_hash_chain_head": "76052e1595464eaf0c8d76327b14a04140fb67d59bb74e05b6473ae02749d0a9",
   "archive_begins_after_first_initial_run": true
 }
