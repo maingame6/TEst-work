@@ -2,7 +2,7 @@
 
 **PAPER ONLY; isolated shadow measurement, not the $210 portfolio.**
 
-Last observed closed candle: 1796085900; captured candles: 7283.
+Last observed closed candle: 1796086200; captured candles: 7284.
 Missed fills: 120; censored exits: 50.
 
 Base cost: **0.80% Kraken Tier-1 taker fee + 0.25% estimated slippage per side**; stress: 0.80% fee + 0.50% slippage per side.
@@ -17,10 +17,10 @@ Base cost: **0.80% Kraken Tier-1 taker fee + 0.25% estimated slippage per side**
 ## V4 gate diagnostics (from instrumentation onward; never reconstructed)
 | Gate | Qualified candidates | Below move threshold | Below volume threshold | Queued signals | Heldout closes | Heldout avg net | Max drawdown (unit-stake) |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| V4_TAKER_STRICT | 121 | 69884 | 53364 | 35 | 30 | -1.9349% | 45.935% |
-| COST_AWARE | 142 | 69855 | 52617 | 46 | 38 | -2.0883% | 56.455% |
-| BALANCED_TEST | 524 | 69132 | 52617 | 237 | 182 | -2.1160% | 98.838% |
-| LOW_HURDLE_CONTROL | 2344 | 63867 | 51813 | 1133 | 934 | -2.0863% | 100.000% |
+| V4_TAKER_STRICT | 121 | 69891 | 53370 | 35 | 30 | -1.9349% | 45.935% |
+| COST_AWARE | 142 | 69862 | 52623 | 46 | 38 | -2.0883% | 56.455% |
+| BALANCED_TEST | 524 | 69139 | 52623 | 237 | 182 | -2.1160% | 98.838% |
+| LOW_HURDLE_CONTROL | 2344 | 63874 | 51819 | 1133 | 934 | -2.0863% | 100.000% |
 
 ## Fixed-duration counterfactual research (30m versus 4h and 24h)
 Only exact same-signal pairs are eligible; heldout begins at the frozen +72h timestamp.
@@ -35,7 +35,7 @@ Gaps censor long holds. Figures below are not independent across correlated symb
 | COST_AWARE | 24h | 15 | 5 | -2.802% | -0.286% |
 | BALANCED_TEST | 4h | 127 | 36 | -1.575% | +0.446% |
 | BALANCED_TEST | 24h | 53 | 8 | -2.464% | -0.627% |
-| LOW_HURDLE_CONTROL | 4h | 460 | 77 | -2.231% | -0.048% |
+| LOW_HURDLE_CONTROL | 4h | 461 | 77 | -2.231% | -0.048% |
 | LOW_HURDLE_CONTROL | 24h | 126 | 11 | -2.664% | -0.403% |
 
 A gate only places a *research candidate*, entered on a later observed candle.
