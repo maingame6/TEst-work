@@ -1,11 +1,11 @@
 {
-  "checked_at": "2026-12-02T15:45:38.477847+00:00",
+  "checked_at": "2026-12-02T16:45:51.561662+00:00",
   "scouts": [
     {
       "source": "CRYPTODESK",
       "purpose": "independent crypto reporting",
       "status": "OK",
-      "items": 16
+      "items": 15
     },
     {
       "source": "COINTELEGRAPH",
@@ -34,9 +34,8 @@
     {
       "source": "SEC_REGULATORY",
       "purpose": "official public regulatory notices",
-      "status": "UNAVAILABLE",
-      "items": 0,
-      "error": "URLError:<urlopen error _ssl.c:994: The handshake operation timed out>"
+      "status": "OK",
+      "items": 18
     },
     {
       "source": "SEARCH_RADAR",
@@ -53,6 +52,204 @@
     }
   ],
   "articles": [
+    {
+      "id": "7051e180b67b237c",
+      "source": "CRYPTODESK",
+      "title": "Crypto Long & Short: Stablecoin supply is flat, but payments are up 45%",
+      "url": "https://www.coindesk.com/coindesk-indices/2026/12/02/crypto-long-and-short-stablecoin-supply-is-flat-but-payments-are-up-45",
+      "published_at": "2026-12-02T16:00:00+00:00",
+      "first_observed_at": "2026-12-02T16:45:51.561662+00:00",
+      "sentiment": "NEUTRAL",
+      "score": 0,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
+    {
+      "id": "207b7bc6c439f0d7",
+      "source": "EXCHANGE_BLOG",
+      "title": "Start small, level up: trade US crypto perps in fractional sizes",
+      "url": "https://blog.kraken.com/product/kraken-derivatives/us-fractional-crypto-perps",
+      "published_at": "2026-11-23T00:00:00+00:00",
+      "first_observed_at": "2026-12-02T16:45:51.561662+00:00",
+      "sentiment": "NEUTRAL",
+      "score": 0,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
+    {
+      "id": "cca25d13561edd04",
+      "source": "FED_MACRO",
+      "title": "Minutes of the Federal Open Market Committee, June 16-17, 2026",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260708a.htm",
+      "published_at": "2026-07-08T18:00:00+00:00",
+      "first_observed_at": "2026-12-02T16:45:51.561662+00:00",
+      "sentiment": "NEUTRAL",
+      "score": 0,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
+    {
+      "id": "9be697a96d8bdd7f",
+      "source": "FED_MACRO",
+      "title": "Federal Reserve issues FOMC statement",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260617a.htm",
+      "published_at": "2026-06-17T18:00:00+00:00",
+      "first_observed_at": "2026-12-02T16:45:51.561662+00:00",
+      "sentiment": "NEUTRAL",
+      "score": 0,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
+    {
+      "id": "9a180b4c13483578",
+      "source": "SEC_REGULATORY",
+      "title": "SEC: Eight Entities Used Fake Crypto Asset Trading Platforms to Steal More Than $37 Million From U.S. Investors",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-115-sec-eight-entities-used-fake-crypto-asset-trading-platforms-steal-more-37-million-us-investors",
+      "published_at": "2026-11-19T14:39:02+00:00",
+      "first_observed_at": "2026-12-02T16:45:51.561662+00:00",
+      "sentiment": "NEUTRAL",
+      "score": 0,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
+    {
+      "id": "bfbddf0e087056b6",
+      "source": "SEC_REGULATORY",
+      "title": "SEC Announces Enforcement Annual Results for Fiscal Year 2026",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-113-sec-announces-enforcement-annual-results-fiscal-year-2026",
+      "published_at": "2026-11-10T16:15:35+00:00",
+      "first_observed_at": "2026-12-02T16:45:51.561662+00:00",
+      "sentiment": "NEUTRAL",
+      "score": 0,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
+    {
+      "id": "c76b9e39218244ba",
+      "source": "SEC_REGULATORY",
+      "title": "SEC Issues Exemptive Relief from Treasury Clearing Requirements for Certain Inter-Affiliate and Non-U.S. Repo Transactions",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-111-sec-issues-exemptive-relief-treasury-clearing-requirements-certain-inter-affiliate-non-us-repo",
+      "published_at": "2026-10-30T19:30:00+00:00",
+      "first_observed_at": "2026-12-02T16:45:51.561662+00:00",
+      "sentiment": "NEUTRAL",
+      "score": 0,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
+    {
+      "id": "d7c8aab3d17561e5",
+      "source": "SEC_REGULATORY",
+      "title": "Two Entities Charged in $130 Million Fraud Scheme That Used False SEC Filings to Boost Investor Confidence",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-110-two-entities-charged-130-million-fraud-scheme-used-false-sec-filings-boost-investor-confidence",
+      "published_at": "2026-10-29T16:42:37+00:00",
+      "first_observed_at": "2026-12-02T16:45:51.561662+00:00",
+      "sentiment": "NEGATIVE",
+      "score": -1,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
+    {
+      "id": "d49d77150ff03054",
+      "source": "SEC_REGULATORY",
+      "title": "SEC Announces Fiscal Year 2027 Examination Priorities",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-109-sec-announces-fiscal-year-2027-examination-priorities",
+      "published_at": "2026-10-23T14:10:00+00:00",
+      "first_observed_at": "2026-12-02T16:45:51.561662+00:00",
+      "sentiment": "NEUTRAL",
+      "score": 0,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
+    {
+      "id": "31f59ecde129bcf5",
+      "source": "SEC_REGULATORY",
+      "title": "SEC and AMF Announce Supervisory MOU To Enhance Cooperation for Investment Advisers and Investment Service Providers",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-108-sec-amf-announce-supervisory-mou-enhance-cooperation-investment-advisers-investment-service",
+      "published_at": "2026-10-20T13:25:16+00:00",
+      "first_observed_at": "2026-12-02T16:45:51.561662+00:00",
+      "sentiment": "NEUTRAL",
+      "score": 0,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
+    {
+      "id": "20d7f188f04f037b",
+      "source": "SEC_REGULATORY",
+      "title": "SEC, FSA Hold Autumn Financial Regulatory Dialogue",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-107-sec-fsa-hold-autumn-financial-regulatory-dialogue",
+      "published_at": "2026-10-20T12:51:00+00:00",
+      "first_observed_at": "2026-12-02T16:45:51.561662+00:00",
+      "sentiment": "NEUTRAL",
+      "score": 0,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
+    {
+      "id": "74a3c45d425f714c",
+      "source": "SEC_REGULATORY",
+      "title": "SEC Announces Roundtable on Machine-Understandable Data in the Age of Super Intelligence",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-106-sec-announces-roundtable-machine-understandable-data-age-super-intelligence",
+      "published_at": "2026-10-19T17:19:43+00:00",
+      "first_observed_at": "2026-12-02T16:45:51.561662+00:00",
+      "sentiment": "NEUTRAL",
+      "score": 0,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
+    {
+      "id": "7239d99e81b6d50c",
+      "source": "SEARCH_RADAR",
+      "title": "Where Will Ethereum Be in 3 Years? - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbDMzYjNDa1dMUUN1SHExQThrRG43d0FYTlFmNnNCNWRHX25qUjBCM01jRmc0cGxmNS1BY1ZoR0laU3RRRDc1Z044SG8td1V1SFF3WThBVFNFLXRaYWRkRmhlcllWaUlXdi04blRHNzVSQUh5c1A0dWtSNEYwUGFPT0V3?oc=5",
+      "published_at": "2026-12-02T15:45:01+00:00",
+      "first_observed_at": "2026-12-02T16:45:51.561662+00:00",
+      "sentiment": "NEUTRAL",
+      "score": 0,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
+    {
+      "id": "255b3e32f1903332",
+      "source": "SEARCH_RADAR",
+      "title": "Cryptocurrencies: Bitcoin Falls 23% in November - Advisor Perspectives",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcWJQOV9XaEthMVFRU3VvcWx5WmpvZUEwbE5VN2lOZkVQT3NFT2laRkN4a3hLOWdxSW4wRUpzNDBJUnE0NUtJaTlZbzdQUTZlZXo1TXp3c2Rybm52OXphakN3Y2d2LWR3WkltQUJEdERGcmljQ0hhMWtJR3RDakJ2TDZvejdDZmhxTkxPLUhHOU10TmFZUENmNTVucFBWOWx1YjBCOExMOG1tajQ?oc=5",
+      "published_at": "2026-12-02T16:04:07+00:00",
+      "first_observed_at": "2026-12-02T16:45:51.561662+00:00",
+      "sentiment": "NEUTRAL",
+      "score": 0,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
+    {
+      "id": "f6292ef807c90e94",
+      "source": "SEARCH_RADAR",
+      "title": "1D NetFlow: -6,795 $Bitcoin (BTC.CC)$ (-$406.31M)🔴 7D NetFlow: -28,258 $Bitcoin (BTC.CC)$ (-$1.69B)🔴 - Moomoo",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNkxGaHJidklzVkI4emU1cFBOVlhtdUttMHVzcDFWT3Nlc2FIRDVBZ3dwdFVHa0RSQ00ycnNRUm5yTFVvN2FRYW9ySDJxRUdXNUw2UUwyOEFESXFCbVlfcDRpcG9UZWRJR0RQel9GbFhyUUk5VUlaMmZZWGpDZmNOTHZaOUkydTJ0bXFKLUFSNG93c2tKUElhUGI2TkxYYmxnWlJEQUhzaw?oc=5",
+      "published_at": "2026-12-02T13:26:41+00:00",
+      "first_observed_at": "2026-12-02T16:45:51.561662+00:00",
+      "sentiment": "NEUTRAL",
+      "score": 0,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
+    {
+      "id": "7e02004bd624517d",
+      "source": "SEARCH_RADAR",
+      "title": "Metaplanet Opens a Second Bitcoin Company in America After Japan Discounted Its Stock - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQM3dNYTF2bkhNOWJ4VFZHRk4wdmJPc3dCRE9acjVuN1hHSnVpdmRfT2VGSEI0TjA1OXZiSjlfWGs4Wk5iZk1QX1c5S3M3MUd3TG9XSU44LUZIUVUyOXFVQWhRcGNYS1M4MVRGWkpSQVZBX19zZTd2cHFua1FkWTFxU3BVbnk2YVpoQUh0RWNqd0Q3NzV2OTlvY1NIMUpvOTlaRXVabHU0Zw?oc=5",
+      "published_at": "2026-12-02T15:11:35+00:00",
+      "first_observed_at": "2026-12-02T16:45:51.561662+00:00",
+      "sentiment": "NEUTRAL",
+      "score": 0,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
+    {
+      "id": "825531302d77cd45",
+      "source": "SEARCH_RADAR",
+      "title": "GameSquare Sells 97% Of Its Ethereum Holdings - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSG13aVBacjlibjAzX3ZyS0RyclhvZzZWT2hGOVdoeHY2cFBjSE1DX2t0ZTF5MGRWZmE5MHBhcmhvbDZHRzE1eGxHNlJwWlZvdkNJaXlDdWVYVjZpRGNNUUduMGd0U1lyOWVycHBRM2ViVFNMcjl5SDRIMDQyT0Z6TDhGYTlQVkRtZ3JjQmxEaDBWUnFveEd5V2hiemxDR2N6MG94bA?oc=5",
+      "published_at": "2026-12-02T14:52:00+00:00",
+      "first_observed_at": "2026-12-02T16:45:51.561662+00:00",
+      "sentiment": "NEUTRAL",
+      "score": 0,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
+    {
+      "id": "cb963fbd7e20b98a",
+      "source": "SEARCH_RADAR",
+      "title": "South Korea Starts Tracking Bitcoin Sent to Personal Wallets Thursday - Bitcoin Magazine",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1NdnRraDRiN2NLaEstU0lFU1JGb1NSYkZwYS1XZ1BwQmFnYlRYZmtxSmFlRkw3T28wMFFja2VoYjI2d2RBNmVyWXhFbjdjMDYwVnYwU1lxYWl4V0ItZXVsS0h0SERaMDNiM3I5VWs0LVYxQUFmZ1dtM192QQ?oc=5",
+      "published_at": "2026-12-02T16:14:53+00:00",
+      "first_observed_at": "2026-12-02T16:45:51.561662+00:00",
+      "sentiment": "NEUTRAL",
+      "score": 0,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
     {
       "id": "84744aef760f64e7",
       "source": "CRYPTODESK",
@@ -2604,210 +2801,12 @@
       "sentiment": "NEUTRAL",
       "score": 0,
       "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "fcc9e7cd80e61b03",
-      "source": "COINTELEGRAPH",
-      "title": "Franklin Templeton makes room for HYPE in crypto index ETF",
-      "url": "https://cointelegraph.com/news/franklin-templeton-hype-crypto-index-etf?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published_at": "2026-11-27T21:15:29+00:00",
-      "first_observed_at": "2026-12-01T07:15:42.928218+00:00",
-      "sentiment": "NEUTRAL",
-      "score": 0,
-      "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "d4233898fecb4ada",
-      "source": "THE_BLOCK",
-      "title": "South Korean gaming giant Netmarble teams up with Kakao to build stablecoin payment ecosystem for games",
-      "url": "https://www.theblock.co/news/business/2026-12-01-netmarble-kakao-stablecoin-448201",
-      "published_at": "2026-12-01T06:53:44+00:00",
-      "first_observed_at": "2026-12-01T07:15:42.928218+00:00",
-      "sentiment": "NEUTRAL",
-      "score": 0,
-      "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "a9203644cfd504d5",
-      "source": "FED_MACRO",
-      "title": "Minutes of the Board's discount rate meetings on July 20 and July 29, 2026",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260825a.htm",
-      "published_at": "2026-08-25T18:00:00+00:00",
-      "first_observed_at": "2026-12-01T07:15:42.928218+00:00",
-      "sentiment": "NEUTRAL",
-      "score": 0,
-      "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "c81daf7a7eefd1df",
-      "source": "FED_MACRO",
-      "title": "Minutes of the Federal Open Market Committee, July 28–29, 2026",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260819a.htm",
-      "published_at": "2026-08-19T18:00:00+00:00",
-      "first_observed_at": "2026-12-01T07:15:42.928218+00:00",
-      "sentiment": "NEUTRAL",
-      "score": 0,
-      "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "13a347f67c925933",
-      "source": "SEARCH_RADAR",
-      "title": "8 Best Crypto Wallets of December 2026 - MONEY",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9jaGJ1dEJHT0dkRFFQUlQxS3JXaGJLWTBVbHRCeVBEV1d0NmVVMXkyUVNvTTdjRVZtSVdsQjdmaEF2dU9tcU9IWWpUSEg0dW8?oc=5",
-      "published_at": "2026-12-01T05:48:11+00:00",
-      "first_observed_at": "2026-12-01T07:15:42.928218+00:00",
-      "sentiment": "NEUTRAL",
-      "score": 0,
-      "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "d52ef2269767260d",
-      "source": "SEARCH_RADAR",
-      "title": "Bitcoin reclaims $60,000, Zcash jumps 10% as Anthropic's encryption scare proves theoretical - CoinDesk",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPYldyWUFrWlZ4ckpva3JLdXp6S1NOZmRKT29objNTUDhlNlhLcFBhLVcyMVlPS3Z0cEVaQklTRDExVkZOdW9YVVJaeUp2ZVdWLWpuMWh0bVZlVEU5YWxRX3FhOGhGUmlQS0J4c3VDZWdEbC1xZ2NxNERGYmltdDNBWVg2WEtSSXJPbjd2N3ZESlFZMTMwSUJxQTdTRWJBNDBhVUM2MXJNOFVCR1lvaHlpLWpGdkNPV2FnQUJKdDJrdVo4Q2d5MVl2LU93bkJ0UQ?oc=5",
-      "published_at": "2026-12-01T06:35:42+00:00",
-      "first_observed_at": "2026-12-01T07:15:42.928218+00:00",
-      "sentiment": "NEUTRAL",
-      "score": 0,
-      "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "3545a87da98c14a3",
-      "source": "SEARCH_RADAR",
-      "title": "Bitcoin BTC (BTC-USD) Live Price, News, Chart and Price History - Yahoo Finance UK",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5NeVkwY1dKeWxrcExZc0dzcnlWSUZ4czQtZHIyX1JYUnp5cWE5WFcwNjl3clkxY3dyUjFtbG1FOU43Ny1leHhSaVpCMzFQREhacmFmaTRR?oc=5",
-      "published_at": "2026-11-30T20:12:58+00:00",
-      "first_observed_at": "2026-12-01T07:15:42.928218+00:00",
-      "sentiment": "NEUTRAL",
-      "score": 0,
-      "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "38fc30abebdefad9",
-      "source": "COINTELEGRAPH",
-      "title": "Bitcoin whales pile into BTC despite shrinking profit cushion",
-      "url": "https://cointelegraph.com/markets/bitcoin-whales-pile-btc-despite-shrinking-profit-cushion?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published_at": "2026-11-27T19:23:00+00:00",
-      "first_observed_at": "2026-12-01T06:10:38.821322+00:00",
-      "sentiment": "NEUTRAL",
-      "score": 0,
-      "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "ab539744409daa89",
-      "source": "THE_BLOCK",
-      "title": "Spot bitcoin ETFs report worst month on record with $6.2 billion in November outflows",
-      "url": "https://www.theblock.co/news/markets/2026-12-01-spot-bitcoin-etfs-report-worst-month-on-record-november-447656",
-      "published_at": "2026-12-01T05:08:21+00:00",
-      "first_observed_at": "2026-12-01T06:10:38.821322+00:00",
-      "sentiment": "NEUTRAL",
-      "score": 0,
-      "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "497db374d4412ab0",
-      "source": "THE_BLOCK",
-      "title": "CZ-backed YZi Labs sent more capital to robotics startups than crypto firms over the last two years",
-      "url": "https://www.theblock.co/news/deals/2026-11-29-cz-backed-yzi-labs-sent-more-capital-to-robotics-startups-than-crypto-firms-over-the-last-two-years-447626",
-      "published_at": "2026-11-29T21:21:22+00:00",
-      "first_observed_at": "2026-12-01T06:10:38.821322+00:00",
-      "sentiment": "NEUTRAL",
-      "score": 0,
-      "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "a1de3cf50e8db135",
-      "source": "FED_MACRO",
-      "title": "Federal Reserve issues FOMC statement",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260729a.htm",
-      "published_at": "2026-07-29T18:00:00+00:00",
-      "first_observed_at": "2026-12-01T06:10:38.821322+00:00",
-      "sentiment": "NEUTRAL",
-      "score": 0,
-      "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "37be864d5551ee5b",
-      "source": "FED_MACRO",
-      "title": "Minutes of the Board's discount rate meetings on June 8 and June 17, 2026",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260714a.htm",
-      "published_at": "2026-07-14T18:00:00+00:00",
-      "first_observed_at": "2026-12-01T06:10:38.821322+00:00",
-      "sentiment": "NEUTRAL",
-      "score": 0,
-      "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "f58bc9eb0333e843",
-      "source": "FED_MACRO",
-      "title": "Federal Reserve announces the leadership and objectives of its task forces to advance the conduct of monetary policy",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260709a.htm",
-      "published_at": "2026-07-09T19:00:00+00:00",
-      "first_observed_at": "2026-12-01T06:10:38.821322+00:00",
-      "sentiment": "NEUTRAL",
-      "score": 0,
-      "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "f50d2b19038596ab",
-      "source": "SEARCH_RADAR",
-      "title": "Spot bitcoin ETFs report worst month on record with $6.2 billion in November outflows - The Block",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSURMcURQdl9VRTE1N2pvZDBWRWRqdHFfQ0hycWk3MVV4WHMzRGV4OVZBY1lBQVhhcWhrUDhZa2lQODFIMnVwWnZMNW5JYW5KT1k4SEY4VFlSRWxtaUlLemtUQTlwV3RGcXg2UDZ2eTU5UHJWMW9UV3hHcllFSWJ6dGVINVhwV0hXb1NXOHZBYmIxWVhGd3AyZkJDVi0zUWhsQkRqWW42aDhoZDNFUmpV?oc=5",
-      "published_at": "2026-12-01T05:08:00+00:00",
-      "first_observed_at": "2026-12-01T06:10:38.821322+00:00",
-      "sentiment": "NEUTRAL",
-      "score": 0,
-      "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "78db00c2e2faa291",
-      "source": "SEARCH_RADAR",
-      "title": "Bitcoin Holds Above $60,000 as Tech Shares Rally on AI Trade - Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPLVllSmtHb1NUXzRLODhFOUxOdzZaUGFsdnQwaF9XTDZPdVY3OHc5Z01oNG91anJtXzJiQ3ZuYmNEM2JJTUNObVduUzBXVVZ1RDRZX3dLU041dEg2bWdSYi1BbnQ2QXBHT2w0VmsyUXNaWExENU1Wc3I3MS14Y0NsSkFKUlNFZ2NHZENyWGY5WG1iYy1HLVZ0Z2xDUUd3WU1qMWl3ankxOXFjblNnRjVB?oc=5",
-      "published_at": "2026-12-01T05:30:00+00:00",
-      "first_observed_at": "2026-12-01T06:10:38.821322+00:00",
-      "sentiment": "POSITIVE",
-      "score": 1,
-      "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "ac5878aad8eea823",
-      "source": "CRYPTODESK",
-      "title": "Trump Media borrows $450 million against its bitcoin to pay off debt used to buy BTC",
-      "url": "https://www.coindesk.com/markets/2026/12/01/trump-media-borrows-usd450-million-against-its-bitcoin-to-pay-off-debt-used-to-buy-btc",
-      "published_at": "2026-12-01T04:24:06+00:00",
-      "first_observed_at": "2026-12-01T05:05:41.545581+00:00",
-      "sentiment": "NEUTRAL",
-      "score": 0,
-      "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "9369e0ca802e617c",
-      "source": "COINTELEGRAPH",
-      "title": "Crypto exchanges hold $13.9B in Bitcoin outside of cold storage: CryptoQuant",
-      "url": "https://cointelegraph.com/news/crypto-exchanges-hold-139b-in-bitcoin-outside-of-cold-storage?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published_at": "2026-12-01T04:30:35+00:00",
-      "first_observed_at": "2026-12-01T05:05:41.545581+00:00",
-      "sentiment": "NEUTRAL",
-      "score": 0,
-      "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "23ebda65525466b2",
-      "source": "COINTELEGRAPH",
-      "title": "China sets March 2027 rollout for blockchain identity regulations",
-      "url": "https://cointelegraph.com/news/china-march-2027-rollout-blockchain-identity-regulations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published_at": "2026-11-27T17:37:23+00:00",
-      "first_observed_at": "2026-12-01T05:05:41.545581+00:00",
-      "sentiment": "NEUTRAL",
-      "score": 0,
-      "classifier": "transparent keyword baseline; uncalibrated"
     }
   ],
   "paper_only": true,
   "access": "public sources only; legal disclosures only",
   "policy": "News is research-only; no news-triggered real-money or paper trades",
   "classifier": "transparent untrained keyword baseline, NOT an AI model",
-  "sources_up": 6,
+  "sources_up": 7,
   "sources_total": 8
 }
