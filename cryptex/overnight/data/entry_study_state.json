@@ -1,9 +1,9 @@
 {
   "schema": 2,
   "mode": "PAPER_ONLY",
-  "last_ts": 1796237100,
+  "last_ts": 1796237400,
   "first_ts": 1793488500,
-  "observed_candles": 7787,
+  "observed_candles": 7788,
   "signals": [],
   "open": [],
   "trades": [
@@ -17965,47 +17965,39 @@
   "censored_exits": 50,
   "diagnostics": {
     "V4_TAKER_STRICT": {
-      "bars": 7675,
-      "liquid_candidates": 74630,
-      "move_below_gate": 74453,
-      "volume_below_gate": 56879,
+      "bars": 7676,
+      "liquid_candidates": 74635,
+      "move_below_gate": 74458,
+      "volume_below_gate": 56884,
       "qualified": 125,
       "queued": 37
     },
     "COST_AWARE": {
-      "bars": 7675,
-      "liquid_candidates": 74630,
-      "move_below_gate": 74423,
-      "volume_below_gate": 56102,
+      "bars": 7676,
+      "liquid_candidates": 74635,
+      "move_below_gate": 74428,
+      "volume_below_gate": 56107,
       "qualified": 147,
       "queued": 48
     },
     "BALANCED_TEST": {
-      "bars": 7675,
-      "liquid_candidates": 74630,
-      "move_below_gate": 73665,
-      "volume_below_gate": 56102,
+      "bars": 7676,
+      "liquid_candidates": 74635,
+      "move_below_gate": 73670,
+      "volume_below_gate": 56107,
       "qualified": 546,
       "queued": 252
     },
     "LOW_HURDLE_CONTROL": {
-      "bars": 7675,
-      "liquid_candidates": 74630,
-      "move_below_gate": 68126,
-      "volume_below_gate": 55250,
+      "bars": 7676,
+      "liquid_candidates": 74635,
+      "move_below_gate": 68131,
+      "volume_below_gate": 55255,
       "qualified": 2478,
       "queued": 1198
     }
   },
   "horizon_open": [
-    {
-      "gate": "BALANCED_TEST",
-      "symbol": "BCH",
-      "signal_ts": 1796150700,
-      "entry_ts": 1796151000,
-      "entry_mid": 215.35,
-      "hold_bars": 288
-    },
     {
       "gate": "LOW_HURDLE_CONTROL",
       "symbol": "DOGE",
@@ -29223,6 +29215,18 @@
       "gross_return": -0.0245073982,
       "net_return": -0.0447794805,
       "stress_net_return": -0.049543732
+    },
+    {
+      "gate": "BALANCED_TEST",
+      "symbol": "BCH",
+      "signal_ts": 1796150700,
+      "entry_ts": 1796151000,
+      "exit_ts": 1796237400,
+      "hold_bars": 288,
+      "paper": true,
+      "gross_return": -0.0017645693,
+      "net_return": -0.022509279,
+      "stress_net_return": -0.0273846052
     }
   ],
   "horizon_censored": 630
