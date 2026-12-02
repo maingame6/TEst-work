@@ -6,12 +6,12 @@
   "strategy": "ROTATE3_30",
   "selection_from_inspected_history": true,
   "first_eligible_date": "2026-11-18",
-  "last_observed_date": "2026-12-01",
-  "observed_forward_days": 14,
-  "expected_forward_days": 14,
+  "last_observed_date": "2026-12-02",
+  "observed_forward_days": 15,
+  "expected_forward_days": 15,
   "missing_forward_days": 0,
   "forward_day_coverage_pct": 100.0,
-  "expected_rebalance_days": 2,
+  "expected_rebalance_days": 3,
   "execution_eligible_rebalance_days": 0,
   "base": {
     "nav": 100.0,
@@ -28,8 +28,8 @@
     "after_cost_profitable_exits": 0
   },
   "btc_hodl_comparator": {
-    "nav": 92.310936,
-    "net_return_pct": -7.68906,
+    "nav": 89.787374,
+    "net_return_pct": -10.21263,
     "max_drawdown_pct": -12.74058,
     "completed_exits": 0,
     "after_cost_profitable_exits": 0
@@ -40,5 +40,5 @@
   "review_requirements": "At least 365 prospective days, 99% genuine days, 30 completed exits and superiority over cash and BTC under stress; independently review before any policy change.",
   "limitations": "Forward quote observations, not executable fills. Slippage simulated. No independent/live proof.",
   "run_status": "OBSERVED_NO_ACTION",
-  "generated_at": "2026-12-01T16:00:19.194941+00:00"
+  "generated_at": "2026-12-02T21:31:49.912522+00:00"
 }
