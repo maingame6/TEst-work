@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-02T14:40:43.008584+00:00",
+  "checked_at": "2026-12-02T15:45:38.477847+00:00",
   "scouts": [
     {
       "source": "CRYPTODESK",
@@ -17,7 +17,7 @@
       "source": "THE_BLOCK",
       "purpose": "crypto sector reporting",
       "status": "OK",
-      "items": 13
+      "items": 10
     },
     {
       "source": "EXCHANGE_BLOG",
@@ -34,8 +34,9 @@
     {
       "source": "SEC_REGULATORY",
       "purpose": "official public regulatory notices",
-      "status": "OK",
-      "items": 18
+      "status": "UNAVAILABLE",
+      "items": 0,
+      "error": "URLError:<urlopen error _ssl.c:994: The handshake operation timed out>"
     },
     {
       "source": "SEARCH_RADAR",
@@ -52,6 +53,138 @@
     }
   ],
   "articles": [
+    {
+      "id": "84744aef760f64e7",
+      "source": "CRYPTODESK",
+      "title": "SBI-backed B2C2 wins New York crypto license as it expands on Wall Street",
+      "url": "https://www.coindesk.com/policy/2026/12/02/sbi-backed-b2c2-wins-new-york-crypto-license-as-it-expands-on-wall-street",
+      "published_at": "2026-12-02T15:36:49+00:00",
+      "first_observed_at": "2026-12-02T15:45:38.477847+00:00",
+      "sentiment": "NEUTRAL",
+      "score": 0,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
+    {
+      "id": "58d54af9d18b225e",
+      "source": "COINTELEGRAPH",
+      "title": "EXCLUSIVE: How THORChain reopened Ether trading after the $1.5B Bybit hack",
+      "url": "https://cointelegraph.com/features/exclusive-how-thorchain-reopened-ether-trading-after-bybit-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published_at": "2026-12-02T15:00:00+00:00",
+      "first_observed_at": "2026-12-02T15:45:38.477847+00:00",
+      "sentiment": "NEGATIVE",
+      "score": -1,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
+    {
+      "id": "3330df8b98f54e3d",
+      "source": "COINTELEGRAPH",
+      "title": "At least a fifth of French adults have dabbled in crypto assets, AMF finds",
+      "url": "https://cointelegraph.com/news/french-crypto-adoption-amf-study-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published_at": "2026-12-02T12:38:26+00:00",
+      "first_observed_at": "2026-12-02T15:45:38.477847+00:00",
+      "sentiment": "NEUTRAL",
+      "score": 0,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
+    {
+      "id": "0a8fe4984172b7ca",
+      "source": "THE_BLOCK",
+      "title": "FBI warns fake European VCs are targeting US startups in crypto theft scheme",
+      "url": "https://www.theblock.co/news/regulation/2026-12-02-fbi-warns-fake-european-vcs-are-targeting-us-startups-in-crypto-theft-scheme-449026",
+      "published_at": "2026-12-02T14:55:14+00:00",
+      "first_observed_at": "2026-12-02T15:45:38.477847+00:00",
+      "sentiment": "NEUTRAL",
+      "score": 0,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
+    {
+      "id": "3fff75e5b210f82a",
+      "source": "SEARCH_RADAR",
+      "title": "CoinShares Sees Bitcoin Stuck Between $60,000 and $90,000 Until Inflation Eases - Bitcoin Magazine",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5RY21XZWtrZ0s0MmN5RG5henBzLW1fRzRWRGVTMUpPVlNoVlVpM3JvMFpJZXZwdk5VRTRoMzU2RWdfYXFIVVpQQkNYaF9mblo4OW5ZaDlkZFBDYXROS2xyRFptWU5wZHdZUm95YmFseVJRQjZqZVE?oc=5",
+      "published_at": "2026-12-02T15:15:00+00:00",
+      "first_observed_at": "2026-12-02T15:45:38.477847+00:00",
+      "sentiment": "NEUTRAL",
+      "score": 0,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
+    {
+      "id": "705aa7d74cec2e09",
+      "source": "SEARCH_RADAR",
+      "title": "Bitcoin Had a Terrible November. ETFs Aren't Helping - Moomoo",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPV3JTTnhRdnlkR240VmZHSFBubFdwV1RJeEN1ZThSN2hoYkZiM0cwY2pfbzNvVC0zMTg4WlFLcEtlLUNyY3NOU0NINmRFUjFFaWQwZ21uSDNUaXA4T3dOdUkxZ1hWNHBCOXlIeTlnVVdIVHdmX25Jd2N1SWFWajFLYUhXWFJ4ZXpTcjRGTDZGdHp1ZDNCd3Z0M3JrOA?oc=5",
+      "published_at": "2026-12-02T14:53:48+00:00",
+      "first_observed_at": "2026-12-02T15:45:38.477847+00:00",
+      "sentiment": "NEUTRAL",
+      "score": 0,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
+    {
+      "id": "fcbc5c4be703c331",
+      "source": "SEARCH_RADAR",
+      "title": "Metaplanet Launches Superplanet on Nasdaq With 2,155 Bitcoin - Bitbo",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5FMTYwZ2tuaS1qQ3B3YlZ4SVc4S2RXemlIb25pS0F3MVJFQTZINTFnd3FudnlUQkhNWF9jOEZEWTBIdlptRHV0Y19BYWQwTnFZYi1mMUp2dVg5eGdiT2VXZUVleXkzb1hFcHUtMkJB?oc=5",
+      "published_at": "2026-12-02T14:25:00+00:00",
+      "first_observed_at": "2026-12-02T15:45:38.477847+00:00",
+      "sentiment": "NEUTRAL",
+      "score": 0,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
+    {
+      "id": "2a373741c33d5738",
+      "source": "SEARCH_RADAR",
+      "title": "Why XRP Loans in Japan Require More Collateral Than Bitcoin Loans - 24/7 Wall St.",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTkstZVRmQUpLRVlhU3dHV2l3eXl4NDBsYWo3NWRqdk1NSTk2Q0Via0d1Yjk0eXBobXhDb3FuTDhCSEllelZnZkp3MHk0QnhEVG5pOERYZ2I3eXVBWTdQZ2c4empGamg0b2RhUTBzd0hXMXJYem1NQlVTOTNSQWQ3TUJRUnNrdXdJUzFGTWFnSHVraWY0WW5KN1BKc0NGbFhfNlpzVHgyN29LeTBiQWJmQ2pmX0IyOUdFeUU1M0JaUVI5Zw?oc=5",
+      "published_at": "2026-12-02T15:37:00+00:00",
+      "first_observed_at": "2026-12-02T15:45:38.477847+00:00",
+      "sentiment": "NEUTRAL",
+      "score": 0,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
+    {
+      "id": "668ef2c9cc8ebd0c",
+      "source": "SEARCH_RADAR",
+      "title": "Hedge funds have dumped their bitcoin shorts and it's not necessarily bullish - CoinDesk",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSnEtOUQ1Uk01WFY4bWxxYUlEVkp2d2FOOFhnNURpQndKbF9RWWVsVnZ6SkdIQXY5WHVqLUhUQUVOekhJUkZMTWdMU1VJYXhCYXRLajFsMTNzMThMdnN5bWhlWVlVeFRDWFZXN2gtRFB5UWozR2pWa2h5X3QwcVVKdmlRWUVrNzJTb0E5eGNxbGotUGdfTkhDXzlmX0NTV2Q5SG9Zb2ViX284QmJhWFd0UWJpbFhKQ2RsU0pMbg?oc=5",
+      "published_at": "2026-12-02T12:35:57+00:00",
+      "first_observed_at": "2026-12-02T15:45:38.477847+00:00",
+      "sentiment": "POSITIVE",
+      "score": 1,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
+    {
+      "id": "8c6571fe6ac23c12",
+      "source": "SEARCH_RADAR",
+      "title": "Current price of Bitcoin for Dec. 2, 2026 - Fortune",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1wVHFjYmZRS1F0WjV2aWw3c1h3WFJNWEdQV3RUbDdZYzhDRkwwTEZ1QVBwSURkbUVJQUJjNm9mZlJCYWZFWjhJY3NzUWpob3B5MDhoOGVoRUgtM3hISi1nS3ZuQXNfWDQ?oc=5",
+      "published_at": "2026-12-02T12:02:07+00:00",
+      "first_observed_at": "2026-12-02T15:45:38.477847+00:00",
+      "sentiment": "NEUTRAL",
+      "score": 0,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
+    {
+      "id": "750f5bf1def12af4",
+      "source": "SEARCH_RADAR",
+      "title": "Bitcoin Falls Back as ETF Outflows Continue -- Market Talk - Moomoo",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQjFqcjYyNHk4Z0hLS3FJaGVyVWJNc0tFUGw1bzhVcElpU2Rra1RNeVNCYVpFWHFqOUx0azRPVkNsSVhDOTZRT05tbjV3MjBWVzRDX2pXYVlDNEM4WTcwbmI5QlBPVDVjaWlUcF9LOVFBNUJjZ0FEV2g1X2FscFdDdzlscnVOZV9MdGhqQUNkUjJMcEkyYmxQdWF6S2hvazBr?oc=5",
+      "published_at": "2026-12-02T15:09:51+00:00",
+      "first_observed_at": "2026-12-02T15:45:38.477847+00:00",
+      "sentiment": "NEUTRAL",
+      "score": 0,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
+    {
+      "id": "5a3dc2e49c8573a2",
+      "source": "SEARCH_RADAR",
+      "title": "Bitcoin Pressured As Treasury Yields Rise Above 5% - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWDEzbTM2VlNTa3VoRF9SbHcwQmgtblBhQmFzR1R0NHdBTVBZUHJ2RDE3elkwRHlPdjg5NmtqSE1sNDFIN0hsQmxhWUlITFNpZlM2R3FIa3cwUVM1VGpVTk5mcHFDb3VZTmVQOXNUMWdlZzFma3RCcmdYY3RqZkIwQWQ4UWdNelZ2YmNCbEQ5S1lOWHpUUFJZUWZGVWR0RUFxQ280cER3?oc=5",
+      "published_at": "2026-12-02T14:49:00+00:00",
+      "first_observed_at": "2026-12-02T15:45:38.477847+00:00",
+      "sentiment": "NEUTRAL",
+      "score": 0,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
     {
       "id": "ec8c952357214915",
       "source": "CRYPTODESK",
@@ -2669,144 +2802,12 @@
       "sentiment": "NEUTRAL",
       "score": 0,
       "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "c39708dee2a244b3",
-      "source": "THE_BLOCK",
-      "title": "Bitcoin, Ethereum appear safe from Anthropic result, TD Cowen sees Democrats probing World Liberty, and more",
-      "url": "https://www.theblock.co/newsletters/the-daily/2026-11-30-bitcoin-ethereum-anthropic-democrats-world-liberty-more-crypto-news-448147",
-      "published_at": "2026-12-01T04:30:00+00:00",
-      "first_observed_at": "2026-12-01T05:05:41.545581+00:00",
-      "sentiment": "NEUTRAL",
-      "score": 0,
-      "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "1b394ebf3a4d77ef",
-      "source": "THE_BLOCK",
-      "title": "CryptoQuant says bitcoin price recovery needs USDT supply growth",
-      "url": "https://www.theblock.co/news/markets/2026-11-27-cryptoquant-bitcoin-price-recovery-usdt-supply-growth-447560",
-      "published_at": "2026-11-27T18:13:45+00:00",
-      "first_observed_at": "2026-12-01T05:05:41.545581+00:00",
-      "sentiment": "NEUTRAL",
-      "score": 0,
-      "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "207b7bc6c439f0d7",
-      "source": "EXCHANGE_BLOG",
-      "title": "Start small, level up: trade US crypto perps in fractional sizes",
-      "url": "https://blog.kraken.com/product/kraken-derivatives/us-fractional-crypto-perps",
-      "published_at": "2026-11-23T16:38:49+00:00",
-      "first_observed_at": "2026-12-01T05:05:41.545581+00:00",
-      "sentiment": "NEUTRAL",
-      "score": 0,
-      "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "cca25d13561edd04",
-      "source": "FED_MACRO",
-      "title": "Minutes of the Federal Open Market Committee, June 16-17, 2026",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260708a.htm",
-      "published_at": "2026-07-08T18:00:00+00:00",
-      "first_observed_at": "2026-12-01T05:05:41.545581+00:00",
-      "sentiment": "NEUTRAL",
-      "score": 0,
-      "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "9be697a96d8bdd7f",
-      "source": "FED_MACRO",
-      "title": "Federal Reserve issues FOMC statement",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260617a.htm",
-      "published_at": "2026-06-17T18:00:00+00:00",
-      "first_observed_at": "2026-12-01T05:05:41.545581+00:00",
-      "sentiment": "NEUTRAL",
-      "score": 0,
-      "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "3e8c885eeb7c670e",
-      "source": "SEARCH_RADAR",
-      "title": "Bitcoin Re-enters Historical Bottom Zone As More Than Half Of Supply Sits At A Loss, Glassnode Warns Of Long Wait - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdm9JOFFfNmNTUTNzRGUtRXI2Q0xIamswSEtMcWM0eF83T1VqZTlYM1pud0otdDZKdHBFdUs5UjQ4ejc3T3pnWjBHeDV1ajJFZzE5V3h5d0ZvLTM0bHNVaV9TdUNWdGh1SFI1UGRaa2lLTXcxNHkyNHM5RlA5cWhOdjV5RXJqeFdqVFNqeG5la0Q1R29mQ0hMNkp0ZXVVc25OdlZyeQ?oc=5",
-      "published_at": "2026-12-01T04:42:00+00:00",
-      "first_observed_at": "2026-12-01T05:05:41.545581+00:00",
-      "sentiment": "NEUTRAL",
-      "score": 0,
-      "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "98f394a36a6b078b",
-      "source": "SEARCH_RADAR",
-      "title": "Ethereum (ETH) Price Today | Quotes & News - Moomoo",
-      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxNVGVMeEM2WnlUZDBBdkYyVkJTMEZYSVN6VTdET1lubnlpeGZtVjhEal9QaGhxQm9uTldvVGVjM0hJcXBtR05UNmlwWVdiel83eERKOGI1MEc1Rlc3NDdqclRpSlVYN0xQSmlwU1lWZms2Y3VsUGdKRW9zeUt6ZDd1MnB1OThnMVcxZ1d1bmFoVmZLX0ZnSlpabWJkYnE4Y09jS3NhMVA2U3YtQkpqYTdyUVA3UHV4VlRGR1lYUENkY3Q0YmZYcC1fbm5DRnZpVUhSZWNrMy0wMGhDMWlvSm51OHNMbGNDcGxGa3hySEQtMHRRR09ydEJpc0MzU3YxRGVUOVNtNGQ5Y1FuRnl4WUZnem1feS0zT1h2TkpyX0t3?oc=5",
-      "published_at": "2026-12-01T00:56:24+00:00",
-      "first_observed_at": "2026-12-01T05:05:41.545581+00:00",
-      "sentiment": "NEUTRAL",
-      "score": 0,
-      "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "b6ce25df2eb69422",
-      "source": "SEARCH_RADAR",
-      "title": "Trump Media borrows $450 million against its bitcoin to pay off debt used to buy BTC - CoinDesk",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOc0pLbE5KU3hMMS01TDFzWGx6bEduY3BvLVdBaEtfMjdTRHRudk1LUU9rcWlrNi1KMVNQaEl2cWI4dHF3bDlTTVZZNDNLMzZPUzFKbE1DWFBEeWNTS3ViWm90Wm45SnM2RjJVOGdwaU1ZMFRNMldFNkdNZmRGc2YxTG9ESWhqMXAyTl9mZEo2ZnFrWnBSUnppbzdBcTRHMG5YVkRLTDAtSjZxNDYtTy1BOWwyaGhvenFSaFg0VTBKZ2JMWmpiTUhOeGl3?oc=5",
-      "published_at": "2026-12-01T04:24:00+00:00",
-      "first_observed_at": "2026-12-01T05:05:41.545581+00:00",
-      "sentiment": "NEUTRAL",
-      "score": 0,
-      "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "9a180b4c13483578",
-      "source": "SEC_REGULATORY",
-      "title": "SEC: Eight Entities Used Fake Crypto Asset Trading Platforms to Steal More Than $37 Million From U.S. Investors",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-115-sec-eight-entities-used-fake-crypto-asset-trading-platforms-steal-more-37-million-us-investors",
-      "published_at": "2026-11-19T14:39:02+00:00",
-      "first_observed_at": "2026-12-01T04:00:39.441994+00:00",
-      "sentiment": "NEUTRAL",
-      "score": 0,
-      "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "bfbddf0e087056b6",
-      "source": "SEC_REGULATORY",
-      "title": "SEC Announces Enforcement Annual Results for Fiscal Year 2026",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-113-sec-announces-enforcement-annual-results-fiscal-year-2026",
-      "published_at": "2026-11-10T16:15:35+00:00",
-      "first_observed_at": "2026-12-01T04:00:39.441994+00:00",
-      "sentiment": "NEUTRAL",
-      "score": 0,
-      "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "c76b9e39218244ba",
-      "source": "SEC_REGULATORY",
-      "title": "SEC Issues Exemptive Relief from Treasury Clearing Requirements for Certain Inter-Affiliate and Non-U.S. Repo Transactions",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-111-sec-issues-exemptive-relief-treasury-clearing-requirements-certain-inter-affiliate-non-us-repo",
-      "published_at": "2026-10-30T19:30:00+00:00",
-      "first_observed_at": "2026-12-01T04:00:39.441994+00:00",
-      "sentiment": "NEUTRAL",
-      "score": 0,
-      "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "d7c8aab3d17561e5",
-      "source": "SEC_REGULATORY",
-      "title": "Two Entities Charged in $130 Million Fraud Scheme That Used False SEC Filings to Boost Investor Confidence",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-110-two-entities-charged-130-million-fraud-scheme-used-false-sec-filings-boost-investor-confidence",
-      "published_at": "2026-10-29T16:42:37+00:00",
-      "first_observed_at": "2026-12-01T04:00:39.441994+00:00",
-      "sentiment": "NEGATIVE",
-      "score": -1,
-      "classifier": "transparent keyword baseline; uncalibrated"
     }
   ],
   "paper_only": true,
   "access": "public sources only; legal disclosures only",
   "policy": "News is research-only; no news-triggered real-money or paper trades",
   "classifier": "transparent untrained keyword baseline, NOT an AI model",
-  "sources_up": 7,
+  "sources_up": 6,
   "sources_total": 8
 }
