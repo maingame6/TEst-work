@@ -1,9 +1,9 @@
 {
   "schema": 2,
   "mode": "PAPER_ONLY",
-  "last_ts": 1796252100,
+  "last_ts": 1796252400,
   "first_ts": 1793488500,
-  "observed_candles": 7837,
+  "observed_candles": 7838,
   "signals": [],
   "open": [],
   "trades": [
@@ -18082,47 +18082,39 @@
   "censored_exits": 50,
   "diagnostics": {
     "V4_TAKER_STRICT": {
-      "bars": 7725,
-      "liquid_candidates": 75082,
-      "move_below_gate": 74900,
-      "volume_below_gate": 57222,
+      "bars": 7726,
+      "liquid_candidates": 75091,
+      "move_below_gate": 74909,
+      "volume_below_gate": 57230,
       "qualified": 130,
       "queued": 38
     },
     "COST_AWARE": {
-      "bars": 7725,
-      "liquid_candidates": 75082,
-      "move_below_gate": 74870,
-      "volume_below_gate": 56443,
+      "bars": 7726,
+      "liquid_candidates": 75091,
+      "move_below_gate": 74879,
+      "volume_below_gate": 56451,
       "qualified": 152,
       "queued": 49
     },
     "BALANCED_TEST": {
-      "bars": 7725,
-      "liquid_candidates": 75082,
-      "move_below_gate": 74109,
-      "volume_below_gate": 56443,
+      "bars": 7726,
+      "liquid_candidates": 75091,
+      "move_below_gate": 74118,
+      "volume_below_gate": 56451,
       "qualified": 554,
       "queued": 254
     },
     "LOW_HURDLE_CONTROL": {
-      "bars": 7725,
-      "liquid_candidates": 75082,
-      "move_below_gate": 68561,
-      "volume_below_gate": 55589,
+      "bars": 7726,
+      "liquid_candidates": 75091,
+      "move_below_gate": 68570,
+      "volume_below_gate": 55597,
       "qualified": 2492,
       "queued": 1203
     }
   },
   "horizon_open": [
-    {
-      "gate": "LOW_HURDLE_CONTROL",
-      "symbol": "DOGE",
-      "signal_ts": 1796165700,
-      "entry_ts": 1796166000,
-      "entry_mid": 0.0588337,
-      "hold_bars": 288
-    },
     {
       "gate": "LOW_HURDLE_CONTROL",
       "symbol": "ADA",
@@ -29444,6 +29436,18 @@
       "gross_return": -0.0103749358,
       "net_return": -0.0309407102,
       "stress_net_return": -0.0357739839
+    },
+    {
+      "gate": "LOW_HURDLE_CONTROL",
+      "symbol": "DOGE",
+      "signal_ts": 1796165700,
+      "entry_ts": 1796166000,
+      "exit_ts": 1796252400,
+      "hold_bars": 288,
+      "paper": true,
+      "gross_return": -0.0138747011,
+      "net_return": -0.0343677455,
+      "stress_net_return": -0.0391839265
     }
   ],
   "horizon_censored": 630
