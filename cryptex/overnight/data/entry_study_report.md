@@ -2,7 +2,7 @@
 
 **PAPER ONLY; isolated shadow measurement, not the $210 portfolio.**
 
-Last observed closed candle: 1796223000; captured candles: 7740.
+Last observed closed candle: 1796223300; captured candles: 7741.
 Missed fills: 120; censored exits: 50.
 
 Base cost: **0.80% Kraken Tier-1 taker fee + 0.25% estimated slippage per side**; stress: 0.80% fee + 0.50% slippage per side.
@@ -11,16 +11,16 @@ Base cost: **0.80% Kraken Tier-1 taker fee + 0.25% estimated slippage per side**
 |---|---:|---:|---:|---:|---:|---:|---:|
 | V4_TAKER_STRICT | 2.322% | 33 | 2 | -1.8643% | -2.3538% | 14 | 0 |
 | COST_AWARE | 2.172% | 41 | 2 | -2.0077% | -2.4964% | 15 | 0 |
-| BALANCED_TEST | 1.200% | 218 | 5 | -2.1374% | -2.6254% | 88 | 0 |
-| LOW_HURDLE_CONTROL | 0.500% | 1077 | 12 | -2.1002% | -2.5885% | 469 | 1 |
+| BALANCED_TEST | 1.200% | 218 | 5 | -2.1374% | -2.6254% | 88 | 1 |
+| LOW_HURDLE_CONTROL | 0.500% | 1077 | 12 | -2.1002% | -2.5885% | 469 | 5 |
 
 ## V4 gate diagnostics (from instrumentation onward; never reconstructed)
 | Gate | Qualified candidates | Below move threshold | Below volume threshold | Queued signals | Heldout closes | Heldout avg net | Max drawdown (unit-stake) |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| V4_TAKER_STRICT | 125 | 73993 | 56510 | 37 | 32 | -1.8405% | 46.394% |
-| COST_AWARE | 147 | 73963 | 55735 | 48 | 40 | -1.9922% | 56.600% |
-| BALANCED_TEST | 546 | 73205 | 55735 | 252 | 196 | -2.0980% | 99.108% |
-| LOW_HURDLE_CONTROL | 2464 | 67701 | 54889 | 1192 | 988 | -2.0851% | 100.000% |
+| V4_TAKER_STRICT | 125 | 74004 | 56520 | 37 | 32 | -1.8405% | 46.394% |
+| COST_AWARE | 147 | 73974 | 55745 | 48 | 40 | -1.9922% | 56.600% |
+| BALANCED_TEST | 546 | 73216 | 55745 | 252 | 196 | -2.0980% | 99.108% |
+| LOW_HURDLE_CONTROL | 2465 | 67709 | 54898 | 1192 | 988 | -2.0851% | 100.000% |
 
 ## Fixed-duration counterfactual research (30m versus 4h and 24h)
 Only exact same-signal pairs are eligible; heldout begins at the frozen +72h timestamp.
@@ -34,7 +34,7 @@ Gaps censor long holds. Figures below are not independent across correlated symb
 | COST_AWARE | 4h | 24 | 11 | -1.806% | +0.167% |
 | COST_AWARE | 24h | 17 | 6 | -3.180% | -1.065% |
 | BALANCED_TEST | 4h | 138 | 38 | -1.525% | +0.462% |
-| BALANCED_TEST | 24h | 60 | 10 | -1.650% | +0.489% |
+| BALANCED_TEST | 24h | 61 | 10 | -1.650% | +0.489% |
 | LOW_HURDLE_CONTROL | 4h | 498 | 84 | -2.212% | -0.052% |
 | LOW_HURDLE_CONTROL | 24h | 142 | 13 | -2.557% | -0.295% |
 
