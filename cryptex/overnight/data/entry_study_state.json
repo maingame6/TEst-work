@@ -1,18 +1,20 @@
 {
   "schema": 2,
   "mode": "PAPER_ONLY",
-  "last_ts": 1796197500,
+  "last_ts": 1796197800,
   "first_ts": 1793488500,
-  "observed_candles": 7655,
-  "signals": [
+  "observed_candles": 7656,
+  "signals": [],
+  "open": [
     {
       "gate": "LOW_HURDLE_CONTROL",
       "symbol": "ETH",
       "signal_ts": 1796197500,
-      "observed_move": 0.00518044
+      "entry_ts": 1796197800,
+      "entry_mid": 1674.36,
+      "exit_ts": 1796199600
     }
   ],
-  "open": [],
   "trades": [
     {
       "gate": "LOW_HURDLE_CONTROL",
@@ -17699,34 +17701,34 @@
   "censored_exits": 50,
   "diagnostics": {
     "V4_TAKER_STRICT": {
-      "bars": 7543,
-      "liquid_candidates": 73506,
-      "move_below_gate": 73329,
-      "volume_below_gate": 56006,
+      "bars": 7544,
+      "liquid_candidates": 73512,
+      "move_below_gate": 73335,
+      "volume_below_gate": 56009,
       "qualified": 125,
       "queued": 37
     },
     "COST_AWARE": {
-      "bars": 7543,
-      "liquid_candidates": 73506,
-      "move_below_gate": 73299,
-      "volume_below_gate": 55236,
+      "bars": 7544,
+      "liquid_candidates": 73512,
+      "move_below_gate": 73305,
+      "volume_below_gate": 55239,
       "qualified": 147,
       "queued": 48
     },
     "BALANCED_TEST": {
-      "bars": 7543,
-      "liquid_candidates": 73506,
-      "move_below_gate": 72543,
-      "volume_below_gate": 55236,
+      "bars": 7544,
+      "liquid_candidates": 73512,
+      "move_below_gate": 72549,
+      "volume_below_gate": 55239,
       "qualified": 544,
       "queued": 250
     },
     "LOW_HURDLE_CONTROL": {
-      "bars": 7543,
-      "liquid_candidates": 73506,
-      "move_below_gate": 67080,
-      "volume_below_gate": 54394,
+      "bars": 7544,
+      "liquid_candidates": 73512,
+      "move_below_gate": 67085,
+      "volume_below_gate": 54397,
       "qualified": 2443,
       "queued": 1180
     }
@@ -17859,6 +17861,14 @@
       "entry_ts": 1796183700,
       "entry_mid": 0.6662,
       "hold_bars": 288
+    },
+    {
+      "gate": "LOW_HURDLE_CONTROL",
+      "symbol": "ETH",
+      "signal_ts": 1796197500,
+      "entry_ts": 1796197800,
+      "entry_mid": 1674.36,
+      "hold_bars": 48
     }
   ],
   "horizon_trades": [
