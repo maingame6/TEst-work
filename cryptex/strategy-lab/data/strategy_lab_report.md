@@ -2,9 +2,9 @@
 
 **PAPER RESEARCH ONLY. No orders and no changes to the $210 experiment.**
 
-Recorded 4572 symbol-hours, 4068 missing.
+Recorded 4584 symbol-hours, 4068 missing.
 Research-only: 28 signal families x 3 windows = 84 fixed candidates across 12 symbols.
-Closed 6083 hypothetical outcomes; censored 8705.
+Closed 6088 hypothetical outcomes; censored 8705.
 Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 
 | Candidate | Closed | Wins after fees | Mean net % | Stress net % | Holdout |
@@ -16,7 +16,7 @@ Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 | aroon_uptrend_32 | 56 | 9 | -2.9753 | -3.4592 | 56 |
 | aroon_uptrend_8 | 85 | 13 | -2.4551 | -2.9416 | 85 |
 | atr_pullback_16 | 100 | 26 | -2.3256 | -2.8128 | 100 |
-| atr_pullback_32 | 89 | 24 | -2.2823 | -2.7696 | 89 |
+| atr_pullback_32 | 90 | 24 | -2.2966 | -2.7839 | 90 |
 | atr_pullback_8 | 105 | 24 | -2.5047 | -2.9910 | 105 |
 | bollinger_breakout_16 | 44 | 1 | -3.6650 | -4.1455 | 44 |
 | bollinger_breakout_32 | 36 | 0 | -4.5424 | -5.0185 | 36 |
@@ -56,12 +56,12 @@ Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 | macd_trend_8 | 83 | 10 | -2.9093 | -3.3936 | 83 |
 | mfi_recovery_16 | 81 | 20 | -2.2899 | -2.7773 | 81 |
 | mfi_recovery_32 | 54 | 13 | -2.5123 | -2.9985 | 54 |
-| mfi_recovery_8 | 98 | 24 | -2.3067 | -2.7939 | 98 |
+| mfi_recovery_8 | 99 | 24 | -2.3194 | -2.8066 | 99 |
 | momentum_16 | 74 | 11 | -3.0294 | -3.5130 | 74 |
-| momentum_32 | 66 | 16 | -2.0430 | -2.5315 | 66 |
+| momentum_32 | 67 | 16 | -2.0540 | -2.5425 | 67 |
 | momentum_8 | 81 | 11 | -3.1545 | -3.6375 | 81 |
 | obv_confirmation_16 | 91 | 15 | -2.5078 | -2.9940 | 91 |
-| obv_confirmation_32 | 81 | 21 | -2.6771 | -3.1625 | 81 |
+| obv_confirmation_32 | 82 | 21 | -2.6966 | -3.1819 | 82 |
 | obv_confirmation_8 | 93 | 12 | -2.5466 | -3.0326 | 93 |
 | roc_acceleration_16 | 85 | 16 | -2.3620 | -2.8490 | 85 |
 | roc_acceleration_32 | 81 | 10 | -2.8961 | -3.3804 | 81 |
@@ -78,7 +78,7 @@ Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 | squeeze_breakout_16 | 62 | 2 | -3.3001 | -3.7824 | 62 |
 | squeeze_breakout_32 | 40 | 1 | -4.3156 | -4.7928 | 40 |
 | squeeze_breakout_8 | 74 | 6 | -2.6969 | -3.1822 | 74 |
-| stochastic_rebound_16 | 67 | 18 | -2.6782 | -3.1636 | 67 |
+| stochastic_rebound_16 | 68 | 18 | -2.6913 | -3.1766 | 68 |
 | stochastic_rebound_32 | 63 | 11 | -2.9742 | -3.4581 | 63 |
 | stochastic_rebound_8 | 56 | 16 | -2.4590 | -2.9455 | 56 |
 | vol_target_momentum_16 | 84 | 15 | -2.6921 | -3.1774 | 84 |
