@@ -2,8 +2,8 @@
 
 **SIMULATED TRADING ONLY: no actual orders, earnings or exchange balances.**
 
-Generated: 2026-12-03T05:25:57.604604+00:00
-Data status: DEGRADED: insufficient or stale market data
+Generated: 2026-12-03T05:30:44.934073+00:00
+Data status: HEALTHY: paper trading on completed Kraken candles
 Paper equity: USD 84.79; initial USD 100.00; change USD -15.21.
 Closed trades: 137; wins 8; losses/breakevens 129.
 
@@ -15,16 +15,16 @@ Votes may disagree; all votes are archived at `data/subagent_decisions.csv`. Par
 
 | Parent | Decision | Symbol | Favourable votes | Cautious votes | Vetoes |
 | --- | --- | --- | ---: | ---: | ---: |
-| GAMBLER | HOLD | BTC | 12 | 36 | 0 |
-| HOUSE | HOLD | BTC | 48 | 0 | 0 |
-| SPY | HOLD | SOL | 12 | 42 | 0 |
-| MEME HUNTER | HOLD | DOGE | 12 | 36 | 0 |
-| BREAKOUT | HOLD | BTC | 12 | 36 | 0 |
-| CONTRARIAN | HOLD | BTC | 48 | 0 | 0 |
-| ROTATOR | HOLD | BTC | 12 | 36 | 0 |
-| VORTEX | HOLD | BTC | 12 | 36 | 0 |
-| FRACTAL | HOLD | BTC | 12 | 36 | 0 |
-| SHOCKWAVE | HOLD | DOGE | 12 | 36 | 0 |
+| GAMBLER | HOLD | BTC | 12 | 48 | 0 |
+| HOUSE | HOLD | BTC | 60 | 0 | 0 |
+| SPY | HOLD | SOL | 12 | 48 | 0 |
+| MEME HUNTER | HOLD | DOGE | 12 | 46 | 0 |
+| BREAKOUT | HOLD | BTC | 12 | 48 | 0 |
+| CONTRARIAN | HOLD | BTC | 60 | 0 | 0 |
+| ROTATOR | HOLD | BTC | 12 | 48 | 0 |
+| VORTEX | HOLD | BTC | 12 | 48 | 0 |
+| FRACTAL | HOLD | BTC | 12 | 48 | 0 |
+| SHOCKWAVE | HOLD | DOGE | 12 | 46 | 0 |
 
 ## Bot performance
 
@@ -68,4 +68,4 @@ Votes may disagree; all votes are archived at `data/subagent_decisions.csv`. Par
 A win rate alone is not a trading edge. We must examine risk-adjusted out-of-sample returns, sample size, market regime, costs, feed freshness and rejected decisions.
 Position size decreases after at least 20 closed paper trades if expectancy is weak; this is bounded adaptive sizing, not a trained self-improving prediction model.
 Scheduled sampling can miss interim price moves and delays stop triggers. Backtesting and paper trading are not proof of real profitability.
-Latest unavailable Kraken pairs: BTC
+Latest unavailable Kraken pairs: none reported
