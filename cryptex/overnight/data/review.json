@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-03T00:15:41.714963+00:00",
+  "generated_utc": "2026-12-03T00:20:55.173959+00:00",
   "status": "HEALTHY: paper trading on completed Kraken candles",
   "paper_only": true,
   "research_team_count": 10,
@@ -9,82 +9,82 @@
     "GAMBLER": {
       "decision": "HOLD",
       "symbol": "BTC",
-      "support": 8,
-      "opposition": 19,
+      "support": 10,
+      "opposition": 12,
       "veto": 0,
-      "factor_score": -0.0431
+      "factor_score": 0.0211
     },
     "HOUSE": {
       "decision": "HOLD",
       "symbol": "BTC",
-      "support": 21,
-      "opposition": 6,
+      "support": 15,
+      "opposition": 7,
       "veto": 0,
-      "factor_score": 0.1431
+      "factor_score": 0.0849
     },
     "SPY": {
       "decision": "HOLD",
       "symbol": "SOL",
-      "support": 8,
+      "support": 7,
       "opposition": 29,
-      "veto": 0,
-      "factor_score": -0.1822
+      "veto": 1,
+      "factor_score": -0.2034
     },
     "MEME HUNTER": {
       "decision": "HOLD",
       "symbol": "DOGE",
       "support": 4,
-      "opposition": 30,
-      "veto": 1,
-      "factor_score": -0.2111
+      "opposition": 27,
+      "veto": 0,
+      "factor_score": -0.1872
     },
     "BREAKOUT": {
       "decision": "HOLD",
       "symbol": "BTC",
-      "support": 8,
-      "opposition": 19,
+      "support": 10,
+      "opposition": 12,
       "veto": 0,
-      "factor_score": -0.0431
+      "factor_score": 0.0211
     },
     "CONTRARIAN": {
       "decision": "HOLD",
       "symbol": "BTC",
-      "support": 21,
-      "opposition": 6,
+      "support": 15,
+      "opposition": 7,
       "veto": 0,
-      "factor_score": 0.1431
+      "factor_score": 0.0849
     },
     "ROTATOR": {
       "decision": "HOLD",
       "symbol": "BTC",
-      "support": 8,
-      "opposition": 19,
+      "support": 10,
+      "opposition": 12,
       "veto": 0,
-      "factor_score": -0.0431
+      "factor_score": 0.0211
     },
     "VORTEX": {
       "decision": "HOLD",
       "symbol": "BTC",
-      "support": 8,
-      "opposition": 19,
+      "support": 10,
+      "opposition": 12,
       "veto": 0,
-      "factor_score": -0.0431
+      "factor_score": 0.0211
     },
     "FRACTAL": {
       "decision": "HOLD",
       "symbol": "BTC",
-      "support": 8,
-      "opposition": 19,
+      "support": 10,
+      "opposition": 12,
       "veto": 0,
-      "factor_score": -0.0431
+      "factor_score": 0.0211
     },
     "SHOCKWAVE": {
       "decision": "HOLD",
       "symbol": "DOGE",
       "support": 4,
-      "opposition": 30,
-      "veto": 1,
-      "factor_score": -0.2111
+      "opposition": 27,
+      "veto": 0,
+      "factor_score": -0.1872
     }
   },
   "initial_paper_capital_usd": 100,
@@ -294,7 +294,9 @@
       "net_pnl_usd": -0.184687
     }
   },
-  "data_errors_latest": {},
+  "data_errors_latest": {
+    "XRP": "The read operation timed out"
+  },
   "missing_or_stale_data_causes_no_order": true,
   "risk_paused": true,
   "methodology": "Mark-to-market equity includes open positions. Current V4 realization applies 0.80% Kraken published Tier 1 taker fee plus 0.25% estimated slippage on BOTH sides. Historical V3 fills retain cheaper assumptions. These are not real fills.",
