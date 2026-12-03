@@ -5,8 +5,8 @@
   "kraken": 961,
   "coinbase": 213,
   "bitstamp": 104,
-  "okx": 414,
-  "kucoin": 825
+  "okx": 419,
+  "kucoin": 826
  },
  "seen": {
   "kucoin|0G/USDT": {
@@ -265316,17 +265316,217 @@
    "ever_valid": true,
    "ever_checked": true,
    "ever_ohlcv_requested": true
+  },
+  "kucoin|PWT/USDT": {
+   "venue": "kucoin",
+   "symbol": "PWT/USDT",
+   "quote": "USDT",
+   "status": "UNAVAILABLE",
+   "metadata_checked": true,
+   "ohlcv_requested": true,
+   "venue_market_taker_metadata": 0.003,
+   "venue_market_taker_metadata_status": "UNVERIFIED_EXCHANGE_METADATA",
+   "reason": "ValueError:INSUFFICIENT_CLOSED_BARS",
+   "checked_at": "2026-12-03T11:28:22.828266+00:00",
+   "attempts": 1,
+   "ever_valid": false,
+   "ever_checked": true,
+   "ever_ohlcv_requested": true
+  },
+  "okx|XBRKB/USDC": {
+   "venue": "okx",
+   "symbol": "XBRKB/USDC",
+   "quote": "USDC",
+   "status": "VALIDATED_OHLCV",
+   "metadata_checked": true,
+   "ohlcv_requested": true,
+   "venue_market_taker_metadata": 0.0015,
+   "venue_market_taker_metadata_status": "UNVERIFIED_EXCHANGE_METADATA",
+   "bars": 179,
+   "last_completed_ms": 1796296800000,
+   "latest_mid": 575.02,
+   "latest_ret3": 0.0,
+   "latest_volume_ratio": 0.0,
+   "latest_turnover_quote": 209.947,
+   "strategy_results": {
+    "momentum_05": {
+     "samples": 0,
+     "net_winners": 0,
+     "gross_winners": 0,
+     "gross_winners_lost_to_fees": 0,
+     "mean_gross_pct": null,
+     "mean_net_pct": null,
+     "mean_stress_pct": null,
+     "unit_stake_net_sum_pct": 0
+    },
+    "cost_aware_momentum": {
+     "samples": 0,
+     "net_winners": 0,
+     "gross_winners": 0,
+     "gross_winners_lost_to_fees": 0,
+     "mean_gross_pct": null,
+     "mean_net_pct": null,
+     "mean_stress_pct": null,
+     "unit_stake_net_sum_pct": 0
+    },
+    "breakout": {
+     "samples": 0,
+     "net_winners": 0,
+     "gross_winners": 0,
+     "gross_winners_lost_to_fees": 0,
+     "mean_gross_pct": null,
+     "mean_net_pct": null,
+     "mean_stress_pct": null,
+     "unit_stake_net_sum_pct": 0
+    },
+    "dip_recovery": {
+     "samples": 0,
+     "net_winners": 0,
+     "gross_winners": 0,
+     "gross_winners_lost_to_fees": 0,
+     "mean_gross_pct": null,
+     "mean_net_pct": null,
+     "mean_stress_pct": null,
+     "unit_stake_net_sum_pct": 0
+    }
+   },
+   "fee_per_side": 0.002,
+   "slippage_per_side": 0.0025,
+   "stress_slippage_per_side": 0.005,
+   "fee_status": "PUBLISHED_EEA_SPOT_ONLY_REGULAR",
+   "roundtrip_break_even_pct": 0.904064,
+   "historical_not_forward": true,
+   "spread_status": "OBSERVED_SINGLE_ORDERBOOK_SNAPSHOT_NOT_EXECUTABLE",
+   "spread_bps": 15.8463,
+   "checked_at": "2026-12-03T11:28:22.828266+00:00",
+   "attempts": 1,
+   "ever_valid": true,
+   "ever_checked": true,
+   "ever_ohlcv_requested": true
+  },
+  "okx|XJNJ/USDC": {
+   "venue": "okx",
+   "symbol": "XJNJ/USDC",
+   "quote": "USDC",
+   "status": "UNAVAILABLE",
+   "metadata_checked": true,
+   "ohlcv_requested": true,
+   "venue_market_taker_metadata": 0.0015,
+   "venue_market_taker_metadata_status": "UNVERIFIED_EXCHANGE_METADATA",
+   "reason": "ValueError:INSUFFICIENT_CLOSED_BARS",
+   "checked_at": "2026-12-03T11:28:22.828266+00:00",
+   "attempts": 1,
+   "ever_valid": false,
+   "ever_checked": true,
+   "ever_ohlcv_requested": true
+  },
+  "okx|XLLY/USDC": {
+   "venue": "okx",
+   "symbol": "XLLY/USDC",
+   "quote": "USDC",
+   "status": "UNAVAILABLE",
+   "metadata_checked": true,
+   "ohlcv_requested": true,
+   "venue_market_taker_metadata": 0.0015,
+   "venue_market_taker_metadata_status": "UNVERIFIED_EXCHANGE_METADATA",
+   "reason": "ValueError:INSUFFICIENT_CLOSED_BARS",
+   "checked_at": "2026-12-03T11:28:22.828266+00:00",
+   "attempts": 1,
+   "ever_valid": false,
+   "ever_checked": true,
+   "ever_ohlcv_requested": true
+  },
+  "okx|XMSFT/USDC": {
+   "venue": "okx",
+   "symbol": "XMSFT/USDC",
+   "quote": "USDC",
+   "status": "VALIDATED_OHLCV",
+   "metadata_checked": true,
+   "ohlcv_requested": true,
+   "venue_market_taker_metadata": 0.0015,
+   "venue_market_taker_metadata_status": "UNVERIFIED_EXCHANGE_METADATA",
+   "bars": 179,
+   "last_completed_ms": 1796296800000,
+   "latest_mid": 469.94,
+   "latest_ret3": 0.0,
+   "latest_volume_ratio": 0.0,
+   "latest_turnover_quote": 2865.0317,
+   "strategy_results": {
+    "momentum_05": {
+     "samples": 0,
+     "net_winners": 0,
+     "gross_winners": 0,
+     "gross_winners_lost_to_fees": 0,
+     "mean_gross_pct": null,
+     "mean_net_pct": null,
+     "mean_stress_pct": null,
+     "unit_stake_net_sum_pct": 0
+    },
+    "cost_aware_momentum": {
+     "samples": 0,
+     "net_winners": 0,
+     "gross_winners": 0,
+     "gross_winners_lost_to_fees": 0,
+     "mean_gross_pct": null,
+     "mean_net_pct": null,
+     "mean_stress_pct": null,
+     "unit_stake_net_sum_pct": 0
+    },
+    "breakout": {
+     "samples": 0,
+     "net_winners": 0,
+     "gross_winners": 0,
+     "gross_winners_lost_to_fees": 0,
+     "mean_gross_pct": null,
+     "mean_net_pct": null,
+     "mean_stress_pct": null,
+     "unit_stake_net_sum_pct": 0
+    },
+    "dip_recovery": {
+     "samples": 0,
+     "net_winners": 0,
+     "gross_winners": 0,
+     "gross_winners_lost_to_fees": 0,
+     "mean_gross_pct": null,
+     "mean_net_pct": null,
+     "mean_stress_pct": null,
+     "unit_stake_net_sum_pct": 0
+    }
+   },
+   "fee_per_side": 0.002,
+   "slippage_per_side": 0.0025,
+   "stress_slippage_per_side": 0.005,
+   "fee_status": "PUBLISHED_EEA_SPOT_ONLY_REGULAR",
+   "roundtrip_break_even_pct": 0.904064,
+   "historical_not_forward": true,
+   "spread_status": "OBSERVED_SINGLE_ORDERBOOK_SNAPSHOT_NOT_EXECUTABLE",
+   "spread_bps": 8.7228,
+   "checked_at": "2026-12-03T11:28:22.828266+00:00",
+   "attempts": 1,
+   "ever_valid": true,
+   "ever_checked": true,
+   "ever_ohlcv_requested": true
+  },
+  "okx|XTSM/USDC": {
+   "venue": "okx",
+   "symbol": "XTSM/USDC",
+   "quote": "USDC",
+   "status": "UNAVAILABLE",
+   "metadata_checked": true,
+   "ohlcv_requested": true,
+   "venue_market_taker_metadata": 0.0015,
+   "venue_market_taker_metadata_status": "UNVERIFIED_EXCHANGE_METADATA",
+   "reason": "ValueError:INSUFFICIENT_CLOSED_BARS",
+   "checked_at": "2026-12-03T11:28:22.828266+00:00",
+   "attempts": 1,
+   "ever_valid": false,
+   "ever_checked": true,
+   "ever_ohlcv_requested": true
   }
  },
- "scan_count": 164,
- "last_scan": "2026-12-02T14:30:17.760744+00:00",
+ "scan_count": 165,
+ "last_scan": "2026-12-03T11:28:22.828266+00:00",
  "failures": [
-  {
-   "at": "2026-11-18T04:14:43.028917+00:00",
-   "attempted": 104,
-   "validated": 25,
-   "unavailable": 79
-  },
   {
    "at": "2026-11-18T13:54:31.697548+00:00",
    "attempted": 102,
@@ -265620,11 +265820,17 @@
    "attempted": 102,
    "validated": 23,
    "unavailable": 79
+  },
+  {
+   "at": "2026-12-03T11:28:22.828266+00:00",
+   "attempted": 6,
+   "validated": 2,
+   "unavailable": 4
   }
  ],
  "last_batch": {
-  "attempted": 102,
-  "validated": 23,
-  "unavailable": 79
+  "attempted": 6,
+  "validated": 2,
+  "unavailable": 4
  }
 }
