@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-03T13:10:40.564426+00:00",
-  "local_time": "2026-12-03T13:10:40.564426+00:00",
+  "generated_at": "2026-12-03T13:15:43.614853+00:00",
+  "local_time": "2026-12-03T13:15:43.614853+00:00",
   "mode": "PAPER_ONLY",
   "real_money": false,
   "initial": 210.0,
@@ -32,7 +32,7 @@
       "closed": 59,
       "wins": 7,
       "open": 0,
-      "queued": 8
+      "queued": 0
     }
   },
   "agents": [
@@ -230,14 +230,8 @@
       "closed": 5,
       "wins": 0,
       "position": null,
-      "pending": {
-        "side": "BUY",
-        "symbol": "NEAR",
-        "reason": "Volume-weighted 5m momentum acceleration (fluid-flow analogy); score=+0.872, gate=0.09; after-cost candidate screen (not a forecast)",
-        "cost_gate_version": 4,
-        "signal_ts": 1796303100
-      },
-      "last_decision": "BUY_QUEUED NEAR",
+      "pending": null,
+      "last_decision": "HOLD NEAR",
       "missing_quote": false
     },
     {
@@ -255,7 +249,7 @@
       "wins": 0,
       "position": null,
       "pending": null,
-      "last_decision": "HOLD TRX",
+      "last_decision": "HOLD NEAR",
       "missing_quote": false
     },
     {
@@ -272,14 +266,8 @@
       "closed": 5,
       "wins": 1,
       "position": null,
-      "pending": {
-        "side": "BUY",
-        "symbol": "NEAR",
-        "reason": "Cross-asset decorrelation penalty (sphere-packing analogy); score=+1.000, gate=0.14; after-cost candidate screen (not a forecast)",
-        "cost_gate_version": 4,
-        "signal_ts": 1796303100
-      },
-      "last_decision": "BUY_QUEUED NEAR",
+      "pending": null,
+      "last_decision": "HOLD NEAR",
       "missing_quote": false
     },
     {
@@ -296,14 +284,8 @@
       "closed": 8,
       "wins": 1,
       "position": null,
-      "pending": {
-        "side": "BUY",
-        "symbol": "XLM",
-        "reason": "Agreement across three return horizons (code redundancy analogy); score=+1.000, gate=0.14; after-cost candidate screen (not a forecast)",
-        "cost_gate_version": 4,
-        "signal_ts": 1796303100
-      },
-      "last_decision": "BUY_QUEUED XLM",
+      "pending": null,
+      "last_decision": "HOLD XLM",
       "missing_quote": false
     },
     {
@@ -320,14 +302,8 @@
       "closed": 7,
       "wins": 1,
       "position": null,
-      "pending": {
-        "side": "BUY",
-        "symbol": "NEAR",
-        "reason": "Relative-strength shock in asset co-movement graph; score=+1.000, gate=0.09; after-cost candidate screen (not a forecast)",
-        "cost_gate_version": 4,
-        "signal_ts": 1796303100
-      },
-      "last_decision": "BUY_QUEUED NEAR",
+      "pending": null,
+      "last_decision": "HOLD NEAR",
       "missing_quote": false
     },
     {
@@ -345,7 +321,7 @@
       "wins": 0,
       "position": null,
       "pending": null,
-      "last_decision": "HOLD XRP",
+      "last_decision": "HOLD NEAR",
       "missing_quote": false
     },
     {
@@ -362,14 +338,8 @@
       "closed": 8,
       "wins": 1,
       "position": null,
-      "pending": {
-        "side": "BUY",
-        "symbol": "PEPE",
-        "reason": "Own EMA/momentum trend score inspired by Freqtrade strategy testing; score=+1.000, gate=0.14; after-cost candidate screen (not a forecast)",
-        "cost_gate_version": 4,
-        "signal_ts": 1796303100
-      },
-      "last_decision": "BUY_QUEUED PEPE",
+      "pending": null,
+      "last_decision": "HOLD UNI",
       "missing_quote": false
     },
     {
@@ -386,14 +356,8 @@
       "closed": 7,
       "wins": 1,
       "position": null,
-      "pending": {
-        "side": "BUY",
-        "symbol": "NEAR",
-        "reason": "Cross-sectional factor rank concept inspired by Microsoft Qlib; score=+0.900, gate=0.09; after-cost candidate screen (not a forecast)",
-        "cost_gate_version": 4,
-        "signal_ts": 1796303100
-      },
-      "last_decision": "BUY_QUEUED NEAR",
+      "pending": null,
+      "last_decision": "HOLD NEAR",
       "missing_quote": false
     },
     {
@@ -428,14 +392,8 @@
       "closed": 7,
       "wins": 1,
       "position": null,
-      "pending": {
-        "side": "BUY",
-        "symbol": "XLM",
-        "reason": "Event-driven completed-candle confirmation (LEAN-inspired); score=+1.000, gate=0.14; after-cost candidate screen (not a forecast)",
-        "cost_gate_version": 4,
-        "signal_ts": 1796303100
-      },
-      "last_decision": "BUY_QUEUED XLM",
+      "pending": null,
+      "last_decision": "HOLD UNI",
       "missing_quote": false
     },
     {
@@ -452,14 +410,8 @@
       "closed": 8,
       "wins": 1,
       "position": null,
-      "pending": {
-        "side": "BUY",
-        "symbol": "UNI",
-        "reason": "Deterministic volatility regime guard (NautilusTrader-inspired); score=+1.000, gate=0.14; after-cost candidate screen (not a forecast)",
-        "cost_gate_version": 4,
-        "signal_ts": 1796303100
-      },
-      "last_decision": "BUY_QUEUED UNI",
+      "pending": null,
+      "last_decision": "HOLD SUI",
       "missing_quote": false
     }
   ],
@@ -471,10 +423,10 @@
     "main_status": "HEALTHY: paper trading on completed Kraken candles",
     "research_status": "OK"
   },
-  "last_candle_main": 1796303100,
-  "last_candle_research": 1796303100,
+  "last_candle_main": 1796303400,
+  "last_candle_research": 1796303400,
   "total_open": 0,
-  "total_queued": 8,
+  "total_queued": 0,
   "total_completed": 196,
   "saved_fills": 392,
   "specialist_reviews": 640,
@@ -512,7 +464,7 @@
   "actual_trigger_event": "workflow_dispatch",
   "schedule_confirmed": true,
   "last_schedule_run": "2026-11-29T03:56:15.774694+00:00",
-  "github_run_id": "47112900131",
+  "github_run_id": "47113758586",
   "valuation_note": "Simulated paper equity at closed-candle prices including hypothetical future sell fee and slippage, NOT an executable quote.",
   "overnight": {
     "date": "2026-12-02",
@@ -540,33 +492,33 @@
         "status": "PAPER_ONLY",
         "started_at": "2026-10-30T22:21:37.361980+00:00",
         "entry_mid": 76586.0,
-        "current_mid": 51944.9,
+        "current_mid": 52170.3,
         "start": 10.0,
-        "equity": 6.684713,
-        "pnl": -3.315287,
-        "return_pct": -33.1529,
+        "equity": 6.713719,
+        "pnl": -3.286281,
+        "return_pct": -32.8628,
         "holding": "buy-and-hold; hypothetical sale costs included"
       },
       "ETH": {
         "status": "PAPER_ONLY",
         "started_at": "2026-10-30T22:21:37.361980+00:00",
         "entry_mid": 2230.44,
-        "current_mid": 1528.16,
+        "current_mid": 1528.41,
         "start": 10.0,
-        "equity": 6.752546,
-        "pnl": -3.247454,
-        "return_pct": -32.4745,
+        "equity": 6.75365,
+        "pnl": -3.24635,
+        "return_pct": -32.4635,
         "holding": "buy-and-hold; hypothetical sale costs included"
       },
       "SOL": {
         "status": "PAPER_ONLY",
         "started_at": "2026-10-30T22:21:37.361980+00:00",
         "entry_mid": 95.3,
-        "current_mid": 63.95,
+        "current_mid": 63.99,
         "start": 10.0,
-        "equity": 6.613584,
-        "pnl": -3.386416,
-        "return_pct": -33.8642,
+        "equity": 6.617721,
+        "pnl": -3.382279,
+        "return_pct": -33.8228,
         "holding": "buy-and-hold; hypothetical sale costs included"
       }
     },
@@ -586,22 +538,22 @@
       "ETH",
       "SOL"
     ],
-    "candle_utc": 1796303100,
-    "at": "2026-12-03T13:10:40.564426+00:00",
-    "balance": 20.050843,
-    "pnl": -9.949157,
+    "candle_utc": 1796303400,
+    "at": "2026-12-03T13:15:43.614853+00:00",
+    "balance": 20.08509,
+    "pnl": -9.91491,
     "coins": {
-      "BTC": 6.684713,
-      "ETH": 6.752546,
-      "SOL": 6.613584
+      "BTC": 6.713719,
+      "ETH": 6.75365,
+      "SOL": 6.617721
     },
     "entries": {
       "BTC": "2026-10-30T22:21:37.361980+00:00",
       "ETH": "2026-10-30T22:21:37.361980+00:00",
       "SOL": "2026-10-30T22:21:37.361980+00:00"
     },
-    "observations": 7515,
-    "last_move_usd": 0.012207
+    "observations": 7516,
+    "last_move_usd": 0.034247
   },
   "pilot_evidence": {
     "mode": "PAPER_ONLY",
