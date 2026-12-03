@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-03T16:30:58.751137+00:00",
-  "local_time": "2026-12-03T16:30:58.751137+00:00",
+  "generated_at": "2026-12-03T16:31:38.028594+00:00",
+  "local_time": "2026-12-03T16:31:38.028594+00:00",
   "mode": "PAPER_ONLY",
   "real_money": false,
   "initial": 210.0,
@@ -420,7 +420,7 @@
     "research_stale": false,
     "missing_quotes": false,
     "time_misaligned": false,
-    "main_status": "HEALTHY: paper trading on completed Kraken candles",
+    "main_status": "HEALTHY: waiting for a newly closed Kraken candle",
     "research_status": "OK"
   },
   "last_candle_main": 1796315100,
@@ -461,10 +461,10 @@
     "gross_up_but_net_down": 85,
     "interpretation": "Gross movement is from candle mid-to-mid; execution_drag includes entry/exit fee and slippage assumptions. Numbers cover attributed cached closed trades only."
   },
-  "actual_trigger_event": "schedule",
+  "actual_trigger_event": "workflow_dispatch",
   "schedule_confirmed": true,
   "last_schedule_run": "2026-12-03T16:30:58.751164+00:00",
-  "github_run_id": "47150554079",
+  "github_run_id": "47151331900",
   "valuation_note": "Simulated paper equity at closed-candle prices including hypothetical future sell fee and slippage, NOT an executable quote.",
   "overnight": {
     "date": "2026-12-02",
@@ -539,7 +539,7 @@
       "SOL"
     ],
     "candle_utc": 1796315100,
-    "at": "2026-12-03T16:30:58.751137+00:00",
+    "at": "2026-12-03T16:31:38.028594+00:00",
     "balance": 21.258206,
     "pnl": -8.741794,
     "coins": {
