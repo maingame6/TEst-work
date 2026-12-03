@@ -2,25 +2,25 @@
 
 **PAPER ONLY; isolated shadow measurement, not the $210 portfolio.**
 
-Last observed closed candle: 1796334300; captured candles: 8110.
+Last observed closed candle: 1796334600; captured candles: 8111.
 Missed fills: 120; censored exits: 50.
 
 Base cost: **0.80% Kraken Tier-1 taker fee + 0.25% estimated slippage per side**; stress: 0.80% fee + 0.50% slippage per side.
 
 | Gate | Signal threshold | Closed | Net wins | Mean net | Stress mean net | Gross winners that became net losers | Active |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| V4_TAKER_STRICT | 2.322% | 45 | 3 | -1.8158% | -2.3055% | 20 | 5 |
-| COST_AWARE | 2.172% | 56 | 3 | -1.9343% | -2.4234% | 23 | 5 |
-| BALANCED_TEST | 1.200% | 259 | 7 | -2.0715% | -2.5600% | 109 | 5 |
+| V4_TAKER_STRICT | 2.322% | 46 | 3 | -1.8421% | -2.3317% | 20 | 4 |
+| COST_AWARE | 2.172% | 57 | 3 | -1.9535% | -2.4425% | 23 | 4 |
+| BALANCED_TEST | 1.200% | 264 | 7 | -2.0945% | -2.5828% | 109 | 0 |
 | LOW_HURDLE_CONTROL | 0.500% | 1160 | 17 | -2.0706% | -2.5591% | 511 | 5 |
 
 ## V4 gate diagnostics (from instrumentation onward; never reconstructed)
 | Gate | Qualified candidates | Below move threshold | Below volume threshold | Queued signals | Heldout closes | Heldout avg net | Max drawdown (unit-stake) |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| V4_TAKER_STRICT | 171 | 78674 | 60092 | 54 | 44 | -1.7973% | 56.305% |
-| COST_AWARE | 203 | 78627 | 59270 | 68 | 55 | -1.9217% | 66.649% |
-| BALANCED_TEST | 699 | 77585 | 59270 | 297 | 237 | -2.0329% | 99.564% |
-| LOW_HURDLE_CONTROL | 2753 | 71613 | 58374 | 1275 | 1071 | -2.0542% | 100.000% |
+| V4_TAKER_STRICT | 171 | 78692 | 60107 | 54 | 45 | -1.8247% | 57.627% |
+| COST_AWARE | 203 | 78645 | 59284 | 68 | 56 | -1.9414% | 67.658% |
+| BALANCED_TEST | 699 | 77603 | 59284 | 297 | 242 | -2.0587% | 99.631% |
+| LOW_HURDLE_CONTROL | 2753 | 71628 | 58388 | 1275 | 1071 | -2.0542% | 100.000% |
 
 ## Fixed-duration counterfactual research (30m versus 4h and 24h)
 Only exact same-signal pairs are eligible; heldout begins at the frozen +72h timestamp.
