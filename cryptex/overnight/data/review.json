@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-03T05:20:42.417445+00:00",
-  "status": "HEALTHY: paper trading on completed Kraken candles",
+  "generated_utc": "2026-12-03T05:25:57.604604+00:00",
+  "status": "DEGRADED: insufficient or stale market data",
   "paper_only": true,
   "research_team_count": 10,
   "subagents_per_team": 64,
@@ -294,7 +294,9 @@
       "net_pnl_usd": -0.184687
     }
   },
-  "data_errors_latest": {},
+  "data_errors_latest": {
+    "BTC": "The read operation timed out"
+  },
   "missing_or_stale_data_causes_no_order": true,
   "risk_paused": true,
   "methodology": "Mark-to-market equity includes open positions. Current V4 realization applies 0.80% Kraken published Tier 1 taker fee plus 0.25% estimated slippage on BOTH sides. Historical V3 fills retain cheaper assumptions. These are not real fills.",

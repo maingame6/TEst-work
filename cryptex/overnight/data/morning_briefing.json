@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T05:20:41.377141+00:00",
+  "generated_at": "2026-12-03T05:25:56.783322+00:00",
   "session": "2026-12-02",
   "session_start": "2026-12-02T21:00:42.924220+00:00",
   "status": "IN_PROGRESS",
@@ -506,7 +506,7 @@
     }
   ],
   "equity_curve": {
-    "samples": 101,
+    "samples": 102,
     "low": 194.294439,
     "high": 194.294439,
     "observed_drawdown_pct": 0.0,
@@ -892,7 +892,7 @@
     "observed": 71,
     "confirmed": 71,
     "polled_at": "2026-12-03T05:20:41.377141+00:00",
-    "age_minutes": 0.0,
+    "age_minutes": 5.26,
     "sectors": {
       "Majors": {
         "requested": 14,
@@ -1511,13 +1511,13 @@
   "health": {
     "trigger": "workflow_dispatch",
     "cron_verified": true,
-    "run_id": "47041825902",
+    "run_id": "47042440465",
     "data": {
       "main_stale": false,
       "research_stale": false,
       "missing_quotes": false,
       "time_misaligned": false,
-      "main_status": "HEALTHY: paper trading on completed Kraken candles",
+      "main_status": "DEGRADED: insufficient or stale market data",
       "research_status": "OK"
     }
   },

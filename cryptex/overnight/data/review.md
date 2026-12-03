@@ -2,8 +2,8 @@
 
 **SIMULATED TRADING ONLY: no actual orders, earnings or exchange balances.**
 
-Generated: 2026-12-03T05:20:42.417445+00:00
-Data status: HEALTHY: paper trading on completed Kraken candles
+Generated: 2026-12-03T05:25:57.604604+00:00
+Data status: DEGRADED: insufficient or stale market data
 Paper equity: USD 84.79; initial USD 100.00; change USD -15.21.
 Closed trades: 137; wins 8; losses/breakevens 129.
 
@@ -68,4 +68,4 @@ Votes may disagree; all votes are archived at `data/subagent_decisions.csv`. Par
 A win rate alone is not a trading edge. We must examine risk-adjusted out-of-sample returns, sample size, market regime, costs, feed freshness and rejected decisions.
 Position size decreases after at least 20 closed paper trades if expectancy is weak; this is bounded adaptive sizing, not a trained self-improving prediction model.
 Scheduled sampling can miss interim price moves and delays stop triggers. Backtesting and paper trading are not proof of real profitability.
-Latest unavailable Kraken pairs: none reported
+Latest unavailable Kraken pairs: BTC
