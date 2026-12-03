@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-03T20:10:39.600867+00:00",
-  "local_time": "2026-12-03T20:10:39.600867+00:00",
+  "generated_at": "2026-12-03T20:15:48.038079+00:00",
+  "local_time": "2026-12-03T20:15:48.038079+00:00",
   "mode": "PAPER_ONLY",
   "real_money": false,
   "initial": 210.0,
@@ -32,7 +32,7 @@
       "closed": 59,
       "wins": 7,
       "open": 0,
-      "queued": 0
+      "queued": 9
     }
   },
   "agents": [
@@ -230,8 +230,14 @@
       "closed": 5,
       "wins": 0,
       "position": null,
-      "pending": null,
-      "last_decision": "HOLD BTC",
+      "pending": {
+        "side": "BUY",
+        "symbol": "XRP",
+        "reason": "Volume-weighted 5m momentum acceleration (fluid-flow analogy); score=+1.000, gate=0.09; after-cost candidate screen (not a forecast)",
+        "cost_gate_version": 4,
+        "signal_ts": 1796328600
+      },
+      "last_decision": "BUY_QUEUED XRP",
       "missing_quote": false
     },
     {
@@ -248,8 +254,14 @@
       "closed": 4,
       "wins": 0,
       "position": null,
-      "pending": null,
-      "last_decision": "HOLD TRX",
+      "pending": {
+        "side": "BUY",
+        "symbol": "BTC",
+        "reason": "Momentum less empirical log-return diffusion/noise; score=+0.244, gate=0.14; after-cost candidate screen (not a forecast)",
+        "cost_gate_version": 4,
+        "signal_ts": 1796328600
+      },
+      "last_decision": "BUY_QUEUED BTC",
       "missing_quote": false
     },
     {
@@ -266,8 +278,14 @@
       "closed": 5,
       "wins": 1,
       "position": null,
-      "pending": null,
-      "last_decision": "HOLD XRP",
+      "pending": {
+        "side": "BUY",
+        "symbol": "XRP",
+        "reason": "Cross-asset decorrelation penalty (sphere-packing analogy); score=+1.000, gate=0.14; after-cost candidate screen (not a forecast)",
+        "cost_gate_version": 4,
+        "signal_ts": 1796328600
+      },
+      "last_decision": "BUY_QUEUED XRP",
       "missing_quote": false
     },
     {
@@ -284,8 +302,14 @@
       "closed": 8,
       "wins": 1,
       "position": null,
-      "pending": null,
-      "last_decision": "HOLD ETH",
+      "pending": {
+        "side": "BUY",
+        "symbol": "XRP",
+        "reason": "Agreement across three return horizons (code redundancy analogy); score=+1.000, gate=0.14; after-cost candidate screen (not a forecast)",
+        "cost_gate_version": 4,
+        "signal_ts": 1796328600
+      },
+      "last_decision": "BUY_QUEUED XRP",
       "missing_quote": false
     },
     {
@@ -302,8 +326,14 @@
       "closed": 7,
       "wins": 1,
       "position": null,
-      "pending": null,
-      "last_decision": "HOLD XRP",
+      "pending": {
+        "side": "BUY",
+        "symbol": "BTC",
+        "reason": "Relative-strength shock in asset co-movement graph; score=+1.000, gate=0.09; after-cost candidate screen (not a forecast)",
+        "cost_gate_version": 4,
+        "signal_ts": 1796328600
+      },
+      "last_decision": "BUY_QUEUED BTC",
       "missing_quote": false
     },
     {
@@ -338,8 +368,14 @@
       "closed": 8,
       "wins": 1,
       "position": null,
-      "pending": null,
-      "last_decision": "HOLD XRP",
+      "pending": {
+        "side": "BUY",
+        "symbol": "XRP",
+        "reason": "Own EMA/momentum trend score inspired by Freqtrade strategy testing; score=+1.000, gate=0.14; after-cost candidate screen (not a forecast)",
+        "cost_gate_version": 4,
+        "signal_ts": 1796328600
+      },
+      "last_decision": "BUY_QUEUED XRP",
       "missing_quote": false
     },
     {
@@ -356,8 +392,14 @@
       "closed": 7,
       "wins": 1,
       "position": null,
-      "pending": null,
-      "last_decision": "HOLD XRP",
+      "pending": {
+        "side": "BUY",
+        "symbol": "BTC",
+        "reason": "Cross-sectional factor rank concept inspired by Microsoft Qlib; score=+0.900, gate=0.09; after-cost candidate screen (not a forecast)",
+        "cost_gate_version": 4,
+        "signal_ts": 1796328600
+      },
+      "last_decision": "BUY_QUEUED BTC",
       "missing_quote": false
     },
     {
@@ -392,8 +434,14 @@
       "closed": 7,
       "wins": 1,
       "position": null,
-      "pending": null,
-      "last_decision": "HOLD BTC",
+      "pending": {
+        "side": "BUY",
+        "symbol": "XRP",
+        "reason": "Event-driven completed-candle confirmation (LEAN-inspired); score=+1.000, gate=0.14; after-cost candidate screen (not a forecast)",
+        "cost_gate_version": 4,
+        "signal_ts": 1796328600
+      },
+      "last_decision": "BUY_QUEUED XRP",
       "missing_quote": false
     },
     {
@@ -410,8 +458,14 @@
       "closed": 8,
       "wins": 1,
       "position": null,
-      "pending": null,
-      "last_decision": "HOLD XRP",
+      "pending": {
+        "side": "BUY",
+        "symbol": "XRP",
+        "reason": "Deterministic volatility regime guard (NautilusTrader-inspired); score=+1.000, gate=0.14; after-cost candidate screen (not a forecast)",
+        "cost_gate_version": 4,
+        "signal_ts": 1796328600
+      },
+      "last_decision": "BUY_QUEUED XRP",
       "missing_quote": false
     }
   ],
@@ -423,10 +477,10 @@
     "main_status": "HEALTHY: paper trading on completed Kraken candles",
     "research_status": "OK"
   },
-  "last_candle_main": 1796328300,
-  "last_candle_research": 1796328300,
+  "last_candle_main": 1796328600,
+  "last_candle_research": 1796328600,
   "total_open": 0,
-  "total_queued": 0,
+  "total_queued": 9,
   "total_completed": 196,
   "saved_fills": 392,
   "specialist_reviews": 640,
@@ -464,7 +518,7 @@
   "actual_trigger_event": "workflow_dispatch",
   "schedule_confirmed": true,
   "last_schedule_run": "2026-12-03T16:30:58.751164+00:00",
-  "github_run_id": "47193014108",
+  "github_run_id": "47193933232",
   "valuation_note": "Simulated paper equity at closed-candle prices including hypothetical future sell fee and slippage, NOT an executable quote.",
   "overnight": {
     "date": "2026-12-02",
@@ -492,33 +546,33 @@
         "status": "PAPER_ONLY",
         "started_at": "2026-10-30T22:21:37.361980+00:00",
         "entry_mid": 76586.0,
-        "current_mid": 51644.3,
+        "current_mid": 53364.7,
         "start": 10.0,
-        "equity": 6.646029,
-        "pnl": -3.353971,
-        "return_pct": -33.5397,
+        "equity": 6.867425,
+        "pnl": -3.132575,
+        "return_pct": -31.3257,
         "holding": "buy-and-hold; hypothetical sale costs included"
       },
       "ETH": {
         "status": "PAPER_ONLY",
         "started_at": "2026-10-30T22:21:37.361980+00:00",
         "entry_mid": 2230.44,
-        "current_mid": 1576.7,
+        "current_mid": 1616.41,
         "start": 10.0,
-        "equity": 6.967031,
-        "pnl": -3.032969,
-        "return_pct": -30.3297,
+        "equity": 7.1425,
+        "pnl": -2.8575,
+        "return_pct": -28.575,
         "holding": "buy-and-hold; hypothetical sale costs included"
       },
       "SOL": {
         "status": "PAPER_ONLY",
         "started_at": "2026-10-30T22:21:37.361980+00:00",
         "entry_mid": 95.3,
-        "current_mid": 66.58,
+        "current_mid": 68.21,
         "start": 10.0,
-        "equity": 6.885574,
-        "pnl": -3.114426,
-        "return_pct": -31.1443,
+        "equity": 7.054145,
+        "pnl": -2.945855,
+        "return_pct": -29.4585,
         "holding": "buy-and-hold; hypothetical sale costs included"
       }
     },
@@ -538,22 +592,22 @@
       "ETH",
       "SOL"
     ],
-    "candle_utc": 1796328300,
-    "at": "2026-12-03T20:10:39.600867+00:00",
-    "balance": 20.498634,
-    "pnl": -9.501366,
+    "candle_utc": 1796328600,
+    "at": "2026-12-03T20:15:48.038079+00:00",
+    "balance": 21.06407,
+    "pnl": -8.93593,
     "coins": {
-      "BTC": 6.646029,
-      "ETH": 6.967031,
-      "SOL": 6.885574
+      "BTC": 6.867425,
+      "ETH": 7.1425,
+      "SOL": 7.054145
     },
     "entries": {
       "BTC": "2026-10-30T22:21:37.361980+00:00",
       "ETH": "2026-10-30T22:21:37.361980+00:00",
       "SOL": "2026-10-30T22:21:37.361980+00:00"
     },
-    "observations": 7599,
-    "last_move_usd": 0.105191
+    "observations": 7600,
+    "last_move_usd": 0.565436
   },
   "pilot_evidence": {
     "mode": "PAPER_ONLY",
