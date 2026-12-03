@@ -2,14 +2,14 @@
 
 **PAPER RESEARCH ONLY. No orders and no changes to the $210 experiment.**
 
-Recorded 4860 symbol-hours, 4068 missing.
+Recorded 4872 symbol-hours, 4068 missing.
 Research-only: 28 signal families x 3 windows = 84 fixed candidates across 12 symbols.
-Closed 6448 hypothetical outcomes; censored 8705.
+Closed 6478 hypothetical outcomes; censored 8705.
 Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 
 | Candidate | Closed | Wins after fees | Mean net % | Stress net % | Holdout |
 |---|---:|---:|---:|---:|---:|
-| adx_uptrend_16 | 95 | 22 | -2.5012 | -2.9875 | 95 |
+| adx_uptrend_16 | 98 | 22 | -2.6091 | -3.0949 | 98 |
 | adx_uptrend_32 | 54 | 9 | -3.0349 | -3.5185 | 54 |
 | adx_uptrend_8 | 118 | 21 | -2.8636 | -3.3481 | 118 |
 | aroon_uptrend_16 | 77 | 7 | -3.6045 | -4.0853 | 77 |
@@ -17,20 +17,20 @@ Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 | aroon_uptrend_8 | 94 | 13 | -3.0497 | -3.5333 | 94 |
 | atr_pullback_16 | 111 | 26 | -2.5083 | -2.9945 | 111 |
 | atr_pullback_32 | 101 | 24 | -2.4503 | -2.9369 | 101 |
-| atr_pullback_8 | 112 | 24 | -2.6743 | -3.1597 | 112 |
+| atr_pullback_8 | 113 | 24 | -2.7110 | -3.1963 | 113 |
 | bollinger_breakout_16 | 44 | 1 | -3.6650 | -4.1455 | 44 |
 | bollinger_breakout_32 | 36 | 0 | -4.5424 | -5.0185 | 36 |
 | bollinger_breakout_8 | 44 | 1 | -3.6909 | -4.1713 | 44 |
 | bollinger_rebound_16 | 58 | 16 | -2.2023 | -2.6901 | 58 |
 | bollinger_rebound_32 | 37 | 6 | -2.9868 | -3.4707 | 37 |
 | bollinger_rebound_8 | 16 | 5 | -1.6097 | -2.1004 | 16 |
-| cci_rebound_16 | 105 | 25 | -2.3665 | -2.8534 | 105 |
+| cci_rebound_16 | 107 | 25 | -2.4527 | -2.9392 | 107 |
 | cci_rebound_32 | 85 | 14 | -2.7328 | -3.2179 | 85 |
 | cci_rebound_8 | 111 | 19 | -2.8927 | -3.3770 | 111 |
-| cci_trend_16 | 76 | 5 | -2.6372 | -3.1228 | 76 |
+| cci_trend_16 | 78 | 5 | -2.7604 | -3.2454 | 78 |
 | cci_trend_32 | 58 | 4 | -3.1373 | -3.6204 | 58 |
 | cci_trend_8 | 96 | 8 | -3.0034 | -3.4872 | 96 |
-| cmf_accumulation_16 | 72 | 9 | -2.5509 | -3.0370 | 72 |
+| cmf_accumulation_16 | 74 | 9 | -2.6797 | -3.1651 | 74 |
 | cmf_accumulation_32 | 51 | 5 | -3.5040 | -3.9853 | 51 |
 | cmf_accumulation_8 | 99 | 15 | -3.0622 | -3.5457 | 99 |
 | donchian_breakout_16 | 52 | 1 | -3.5165 | -3.9977 | 52 |
@@ -45,7 +45,7 @@ Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 | keltner_breakout_16 | 43 | 1 | -4.3905 | -4.8674 | 43 |
 | keltner_breakout_32 | 42 | 2 | -3.9696 | -4.4485 | 42 |
 | keltner_breakout_8 | 14 | 0 | -7.2415 | -7.7041 | 14 |
-| low_vol_trend_16 | 101 | 21 | -2.6243 | -3.1100 | 101 |
+| low_vol_trend_16 | 103 | 21 | -2.6939 | -3.1792 | 103 |
 | low_vol_trend_32 | 86 | 15 | -2.7665 | -3.2515 | 86 |
 | low_vol_trend_8 | 104 | 17 | -2.7993 | -3.2841 | 104 |
 | macd_acceleration_16 | 84 | 12 | -3.0641 | -3.5476 | 84 |
@@ -55,8 +55,8 @@ Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 | macd_trend_32 | 86 | 10 | -3.0086 | -3.4924 | 86 |
 | macd_trend_8 | 86 | 10 | -3.0086 | -3.4924 | 86 |
 | mfi_recovery_16 | 87 | 20 | -2.4997 | -2.9860 | 87 |
-| mfi_recovery_32 | 60 | 13 | -3.0339 | -3.5176 | 60 |
-| mfi_recovery_8 | 108 | 24 | -2.5619 | -3.0479 | 108 |
+| mfi_recovery_32 | 62 | 13 | -3.1984 | -3.6812 | 62 |
+| mfi_recovery_8 | 109 | 24 | -2.6021 | -3.0879 | 109 |
 | momentum_16 | 74 | 11 | -3.0294 | -3.5130 | 74 |
 | momentum_32 | 68 | 16 | -2.0933 | -2.5816 | 68 |
 | momentum_8 | 82 | 11 | -3.2286 | -3.7113 | 82 |
@@ -66,20 +66,20 @@ Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 | roc_acceleration_16 | 90 | 16 | -2.5307 | -3.0168 | 90 |
 | roc_acceleration_32 | 83 | 10 | -2.9867 | -3.4706 | 83 |
 | roc_acceleration_8 | 104 | 17 | -2.9331 | -3.4172 | 104 |
-| rsi_rebound_16 | 95 | 21 | -2.7042 | -3.1895 | 95 |
+| rsi_rebound_16 | 96 | 21 | -2.7459 | -3.2309 | 96 |
 | rsi_rebound_32 | 68 | 5 | -4.3836 | -4.8605 | 68 |
-| rsi_rebound_8 | 108 | 24 | -2.5268 | -3.0130 | 108 |
-| rsi_trend_16 | 100 | 18 | -2.7436 | -3.2286 | 100 |
+| rsi_rebound_8 | 109 | 24 | -2.6302 | -3.1159 | 109 |
+| rsi_trend_16 | 102 | 18 | -2.8114 | -3.2962 | 102 |
 | rsi_trend_32 | 80 | 14 | -2.7951 | -3.2799 | 80 |
 | rsi_trend_8 | 104 | 20 | -2.5934 | -3.0792 | 104 |
 | sma_trend_16 | 77 | 10 | -3.0527 | -3.5362 | 77 |
 | sma_trend_32 | 51 | 4 | -3.9797 | -4.4586 | 51 |
-| sma_trend_8 | 85 | 14 | -2.9624 | -3.4464 | 85 |
+| sma_trend_8 | 87 | 14 | -3.0390 | -3.5226 | 87 |
 | squeeze_breakout_16 | 62 | 2 | -3.3001 | -3.7824 | 62 |
 | squeeze_breakout_32 | 40 | 1 | -4.3156 | -4.7928 | 40 |
 | squeeze_breakout_8 | 75 | 6 | -2.7925 | -3.2774 | 75 |
 | stochastic_rebound_16 | 79 | 18 | -2.8574 | -3.3419 | 79 |
-| stochastic_rebound_32 | 73 | 11 | -3.7774 | -4.2573 | 73 |
+| stochastic_rebound_32 | 74 | 11 | -3.8186 | -4.2983 | 74 |
 | stochastic_rebound_8 | 65 | 16 | -2.6365 | -3.1221 | 65 |
 | vol_target_momentum_16 | 84 | 15 | -2.6921 | -3.1774 | 84 |
 | vol_target_momentum_32 | 78 | 14 | -2.5689 | -3.0548 | 78 |
@@ -87,12 +87,12 @@ Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 | volume_breakout_16 | 55 | 6 | -3.0231 | -3.5068 | 55 |
 | volume_breakout_32 | 56 | 4 | -3.3460 | -3.8281 | 56 |
 | volume_breakout_8 | 48 | 4 | -3.1261 | -3.6093 | 48 |
-| vwap_reclaim_16 | 95 | 23 | -1.9471 | -2.4362 | 95 |
+| vwap_reclaim_16 | 96 | 23 | -2.0072 | -2.4960 | 96 |
 | vwap_reclaim_32 | 81 | 14 | -2.2709 | -2.7583 | 81 |
-| vwap_reclaim_8 | 111 | 22 | -2.7167 | -3.2019 | 111 |
-| williams_rebound_16 | 114 | 26 | -2.5213 | -3.0075 | 114 |
+| vwap_reclaim_8 | 112 | 22 | -2.7614 | -3.2464 | 112 |
+| williams_rebound_16 | 119 | 26 | -2.7495 | -3.2346 | 119 |
 | williams_rebound_32 | 98 | 15 | -3.1886 | -3.6715 | 98 |
-| williams_rebound_8 | 113 | 21 | -2.8925 | -3.3768 | 113 |
+| williams_rebound_8 | 114 | 21 | -2.9270 | -3.4111 | 114 |
 
 No winner is approved. OHLCV closes are NOT executable fills.
 A sweep of correlated indicators inflates false positives; require purged walk-forward, block-bootstrap/multiplicity checks, cost stress and independent validation.
