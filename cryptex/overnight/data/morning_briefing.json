@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-03T20:55:42.736563+00:00",
-  "session": "2026-12-02",
-  "session_start": "2026-12-02T21:00:42.924220+00:00",
-  "status": "MORNING_RECORDED",
+  "generated_at": "2026-12-03T21:00:46.696092+00:00",
+  "session": "2026-12-03",
+  "session_start": "2026-12-03T21:00:46.696092+00:00",
+  "status": "IN_PROGRESS",
   "session_change": 0.0,
   "paper_only": true,
   "money": {
@@ -58,7 +58,7 @@
       "session_net": 0,
       "holding": null,
       "pending": null,
-      "decision": "HOLD DOT"
+      "decision": "HOLD SUI"
     },
     {
       "name": "HUMMINGBOT_FRICTION",
@@ -84,7 +84,7 @@
       "session_net": 0,
       "holding": null,
       "pending": null,
-      "decision": "HOLD SUI"
+      "decision": "HOLD NEAR"
     },
     {
       "name": "SHOCKWAVE",
@@ -110,7 +110,7 @@
       "session_net": 0,
       "holding": null,
       "pending": null,
-      "decision": "HOLD BCH"
+      "decision": "HOLD NEAR"
     },
     {
       "name": "LEAN_EVENT",
@@ -123,7 +123,7 @@
       "session_net": 0,
       "holding": null,
       "pending": null,
-      "decision": "HOLD SUI"
+      "decision": "HOLD NEAR"
     },
     {
       "name": "GRAPH_COHERENCE",
@@ -136,7 +136,7 @@
       "session_net": 0,
       "holding": null,
       "pending": null,
-      "decision": "HOLD SUI"
+      "decision": "HOLD NEAR"
     },
     {
       "name": "QLIB_STYLE",
@@ -149,7 +149,7 @@
       "session_net": 0,
       "holding": null,
       "pending": null,
-      "decision": "HOLD SUI"
+      "decision": "HOLD NEAR"
     },
     {
       "name": "NAUTILUS_REGIME",
@@ -162,7 +162,7 @@
       "session_net": 0,
       "holding": null,
       "pending": null,
-      "decision": "HOLD SUI"
+      "decision": "HOLD NEAR"
     },
     {
       "name": "FREQTRADE_STYLE",
@@ -175,7 +175,7 @@
       "session_net": 0,
       "holding": null,
       "pending": null,
-      "decision": "HOLD SUI"
+      "decision": "HOLD NEAR"
     },
     {
       "name": "ERROR_CODE_CONSENSUS",
@@ -188,7 +188,7 @@
       "session_net": 0,
       "holding": null,
       "pending": null,
-      "decision": "HOLD XRP"
+      "decision": "HOLD XLM"
     },
     {
       "name": "FLUID_VISCOSITY",
@@ -201,7 +201,7 @@
       "session_net": 0,
       "holding": null,
       "pending": null,
-      "decision": "HOLD TRX"
+      "decision": "HOLD SHIB"
     },
     {
       "name": "MEME HUNTER",
@@ -337,180 +337,180 @@
   },
   "observed_market_moves": [
     {
-      "symbol": "NEAR",
-      "since": "2026-12-02T21:00:42.924220+00:00",
-      "start": 3.3406,
-      "latest": 3.3357,
-      "change_pct": -0.1467
-    },
-    {
-      "symbol": "TRX",
-      "since": "2026-12-02T21:00:42.924220+00:00",
-      "start": 0.291105,
-      "latest": 0.281697,
-      "change_pct": -3.2318
+      "symbol": "BTC",
+      "since": "2026-12-03T21:00:46.696092+00:00",
+      "start": 52453.6,
+      "latest": 52453.6,
+      "change_pct": 0.0
     },
     {
       "symbol": "ETH",
-      "since": "2026-12-02T21:00:42.924220+00:00",
-      "start": 1671.51,
-      "latest": 1611.89,
-      "change_pct": -3.5668
-    },
-    {
-      "symbol": "WIF",
-      "since": "2026-12-02T21:00:42.924220+00:00",
-      "start": 0.1389,
-      "latest": 0.1333,
-      "change_pct": -4.0317
-    },
-    {
-      "symbol": "PEPE",
-      "since": "2026-12-02T21:00:42.924220+00:00",
-      "start": 3.422e-06,
-      "latest": 3.282e-06,
-      "change_pct": -4.0912
-    },
-    {
-      "symbol": "DOT",
-      "since": "2026-12-02T21:00:42.924220+00:00",
-      "start": 0.6708,
-      "latest": 0.6413,
-      "change_pct": -4.3977
-    },
-    {
-      "symbol": "SUI",
-      "since": "2026-12-02T21:00:42.924220+00:00",
-      "start": 0.6733,
-      "latest": 0.6427,
-      "change_pct": -4.5448
-    },
-    {
-      "symbol": "XLM",
-      "since": "2026-12-02T21:00:42.924220+00:00",
-      "start": 0.122436,
-      "latest": 0.116371,
-      "change_pct": -4.9536
-    },
-    {
-      "symbol": "LINK",
-      "since": "2026-12-02T21:00:42.924220+00:00",
-      "start": 8.96591,
-      "latest": 8.52014,
-      "change_pct": -4.9718
-    },
-    {
-      "symbol": "LTC",
-      "since": "2026-12-02T21:00:42.924220+00:00",
-      "start": 42.12,
-      "latest": 39.9,
-      "change_pct": -5.2707
-    },
-    {
-      "symbol": "SHIB",
-      "since": "2026-12-02T21:00:42.924220+00:00",
-      "start": 3.669e-06,
-      "latest": 3.472e-06,
-      "change_pct": -5.3693
-    },
-    {
-      "symbol": "DOGE",
-      "since": "2026-12-02T21:00:42.924220+00:00",
-      "start": 0.0588318,
-      "latest": 0.0556365,
-      "change_pct": -5.4312
-    },
-    {
-      "symbol": "AVAX",
-      "since": "2026-12-02T21:00:42.924220+00:00",
-      "start": 6.523,
-      "latest": 6.168,
-      "change_pct": -5.4423
-    },
-    {
-      "symbol": "BONK",
-      "since": "2026-12-02T21:00:42.924220+00:00",
-      "start": 2.15e-06,
-      "latest": 2.032e-06,
-      "change_pct": -5.4884
-    },
-    {
-      "symbol": "ADA",
-      "since": "2026-12-02T21:00:42.924220+00:00",
-      "start": 0.147127,
-      "latest": 0.138989,
-      "change_pct": -5.5313
-    },
-    {
-      "symbol": "AAVE",
-      "since": "2026-12-02T21:00:42.924220+00:00",
-      "start": 96.55,
-      "latest": 91.04,
-      "change_pct": -5.7069
-    },
-    {
-      "symbol": "FLOKI",
-      "since": "2026-12-02T21:00:42.924220+00:00",
-      "start": 1.625e-05,
-      "latest": 1.531e-05,
-      "change_pct": -5.7846
-    },
-    {
-      "symbol": "BCH",
-      "since": "2026-12-02T21:00:42.924220+00:00",
-      "start": 216.93,
-      "latest": 204.24,
-      "change_pct": -5.8498
+      "since": "2026-12-03T21:00:46.696092+00:00",
+      "start": 1613.16,
+      "latest": 1613.16,
+      "change_pct": 0.0
     },
     {
       "symbol": "SOL",
-      "since": "2026-12-02T21:00:42.924220+00:00",
-      "start": 72.38,
-      "latest": 68.01,
-      "change_pct": -6.0376
-    },
-    {
-      "symbol": "TON",
-      "since": "2026-12-02T21:00:42.924220+00:00",
-      "start": 0.935,
-      "latest": 0.874,
-      "change_pct": -6.5241
-    },
-    {
-      "symbol": "XRP",
-      "since": "2026-12-02T21:00:42.924220+00:00",
-      "start": 0.93935,
-      "latest": 0.85679,
-      "change_pct": -8.7891
-    },
-    {
-      "symbol": "UNI",
-      "since": "2026-12-02T21:00:42.924220+00:00",
-      "start": 4.8566,
-      "latest": 4.4227,
-      "change_pct": -8.9342
+      "since": "2026-12-03T21:00:46.696092+00:00",
+      "start": 68.21,
+      "latest": 68.21,
+      "change_pct": 0.0
     },
     {
       "symbol": "BNB",
-      "since": "2026-12-02T21:00:42.924220+00:00",
-      "start": 565.35,
-      "latest": 512.67,
-      "change_pct": -9.3181
+      "since": "2026-12-03T21:00:46.696092+00:00",
+      "start": 513.53,
+      "latest": 513.53,
+      "change_pct": 0.0
     },
     {
-      "symbol": "BTC",
-      "since": "2026-12-02T21:00:42.924220+00:00",
-      "start": 59584.4,
-      "latest": 52327.8,
-      "change_pct": -12.1787
+      "symbol": "XRP",
+      "since": "2026-12-03T21:00:46.696092+00:00",
+      "start": 0.856,
+      "latest": 0.856,
+      "change_pct": 0.0
+    },
+    {
+      "symbol": "ADA",
+      "since": "2026-12-03T21:00:46.696092+00:00",
+      "start": 0.139996,
+      "latest": 0.139996,
+      "change_pct": 0.0
+    },
+    {
+      "symbol": "DOGE",
+      "since": "2026-12-03T21:00:46.696092+00:00",
+      "start": 0.0557924,
+      "latest": 0.0557924,
+      "change_pct": 0.0
+    },
+    {
+      "symbol": "SHIB",
+      "since": "2026-12-03T21:00:46.696092+00:00",
+      "start": 3.49e-06,
+      "latest": 3.49e-06,
+      "change_pct": 0.0
+    },
+    {
+      "symbol": "PEPE",
+      "since": "2026-12-03T21:00:46.696092+00:00",
+      "start": 3.302e-06,
+      "latest": 3.302e-06,
+      "change_pct": 0.0
+    },
+    {
+      "symbol": "BONK",
+      "since": "2026-12-03T21:00:46.696092+00:00",
+      "start": 2.031e-06,
+      "latest": 2.031e-06,
+      "change_pct": 0.0
+    },
+    {
+      "symbol": "WIF",
+      "since": "2026-12-03T21:00:46.696092+00:00",
+      "start": 0.1343,
+      "latest": 0.1343,
+      "change_pct": 0.0
+    },
+    {
+      "symbol": "FLOKI",
+      "since": "2026-12-03T21:00:46.696092+00:00",
+      "start": 1.531e-05,
+      "latest": 1.531e-05,
+      "change_pct": 0.0
+    },
+    {
+      "symbol": "LTC",
+      "since": "2026-12-03T21:00:46.696092+00:00",
+      "start": 40.13,
+      "latest": 40.13,
+      "change_pct": 0.0
+    },
+    {
+      "symbol": "BCH",
+      "since": "2026-12-03T21:00:46.696092+00:00",
+      "start": 203.89,
+      "latest": 203.89,
+      "change_pct": 0.0
+    },
+    {
+      "symbol": "LINK",
+      "since": "2026-12-03T21:00:46.696092+00:00",
+      "start": 8.52304,
+      "latest": 8.52304,
+      "change_pct": 0.0
+    },
+    {
+      "symbol": "DOT",
+      "since": "2026-12-03T21:00:46.696092+00:00",
+      "start": 0.6462,
+      "latest": 0.6462,
+      "change_pct": 0.0
+    },
+    {
+      "symbol": "AVAX",
+      "since": "2026-12-03T21:00:46.696092+00:00",
+      "start": 6.199,
+      "latest": 6.199,
+      "change_pct": 0.0
+    },
+    {
+      "symbol": "XLM",
+      "since": "2026-12-03T21:00:46.696092+00:00",
+      "start": 0.116786,
+      "latest": 0.116786,
+      "change_pct": 0.0
+    },
+    {
+      "symbol": "TRX",
+      "since": "2026-12-03T21:00:46.696092+00:00",
+      "start": 0.281758,
+      "latest": 0.281758,
+      "change_pct": 0.0
+    },
+    {
+      "symbol": "NEAR",
+      "since": "2026-12-03T21:00:46.696092+00:00",
+      "start": 3.3757,
+      "latest": 3.3757,
+      "change_pct": 0.0
+    },
+    {
+      "symbol": "AAVE",
+      "since": "2026-12-03T21:00:46.696092+00:00",
+      "start": 91.59,
+      "latest": 91.59,
+      "change_pct": 0.0
+    },
+    {
+      "symbol": "UNI",
+      "since": "2026-12-03T21:00:46.696092+00:00",
+      "start": 4.4401,
+      "latest": 4.4401,
+      "change_pct": 0.0
+    },
+    {
+      "symbol": "TON",
+      "since": "2026-12-03T21:00:46.696092+00:00",
+      "start": 0.874,
+      "latest": 0.874,
+      "change_pct": 0.0
+    },
+    {
+      "symbol": "SUI",
+      "since": "2026-12-03T21:00:46.696092+00:00",
+      "start": 0.6433,
+      "latest": 0.6433,
+      "change_pct": 0.0
     }
   ],
   "equity_curve": {
-    "samples": 289,
+    "samples": 1,
     "low": 194.294439,
     "high": 194.294439,
     "observed_drawdown_pct": 0.0,
-    "largest_observed_gap_minutes": 7.4,
+    "largest_observed_gap_minutes": 0,
     "notice": "Sampled balance only; unknown peaks/volatility between recorded cycles."
   },
   "reference_benchmarks": {
@@ -518,33 +518,33 @@
       "status": "PAPER_ONLY",
       "started_at": "2026-10-30T22:21:37.361980+00:00",
       "entry_mid": 76586.0,
-      "current_mid": 52327.8,
+      "current_mid": 52453.6,
       "start": 10.0,
-      "equity": 6.733988,
-      "pnl": -3.266012,
-      "return_pct": -32.6601,
+      "equity": 6.750177,
+      "pnl": -3.249823,
+      "return_pct": -32.4982,
       "holding": "buy-and-hold; hypothetical sale costs included"
     },
     "ETH": {
       "status": "PAPER_ONLY",
       "started_at": "2026-10-30T22:21:37.361980+00:00",
       "entry_mid": 2230.44,
-      "current_mid": 1611.89,
+      "current_mid": 1613.16,
       "start": 10.0,
-      "equity": 7.122527,
-      "pnl": -2.877473,
-      "return_pct": -28.7747,
+      "equity": 7.128139,
+      "pnl": -2.871861,
+      "return_pct": -28.7186,
       "holding": "buy-and-hold; hypothetical sale costs included"
     },
     "SOL": {
       "status": "PAPER_ONLY",
       "started_at": "2026-10-30T22:21:37.361980+00:00",
       "entry_mid": 95.3,
-      "current_mid": 68.01,
+      "current_mid": 68.21,
       "start": 10.0,
-      "equity": 7.033462,
-      "pnl": -2.966538,
-      "return_pct": -29.6654,
+      "equity": 7.054145,
+      "pnl": -2.945855,
+      "return_pct": -29.4585,
       "holding": "buy-and-hold; hypothetical sale costs included"
     }
   },
@@ -892,7 +892,7 @@
     "observed": 71,
     "confirmed": 71,
     "polled_at": "2026-12-03T20:05:43.212810+00:00",
-    "age_minutes": 49.99,
+    "age_minutes": 55.06,
     "sectors": {
       "Majors": {
         "requested": 14,
@@ -1343,98 +1343,9 @@
     "last_polled": "2026-12-03T20:05:39.453964+00:00",
     "sources_up": 7,
     "total_sources": 8,
-    "new_items": 183,
-    "weak_sentiment": {
-      "NEUTRAL": 173,
-      "POSITIVE": 5,
-      "NEGATIVE": 5
-    },
-    "top_items": [
-      {
-        "title": "Bitcoin Drops on NSA Encryption Warning - WSJ",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUHRrLXR5M1pYVG1FNkFKZ3VZMmFzU2tzLUV5cjI1UkhQREd4Sldfd0VTbDhFTnFWTFdhenBIQ255YlNPQWd3c1RNaFExV1JHRHpEUVVjTTJhRWVYWUFzOUVaVm5vbkJwVzItVDJ6R2xpMmV4WnpiWDlZaU5HV2RvZWZrdXZBalJEZ3Zqa19rQ19XQTNDMkVXZnBreGpyMDhRaVE?oc=5",
-        "source": "SEARCH_RADAR",
-        "at": "2026-12-03T20:05:39.453964+00:00",
-        "weak_label": "NEUTRAL"
-      },
-      {
-        "title": "Bitcoin tumbles as AI breakthroughs intensify fears about security of crypto - CNN",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1LeDYzZkxTOHdvRG8tVlc2NVFPTUtyWWNhaFhuR2tzazBTVFVhQlJHTzJqNTN6SEx5ZkRjSFdnZHhQcFpDTjB6MHo2RS16VmR2Rk5EREZqbUlOcmhwNUlUcUlGTDZFYW9pa3ROaXNJTDRaSF96bHZGRXRMNA?oc=5",
-        "source": "SEARCH_RADAR",
-        "at": "2026-12-03T20:05:39.453964+00:00",
-        "weak_label": "NEUTRAL"
-      },
-      {
-        "title": "Bitcoin Hasn't Traded This Low Since July. Is It Time to Buy the Dip on Bitcoin? - Nasdaq",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbjhLVkdGNHc1dmdmM2ktMFBMRTdEbGtCb3FlSTJMcWVMeUFKSFJkdmtCS0FkQndsZTUySjBQRllacHIweUFXanlsdTlMU0g0c1M0X2oxdTNMTVdiendTMzNVd00yUnBhdVJ4SVN5RUFZdzhTWmVDSlpSeGE0bnRCU2JlQ1pDclFfRXpiVnJR?oc=5",
-        "source": "SEARCH_RADAR",
-        "at": "2026-12-03T20:05:39.453964+00:00",
-        "weak_label": "NEUTRAL"
-      },
-      {
-        "title": "Bitcoin falls sharply while U.S. stocks swing in the wake of Nvidia's moves - PBS",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYmdEOXVWazQyUVNTTlVjYURqbDlZSHg1YnZaRGJSejlmTURCR2ppbzZjbEdhbDRQUDRJdG1JeVJTcjBuTW1CVFFuX3JIdVg0WFNwNHVJdHczLTh6M2twd204YXpQaG1fYVhKblNvaEZBRTVGSGdXXzhMYUdlWHRnemd2LXBtSkJ1V0VONlc4MGN0U2VBNUkxYlNvbEctRjB2cXJTWndpOTRheEZWWVpxMWdiaDDSAbQBQVVfeXFMT2JnRDl1Vms0MlFTU05VY2FEamw5WUh4NWJ2WkRiUno5Zk1EQkdqaW82Y2xHYWw0UFA0SXRtSXlSU3Iwbk1tQlRRbl9ySHVYNFhTcDR1SXR3My04ejNrcHdtOGF6UGhtX2FYSm5Tb2hGQUU1RkhnV184T",
-        "source": "SEARCH_RADAR",
-        "at": "2026-12-03T20:05:39.453964+00:00",
-        "weak_label": "NEUTRAL"
-      },
-      {
-        "title": "Bitcoin tumbles on security fears; US, Japan pledge yen cooperation - Reuters",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0wbWVSRm5uOWpLS1NvamFycVQ4eFl0YS0xMVRDOTNTN1prYlljMU5YRUViZC1lWUhZaXFweVN2d0xQRnpIODhEZWhLZkI3VmZSeEh0a3RMR1J5ZkhSTHBSdzRxM3BSS1d2RWRZeHhYNVIxdDVtM18wZnUxUQ?oc=5",
-        "source": "SEARCH_RADAR",
-        "at": "2026-12-03T20:05:39.453964+00:00",
-        "weak_label": "NEUTRAL"
-      },
-      {
-        "title": "Bitcoin drops 13% as quantum security worries grow - CNBC",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbDN1a2pLRnBWaTRtOFlabEg3ZlFZdEVwT21tcGk5ajZSX1lVbjdpaG0tOFBrbjlNWHRaR2w4SkhXMmZkNDVxWEVXUDQtWm9Lb3RaMUYtREk5Z0lHUTFiV3h4akFkODFPQ2k5cTBaRXZxdGpTSlhwQlJHM0FMdTIzaUlQenjSAYoBQVVfeXFMTTR0Nm5HYkZxc0dlNHNTRWV4Y0I3UkNnbkNaS2lod2pXZGQzWWFpVkdnX0FZMy15RklZZTdpUWxOMk5XSFBsbkRGdk1IS0RjTkhzeTVaSHFoSFg2U2FCWmhaZ3owZjZweVk3MXFFY3YyZlhKMmlTdWZuY3ktODg5aFg3Y2Y1WU41bF93?oc=5",
-        "source": "SEARCH_RADAR",
-        "at": "2026-12-03T20:05:39.453964+00:00",
-        "weak_label": "NEUTRAL"
-      },
-      {
-        "title": "Why Bitcoin Just Dropped Again - Yahoo Finance",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONllFdWctbzFTdHYwTDVPUmdITFZLXzA5b2JPM3hreUtxc2J2N05wN054N0Y5ZnU1ZTZ4ZzV1enlua1BvaTY2MEdhUGliWlNtcjAxNnY5VE9VTUhLN1hEYTZudkhYM3BGOHptSUZoVnBXV21KMy1zNUVvb3ZNc3A3N0toYThLWlhCMXdrX2x6RUdIYU05Q2gzeHBPNA?oc=5",
-        "source": "SEARCH_RADAR",
-        "at": "2026-12-03T20:05:39.453964+00:00",
-        "weak_label": "NEUTRAL"
-      },
-      {
-        "title": "Crypto stocks plunge as cybersecurity shares rally on AI security fears",
-        "url": "https://cointelegraph.com/news/crypto-stocks-plunge-cybersecurity-shares-rally-ai-security-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "COINTELEGRAPH",
-        "at": "2026-12-03T19:00:43.823597+00:00",
-        "weak_label": "POSITIVE"
-      },
-      {
-        "title": "Trump Media reveals Bitcoin loan terms as sell-off pressures collateral",
-        "url": "https://cointelegraph.com/news/trump-media-reveals-bitcoin-backed-loan-terms-as-btc-plunges-12?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "COINTELEGRAPH",
-        "at": "2026-12-03T19:00:43.823597+00:00",
-        "weak_label": "NEUTRAL"
-      },
-      {
-        "title": "Bitcoin just touched the price level to go long again: Kaizen’s Brian Jung",
-        "url": "https://cointelegraph.com/magazine/bitcoin-just-touched-the-price-level-to-go-long-again-kaizens-brian-jung?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "COINTELEGRAPH",
-        "at": "2026-12-03T19:00:43.823597+00:00",
-        "weak_label": "NEUTRAL"
-      },
-      {
-        "title": "‘No need to panic’: CZ, Saylor and crypto leaders push back against post-quantum fears as bitcoin tumbles",
-        "url": "https://www.theblock.co/news/ecosystems/2026-12-03-cz-saylor-crypto-leaders-push-back-post-quantum-fears-bitcoin-449700",
-        "source": "THE_BLOCK",
-        "at": "2026-12-03T19:00:43.823597+00:00",
-        "weak_label": "NEUTRAL"
-      },
-      {
-        "title": "Bitcoin dips to lowest level in two years after encryption warnings stoke fear - The Guardian",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeGN1YXdsaGl0NVRORmh1YkRRMGFuck0xX1ItQUJ1NGY1RnpMYnZKYkNKQjZLSUdhMlBTUWNrYkxHOV9HODVteDNyZ1A3OWlFVEt3Y1ZyOEdscnhvMG9aYXl5WHlNSFIyU0FmcGF0aXdRWmtKY1RYTEFhbmNqR19Pb3JPXzRZNFU1SEdLcTE1Wk1nTTlXTTZkV1lMWlVpTXhfNnNnWjJjN0NZWFozeHZKTjFHeHVLZWh4WmdUUQ?oc=5",
-        "source": "SEARCH_RADAR",
-        "at": "2026-12-03T19:00:43.823597+00:00",
-        "weak_label": "NEUTRAL"
-      }
-    ],
+    "new_items": 0,
+    "weak_sentiment": {},
+    "top_items": [],
     "feed_errors": [
       "PUBLIC_FORUM"
     ]
@@ -1443,62 +1354,62 @@
     "rule_based_review_capacity": 640,
     "latest": {
       "GAMBLER": {
-        "support": 38,
-        "opposition": 8,
+        "support": 40,
+        "opposition": 6,
         "vetoes": 0,
         "action": "HOLD"
       },
       "HOUSE": {
-        "support": 14,
-        "opposition": 32,
+        "support": 11,
+        "opposition": 35,
         "vetoes": 0,
         "action": "HOLD"
       },
       "SPY": {
-        "support": 40,
-        "opposition": 5,
+        "support": 42,
+        "opposition": 2,
         "vetoes": 0,
         "action": "HOLD"
       },
       "MEME HUNTER": {
-        "support": 37,
-        "opposition": 9,
+        "support": 41,
+        "opposition": 7,
         "vetoes": 0,
         "action": "HOLD"
       },
       "BREAKOUT": {
-        "support": 38,
-        "opposition": 8,
+        "support": 40,
+        "opposition": 6,
         "vetoes": 0,
         "action": "HOLD"
       },
       "CONTRARIAN": {
-        "support": 14,
-        "opposition": 32,
+        "support": 11,
+        "opposition": 35,
         "vetoes": 0,
         "action": "HOLD"
       },
       "ROTATOR": {
-        "support": 38,
-        "opposition": 8,
+        "support": 40,
+        "opposition": 6,
         "vetoes": 0,
         "action": "HOLD"
       },
       "VORTEX": {
-        "support": 38,
-        "opposition": 8,
+        "support": 40,
+        "opposition": 6,
         "vetoes": 0,
         "action": "HOLD"
       },
       "FRACTAL": {
-        "support": 38,
-        "opposition": 8,
+        "support": 40,
+        "opposition": 6,
         "vetoes": 0,
         "action": "HOLD"
       },
       "SHOCKWAVE": {
-        "support": 37,
-        "opposition": 9,
+        "support": 41,
+        "opposition": 7,
         "vetoes": 0,
         "action": "HOLD"
       }
@@ -1512,7 +1423,7 @@
   "health": {
     "trigger": "workflow_dispatch",
     "cron_verified": true,
-    "run_id": "47201058071",
+    "run_id": "47201940718",
     "data": {
       "main_stale": false,
       "research_stale": false,
