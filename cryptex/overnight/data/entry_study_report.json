@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-03T14:05:46.594247+00:00",
+  "generated_at": "2026-12-03T14:10:44.120992+00:00",
   "paper_only": true,
   "sample_status": "REVIEW_ONLY",
   "execution": "next observed completed candle only; six-bar exits",
   "first_candle_ts": 1793488500,
-  "last_candle_ts": 1796306400,
-  "observed_candles": 8017,
+  "last_candle_ts": 1796306700,
+  "observed_candles": 8018,
   "missed_fills": 120,
   "censored_exits": 50,
   "fees_slippage_per_side_pct": 1.05,
@@ -43,10 +43,10 @@
       "queued": 0,
       "threshold_move_pct": 2.322,
       "diagnostics_since_instrumentation": {
-        "bars": 7905,
-        "liquid_candidates": 77335,
-        "move_below_gate": 77131,
-        "volume_below_gate": 58905,
+        "bars": 7906,
+        "liquid_candidates": 77352,
+        "move_below_gate": 77148,
+        "volume_below_gate": 58915,
         "qualified": 133,
         "queued": 40
       },
@@ -72,10 +72,10 @@
       "queued": 0,
       "threshold_move_pct": 2.172,
       "diagnostics_since_instrumentation": {
-        "bars": 7905,
-        "liquid_candidates": 77335,
-        "move_below_gate": 77094,
-        "volume_below_gate": 58105,
+        "bars": 7906,
+        "liquid_candidates": 77352,
+        "move_below_gate": 77111,
+        "volume_below_gate": 58115,
         "qualified": 157,
         "queued": 53
       },
@@ -101,11 +101,11 @@
       "queued": 0,
       "threshold_move_pct": 1.2,
       "diagnostics_since_instrumentation": {
-        "bars": 7905,
-        "liquid_candidates": 77335,
-        "move_below_gate": 76191,
-        "volume_below_gate": 58105,
-        "qualified": 586,
+        "bars": 7906,
+        "liquid_candidates": 77352,
+        "move_below_gate": 76194,
+        "volume_below_gate": 58115,
+        "qualified": 593,
         "queued": 275
       },
       "max_compounded_unit_stake_drawdown_pct": 99.38192,
@@ -130,11 +130,11 @@
       "queued": 0,
       "threshold_move_pct": 0.5,
       "diagnostics_since_instrumentation": {
-        "bars": 7905,
-        "liquid_candidates": 77335,
-        "move_below_gate": 70480,
-        "volume_below_gate": 57229,
-        "qualified": 2564,
+        "bars": 7906,
+        "liquid_candidates": 77352,
+        "move_below_gate": 70481,
+        "volume_below_gate": 57238,
+        "qualified": 2572,
         "queued": 1237
       },
       "max_compounded_unit_stake_drawdown_pct": 100.0,
@@ -183,14 +183,14 @@
       "COST_AWARE": {
         "48": {
           "duration_hours": 4.0,
-          "paired_observations": 25,
-          "heldout_pairs": 25,
-          "heldout_nonoverlap_pairs": 12,
-          "heldout_distinct_utc_days": 10,
-          "mean_heldout_net_pct": -2.11835,
-          "mean_heldout_stress_net_pct": -2.60655,
-          "mean_heldout_advantage_over_30m_pct": -0.25169,
-          "heldout_after_cost_winners": 2,
+          "paired_observations": 26,
+          "heldout_pairs": 26,
+          "heldout_nonoverlap_pairs": 13,
+          "heldout_distinct_utc_days": 11,
+          "mean_heldout_net_pct": -1.53878,
+          "mean_heldout_stress_net_pct": -2.02987,
+          "mean_heldout_advantage_over_30m_pct": 0.34366,
+          "heldout_after_cost_winners": 3,
           "assessment": "INSUFFICIENT_EVIDENCE",
           "paper_only": true
         },
@@ -211,8 +211,8 @@
       "BALANCED_TEST": {
         "48": {
           "duration_hours": 4.0,
-          "paired_observations": 144,
-          "heldout_pairs": 135,
+          "paired_observations": 145,
+          "heldout_pairs": 136,
           "heldout_nonoverlap_pairs": 42,
           "heldout_distinct_utc_days": 22,
           "mean_heldout_net_pct": -1.6917,
@@ -239,8 +239,8 @@
       "LOW_HURDLE_CONTROL": {
         "48": {
           "duration_hours": 4.0,
-          "paired_observations": 517,
-          "heldout_pairs": 494,
+          "paired_observations": 518,
+          "heldout_pairs": 495,
           "heldout_nonoverlap_pairs": 88,
           "heldout_distinct_utc_days": 25,
           "mean_heldout_net_pct": -2.23874,
