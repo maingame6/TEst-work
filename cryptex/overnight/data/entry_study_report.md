@@ -2,7 +2,7 @@
 
 **PAPER ONLY; isolated shadow measurement, not the $210 portfolio.**
 
-Last observed closed candle: 1796257200; captured candles: 7854.
+Last observed closed candle: 1796257500; captured candles: 7855.
 Missed fills: 120; censored exits: 50.
 
 Base cost: **0.80% Kraken Tier-1 taker fee + 0.25% estimated slippage per side**; stress: 0.80% fee + 0.50% slippage per side.
@@ -12,15 +12,15 @@ Base cost: **0.80% Kraken Tier-1 taker fee + 0.25% estimated slippage per side**
 | V4_TAKER_STRICT | 2.322% | 34 | 2 | -1.8299% | -2.3195% | 15 | 0 |
 | COST_AWARE | 2.172% | 42 | 2 | -1.9764% | -2.4653% | 16 | 0 |
 | BALANCED_TEST | 1.200% | 221 | 6 | -2.1267% | -2.6149% | 88 | 0 |
-| LOW_HURDLE_CONTROL | 0.500% | 1093 | 13 | -2.0998% | -2.5881% | 472 | 0 |
+| LOW_HURDLE_CONTROL | 0.500% | 1093 | 13 | -2.0998% | -2.5881% | 472 | 1 |
 
 ## V4 gate diagnostics (from instrumentation onward; never reconstructed)
 | Gate | Qualified candidates | Below move threshold | Below volume threshold | Queued signals | Heldout closes | Heldout avg net | Max drawdown (unit-stake) |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| V4_TAKER_STRICT | 130 | 75075 | 57357 | 38 | 33 | -1.8057% | 46.766% |
-| COST_AWARE | 152 | 75045 | 56576 | 49 | 41 | -1.9605% | 56.901% |
-| BALANCED_TEST | 554 | 74284 | 56576 | 254 | 199 | -2.0867% | 99.145% |
-| LOW_HURDLE_CONTROL | 2493 | 68733 | 55721 | 1204 | 1004 | -2.0849% | 100.000% |
+| V4_TAKER_STRICT | 130 | 75082 | 57361 | 38 | 33 | -1.8057% | 46.766% |
+| COST_AWARE | 152 | 75052 | 56579 | 49 | 41 | -1.9605% | 56.901% |
+| BALANCED_TEST | 555 | 74290 | 56579 | 255 | 199 | -2.0867% | 99.145% |
+| LOW_HURDLE_CONTROL | 2496 | 68736 | 55724 | 1206 | 1004 | -2.0849% | 100.000% |
 
 ## Fixed-duration counterfactual research (30m versus 4h and 24h)
 Only exact same-signal pairs are eligible; heldout begins at the frozen +72h timestamp.
@@ -29,9 +29,9 @@ Gaps censor long holds. Figures below are not independent across correlated symb
 
 | Gate | Hold | Matched (all) | Independent heldout | Heldout avg net | Versus paired 30m |
 |---|---:|---:|---:|---:|---:|
-| V4_TAKER_STRICT | 4h | 21 | 10 | -2.138% | +0.119% |
+| V4_TAKER_STRICT | 4h | 22 | 11 | -2.449% | -0.334% |
 | V4_TAKER_STRICT | 24h | 15 | 5 | -3.550% | -1.360% |
-| COST_AWARE | 4h | 24 | 11 | -1.806% | +0.167% |
+| COST_AWARE | 4h | 25 | 12 | -2.118% | -0.252% |
 | COST_AWARE | 24h | 17 | 6 | -3.180% | -1.065% |
 | BALANCED_TEST | 4h | 140 | 40 | -1.631% | +0.273% |
 | BALANCED_TEST | 24h | 62 | 10 | -1.650% | +0.489% |
