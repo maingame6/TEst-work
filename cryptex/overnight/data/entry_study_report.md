@@ -2,25 +2,25 @@
 
 **PAPER ONLY; isolated shadow measurement, not the $210 portfolio.**
 
-Last observed closed candle: 1796328600; captured candles: 8091.
+Last observed closed candle: 1796328900; captured candles: 8092.
 Missed fills: 120; censored exits: 50.
 
 Base cost: **0.80% Kraken Tier-1 taker fee + 0.25% estimated slippage per side**; stress: 0.80% fee + 0.50% slippage per side.
 
 | Gate | Signal threshold | Closed | Net wins | Mean net | Stress mean net | Gross winners that became net losers | Active |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| V4_TAKER_STRICT | 2.322% | 40 | 3 | -1.8089% | -2.2986% | 17 | 0 |
-| COST_AWARE | 2.172% | 51 | 3 | -1.9405% | -2.4296% | 20 | 0 |
-| BALANCED_TEST | 1.200% | 254 | 7 | -2.0755% | -2.5639% | 106 | 0 |
-| LOW_HURDLE_CONTROL | 0.500% | 1148 | 14 | -2.0851% | -2.5734% | 503 | 2 |
+| V4_TAKER_STRICT | 2.322% | 40 | 3 | -1.8089% | -2.2986% | 17 | 5 |
+| COST_AWARE | 2.172% | 51 | 3 | -1.9405% | -2.4296% | 20 | 5 |
+| BALANCED_TEST | 1.200% | 254 | 7 | -2.0755% | -2.5639% | 106 | 5 |
+| LOW_HURDLE_CONTROL | 0.500% | 1149 | 14 | -2.0838% | -2.5721% | 504 | 4 |
 
 ## V4 gate diagnostics (from instrumentation onward; never reconstructed)
 | Gate | Qualified candidates | Below move threshold | Below volume threshold | Queued signals | Heldout closes | Heldout avg net | Max drawdown (unit-stake) |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| V4_TAKER_STRICT | 149 | 78371 | 59842 | 49 | 39 | -1.7879% | 51.974% |
-| COST_AWARE | 177 | 78329 | 59026 | 63 | 50 | -1.9268% | 63.343% |
-| BALANCED_TEST | 648 | 77338 | 59026 | 292 | 232 | -2.0364% | 99.521% |
-| LOW_HURDLE_CONTROL | 2689 | 71423 | 58131 | 1263 | 1059 | -2.0697% | 100.000% |
+| V4_TAKER_STRICT | 149 | 78389 | 59852 | 49 | 39 | -1.7879% | 51.974% |
+| COST_AWARE | 178 | 78346 | 59034 | 63 | 50 | -1.9268% | 63.343% |
+| BALANCED_TEST | 658 | 77339 | 59034 | 292 | 232 | -2.0364% | 99.521% |
+| LOW_HURDLE_CONTROL | 2699 | 71424 | 58139 | 1264 | 1060 | -2.0683% | 100.000% |
 
 ## Fixed-duration counterfactual research (30m versus 4h and 24h)
 Only exact same-signal pairs are eligible; heldout begins at the frozen +72h timestamp.
