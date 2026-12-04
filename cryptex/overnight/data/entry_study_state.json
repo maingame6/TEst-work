@@ -1,28 +1,11 @@
 {
   "schema": 2,
   "mode": "PAPER_ONLY",
-  "last_ts": 1796343000,
+  "last_ts": 1796343300,
   "first_ts": 1793488500,
-  "observed_candles": 8139,
+  "observed_candles": 8140,
   "signals": [],
-  "open": [
-    {
-      "gate": "BALANCED_TEST",
-      "symbol": "NEAR",
-      "signal_ts": 1796341200,
-      "entry_ts": 1796341500,
-      "entry_mid": 3.5083,
-      "exit_ts": 1796343300
-    },
-    {
-      "gate": "LOW_HURDLE_CONTROL",
-      "symbol": "NEAR",
-      "signal_ts": 1796341200,
-      "entry_ts": 1796341500,
-      "entry_mid": 3.5083,
-      "exit_ts": 1796343300
-    }
-  ],
+  "open": [],
   "trades": [
     {
       "gate": "LOW_HURDLE_CONTROL",
@@ -20121,40 +20104,66 @@
       "slippage_drag": 0.0049913635,
       "stress_net_return": -0.0249166678,
       "paper": true
+    },
+    {
+      "gate": "BALANCED_TEST",
+      "symbol": "NEAR",
+      "signal_ts": 1796341200,
+      "entry_ts": 1796341500,
+      "exit_ts": 1796343300,
+      "gross_return": -0.0111735028,
+      "net_return": -0.0317226819,
+      "fee_drag": 0.0156173761,
+      "slippage_drag": 0.004931803,
+      "stress_net_return": -0.0365520554,
+      "paper": true
+    },
+    {
+      "gate": "LOW_HURDLE_CONTROL",
+      "symbol": "NEAR",
+      "signal_ts": 1796341200,
+      "entry_ts": 1796341500,
+      "exit_ts": 1796343300,
+      "gross_return": -0.0111735028,
+      "net_return": -0.0317226819,
+      "fee_drag": 0.0156173761,
+      "slippage_drag": 0.004931803,
+      "stress_net_return": -0.0365520554,
+      "paper": true
     }
   ],
   "missed_fills": 120,
   "censored_exits": 50,
   "diagnostics": {
     "V4_TAKER_STRICT": {
-      "bars": 8027,
-      "liquid_candidates": 79361,
-      "move_below_gate": 79113,
-      "volume_below_gate": 60451,
+      "bars": 8028,
+      "liquid_candidates": 79372,
+      "move_below_gate": 79124,
+      "volume_below_gate": 60461,
       "qualified": 171,
       "queued": 54
     },
     "COST_AWARE": {
-      "bars": 8027,
-      "liquid_candidates": 79361,
-      "move_below_gate": 79066,
-      "volume_below_gate": 59625,
+      "bars": 8028,
+      "liquid_candidates": 79372,
+      "move_below_gate": 79077,
+      "volume_below_gate": 59635,
       "qualified": 203,
       "queued": 68
     },
     "BALANCED_TEST": {
-      "bars": 8027,
-      "liquid_candidates": 79361,
-      "move_below_gate": 78022,
-      "volume_below_gate": 59625,
+      "bars": 8028,
+      "liquid_candidates": 79372,
+      "move_below_gate": 78033,
+      "volume_below_gate": 59635,
       "qualified": 701,
       "queued": 299
     },
     "LOW_HURDLE_CONTROL": {
-      "bars": 8027,
-      "liquid_candidates": 79361,
-      "move_below_gate": 72009,
-      "volume_below_gate": 58724,
+      "bars": 8028,
+      "liquid_candidates": 79372,
+      "move_below_gate": 72020,
+      "volume_below_gate": 58734,
       "qualified": 2764,
       "queued": 1281
     }
@@ -20494,14 +20503,6 @@
       "signal_ts": 1796328600,
       "entry_ts": 1796328900,
       "entry_mid": 52446.6,
-      "hold_bars": 48
-    },
-    {
-      "gate": "V4_TAKER_STRICT",
-      "symbol": "BTC",
-      "signal_ts": 1796328600,
-      "entry_ts": 1796328900,
-      "entry_mid": 52446.6,
       "hold_bars": 288
     },
     {
@@ -20510,31 +20511,7 @@
       "signal_ts": 1796328600,
       "entry_ts": 1796328900,
       "entry_mid": 1601.16,
-      "hold_bars": 48
-    },
-    {
-      "gate": "V4_TAKER_STRICT",
-      "symbol": "ETH",
-      "signal_ts": 1796328600,
-      "entry_ts": 1796328900,
-      "entry_mid": 1601.16,
       "hold_bars": 288
-    },
-    {
-      "gate": "V4_TAKER_STRICT",
-      "symbol": "NEAR",
-      "signal_ts": 1796328600,
-      "entry_ts": 1796328900,
-      "entry_mid": 3.3039,
-      "hold_bars": 48
-    },
-    {
-      "gate": "V4_TAKER_STRICT",
-      "symbol": "SUI",
-      "signal_ts": 1796328600,
-      "entry_ts": 1796328900,
-      "entry_mid": 0.6359,
-      "hold_bars": 48
     },
     {
       "gate": "V4_TAKER_STRICT",
@@ -20550,14 +20527,6 @@
       "signal_ts": 1796328600,
       "entry_ts": 1796328900,
       "entry_mid": 511.75,
-      "hold_bars": 48
-    },
-    {
-      "gate": "V4_TAKER_STRICT",
-      "symbol": "BNB",
-      "signal_ts": 1796328600,
-      "entry_ts": 1796328900,
-      "entry_mid": 511.75,
       "hold_bars": 288
     },
     {
@@ -20566,23 +20535,7 @@
       "signal_ts": 1796328600,
       "entry_ts": 1796328900,
       "entry_mid": 52446.6,
-      "hold_bars": 48
-    },
-    {
-      "gate": "COST_AWARE",
-      "symbol": "BTC",
-      "signal_ts": 1796328600,
-      "entry_ts": 1796328900,
-      "entry_mid": 52446.6,
       "hold_bars": 288
-    },
-    {
-      "gate": "COST_AWARE",
-      "symbol": "ETH",
-      "signal_ts": 1796328600,
-      "entry_ts": 1796328900,
-      "entry_mid": 1601.16,
-      "hold_bars": 48
     },
     {
       "gate": "COST_AWARE",
@@ -20598,23 +20551,7 @@
       "signal_ts": 1796328600,
       "entry_ts": 1796328900,
       "entry_mid": 0.6359,
-      "hold_bars": 48
-    },
-    {
-      "gate": "COST_AWARE",
-      "symbol": "SUI",
-      "signal_ts": 1796328600,
-      "entry_ts": 1796328900,
-      "entry_mid": 0.6359,
       "hold_bars": 288
-    },
-    {
-      "gate": "COST_AWARE",
-      "symbol": "BNB",
-      "signal_ts": 1796328600,
-      "entry_ts": 1796328900,
-      "entry_mid": 511.75,
-      "hold_bars": 48
     },
     {
       "gate": "COST_AWARE",
@@ -20626,43 +20563,11 @@
     },
     {
       "gate": "BALANCED_TEST",
-      "symbol": "BTC",
-      "signal_ts": 1796328600,
-      "entry_ts": 1796328900,
-      "entry_mid": 52446.6,
-      "hold_bars": 48
-    },
-    {
-      "gate": "BALANCED_TEST",
-      "symbol": "ETH",
-      "signal_ts": 1796328600,
-      "entry_ts": 1796328900,
-      "entry_mid": 1601.16,
-      "hold_bars": 48
-    },
-    {
-      "gate": "BALANCED_TEST",
-      "symbol": "BNB",
-      "signal_ts": 1796328600,
-      "entry_ts": 1796328900,
-      "entry_mid": 511.75,
-      "hold_bars": 48
-    },
-    {
-      "gate": "BALANCED_TEST",
       "symbol": "BNB",
       "signal_ts": 1796328600,
       "entry_ts": 1796328900,
       "entry_mid": 511.75,
       "hold_bars": 288
-    },
-    {
-      "gate": "LOW_HURDLE_CONTROL",
-      "symbol": "ETH",
-      "signal_ts": 1796328600,
-      "entry_ts": 1796328900,
-      "entry_mid": 1601.16,
-      "hold_bars": 48
     },
     {
       "gate": "LOW_HURDLE_CONTROL",
@@ -32881,6 +32786,162 @@
       "gross_return": 0.0033964667,
       "net_return": -0.0174554964,
       "stress_net_return": -0.0223560289
+    },
+    {
+      "gate": "V4_TAKER_STRICT",
+      "symbol": "BTC",
+      "signal_ts": 1796328600,
+      "entry_ts": 1796328900,
+      "exit_ts": 1796343300,
+      "hold_bars": 48,
+      "paper": true,
+      "gross_return": 0.0022003333,
+      "net_return": -0.0186267726,
+      "stress_net_return": -0.0235214631
+    },
+    {
+      "gate": "V4_TAKER_STRICT",
+      "symbol": "ETH",
+      "signal_ts": 1796328600,
+      "entry_ts": 1796328900,
+      "exit_ts": 1796343300,
+      "hold_bars": 48,
+      "paper": true,
+      "gross_return": 0.0065327637,
+      "net_return": -0.014384376,
+      "stress_net_return": -0.0193002259
+    },
+    {
+      "gate": "V4_TAKER_STRICT",
+      "symbol": "NEAR",
+      "signal_ts": 1796328600,
+      "entry_ts": 1796328900,
+      "exit_ts": 1796343300,
+      "hold_bars": 48,
+      "paper": true,
+      "gross_return": 0.0500015134,
+      "net_return": 0.028181033,
+      "stress_net_return": 0.0230528841
+    },
+    {
+      "gate": "V4_TAKER_STRICT",
+      "symbol": "SUI",
+      "signal_ts": 1796328600,
+      "entry_ts": 1796328900,
+      "exit_ts": 1796343300,
+      "hold_bars": 48,
+      "paper": true,
+      "gross_return": 0.0234313571,
+      "net_return": 0.0021630413,
+      "stress_net_return": -0.0028353404
+    },
+    {
+      "gate": "V4_TAKER_STRICT",
+      "symbol": "BNB",
+      "signal_ts": 1796328600,
+      "entry_ts": 1796328900,
+      "exit_ts": 1796343300,
+      "hold_bars": 48,
+      "paper": true,
+      "gross_return": 0.0120371275,
+      "net_return": -0.0089944005,
+      "stress_net_return": -0.0139371334
+    },
+    {
+      "gate": "COST_AWARE",
+      "symbol": "BTC",
+      "signal_ts": 1796328600,
+      "entry_ts": 1796328900,
+      "exit_ts": 1796343300,
+      "hold_bars": 48,
+      "paper": true,
+      "gross_return": 0.0022003333,
+      "net_return": -0.0186267726,
+      "stress_net_return": -0.0235214631
+    },
+    {
+      "gate": "COST_AWARE",
+      "symbol": "ETH",
+      "signal_ts": 1796328600,
+      "entry_ts": 1796328900,
+      "exit_ts": 1796343300,
+      "hold_bars": 48,
+      "paper": true,
+      "gross_return": 0.0065327637,
+      "net_return": -0.014384376,
+      "stress_net_return": -0.0193002259
+    },
+    {
+      "gate": "COST_AWARE",
+      "symbol": "SUI",
+      "signal_ts": 1796328600,
+      "entry_ts": 1796328900,
+      "exit_ts": 1796343300,
+      "hold_bars": 48,
+      "paper": true,
+      "gross_return": 0.0234313571,
+      "net_return": 0.0021630413,
+      "stress_net_return": -0.0028353404
+    },
+    {
+      "gate": "COST_AWARE",
+      "symbol": "BNB",
+      "signal_ts": 1796328600,
+      "entry_ts": 1796328900,
+      "exit_ts": 1796343300,
+      "hold_bars": 48,
+      "paper": true,
+      "gross_return": 0.0120371275,
+      "net_return": -0.0089944005,
+      "stress_net_return": -0.0139371334
+    },
+    {
+      "gate": "BALANCED_TEST",
+      "symbol": "BTC",
+      "signal_ts": 1796328600,
+      "entry_ts": 1796328900,
+      "exit_ts": 1796343300,
+      "hold_bars": 48,
+      "paper": true,
+      "gross_return": 0.0022003333,
+      "net_return": -0.0186267726,
+      "stress_net_return": -0.0235214631
+    },
+    {
+      "gate": "BALANCED_TEST",
+      "symbol": "ETH",
+      "signal_ts": 1796328600,
+      "entry_ts": 1796328900,
+      "exit_ts": 1796343300,
+      "hold_bars": 48,
+      "paper": true,
+      "gross_return": 0.0065327637,
+      "net_return": -0.014384376,
+      "stress_net_return": -0.0193002259
+    },
+    {
+      "gate": "BALANCED_TEST",
+      "symbol": "BNB",
+      "signal_ts": 1796328600,
+      "entry_ts": 1796328900,
+      "exit_ts": 1796343300,
+      "hold_bars": 48,
+      "paper": true,
+      "gross_return": 0.0120371275,
+      "net_return": -0.0089944005,
+      "stress_net_return": -0.0139371334
+    },
+    {
+      "gate": "LOW_HURDLE_CONTROL",
+      "symbol": "ETH",
+      "signal_ts": 1796328600,
+      "entry_ts": 1796328900,
+      "exit_ts": 1796343300,
+      "hold_bars": 48,
+      "paper": true,
+      "gross_return": 0.0065327637,
+      "net_return": -0.014384376,
+      "stress_net_return": -0.0193002259
     }
   ],
   "horizon_censored": 641
