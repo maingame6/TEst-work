@@ -2,7 +2,7 @@
 
 **PAPER ONLY. 11 separate 10-USD shadow accounts; the main 100-USD portfolio is unchanged.**
 
-Generated: 2026-12-04T10:50:43.076083+00:00
+Generated: 2026-12-04T10:55:42.761118+00:00
 
 Portfolio risk: ACTIVE; 5% daily / 15% peak shadow loss guard
 
@@ -15,12 +15,12 @@ Public research feeds reachable: 7 / 8 (failed feeds are not replaced with guess
 | GEOMETRIC_DIVERSITY | 9.9620 | 5 | 1 | -0.0380 | HOLD BTC |
 | ERROR_CODE_CONSENSUS | 9.9355 | 8 | 1 | -0.0645 | HOLD UNI |
 | GRAPH_COHERENCE | 9.9467 | 7 | 1 | -0.0533 | HOLD BTC |
-| LATTICE_ANALOG | 10.0000 | 0 | 0 | +0.0000 | HOLD XRP |
-| FREQTRADE_STYLE | 9.9377 | 8 | 1 | -0.0623 | HOLD ETH |
+| LATTICE_ANALOG | 10.0000 | 0 | 0 | +0.0000 | HOLD ETH |
+| FREQTRADE_STYLE | 9.9377 | 8 | 1 | -0.0623 | HOLD BTC |
 | QLIB_STYLE | 9.9467 | 7 | 1 | -0.0533 | HOLD BTC |
 | HUMMINGBOT_FRICTION | 10.0000 | 0 | 0 | +0.0000 | HOLD |
 | LEAN_EVENT | 9.9492 | 7 | 1 | -0.0508 | HOLD XRP |
-| NAUTILUS_REGIME | 9.9430 | 8 | 1 | -0.0570 | HOLD UNI |
+| NAUTILUS_REGIME | 9.9430 | 8 | 1 | -0.0570 | HOLD ETH |
 
 Full orders: shadow_trades.csv; every decision: shadow_decisions.csv.
 Public RSS headline archive with timestamps: public_research.json.
