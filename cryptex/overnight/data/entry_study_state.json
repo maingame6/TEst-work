@@ -1,18 +1,20 @@
 {
   "schema": 2,
   "mode": "PAPER_ONLY",
-  "last_ts": 1796383200,
+  "last_ts": 1796383500,
   "first_ts": 1793488500,
-  "observed_candles": 8271,
-  "signals": [
+  "observed_candles": 8272,
+  "signals": [],
+  "open": [
     {
       "gate": "LOW_HURDLE_CONTROL",
       "symbol": "XRP",
       "signal_ts": 1796383200,
-      "observed_move": 0.00998545
+      "entry_ts": 1796383500,
+      "entry_mid": 0.8159,
+      "exit_ts": 1796385300
     }
   ],
-  "open": [],
   "trades": [
     {
       "gate": "LOW_HURDLE_CONTROL",
@@ -20819,34 +20821,34 @@
   "censored_exits": 50,
   "diagnostics": {
     "V4_TAKER_STRICT": {
-      "bars": 8159,
-      "liquid_candidates": 80891,
-      "move_below_gate": 80640,
-      "volume_below_gate": 61605,
+      "bars": 8160,
+      "liquid_candidates": 80901,
+      "move_below_gate": 80650,
+      "volume_below_gate": 61612,
       "qualified": 174,
       "queued": 56
     },
     "COST_AWARE": {
-      "bars": 8159,
-      "liquid_candidates": 80891,
-      "move_below_gate": 80592,
-      "volume_below_gate": 60762,
+      "bars": 8160,
+      "liquid_candidates": 80901,
+      "move_below_gate": 80602,
+      "volume_below_gate": 60769,
       "qualified": 207,
       "queued": 71
     },
     "BALANCED_TEST": {
-      "bars": 8159,
-      "liquid_candidates": 80891,
-      "move_below_gate": 79488,
-      "volume_below_gate": 60762,
+      "bars": 8160,
+      "liquid_candidates": 80901,
+      "move_below_gate": 79498,
+      "volume_below_gate": 60769,
       "qualified": 741,
       "queued": 318
     },
     "LOW_HURDLE_CONTROL": {
-      "bars": 8159,
-      "liquid_candidates": 80891,
-      "move_below_gate": 73309,
-      "volume_below_gate": 59840,
+      "bars": 8160,
+      "liquid_candidates": 80901,
+      "move_below_gate": 73319,
+      "volume_below_gate": 59846,
       "qualified": 2861,
       "queued": 1312
     }
@@ -21162,6 +21164,22 @@
       "signal_ts": 1796379900,
       "entry_ts": 1796380200,
       "entry_mid": 1577.29,
+      "hold_bars": 288
+    },
+    {
+      "gate": "LOW_HURDLE_CONTROL",
+      "symbol": "XRP",
+      "signal_ts": 1796383200,
+      "entry_ts": 1796383500,
+      "entry_mid": 0.8159,
+      "hold_bars": 48
+    },
+    {
+      "gate": "LOW_HURDLE_CONTROL",
+      "symbol": "XRP",
+      "signal_ts": 1796383200,
+      "entry_ts": 1796383500,
+      "entry_mid": 0.8159,
       "hold_bars": 288
     }
   ],
