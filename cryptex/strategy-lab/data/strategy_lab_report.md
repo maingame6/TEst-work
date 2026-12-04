@@ -2,9 +2,9 @@
 
 **PAPER RESEARCH ONLY. No orders and no changes to the $210 experiment.**
 
-Recorded 5064 symbol-hours, 4068 missing.
+Recorded 5076 symbol-hours, 4068 missing.
 Research-only: 28 signal families x 3 windows = 84 fixed candidates across 12 symbols.
-Closed 6658 hypothetical outcomes; censored 8705.
+Closed 6661 hypothetical outcomes; censored 8705.
 Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 
 | Candidate | Closed | Wins after fees | Mean net % | Stress net % | Holdout |
@@ -54,7 +54,7 @@ Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 | macd_trend_16 | 86 | 10 | -3.0086 | -3.4924 | 86 |
 | macd_trend_32 | 86 | 10 | -3.0086 | -3.4924 | 86 |
 | macd_trend_8 | 86 | 10 | -3.0086 | -3.4924 | 86 |
-| mfi_recovery_16 | 95 | 20 | -2.7424 | -3.2275 | 95 |
+| mfi_recovery_16 | 96 | 20 | -2.7491 | -3.2341 | 96 |
 | mfi_recovery_32 | 69 | 13 | -3.4676 | -3.9491 | 69 |
 | mfi_recovery_8 | 115 | 24 | -2.7995 | -3.2843 | 115 |
 | momentum_16 | 74 | 11 | -3.0294 | -3.5130 | 74 |
@@ -91,8 +91,8 @@ Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 | vwap_reclaim_32 | 82 | 14 | -2.2948 | -2.7822 | 82 |
 | vwap_reclaim_8 | 112 | 22 | -2.7614 | -3.2464 | 112 |
 | williams_rebound_16 | 125 | 26 | -2.9343 | -3.4184 | 125 |
-| williams_rebound_32 | 104 | 15 | -3.4121 | -3.8938 | 104 |
-| williams_rebound_8 | 120 | 21 | -3.1198 | -3.6030 | 120 |
+| williams_rebound_32 | 105 | 15 | -3.4118 | -3.8935 | 105 |
+| williams_rebound_8 | 121 | 21 | -3.1220 | -3.6051 | 121 |
 
 No winner is approved. OHLCV closes are NOT executable fills.
 A sweep of correlated indicators inflates false positives; require purged walk-forward, block-bootstrap/multiplicity checks, cost stress and independent validation.
