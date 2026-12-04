@@ -1,59 +1,10 @@
 {
   "schema": 2,
   "mode": "PAPER_ONLY",
-  "last_ts": 1796373000,
+  "last_ts": 1796373300,
   "first_ts": 1793488500,
-  "observed_candles": 8237,
-  "signals": [
-    {
-      "gate": "BALANCED_TEST",
-      "symbol": "BTC",
-      "signal_ts": 1796373000,
-      "observed_move": 0.02031042
-    },
-    {
-      "gate": "BALANCED_TEST",
-      "symbol": "SUI",
-      "signal_ts": 1796373000,
-      "observed_move": 0.01412698
-    },
-    {
-      "gate": "BALANCED_TEST",
-      "symbol": "ETH",
-      "signal_ts": 1796373000,
-      "observed_move": 0.01373855
-    },
-    {
-      "gate": "BALANCED_TEST",
-      "symbol": "NEAR",
-      "signal_ts": 1796373000,
-      "observed_move": 0.01363179
-    },
-    {
-      "gate": "BALANCED_TEST",
-      "symbol": "AVAX",
-      "signal_ts": 1796373000,
-      "observed_move": 0.01297621
-    },
-    {
-      "gate": "LOW_HURDLE_CONTROL",
-      "symbol": "BTC",
-      "signal_ts": 1796373000,
-      "observed_move": 0.02031042
-    },
-    {
-      "gate": "LOW_HURDLE_CONTROL",
-      "symbol": "SUI",
-      "signal_ts": 1796373000,
-      "observed_move": 0.01412698
-    },
-    {
-      "gate": "LOW_HURDLE_CONTROL",
-      "symbol": "ETH",
-      "signal_ts": 1796373000,
-      "observed_move": 0.01373855
-    }
-  ],
+  "observed_candles": 8238,
+  "signals": [],
   "open": [
     {
       "gate": "LOW_HURDLE_CONTROL",
@@ -70,6 +21,70 @@
       "entry_ts": 1796371800,
       "entry_mid": 0.112331,
       "exit_ts": 1796373600
+    },
+    {
+      "gate": "BALANCED_TEST",
+      "symbol": "BTC",
+      "signal_ts": 1796373000,
+      "entry_ts": 1796373300,
+      "entry_mid": 50882.3,
+      "exit_ts": 1796375100
+    },
+    {
+      "gate": "BALANCED_TEST",
+      "symbol": "SUI",
+      "signal_ts": 1796373000,
+      "entry_ts": 1796373300,
+      "entry_mid": 0.6316,
+      "exit_ts": 1796375100
+    },
+    {
+      "gate": "BALANCED_TEST",
+      "symbol": "ETH",
+      "signal_ts": 1796373000,
+      "entry_ts": 1796373300,
+      "entry_mid": 1548.13,
+      "exit_ts": 1796375100
+    },
+    {
+      "gate": "BALANCED_TEST",
+      "symbol": "NEAR",
+      "signal_ts": 1796373000,
+      "entry_ts": 1796373300,
+      "entry_mid": 3.301,
+      "exit_ts": 1796375100
+    },
+    {
+      "gate": "BALANCED_TEST",
+      "symbol": "AVAX",
+      "signal_ts": 1796373000,
+      "entry_ts": 1796373300,
+      "entry_mid": 6.047,
+      "exit_ts": 1796375100
+    },
+    {
+      "gate": "LOW_HURDLE_CONTROL",
+      "symbol": "BTC",
+      "signal_ts": 1796373000,
+      "entry_ts": 1796373300,
+      "entry_mid": 50882.3,
+      "exit_ts": 1796375100
+    },
+    {
+      "gate": "LOW_HURDLE_CONTROL",
+      "symbol": "SUI",
+      "signal_ts": 1796373000,
+      "entry_ts": 1796373300,
+      "entry_mid": 0.6316,
+      "exit_ts": 1796375100
+    },
+    {
+      "gate": "LOW_HURDLE_CONTROL",
+      "symbol": "ETH",
+      "signal_ts": 1796373000,
+      "entry_ts": 1796373300,
+      "entry_mid": 1548.13,
+      "exit_ts": 1796375100
     }
   ],
   "trades": [
@@ -20566,35 +20581,35 @@
   "censored_exits": 50,
   "diagnostics": {
     "V4_TAKER_STRICT": {
-      "bars": 8125,
-      "liquid_candidates": 80466,
-      "move_below_gate": 80216,
-      "volume_below_gate": 61255,
+      "bars": 8126,
+      "liquid_candidates": 80482,
+      "move_below_gate": 80232,
+      "volume_below_gate": 61269,
       "qualified": 173,
       "queued": 55
     },
     "COST_AWARE": {
-      "bars": 8125,
-      "liquid_candidates": 80466,
-      "move_below_gate": 80169,
-      "volume_below_gate": 60417,
+      "bars": 8126,
+      "liquid_candidates": 80482,
+      "move_below_gate": 80185,
+      "volume_below_gate": 60431,
       "qualified": 205,
       "queued": 69
     },
     "BALANCED_TEST": {
-      "bars": 8125,
-      "liquid_candidates": 80466,
-      "move_below_gate": 79093,
-      "volume_below_gate": 60417,
+      "bars": 8126,
+      "liquid_candidates": 80482,
+      "move_below_gate": 79109,
+      "volume_below_gate": 60431,
       "qualified": 721,
       "queued": 313
     },
     "LOW_HURDLE_CONTROL": {
-      "bars": 8125,
-      "liquid_candidates": 80466,
-      "move_below_gate": 72964,
-      "volume_below_gate": 59501,
-      "qualified": 2822,
+      "bars": 8126,
+      "liquid_candidates": 80482,
+      "move_below_gate": 72972,
+      "volume_below_gate": 59513,
+      "qualified": 2824,
       "queued": 1304
     }
   },
@@ -20814,6 +20829,70 @@
       "entry_ts": 1796371800,
       "entry_mid": 0.112331,
       "hold_bars": 288
+    },
+    {
+      "gate": "BALANCED_TEST",
+      "symbol": "SUI",
+      "signal_ts": 1796373000,
+      "entry_ts": 1796373300,
+      "entry_mid": 0.6316,
+      "hold_bars": 48
+    },
+    {
+      "gate": "BALANCED_TEST",
+      "symbol": "SUI",
+      "signal_ts": 1796373000,
+      "entry_ts": 1796373300,
+      "entry_mid": 0.6316,
+      "hold_bars": 288
+    },
+    {
+      "gate": "BALANCED_TEST",
+      "symbol": "ETH",
+      "signal_ts": 1796373000,
+      "entry_ts": 1796373300,
+      "entry_mid": 1548.13,
+      "hold_bars": 48
+    },
+    {
+      "gate": "BALANCED_TEST",
+      "symbol": "ETH",
+      "signal_ts": 1796373000,
+      "entry_ts": 1796373300,
+      "entry_mid": 1548.13,
+      "hold_bars": 288
+    },
+    {
+      "gate": "BALANCED_TEST",
+      "symbol": "AVAX",
+      "signal_ts": 1796373000,
+      "entry_ts": 1796373300,
+      "entry_mid": 6.047,
+      "hold_bars": 48
+    },
+    {
+      "gate": "BALANCED_TEST",
+      "symbol": "AVAX",
+      "signal_ts": 1796373000,
+      "entry_ts": 1796373300,
+      "entry_mid": 6.047,
+      "hold_bars": 288
+    },
+    {
+      "gate": "LOW_HURDLE_CONTROL",
+      "symbol": "BTC",
+      "signal_ts": 1796373000,
+      "entry_ts": 1796373300,
+      "entry_mid": 50882.3,
+      "hold_bars": 48
+    },
+    {
+      "gate": "LOW_HURDLE_CONTROL",
+      "symbol": "SUI",
+      "signal_ts": 1796373000,
+      "entry_ts": 1796373300,
+      "entry_mid": 0.6316,
+      "hold_bars": 48
     }
   ],
   "horizon_trades": [
