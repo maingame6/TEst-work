@@ -2,16 +2,16 @@
 
 **PAPER RESEARCH ONLY. No orders and no changes to the $210 experiment.**
 
-Recorded 5100 symbol-hours, 4068 missing.
+Recorded 5112 symbol-hours, 4068 missing.
 Research-only: 28 signal families x 3 windows = 84 fixed candidates across 12 symbols.
-Closed 6743 hypothetical outcomes; censored 8705.
+Closed 6828 hypothetical outcomes; censored 8705.
 Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 
 | Candidate | Closed | Wins after fees | Mean net % | Stress net % | Holdout |
 |---|---:|---:|---:|---:|---:|
 | adx_uptrend_16 | 99 | 22 | -2.6519 | -3.1374 | 99 |
 | adx_uptrend_32 | 54 | 9 | -3.0349 | -3.5185 | 54 |
-| adx_uptrend_8 | 121 | 21 | -2.9918 | -3.4756 | 121 |
+| adx_uptrend_8 | 127 | 21 | -3.1524 | -3.6355 | 127 |
 | aroon_uptrend_16 | 78 | 7 | -3.6126 | -4.0934 | 78 |
 | aroon_uptrend_32 | 59 | 9 | -3.0482 | -3.5318 | 59 |
 | aroon_uptrend_8 | 94 | 13 | -3.0497 | -3.5333 | 94 |
@@ -29,13 +29,13 @@ Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 | cci_rebound_8 | 119 | 19 | -3.1540 | -3.6370 | 119 |
 | cci_trend_16 | 79 | 5 | -2.7745 | -3.2595 | 79 |
 | cci_trend_32 | 59 | 4 | -3.1560 | -3.6390 | 59 |
-| cci_trend_8 | 97 | 8 | -3.0568 | -3.5403 | 97 |
-| cmf_accumulation_16 | 76 | 9 | -2.7249 | -3.2101 | 76 |
+| cci_trend_8 | 106 | 8 | -3.3450 | -3.8271 | 106 |
+| cmf_accumulation_16 | 77 | 9 | -2.7409 | -3.2260 | 77 |
 | cmf_accumulation_32 | 51 | 5 | -3.5040 | -3.9853 | 51 |
-| cmf_accumulation_8 | 101 | 15 | -3.1369 | -3.6200 | 101 |
+| cmf_accumulation_8 | 102 | 15 | -3.1685 | -3.6515 | 102 |
 | donchian_breakout_16 | 53 | 1 | -3.5301 | -4.0113 | 53 |
 | donchian_breakout_32 | 33 | 2 | -4.2420 | -4.7195 | 33 |
-| donchian_breakout_8 | 69 | 4 | -3.3514 | -3.8334 | 69 |
+| donchian_breakout_8 | 72 | 4 | -3.5530 | -4.0340 | 72 |
 | efficiency_trend_16 | 47 | 3 | -4.1826 | -4.6605 | 47 |
 | efficiency_trend_32 | 21 | 2 | -4.3902 | -4.8671 | 21 |
 | efficiency_trend_8 | 83 | 9 | -3.2218 | -3.7045 | 83 |
@@ -47,10 +47,10 @@ Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 | keltner_breakout_8 | 14 | 0 | -7.2415 | -7.7041 | 14 |
 | low_vol_trend_16 | 103 | 21 | -2.6939 | -3.1792 | 103 |
 | low_vol_trend_32 | 86 | 15 | -2.7665 | -3.2515 | 86 |
-| low_vol_trend_8 | 105 | 17 | -2.8505 | -3.3350 | 105 |
-| macd_acceleration_16 | 85 | 12 | -3.0884 | -3.5718 | 85 |
-| macd_acceleration_32 | 85 | 12 | -3.0884 | -3.5718 | 85 |
-| macd_acceleration_8 | 85 | 12 | -3.0884 | -3.5718 | 85 |
+| low_vol_trend_8 | 113 | 17 | -3.0632 | -3.5467 | 113 |
+| macd_acceleration_16 | 92 | 12 | -3.2777 | -3.7601 | 92 |
+| macd_acceleration_32 | 92 | 12 | -3.2777 | -3.7601 | 92 |
+| macd_acceleration_8 | 92 | 12 | -3.2777 | -3.7601 | 92 |
 | macd_trend_16 | 86 | 10 | -3.0086 | -3.4924 | 86 |
 | macd_trend_32 | 86 | 10 | -3.0086 | -3.4924 | 86 |
 | macd_trend_8 | 86 | 10 | -3.0086 | -3.4924 | 86 |
@@ -59,37 +59,37 @@ Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 | mfi_recovery_8 | 118 | 24 | -2.8613 | -3.3458 | 118 |
 | momentum_16 | 74 | 11 | -3.0294 | -3.5130 | 74 |
 | momentum_32 | 68 | 16 | -2.0933 | -2.5816 | 68 |
-| momentum_8 | 82 | 11 | -3.2286 | -3.7113 | 82 |
+| momentum_8 | 88 | 11 | -3.4887 | -3.9700 | 88 |
 | obv_confirmation_16 | 97 | 15 | -2.6864 | -3.1718 | 97 |
 | obv_confirmation_32 | 86 | 21 | -2.7405 | -3.2256 | 86 |
-| obv_confirmation_8 | 101 | 12 | -2.9734 | -3.4573 | 101 |
-| roc_acceleration_16 | 90 | 16 | -2.5307 | -3.0168 | 90 |
+| obv_confirmation_8 | 103 | 12 | -3.0216 | -3.5053 | 103 |
+| roc_acceleration_16 | 91 | 16 | -2.6262 | -3.1119 | 91 |
 | roc_acceleration_32 | 84 | 10 | -3.0016 | -3.4854 | 84 |
-| roc_acceleration_8 | 107 | 17 | -3.0761 | -3.5595 | 107 |
+| roc_acceleration_8 | 114 | 17 | -3.2808 | -3.7632 | 114 |
 | rsi_rebound_16 | 107 | 21 | -3.2468 | -3.7294 | 107 |
 | rsi_rebound_32 | 79 | 5 | -4.5547 | -5.0308 | 79 |
 | rsi_rebound_8 | 118 | 24 | -2.9625 | -3.4465 | 118 |
 | rsi_trend_16 | 102 | 18 | -2.8114 | -3.2962 | 102 |
 | rsi_trend_32 | 81 | 14 | -2.8485 | -3.3331 | 81 |
-| rsi_trend_8 | 104 | 20 | -2.5934 | -3.0792 | 104 |
+| rsi_trend_8 | 114 | 20 | -2.9351 | -3.4192 | 114 |
 | sma_trend_16 | 78 | 10 | -3.1013 | -3.5846 | 78 |
 | sma_trend_32 | 51 | 4 | -3.9797 | -4.4586 | 51 |
 | sma_trend_8 | 88 | 14 | -3.0589 | -3.5424 | 88 |
 | squeeze_breakout_16 | 63 | 2 | -3.3150 | -3.7972 | 63 |
 | squeeze_breakout_32 | 40 | 1 | -4.3156 | -4.7928 | 40 |
-| squeeze_breakout_8 | 76 | 6 | -2.8115 | -3.2963 | 76 |
+| squeeze_breakout_8 | 79 | 6 | -2.9413 | -3.4254 | 79 |
 | stochastic_rebound_16 | 90 | 18 | -3.2512 | -3.7337 | 90 |
 | stochastic_rebound_32 | 84 | 11 | -4.0123 | -4.4910 | 84 |
 | stochastic_rebound_8 | 75 | 16 | -3.0873 | -3.5707 | 75 |
 | vol_target_momentum_16 | 85 | 15 | -2.7103 | -3.1955 | 85 |
 | vol_target_momentum_32 | 79 | 14 | -2.6265 | -3.1122 | 79 |
 | vol_target_momentum_8 | 88 | 11 | -2.9828 | -3.4667 | 88 |
-| volume_breakout_16 | 64 | 6 | -3.5313 | -4.0125 | 64 |
+| volume_breakout_16 | 65 | 6 | -3.5819 | -4.0628 | 65 |
 | volume_breakout_32 | 66 | 4 | -3.7284 | -4.2086 | 66 |
-| volume_breakout_8 | 52 | 4 | -3.4878 | -3.9691 | 52 |
+| volume_breakout_8 | 53 | 4 | -3.5507 | -4.0317 | 53 |
 | vwap_reclaim_16 | 96 | 23 | -2.0072 | -2.4960 | 96 |
 | vwap_reclaim_32 | 82 | 14 | -2.2948 | -2.7822 | 82 |
-| vwap_reclaim_8 | 115 | 22 | -2.8989 | -3.3832 | 115 |
+| vwap_reclaim_8 | 120 | 22 | -3.0302 | -3.5138 | 120 |
 | williams_rebound_16 | 125 | 26 | -2.9343 | -3.4184 | 125 |
 | williams_rebound_32 | 109 | 15 | -3.5028 | -3.9841 | 109 |
 | williams_rebound_8 | 123 | 21 | -3.1572 | -3.6403 | 123 |
