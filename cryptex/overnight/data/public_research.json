@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-04T15:55:39.319746+00:00",
+  "checked_at": "2026-12-04T17:00:37.526841+00:00",
   "scouts": [
     {
       "source": "CRYPTODESK",
@@ -11,13 +11,13 @@
       "source": "COINTELEGRAPH",
       "purpose": "independent crypto reporting",
       "status": "OK",
-      "items": 17
+      "items": 18
     },
     {
       "source": "THE_BLOCK",
       "purpose": "crypto sector reporting",
       "status": "OK",
-      "items": 13
+      "items": 14
     },
     {
       "source": "EXCHANGE_BLOG",
@@ -28,9 +28,8 @@
     {
       "source": "FED_MACRO",
       "purpose": "official monetary policy",
-      "status": "UNAVAILABLE",
-      "items": 0,
-      "error": "HTTPError:HTTP Error 406: Not Acceptable"
+      "status": "OK",
+      "items": 15
     },
     {
       "source": "SEC_REGULATORY",
@@ -53,6 +52,94 @@
     }
   ],
   "articles": [
+    {
+      "id": "99641336f2f7e9fc",
+      "source": "COINTELEGRAPH",
+      "title": "Espresso clocks 17-second average in quantum-resistant Bitcoin test",
+      "url": "https://cointelegraph.com/news/espresso-clocks-average-quantum-resistant-bitcoin-test?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published_at": "2026-12-04T16:00:00+00:00",
+      "first_observed_at": "2026-12-04T17:00:37.526841+00:00",
+      "sentiment": "NEUTRAL",
+      "score": 0,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
+    {
+      "id": "e48dd9ccf77909dc",
+      "source": "THE_BLOCK",
+      "title": "F2Pool cofounder backs post-quantum bitcoin upgrade as developers target January proposals",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-04-f2pool-cofounder-backs-post-quantum-bitcoin-upgrade-developers-target-january-proposals-450176",
+      "published_at": "2026-12-04T16:28:51+00:00",
+      "first_observed_at": "2026-12-04T17:00:37.526841+00:00",
+      "sentiment": "NEUTRAL",
+      "score": 0,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
+    {
+      "id": "a8170ec0664a1dd6",
+      "source": "THE_BLOCK",
+      "title": "‘Big comms failure’: Ethlabs researchers say opaque quantum warnings would never fly on Ethereum",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-04-ethlabs-opaque-quantum-warnings-comms-failure-450629",
+      "published_at": "2026-12-04T16:16:47+00:00",
+      "first_observed_at": "2026-12-04T17:00:37.526841+00:00",
+      "sentiment": "NEUTRAL",
+      "score": 0,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
+    {
+      "id": "0fdb184ba0b87595",
+      "source": "THE_BLOCK",
+      "title": "Espresso reveals ‘quantum-safe’ Bitcoin method behind unusual mainnet transaction",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-04-espresso-reveals-quantum-safe-bitcoin-method-behind-unusual-mainnet-transaction-450625",
+      "published_at": "2026-12-04T16:00:00+00:00",
+      "first_observed_at": "2026-12-04T17:00:37.526841+00:00",
+      "sentiment": "NEUTRAL",
+      "score": 0,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
+    {
+      "id": "beae24dcef57e074",
+      "source": "SEC_REGULATORY",
+      "title": "SEC Charges Indianapolis-Based Backward Hat Capital and Its Co-Founders With $560 Million Dollar Offering Fraud and Obtains Emergency Relief",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-116-sec-charges-indianapolis-based-backward-hat-capital-its-co-founders-560-million-dollar-offering",
+      "published_at": "2026-11-20T14:28:28+00:00",
+      "first_observed_at": "2026-12-04T17:00:37.526841+00:00",
+      "sentiment": "NEGATIVE",
+      "score": -1,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
+    {
+      "id": "50dc25b59957e26d",
+      "source": "SEARCH_RADAR",
+      "title": "Bitcoin Is Pushed Near a ‘Death Cross’ Amid AI Security Fears - Barron's",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBob29INzNFWnZQUml6X0YwUnNxNmtsMUdVOHdmLVYwR1ZHODN4aXByZV9ZOFpGcTBSWWhTQlNuZHNuSnhILU02MUhNTVZpRTJLemJnYmNYOEU5ZFFUV1VLUHBWdGRLQmxQS2k4Xy03aW0xaF9rN3d4bDBn?oc=5",
+      "published_at": "2026-12-04T14:59:00+00:00",
+      "first_observed_at": "2026-12-04T17:00:37.526841+00:00",
+      "sentiment": "NEUTRAL",
+      "score": 0,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
+    {
+      "id": "cf08e5e75870523c",
+      "source": "SEARCH_RADAR",
+      "title": "Bitcoin value plunges -- what’s going wrong? - Audacy",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdHVqSGVBbGpPSnhWeEtqSWtmYnJmVHIwTHhscDFUaEZJNWwyeDZCMkFzWVlnazZPN21XdFFKbExKYVBUbmgzZEcyQUcwSEtkUGpMa3o0RElBVXMzX1FoTHdxUDF1ckItNFcyTmRpdnpNaDdWZFVzdjdPMGx0TF9SM0Fn?oc=5",
+      "published_at": "2026-12-04T15:52:00+00:00",
+      "first_observed_at": "2026-12-04T17:00:37.526841+00:00",
+      "sentiment": "NEUTRAL",
+      "score": 0,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
+    {
+      "id": "fa346995448c3270",
+      "source": "SEARCH_RADAR",
+      "title": "Ethereum Price, ETH to USD, Research, News & Fundraising | Blockworks Intel - Blockworks",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBWOHpob09nb0ZlWXRkbDNRZDVXRElrdjFWV1NOeHVrMnNOeFpfRFRNRDZJeVp5Zmt4SEp4QS0tZjRzR2lSTzJ0ajFWNE5BbkJ1WVVEakYxQQ?oc=5",
+      "published_at": "2026-12-04T08:00:12+00:00",
+      "first_observed_at": "2026-12-04T17:00:37.526841+00:00",
+      "sentiment": "NEUTRAL",
+      "score": 0,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
     {
       "id": "c7a06bb9dbea47a1",
       "source": "CRYPTODESK",
@@ -2714,100 +2801,12 @@
       "sentiment": "NEGATIVE",
       "score": -1,
       "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "f2e6f79ed7701f3b",
-      "source": "SEARCH_RADAR",
-      "title": "Crypto market loses $20B as Bitcoin price crashes to $56K amid AI security fears - Crypto News",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1lNElKbkk0bi14dC1kNjdnU3QzbEZvWUM3d09UOHd6b3B5V1hxT3ljbjhzbHJJUkd2aFd6MTZoV0NUVEFvZlVuQnZSOTRyYm8zT2l4NG1MV2xlekh1WFNXUGdpQlV3OUlsTFhzME9rVHhseUV6cGlqMW9EN0oxamc?oc=5",
-      "published_at": "2026-12-03T07:37:00+00:00",
-      "first_observed_at": "2026-12-03T09:30:49.030710+00:00",
-      "sentiment": "NEUTRAL",
-      "score": 0,
-      "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "3da5e3cd6c42ae97",
-      "source": "SEARCH_RADAR",
-      "title": "Bitcoin falls more than 6% as quantum security concerns weigh on crypto - Anadolu Ajansı",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNW8zLWFrUWN3N3JNa3BGWl9QQ0hhLXVmc1R2TEdlZnFjd3ZZRThwTjJPRV9MbTJfcEttazg0aG1pTk9HVnQ4TVA5T0tjTWJmSVhVd005RWVidkpjSmFRZGlaRWJrek1JLXlWVXRLZ3ZKa1J2MDN0SkRqU2dFY1FEa25BU2E4S3JsWXNIaHk1WE9TeVpyMDRlTW11MjlPOGRya0U0alo5RTUwTUduelJoWA?oc=5",
-      "published_at": "2026-12-03T08:30:33+00:00",
-      "first_observed_at": "2026-12-03T09:30:49.030710+00:00",
-      "sentiment": "NEUTRAL",
-      "score": 0,
-      "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "a143cd4581a1b24c",
-      "source": "SEARCH_RADAR",
-      "title": "AI Mathematical Breakthrough Triggers Crypto Crisis: Ethereum Restructuring and Bitcoin's Dilemma - Moomoo",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQTklLMXpDb1M2WGk1aXFzeTFySmtFakVCdFQzdmZmTTY2ZHNFRjhmQkdvWFpPbFpJamx1S0VMVzZVekd5Y2lYWE03dTk2M0ZJazRhUWFCOHVqT1NPLVM0b2M0aHJGc0ltdk1zczZ6ZURqbklRNmVHcTR5VHhFX3lVVWxDNTA1cFBYVnB6azlFZGd5R09IdUpSUENNenJJcFlvTGtYQ3lsUVcwMExmT0dnNmRVbUVTTXVwM2dUY3M5aWtpSHhubGx6czFB?oc=5",
-      "published_at": "2026-12-03T09:06:04+00:00",
-      "first_observed_at": "2026-12-03T09:30:49.030710+00:00",
-      "sentiment": "POSITIVE",
-      "score": 1,
-      "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "a6ec4fb200dcbac5",
-      "source": "SEARCH_RADAR",
-      "title": "Bitcoin Sinks Below $56,000 as Cryptography Fears Grow - WSJ",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUHRrLXR5M1pYVG1FNkFKZ3VZMmFzU2tzLUV5cjI1UkhQREd4Sldfd0VTbDhFTnFWTFdhenBIQ255YlNPQWd3c1RNaFExV1JHRHpEUVVjTTJhRWVYWUFzOUVaVm5vbkJwVzItVDJ6R2xpMmV4WnpiWDlZaU5HV2RvZWZrdXZBalJEZ3Zqa19rQ19XQTNDMkVXZnBreGpyMDhRaVE?oc=5",
-      "published_at": "2026-12-03T09:20:32+00:00",
-      "first_observed_at": "2026-12-03T09:30:49.030710+00:00",
-      "sentiment": "NEUTRAL",
-      "score": 0,
-      "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "bfcceb1da96e74f6",
-      "source": "SEARCH_RADAR",
-      "title": "BTC news: Below $57,000 as 50-basis-point Fed rate hike talk returns - CoinDesk",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMUtHaW5yNlY0MUI1UE1HYjZ1UWhzdzA1c3FZNVkyeFZrNTd4TGY5Z0ZmUF9FZ042WG9yTENGaGxvWTU1VVJUdTdoS3lZVWpDenUzS0pzQWI5Z1hWQjZSQzctWXBDNzlGaGM5bTNvbzBkTHR5U01kQWtsaGZLa3E5Y0ZodDV4QnhSX1hocVhCNzhlUkZFd1czY0kwTTVmV1VKTTgyVUJ5dmszcldMekx0ZUNTOFYxazA?oc=5",
-      "published_at": "2026-12-03T07:00:46+00:00",
-      "first_observed_at": "2026-12-03T09:30:49.030710+00:00",
-      "sentiment": "NEUTRAL",
-      "score": 0,
-      "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "e15d1b8309baaaf2",
-      "source": "SEARCH_RADAR",
-      "title": "Bitcoin slides to 56k as rate hike fears quash crypto appetite - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUURldFNka1ZUeFBXUFRTQVVkaE0wRGRCaHNCUFc3anJuV0hPU2VPLUZWS0tHaGg3VF9XWnlaNF9mT3dBVDRkTTd4U1V5TThBRksweWNwbEJkd0tBMk5Ydm5mTVlBcEZrM1Z1Z0hmZ3UtbzdPcnNIN2V5OXVaOG15Q3UwejlERkJtdWlvMDFpYU5aVGIzRFVkNw?oc=5",
-      "published_at": "2026-12-03T06:51:00+00:00",
-      "first_observed_at": "2026-12-03T09:30:49.030710+00:00",
-      "sentiment": "NEUTRAL",
-      "score": 0,
-      "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "e239aede9661cc00",
-      "source": "CRYPTODESK",
-      "title": "The U.S. just issued an AI security warning that could put bitcoin’s math to the test",
-      "url": "https://www.coindesk.com/tech/2026/12/03/u-s-says-ai-discoveries-affect-cryptography-in-use-is-bitcoin-s-math-at-risk",
-      "published_at": "2026-12-03T07:28:07+00:00",
-      "first_observed_at": "2026-12-03T08:30:44.703357+00:00",
-      "sentiment": "NEUTRAL",
-      "score": 0,
-      "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "53ccb02f97c4dead",
-      "source": "FED_MACRO",
-      "title": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
-      "published_at": "2026-11-18T19:00:00+00:00",
-      "first_observed_at": "2026-12-03T08:30:44.703357+00:00",
-      "sentiment": "NEUTRAL",
-      "score": 0,
-      "classifier": "transparent keyword baseline; uncalibrated"
     }
   ],
   "paper_only": true,
   "access": "public sources only; legal disclosures only",
   "policy": "News is research-only; no news-triggered real-money or paper trades",
   "classifier": "transparent untrained keyword baseline, NOT an AI model",
-  "sources_up": 6,
+  "sources_up": 7,
   "sources_total": 8
 }
