@@ -1,9 +1,9 @@
 {
   "schema": 2,
   "mode": "PAPER_ONLY",
-  "last_ts": 1796369400,
+  "last_ts": 1796369700,
   "first_ts": 1793488500,
-  "observed_candles": 8225,
+  "observed_candles": 8226,
   "signals": [],
   "open": [],
   "trades": [
@@ -20500,34 +20500,34 @@
   "censored_exits": 50,
   "diagnostics": {
     "V4_TAKER_STRICT": {
-      "bars": 8113,
-      "liquid_candidates": 80302,
-      "move_below_gate": 80052,
-      "volume_below_gate": 61154,
+      "bars": 8114,
+      "liquid_candidates": 80313,
+      "move_below_gate": 80063,
+      "volume_below_gate": 61165,
       "qualified": 173,
       "queued": 55
     },
     "COST_AWARE": {
-      "bars": 8113,
-      "liquid_candidates": 80302,
-      "move_below_gate": 80005,
-      "volume_below_gate": 60317,
+      "bars": 8114,
+      "liquid_candidates": 80313,
+      "move_below_gate": 80016,
+      "volume_below_gate": 60328,
       "qualified": 205,
       "queued": 69
     },
     "BALANCED_TEST": {
-      "bars": 8113,
-      "liquid_candidates": 80302,
-      "move_below_gate": 78936,
-      "volume_below_gate": 60317,
+      "bars": 8114,
+      "liquid_candidates": 80313,
+      "move_below_gate": 78947,
+      "volume_below_gate": 60328,
       "qualified": 716,
       "queued": 308
     },
     "LOW_HURDLE_CONTROL": {
-      "bars": 8113,
-      "liquid_candidates": 80302,
-      "move_below_gate": 72822,
-      "volume_below_gate": 59404,
+      "bars": 8114,
+      "liquid_candidates": 80313,
+      "move_below_gate": 72833,
+      "volume_below_gate": 59415,
       "qualified": 2807,
       "queued": 1299
     }
@@ -20556,14 +20556,6 @@
       "entry_ts": 1796355000,
       "entry_mid": 40.22,
       "hold_bars": 288
-    },
-    {
-      "gate": "LOW_HURDLE_CONTROL",
-      "symbol": "SUI",
-      "signal_ts": 1796355000,
-      "entry_ts": 1796355300,
-      "entry_mid": 0.653,
-      "hold_bars": 48
     },
     {
       "gate": "LOW_HURDLE_CONTROL",
@@ -33018,6 +33010,18 @@
       "gross_return": -0.0201392342,
       "net_return": -0.040502093,
       "stress_net_return": -0.0452876784
+    },
+    {
+      "gate": "LOW_HURDLE_CONTROL",
+      "symbol": "SUI",
+      "signal_ts": 1796355000,
+      "entry_ts": 1796355300,
+      "exit_ts": 1796369700,
+      "hold_bars": 48,
+      "paper": true,
+      "gross_return": -0.0168453292,
+      "net_return": -0.0372766399,
+      "stress_net_return": -0.0420783126
     }
   ],
   "horizon_censored": 719
