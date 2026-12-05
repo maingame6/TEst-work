@@ -1,27 +1,21 @@
 {
   "schema": 2,
   "mode": "PAPER_ONLY",
-  "last_ts": 1796479800,
+  "last_ts": 1796480100,
   "first_ts": 1793488500,
-  "observed_candles": 8593,
+  "observed_candles": 8594,
   "signals": [
     {
-      "gate": "BALANCED_TEST",
-      "symbol": "ETH",
-      "signal_ts": 1796479800,
-      "observed_move": 0.01776465
-    },
-    {
-      "gate": "BALANCED_TEST",
-      "symbol": "BNB",
-      "signal_ts": 1796479800,
-      "observed_move": 0.01432507
-    },
-    {
-      "gate": "BALANCED_TEST",
+      "gate": "V4_TAKER_STRICT",
       "symbol": "DOGE",
-      "signal_ts": 1796479800,
-      "observed_move": 0.01370036
+      "signal_ts": 1796480100,
+      "observed_move": 0.02511074
+    },
+    {
+      "gate": "COST_AWARE",
+      "symbol": "DOGE",
+      "signal_ts": 1796480100,
+      "observed_move": 0.02511074
     }
   ],
   "open": [
@@ -80,6 +74,30 @@
       "entry_ts": 1796479800,
       "entry_mid": 423.43,
       "exit_ts": 1796481600
+    },
+    {
+      "gate": "BALANCED_TEST",
+      "symbol": "ETH",
+      "signal_ts": 1796479800,
+      "entry_ts": 1796480100,
+      "entry_mid": 1324.62,
+      "exit_ts": 1796481900
+    },
+    {
+      "gate": "BALANCED_TEST",
+      "symbol": "BNB",
+      "signal_ts": 1796479800,
+      "entry_ts": 1796480100,
+      "entry_mid": 425.95,
+      "exit_ts": 1796481900
+    },
+    {
+      "gate": "BALANCED_TEST",
+      "symbol": "DOGE",
+      "signal_ts": 1796479800,
+      "entry_ts": 1796480100,
+      "entry_mid": 0.04471,
+      "exit_ts": 1796481900
     }
   ],
   "trades": [
@@ -20888,35 +20906,35 @@
   "censored_exits": 50,
   "diagnostics": {
     "V4_TAKER_STRICT": {
-      "bars": 8481,
-      "liquid_candidates": 86130,
-      "move_below_gate": 85818,
-      "volume_below_gate": 65478,
-      "qualified": 188,
-      "queued": 64
+      "bars": 8482,
+      "liquid_candidates": 86147,
+      "move_below_gate": 85830,
+      "volume_below_gate": 65490,
+      "qualified": 189,
+      "queued": 65
     },
     "COST_AWARE": {
-      "bars": 8481,
-      "liquid_candidates": 86130,
-      "move_below_gate": 85751,
-      "volume_below_gate": 64571,
-      "qualified": 226,
-      "queued": 81
+      "bars": 8482,
+      "liquid_candidates": 86147,
+      "move_below_gate": 85761,
+      "volume_below_gate": 64582,
+      "qualified": 227,
+      "queued": 82
     },
     "BALANCED_TEST": {
-      "bars": 8481,
-      "liquid_candidates": 86130,
-      "move_below_gate": 84375,
-      "volume_below_gate": 64571,
-      "qualified": 830,
+      "bars": 8482,
+      "liquid_candidates": 86147,
+      "move_below_gate": 84376,
+      "volume_below_gate": 64582,
+      "qualified": 836,
       "queued": 369
     },
     "LOW_HURDLE_CONTROL": {
-      "bars": 8481,
-      "liquid_candidates": 86130,
-      "move_below_gate": 77426,
-      "volume_below_gate": 63579,
-      "qualified": 3132,
+      "bars": 8482,
+      "liquid_candidates": 86147,
+      "move_below_gate": 77427,
+      "volume_below_gate": 63590,
+      "qualified": 3138,
       "queued": 1422
     }
   },
@@ -21376,6 +21394,46 @@
       "entry_ts": 1796479800,
       "entry_mid": 423.43,
       "hold_bars": 288
+    },
+    {
+      "gate": "BALANCED_TEST",
+      "symbol": "ETH",
+      "signal_ts": 1796479800,
+      "entry_ts": 1796480100,
+      "entry_mid": 1324.62,
+      "hold_bars": 48
+    },
+    {
+      "gate": "BALANCED_TEST",
+      "symbol": "ETH",
+      "signal_ts": 1796479800,
+      "entry_ts": 1796480100,
+      "entry_mid": 1324.62,
+      "hold_bars": 288
+    },
+    {
+      "gate": "BALANCED_TEST",
+      "symbol": "BNB",
+      "signal_ts": 1796479800,
+      "entry_ts": 1796480100,
+      "entry_mid": 425.95,
+      "hold_bars": 48
+    },
+    {
+      "gate": "BALANCED_TEST",
+      "symbol": "BNB",
+      "signal_ts": 1796479800,
+      "entry_ts": 1796480100,
+      "entry_mid": 425.95,
+      "hold_bars": 288
+    },
+    {
+      "gate": "BALANCED_TEST",
+      "symbol": "DOGE",
+      "signal_ts": 1796479800,
+      "entry_ts": 1796480100,
+      "entry_mid": 0.04471,
+      "hold_bars": 48
     }
   ],
   "horizon_trades": [
