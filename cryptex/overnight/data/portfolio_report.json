@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-05T17:30:43.009841+00:00",
-  "local_time": "2026-12-05T17:30:43.009841+00:00",
+  "generated_at": "2026-12-05T17:35:46.411060+00:00",
+  "local_time": "2026-12-05T17:35:46.411060+00:00",
   "mode": "PAPER_ONLY",
   "real_money": false,
   "initial": 210.0,
-  "balance": 194.211762,
-  "gross_mark_to_market": 194.253022,
-  "estimated_future_exit_costs": 0.04126,
-  "pnl": -15.788238,
-  "pnl_pct": -7.51821,
+  "balance": 194.204853,
+  "gross_mark_to_market": 194.24604,
+  "estimated_future_exit_costs": 0.041187,
+  "pnl": -15.795147,
+  "pnl_pct": -7.5215,
   "realised": -15.705561,
-  "unrealised_estimate": -0.082677,
+  "unrealised_estimate": -0.089586,
   "groups": {
     "main": {
       "starting": 100.0,
@@ -25,14 +25,14 @@
     },
     "research": {
       "starting": 110.0,
-      "equity": 109.419648,
-      "gross_equity": 109.460908,
-      "pnl": -0.580352,
+      "equity": 109.412739,
+      "gross_equity": 109.453926,
+      "pnl": -0.587261,
       "realised": -0.497675,
       "closed": 59,
       "wins": 7,
       "open": 4,
-      "queued": 4
+      "queued": 0
     }
   },
   "agents": [
@@ -231,7 +231,7 @@
       "wins": 0,
       "position": null,
       "pending": null,
-      "last_decision": "HOLD TRX",
+      "last_decision": "HOLD NEAR",
       "missing_quote": false
     },
     {
@@ -248,14 +248,8 @@
       "closed": 4,
       "wins": 0,
       "position": null,
-      "pending": {
-        "side": "BUY",
-        "symbol": "PEPE",
-        "reason": "Momentum less empirical log-return diffusion/noise; score=+0.708, gate=0.14; after-cost candidate screen (not a forecast)",
-        "cost_gate_version": 4,
-        "signal_ts": 1796491500
-      },
-      "last_decision": "BUY_QUEUED PEPE",
+      "pending": null,
+      "last_decision": "HOLD ETH",
       "missing_quote": false
     },
     {
@@ -263,17 +257,17 @@
       "name": "GEOMETRIC_DIVERSITY",
       "initial": 10.0,
       "cash": 8.96583359,
-      "equity": 9.94133484,
-      "gross_equity": 9.95166636,
-      "pnl": -0.05866516,
-      "pnl_pct": -0.58665,
+      "equity": 9.93960504,
+      "gross_equity": 9.94991824,
+      "pnl": -0.06039496,
+      "pnl_pct": -0.60395,
       "realised": -0.03796268,
-      "unrealised_estimate": -0.02070249,
+      "unrealised_estimate": -0.02243229,
       "closed": 5,
       "wins": 1,
       "position": "XRP",
       "pending": null,
-      "last_decision": "FILLED_BUY XRP",
+      "last_decision": "HOLD XRP",
       "missing_quote": false
     },
     {
@@ -281,17 +275,17 @@
       "name": "ERROR_CODE_CONSENSUS",
       "initial": 10.0,
       "cash": 8.94194687,
-      "equity": 9.91484919,
-      "gross_equity": 9.92515319,
-      "pnl": -0.08515081,
-      "pnl_pct": -0.85151,
+      "equity": 9.913124,
+      "gross_equity": 9.92340973,
+      "pnl": -0.086876,
+      "pnl_pct": -0.86876,
       "realised": -0.06450348,
-      "unrealised_estimate": -0.02064733,
+      "unrealised_estimate": -0.02237252,
       "closed": 8,
       "wins": 1,
       "position": "XRP",
       "pending": null,
-      "last_decision": "FILLED_BUY XRP",
+      "last_decision": "HOLD XRP",
       "missing_quote": false
     },
     {
@@ -308,14 +302,8 @@
       "closed": 7,
       "wins": 1,
       "position": null,
-      "pending": {
-        "side": "BUY",
-        "symbol": "PEPE",
-        "reason": "Relative-strength shock in asset co-movement graph; score=+1.000, gate=0.09; after-cost candidate screen (not a forecast)",
-        "cost_gate_version": 4,
-        "signal_ts": 1796491500
-      },
-      "last_decision": "BUY_QUEUED PEPE",
+      "pending": null,
+      "last_decision": "HOLD DOGE",
       "missing_quote": false
     },
     {
@@ -333,7 +321,7 @@
       "wins": 0,
       "position": null,
       "pending": null,
-      "last_decision": "HOLD LINK",
+      "last_decision": "HOLD DOT",
       "missing_quote": false
     },
     {
@@ -341,17 +329,17 @@
       "name": "FREQTRADE_STYLE",
       "initial": 10.0,
       "cash": 8.94397261,
-      "equity": 9.91709533,
-      "gross_equity": 9.92740167,
-      "pnl": -0.08290467,
-      "pnl_pct": -0.82905,
+      "equity": 9.91536975,
+      "gross_equity": 9.92565781,
+      "pnl": -0.08463025,
+      "pnl_pct": -0.8463,
       "realised": -0.06225266,
-      "unrealised_estimate": -0.02065201,
+      "unrealised_estimate": -0.02237759,
       "closed": 8,
       "wins": 1,
       "position": "XRP",
       "pending": null,
-      "last_decision": "FILLED_BUY XRP",
+      "last_decision": "HOLD XRP",
       "missing_quote": false
     },
     {
@@ -368,14 +356,8 @@
       "closed": 7,
       "wins": 1,
       "position": null,
-      "pending": {
-        "side": "BUY",
-        "symbol": "PEPE",
-        "reason": "Cross-sectional factor rank concept inspired by Microsoft Qlib; score=+0.900, gate=0.09; after-cost candidate screen (not a forecast)",
-        "cost_gate_version": 4,
-        "signal_ts": 1796491500
-      },
-      "last_decision": "BUY_QUEUED PEPE",
+      "pending": null,
+      "last_decision": "HOLD DOGE",
       "missing_quote": false
     },
     {
@@ -401,17 +383,17 @@
       "name": "LEAN_EVENT",
       "initial": 10.0,
       "cash": 8.95428648,
-      "equity": 9.92853137,
-      "gross_equity": 9.93884959,
-      "pnl": -0.07146863,
-      "pnl_pct": -0.71469,
+      "equity": 9.9268038,
+      "gross_equity": 9.93710372,
+      "pnl": -0.0731962,
+      "pnl_pct": -0.73196,
       "realised": -0.0507928,
-      "unrealised_estimate": -0.02067583,
+      "unrealised_estimate": -0.0224034,
       "closed": 7,
       "wins": 1,
       "position": "XRP",
       "pending": null,
-      "last_decision": "FILLED_BUY XRP",
+      "last_decision": "HOLD XRP",
       "missing_quote": false
     },
     {
@@ -428,14 +410,8 @@
       "closed": 8,
       "wins": 1,
       "position": null,
-      "pending": {
-        "side": "BUY",
-        "symbol": "XLM",
-        "reason": "Deterministic volatility regime guard (NautilusTrader-inspired); score=+1.000, gate=0.14; after-cost candidate screen (not a forecast)",
-        "cost_gate_version": 4,
-        "signal_ts": 1796491500
-      },
-      "last_decision": "BUY_QUEUED XLM",
+      "pending": null,
+      "last_decision": "HOLD SOL",
       "missing_quote": false
     }
   ],
@@ -447,10 +423,10 @@
     "main_status": "HEALTHY: paper trading on completed Kraken candles",
     "research_status": "OK"
   },
-  "last_candle_main": 1796491500,
-  "last_candle_research": 1796491500,
+  "last_candle_main": 1796491800,
+  "last_candle_research": 1796491800,
   "total_open": 4,
-  "total_queued": 4,
+  "total_queued": 0,
   "total_completed": 196,
   "saved_fills": 396,
   "specialist_reviews": 640,
@@ -488,7 +464,7 @@
   "actual_trigger_event": "workflow_dispatch",
   "schedule_confirmed": true,
   "last_schedule_run": "2026-12-03T16:30:58.751164+00:00",
-  "github_run_id": "47548201116",
+  "github_run_id": "47548705145",
   "valuation_note": "Simulated paper equity at closed-candle prices including hypothetical future sell fee and slippage, NOT an executable quote.",
   "overnight": {
     "date": "2026-12-04",
@@ -516,33 +492,33 @@
         "status": "PAPER_ONLY",
         "started_at": "2026-10-30T22:21:37.361980+00:00",
         "entry_mid": 76586.0,
-        "current_mid": 44350.8,
+        "current_mid": 44172.8,
         "start": 10.0,
-        "equity": 5.707439,
-        "pnl": -4.292561,
-        "return_pct": -42.9256,
+        "equity": 5.684533,
+        "pnl": -4.315467,
+        "return_pct": -43.1547,
         "holding": "buy-and-hold; hypothetical sale costs included"
       },
       "ETH": {
         "status": "PAPER_ONLY",
         "started_at": "2026-10-30T22:21:37.361980+00:00",
         "entry_mid": 2230.44,
-        "current_mid": 1355.21,
+        "current_mid": 1353.45,
         "start": 10.0,
-        "equity": 5.988324,
-        "pnl": -4.011676,
-        "return_pct": -40.1168,
+        "equity": 5.980547,
+        "pnl": -4.019453,
+        "return_pct": -40.1945,
         "holding": "buy-and-hold; hypothetical sale costs included"
       },
       "SOL": {
         "status": "PAPER_ONLY",
         "started_at": "2026-10-30T22:21:37.361980+00:00",
         "entry_mid": 95.3,
-        "current_mid": 56.79,
+        "current_mid": 56.6,
         "start": 10.0,
-        "equity": 5.873111,
-        "pnl": -4.126889,
-        "return_pct": -41.2689,
+        "equity": 5.853462,
+        "pnl": -4.146538,
+        "return_pct": -41.4654,
         "holding": "buy-and-hold; hypothetical sale costs included"
       }
     },
@@ -562,22 +538,22 @@
       "ETH",
       "SOL"
     ],
-    "candle_utc": 1796491500,
-    "at": "2026-12-05T17:30:43.009841+00:00",
-    "balance": 17.568874,
-    "pnl": -12.431126,
+    "candle_utc": 1796491800,
+    "at": "2026-12-05T17:35:46.411060+00:00",
+    "balance": 17.518542,
+    "pnl": -12.481458,
     "coins": {
-      "BTC": 5.707439,
-      "ETH": 5.988324,
-      "SOL": 5.873111
+      "BTC": 5.684533,
+      "ETH": 5.980547,
+      "SOL": 5.853462
     },
     "entries": {
       "BTC": "2026-10-30T22:21:37.361980+00:00",
       "ETH": "2026-10-30T22:21:37.361980+00:00",
       "SOL": "2026-10-30T22:21:37.361980+00:00"
     },
-    "observations": 8141,
-    "last_move_usd": -0.030928
+    "observations": 8142,
+    "last_move_usd": -0.050332
   },
   "pilot_evidence": {
     "mode": "PAPER_ONLY",
@@ -589,8 +565,8 @@
     "status": "OBSERVING",
     "start": "2026-11-02T17:27:33.767629+00:00",
     "start_candle_utc": 1793640000,
-    "portfolio_equity": 194.211762,
-    "portfolio_since_pilot_start": -14.687479,
+    "portfolio_equity": 194.204853,
+    "portfolio_since_pilot_start": -14.694388,
     "research_holdout_start_utc": 1793899200,
     "minimum_for_review": "72h prospective calibration then 7 days + 30 after-cost independent closes per rule; compare BTC/ETH/SOL buy-hold, fees, drawdown",
     "auto_promote": false,
