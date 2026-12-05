@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-05T17:25:40.303947+00:00",
-  "local_time": "2026-12-05T17:25:40.303947+00:00",
+  "generated_at": "2026-12-05T17:30:43.009841+00:00",
+  "local_time": "2026-12-05T17:30:43.009841+00:00",
   "mode": "PAPER_ONLY",
   "real_money": false,
   "initial": 210.0,
-  "balance": 194.294439,
-  "gross_mark_to_market": 194.294439,
-  "estimated_future_exit_costs": 0.0,
-  "pnl": -15.705561,
-  "pnl_pct": -7.47884,
+  "balance": 194.211762,
+  "gross_mark_to_market": 194.253022,
+  "estimated_future_exit_costs": 0.04126,
+  "pnl": -15.788238,
+  "pnl_pct": -7.51821,
   "realised": -15.705561,
-  "unrealised_estimate": 0.0,
+  "unrealised_estimate": -0.082677,
   "groups": {
     "main": {
       "starting": 100.0,
@@ -25,14 +25,14 @@
     },
     "research": {
       "starting": 110.0,
-      "equity": 109.502325,
-      "gross_equity": 109.502325,
-      "pnl": -0.497675,
+      "equity": 109.419648,
+      "gross_equity": 109.460908,
+      "pnl": -0.580352,
       "realised": -0.497675,
       "closed": 59,
       "wins": 7,
-      "open": 0,
-      "queued": 9
+      "open": 4,
+      "queued": 4
     }
   },
   "agents": [
@@ -230,14 +230,8 @@
       "closed": 5,
       "wins": 0,
       "position": null,
-      "pending": {
-        "side": "BUY",
-        "symbol": "XRP",
-        "reason": "Volume-weighted 5m momentum acceleration (fluid-flow analogy); score=+1.000, gate=0.09; after-cost candidate screen (not a forecast)",
-        "cost_gate_version": 4,
-        "signal_ts": 1796491200
-      },
-      "last_decision": "BUY_QUEUED XRP",
+      "pending": null,
+      "last_decision": "HOLD TRX",
       "missing_quote": false
     },
     {
@@ -256,60 +250,48 @@
       "position": null,
       "pending": {
         "side": "BUY",
-        "symbol": "NEAR",
-        "reason": "Momentum less empirical log-return diffusion/noise; score=+0.840, gate=0.14; after-cost candidate screen (not a forecast)",
+        "symbol": "PEPE",
+        "reason": "Momentum less empirical log-return diffusion/noise; score=+0.708, gate=0.14; after-cost candidate screen (not a forecast)",
         "cost_gate_version": 4,
-        "signal_ts": 1796491200
+        "signal_ts": 1796491500
       },
-      "last_decision": "BUY_QUEUED NEAR",
+      "last_decision": "BUY_QUEUED PEPE",
       "missing_quote": false
     },
     {
       "group": "research",
       "name": "GEOMETRIC_DIVERSITY",
       "initial": 10.0,
-      "cash": 9.96203732,
-      "equity": 9.96203732,
-      "gross_equity": 9.96203732,
-      "pnl": -0.03796268,
-      "pnl_pct": -0.37963,
+      "cash": 8.96583359,
+      "equity": 9.94133484,
+      "gross_equity": 9.95166636,
+      "pnl": -0.05866516,
+      "pnl_pct": -0.58665,
       "realised": -0.03796268,
-      "unrealised_estimate": -0.0,
+      "unrealised_estimate": -0.02070249,
       "closed": 5,
       "wins": 1,
-      "position": null,
-      "pending": {
-        "side": "BUY",
-        "symbol": "XRP",
-        "reason": "Cross-asset decorrelation penalty (sphere-packing analogy); score=+1.000, gate=0.14; after-cost candidate screen (not a forecast)",
-        "cost_gate_version": 4,
-        "signal_ts": 1796491200
-      },
-      "last_decision": "BUY_QUEUED XRP",
+      "position": "XRP",
+      "pending": null,
+      "last_decision": "FILLED_BUY XRP",
       "missing_quote": false
     },
     {
       "group": "research",
       "name": "ERROR_CODE_CONSENSUS",
       "initial": 10.0,
-      "cash": 9.93549652,
-      "equity": 9.93549652,
-      "gross_equity": 9.93549652,
-      "pnl": -0.06450348,
-      "pnl_pct": -0.64503,
+      "cash": 8.94194687,
+      "equity": 9.91484919,
+      "gross_equity": 9.92515319,
+      "pnl": -0.08515081,
+      "pnl_pct": -0.85151,
       "realised": -0.06450348,
-      "unrealised_estimate": 0.0,
+      "unrealised_estimate": -0.02064733,
       "closed": 8,
       "wins": 1,
-      "position": null,
-      "pending": {
-        "side": "BUY",
-        "symbol": "XRP",
-        "reason": "Agreement across three return horizons (code redundancy analogy); score=+1.000, gate=0.14; after-cost candidate screen (not a forecast)",
-        "cost_gate_version": 4,
-        "signal_ts": 1796491200
-      },
-      "last_decision": "BUY_QUEUED XRP",
+      "position": "XRP",
+      "pending": null,
+      "last_decision": "FILLED_BUY XRP",
       "missing_quote": false
     },
     {
@@ -328,12 +310,12 @@
       "position": null,
       "pending": {
         "side": "BUY",
-        "symbol": "NEAR",
+        "symbol": "PEPE",
         "reason": "Relative-strength shock in asset co-movement graph; score=+1.000, gate=0.09; after-cost candidate screen (not a forecast)",
         "cost_gate_version": 4,
-        "signal_ts": 1796491200
+        "signal_ts": 1796491500
       },
-      "last_decision": "BUY_QUEUED NEAR",
+      "last_decision": "BUY_QUEUED PEPE",
       "missing_quote": false
     },
     {
@@ -351,31 +333,25 @@
       "wins": 0,
       "position": null,
       "pending": null,
-      "last_decision": "HOLD XRP",
+      "last_decision": "HOLD LINK",
       "missing_quote": false
     },
     {
       "group": "research",
       "name": "FREQTRADE_STYLE",
       "initial": 10.0,
-      "cash": 9.93774734,
-      "equity": 9.93774734,
-      "gross_equity": 9.93774734,
-      "pnl": -0.06225266,
-      "pnl_pct": -0.62253,
+      "cash": 8.94397261,
+      "equity": 9.91709533,
+      "gross_equity": 9.92740167,
+      "pnl": -0.08290467,
+      "pnl_pct": -0.82905,
       "realised": -0.06225266,
-      "unrealised_estimate": -0.0,
+      "unrealised_estimate": -0.02065201,
       "closed": 8,
       "wins": 1,
-      "position": null,
-      "pending": {
-        "side": "BUY",
-        "symbol": "XRP",
-        "reason": "Own EMA/momentum trend score inspired by Freqtrade strategy testing; score=+1.000, gate=0.14; after-cost candidate screen (not a forecast)",
-        "cost_gate_version": 4,
-        "signal_ts": 1796491200
-      },
-      "last_decision": "BUY_QUEUED XRP",
+      "position": "XRP",
+      "pending": null,
+      "last_decision": "FILLED_BUY XRP",
       "missing_quote": false
     },
     {
@@ -394,12 +370,12 @@
       "position": null,
       "pending": {
         "side": "BUY",
-        "symbol": "NEAR",
+        "symbol": "PEPE",
         "reason": "Cross-sectional factor rank concept inspired by Microsoft Qlib; score=+0.900, gate=0.09; after-cost candidate screen (not a forecast)",
         "cost_gate_version": 4,
-        "signal_ts": 1796491200
+        "signal_ts": 1796491500
       },
-      "last_decision": "BUY_QUEUED NEAR",
+      "last_decision": "BUY_QUEUED PEPE",
       "missing_quote": false
     },
     {
@@ -424,24 +400,18 @@
       "group": "research",
       "name": "LEAN_EVENT",
       "initial": 10.0,
-      "cash": 9.9492072,
-      "equity": 9.9492072,
-      "gross_equity": 9.9492072,
-      "pnl": -0.0507928,
-      "pnl_pct": -0.50793,
+      "cash": 8.95428648,
+      "equity": 9.92853137,
+      "gross_equity": 9.93884959,
+      "pnl": -0.07146863,
+      "pnl_pct": -0.71469,
       "realised": -0.0507928,
-      "unrealised_estimate": 0.0,
+      "unrealised_estimate": -0.02067583,
       "closed": 7,
       "wins": 1,
-      "position": null,
-      "pending": {
-        "side": "BUY",
-        "symbol": "XRP",
-        "reason": "Event-driven completed-candle confirmation (LEAN-inspired); score=+1.000, gate=0.14; after-cost candidate screen (not a forecast)",
-        "cost_gate_version": 4,
-        "signal_ts": 1796491200
-      },
-      "last_decision": "BUY_QUEUED XRP",
+      "position": "XRP",
+      "pending": null,
+      "last_decision": "FILLED_BUY XRP",
       "missing_quote": false
     },
     {
@@ -460,12 +430,12 @@
       "position": null,
       "pending": {
         "side": "BUY",
-        "symbol": "XRP",
+        "symbol": "XLM",
         "reason": "Deterministic volatility regime guard (NautilusTrader-inspired); score=+1.000, gate=0.14; after-cost candidate screen (not a forecast)",
         "cost_gate_version": 4,
-        "signal_ts": 1796491200
+        "signal_ts": 1796491500
       },
-      "last_decision": "BUY_QUEUED XRP",
+      "last_decision": "BUY_QUEUED XLM",
       "missing_quote": false
     }
   ],
@@ -477,12 +447,12 @@
     "main_status": "HEALTHY: paper trading on completed Kraken candles",
     "research_status": "OK"
   },
-  "last_candle_main": 1796491200,
-  "last_candle_research": 1796491200,
-  "total_open": 0,
-  "total_queued": 9,
+  "last_candle_main": 1796491500,
+  "last_candle_research": 1796491500,
+  "total_open": 4,
+  "total_queued": 4,
   "total_completed": 196,
-  "saved_fills": 392,
+  "saved_fills": 396,
   "specialist_reviews": 640,
   "news_scouts": 8,
   "execution_cost_study": {
@@ -518,7 +488,7 @@
   "actual_trigger_event": "workflow_dispatch",
   "schedule_confirmed": true,
   "last_schedule_run": "2026-12-03T16:30:58.751164+00:00",
-  "github_run_id": "47547735201",
+  "github_run_id": "47548201116",
   "valuation_note": "Simulated paper equity at closed-candle prices including hypothetical future sell fee and slippage, NOT an executable quote.",
   "overnight": {
     "date": "2026-12-04",
@@ -546,33 +516,33 @@
         "status": "PAPER_ONLY",
         "started_at": "2026-10-30T22:21:37.361980+00:00",
         "entry_mid": 76586.0,
-        "current_mid": 44593.5,
+        "current_mid": 44350.8,
         "start": 10.0,
-        "equity": 5.738672,
-        "pnl": -4.261328,
-        "return_pct": -42.6133,
+        "equity": 5.707439,
+        "pnl": -4.292561,
+        "return_pct": -42.9256,
         "holding": "buy-and-hold; hypothetical sale costs included"
       },
       "ETH": {
         "status": "PAPER_ONLY",
         "started_at": "2026-10-30T22:21:37.361980+00:00",
         "entry_mid": 2230.44,
-        "current_mid": 1350.46,
+        "current_mid": 1355.21,
         "start": 10.0,
-        "equity": 5.967335,
-        "pnl": -4.032665,
-        "return_pct": -40.3266,
+        "equity": 5.988324,
+        "pnl": -4.011676,
+        "return_pct": -40.1168,
         "holding": "buy-and-hold; hypothetical sale costs included"
       },
       "SOL": {
         "status": "PAPER_ONLY",
         "started_at": "2026-10-30T22:21:37.361980+00:00",
         "entry_mid": 95.3,
-        "current_mid": 56.99,
+        "current_mid": 56.79,
         "start": 10.0,
-        "equity": 5.893795,
-        "pnl": -4.106205,
-        "return_pct": -41.0621,
+        "equity": 5.873111,
+        "pnl": -4.126889,
+        "return_pct": -41.2689,
         "holding": "buy-and-hold; hypothetical sale costs included"
       }
     },
@@ -592,22 +562,22 @@
       "ETH",
       "SOL"
     ],
-    "candle_utc": 1796491200,
-    "at": "2026-12-05T17:25:40.303947+00:00",
-    "balance": 17.599802,
-    "pnl": -12.400198,
+    "candle_utc": 1796491500,
+    "at": "2026-12-05T17:30:43.009841+00:00",
+    "balance": 17.568874,
+    "pnl": -12.431126,
     "coins": {
-      "BTC": 5.738672,
-      "ETH": 5.967335,
-      "SOL": 5.893795
+      "BTC": 5.707439,
+      "ETH": 5.988324,
+      "SOL": 5.873111
     },
     "entries": {
       "BTC": "2026-10-30T22:21:37.361980+00:00",
       "ETH": "2026-10-30T22:21:37.361980+00:00",
       "SOL": "2026-10-30T22:21:37.361980+00:00"
     },
-    "observations": 8140,
-    "last_move_usd": 0.497427
+    "observations": 8141,
+    "last_move_usd": -0.030928
   },
   "pilot_evidence": {
     "mode": "PAPER_ONLY",
@@ -619,8 +589,8 @@
     "status": "OBSERVING",
     "start": "2026-11-02T17:27:33.767629+00:00",
     "start_candle_utc": 1793640000,
-    "portfolio_equity": 194.294439,
-    "portfolio_since_pilot_start": -14.604802,
+    "portfolio_equity": 194.211762,
+    "portfolio_since_pilot_start": -14.687479,
     "research_holdout_start_utc": 1793899200,
     "minimum_for_review": "72h prospective calibration then 7 days + 30 after-cost independent closes per rule; compare BTC/ETH/SOL buy-hold, fees, drawdown",
     "auto_promote": false,
