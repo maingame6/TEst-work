@@ -2,15 +2,15 @@
 
 **Paper accounts only. No real balance, profit or exchange execution.**
 
-Checked: 2026-12-05T18:00:48.177036+00:00 (Europe/Dublin)
+Checked: 2026-12-05T18:05:41.840141+00:00 (Europe/Dublin)
 
 GitHub trigger: workflow_dispatch; independently scheduled trading CONFIRMED
 Last genuine scheduled execution: 2026-12-03T16:30:58.751164+00:00
 
-**Starting paper money $210.00 · Current estimated liquidation $194.2062 · P&L $-15.7938 (-7.52%)**
+**Starting paper money $210.00 · Current estimated liquidation $194.1944 · P&L $-15.8056 (-7.53%)**
 
-Realised $-15.7056; unrealised after estimated future sale costs $-0.0883.
-Open: 4; queued: 4; closed: 196; paper fills in current JSON: 396.
+Realised $-15.8056; unrealised after estimated future sale costs $-0.0000.
+Open: 0; queued: 0; closed: 200; paper fills in current JSON: 400.
 
 Overnight status: MORNING_RECORDED
 
@@ -26,10 +26,10 @@ New paper fills since session started: 0.
 ## Price prediction versus trading costs
 
 Estimated price move needed just to break even on a round trip: **2.122%** (0.80% Kraken Tier 1 taker fee + 0.25% estimated slippage **on each side**).
-Gross-versus-net attribution available on 182 of 196 cached closed trades; earlier records are honestly marked unavailable.
-Attributed gross market movement P&L: $-2.153837;
-Attributed fees + slippage drag: $13.438510;
-Attributed net profit/loss: $-15.592348.
+Gross-versus-net attribution available on 186 of 200 cached closed trades; earlier records are honestly marked unavailable.
+Attributed gross market movement P&L: $-2.171344;
+Attributed fees + slippage drag: $13.521005;
+Attributed net profit/loss: $-15.692348.
 Gross winners: 100; after-cost winners: 15; gross winners turned into losses by execution friction: 85.
 Historical older fills were at lower assumed fees; aggregate lifetime return is mixed-policy. V4-only prospective sample is the primary evidence.
 Stress scenario: 0.80% taker fee + 0.50% slippage EACH WAY; break even 2.634%.
@@ -41,7 +41,7 @@ Do not claim profitability until fresh after-cost trades demonstrate out-of-samp
 | Portfolio | Start USD | Current USD | P&L USD | Realised USD | Closed | Open |
 |---|---:|---:|---:|---:|---:|---:|
 | Original ten traders | 100.00 | 84.7921 | -15.2079 | -15.2079 | 137 | 0 |
-| Eleven maths/OSS traders | 110.00 | 109.4140 | -0.5860 | -0.4977 | 59 | 4 |
+| Eleven maths/OSS traders | 110.00 | 109.4023 | -0.5977 | -0.5977 | 63 | 0 |
 
 ## Buy-and-hold benchmarks (not part of $210)
 
@@ -49,9 +49,9 @@ Three additional $10 paper references start at their FIRST verified mid-price an
 
 | Asset | First observed UTC | Paper benchmark value | Benchmark after-cost P&L |
 |---|---|---:|---:|
-| BTC | 2026-10-30T22:21:37.361980+00:00 | $5.7073 | $-4.2927 |
-| ETH | 2026-10-30T22:21:37.361980+00:00 | $5.9896 | $-4.0104 |
-| SOL | 2026-10-30T22:21:37.361980+00:00 | $5.8835 | $-4.1165 |
+| BTC | 2026-10-30T22:21:37.361980+00:00 | $5.6863 | $-4.3137 |
+| ETH | 2026-10-30T22:21:37.361980+00:00 | $5.9707 | $-4.0293 |
+| SOL | 2026-10-30T22:21:37.361980+00:00 | $5.8762 | $-4.1238 |
 
 ## 21-agent leaderboard
 
@@ -64,11 +64,11 @@ Three additional $10 paper references start at their FIRST verified mid-price an
 | 5 | GRAPH_COHERENCE | research | 9.9467 | -0.0533 | -0.0533 | 7 | cash |
 | 6 | QLIB_STYLE | research | 9.9467 | -0.0533 | -0.0533 | 7 | cash |
 | 7 | NAUTILUS_REGIME | research | 9.9430 | -0.0570 | -0.0570 | 8 | cash |
-| 8 | GEOMETRIC_DIVERSITY | research | 9.9399 | -0.0601 | -0.0380 | 5 | XRP |
+| 8 | GEOMETRIC_DIVERSITY | research | 9.9370 | -0.0630 | -0.0630 | 6 | cash |
 | 9 | FLUID_VISCOSITY | research | 9.9312 | -0.0688 | -0.0688 | 4 | cash |
-| 10 | LEAN_EVENT | research | 9.9271 | -0.0729 | -0.0508 | 7 | XRP |
-| 11 | FREQTRADE_STYLE | research | 9.9157 | -0.0843 | -0.0623 | 8 | XRP |
-| 12 | ERROR_CODE_CONSENSUS | research | 9.9135 | -0.0865 | -0.0645 | 8 | XRP |
+| 10 | LEAN_EVENT | research | 9.9242 | -0.0758 | -0.0758 | 8 | cash |
+| 11 | FREQTRADE_STYLE | research | 9.9128 | -0.0872 | -0.0872 | 9 | cash |
+| 12 | ERROR_CODE_CONSENSUS | research | 9.9105 | -0.0895 | -0.0895 | 9 | cash |
 | 13 | MEME HUNTER | main | 9.6586 | -0.3414 | -0.3414 | 6 | cash |
 | 14 | SPY | main | 9.4959 | -0.5041 | -0.5041 | 7 | cash |
 | 15 | GAMBLER | main | 9.4785 | -0.5215 | -0.5215 | 5 | cash |
@@ -81,7 +81,7 @@ Three additional $10 paper references start at their FIRST verified mid-price an
 
 ## Reliability
 
-Latest main/shadow candle timestamps: 1796493300 / 1796493300
+Latest main/shadow candle timestamps: 1796493600 / 1796493600
 Warnings: none
 CURRENT COST MODEL: 0.80% taker fee and 0.25% assumed slippage EACH WAY; includes estimated liquidation on positions. Historical earlier fills retain V3 assumptions; overall P&L is MIXED-COST, not a V4-only backtest.
 Source of truth: portfolio_report.json, combined_equity.csv, overnight_sessions.json, trades.csv, shadow_trades.csv.

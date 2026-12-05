@@ -3,11 +3,11 @@
 **Status:** COLLECTING_WITH_GAPS (not an earnings claim)
 **Policy:** COST_GATE_V4_KRAKEN_TAKER / paper only
 **Start:** 2026-10-31T23:24:36.636109+00:00
-**Coverage:** 8638 / 10017 actual closed-candle decisions = 86.233%
+**Coverage:** 8639 / 10018 actual closed-candle decisions = 86.235%
 **Missing five-minute decisions:** 1379
 **Largest observed interval:** 550.0 minutes
-**Evidence duration:** 34.778 days (require 7)
-**V4 policy-window paper balance delta:** $-14.674422 (legacy holdings may affect it)
+**Evidence duration:** 34.781 days (require 7)
+**V4 policy-window paper balance delta:** $-14.686145 (legacy holdings may affect it)
 **Review prerequisites:** >=99% coverage and >=30 post-policy exits PER strategy; held-out after-cost superiority still unproven.
 
 ## New completed trades since this policy started
@@ -24,14 +24,14 @@
 - SHOCKWAVE: 3 (sample NOT ready)
 - FLUID_ADVECTION: 1 (sample NOT ready)
 - FLUID_VISCOSITY: 3 (sample NOT ready)
-- GEOMETRIC_DIVERSITY: 3 (sample NOT ready)
-- ERROR_CODE_CONSENSUS: 4 (sample NOT ready)
+- GEOMETRIC_DIVERSITY: 4 (sample NOT ready)
+- ERROR_CODE_CONSENSUS: 5 (sample NOT ready)
 - GRAPH_COHERENCE: 3 (sample NOT ready)
 - LATTICE_ANALOG: 0 (sample NOT ready)
-- FREQTRADE_STYLE: 4 (sample NOT ready)
+- FREQTRADE_STYLE: 5 (sample NOT ready)
 - QLIB_STYLE: 3 (sample NOT ready)
 - HUMMINGBOT_FRICTION: 0 (sample NOT ready)
-- LEAN_EVENT: 4 (sample NOT ready)
+- LEAN_EVENT: 5 (sample NOT ready)
 - NAUTILUS_REGIME: 4 (sample NOT ready)
 
 No gaps or profits have been fabricated. No real orders are placed.
