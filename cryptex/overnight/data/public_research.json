@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-05T07:30:39.684406+00:00",
+  "checked_at": "2026-12-05T08:30:41.552896+00:00",
   "scouts": [
     {
       "source": "CRYPTODESK",
@@ -40,9 +40,8 @@
     {
       "source": "SEARCH_RADAR",
       "purpose": "public indexed crypto headlines",
-      "status": "UNAVAILABLE",
-      "items": 0,
-      "error": "HTTPError:HTTP Error 429: Too Many Requests"
+      "status": "OK",
+      "items": 18
     },
     {
       "source": "PUBLIC_FORUM",
@@ -53,6 +52,39 @@
     }
   ],
   "articles": [
+    {
+      "id": "5ca205971ec77fb7",
+      "source": "COINTELEGRAPH",
+      "title": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
+      "url": "https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published_at": "2026-12-05T07:46:00+00:00",
+      "first_observed_at": "2026-12-05T08:30:41.552896+00:00",
+      "sentiment": "NEUTRAL",
+      "score": 0,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
+    {
+      "id": "4fa789ecd9a593e2",
+      "source": "SEARCH_RADAR",
+      "title": "Elon Musk agrees Bitcoin can recover from crash - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUm95MXd5NEI1c3lidUxCc3gyZVhpRUJ5RHVXYzhVNGlVUkhTcDh1dkRkUmNHVDFZZEg5ZFpOQVVLa2kxNGJCWDFNSHNYUWZlTW54U2JMUUlMWEw0TnUwV0pjRnZVbDB2MEMtTG9YMEphcDBMU2VxZlF3bkI5MXhaem9MSVlGMENLX0tYZTAwZ01mZjBMcWhRN2lxajZyQQ?oc=5",
+      "published_at": "2026-12-05T06:28:00+00:00",
+      "first_observed_at": "2026-12-05T08:30:41.552896+00:00",
+      "sentiment": "NEGATIVE",
+      "score": -1,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
+    {
+      "id": "f758c9410afc0732",
+      "source": "SEARCH_RADAR",
+      "title": "Crypto Sell-off Today – How Low Can Bitcoin Price Go? - Coinpedia",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVzVZcVk2ZWRINWRLUTBBYjZEN3lNbmNpenNUZ1d3NEZkc25MVVJ2S1F1aVZ3WXUwaU80em5hSGtIWk1BUzhiV1pHZXNxd0l3dEJ6Mmt6MFVSS0NVTzdDRXBlQmoxSUFYWE81a2MxSjF1N0RLRVhLdU9JSTM0Uy0xOWJxNzHSAYoBQVVfeXFMT3RqY1JlRXM4UmdsOHpySjd0enZoQmZsSFVvaVlOSXFMS1Ayb0dTa0JMd3VaOEFWaFNiOUpsNHlzdTlLb2ZjRWJTNWZvVDRoMlRHTkN3aS1kdWNjSzhhOXVmRlhDMXlGRUNzX0wyNFBkZ2E3TXRLVFFtel9CY1J3dlJWSmY3TDQzR213?oc=5",
+      "published_at": "2026-12-05T07:24:05+00:00",
+      "first_observed_at": "2026-12-05T08:30:41.552896+00:00",
+      "sentiment": "NEUTRAL",
+      "score": 0,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
     {
       "id": "b48234f5d65a0968",
       "source": "THE_BLOCK",
@@ -2769,45 +2801,12 @@
       "sentiment": "NEUTRAL",
       "score": 0,
       "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "9de4a37d30583c55",
-      "source": "SEARCH_RADAR",
-      "title": "Crypto prices plunge on concerns that AI could undermine digital security - NBC News",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYmhfcGlYLUdtZWxMbW96UXZYVGItQXFBSlE2S0VlcVRCQVF2X3c3dThSTDlCVDJUck9WZzdsMVJnUk5vLXppTFJtLTk4LTRSbVFvNmhJcXc1Vk10UjE5c3RIUlhRMjA3MVR1dUlmektsTXRxYndPSXhqcGJEdHk0WkpQT3NzSlVSSE85QndBTTg?oc=5",
-      "published_at": "2026-12-03T15:35:03+00:00",
-      "first_observed_at": "2026-12-03T16:50:53.372576+00:00",
-      "sentiment": "NEUTRAL",
-      "score": 0,
-      "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "44b63cbebe05430e",
-      "source": "SEARCH_RADAR",
-      "title": "Bitcoin Prices Fall After Quantum Computing Warnings - PYMNTS.com",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZUJSaEY1S3NKX3RhU3hjdzR4UzFGX3k2YmJHOHhXTUluN3BxYlE4dXAyQV9YWTN1N3drNVloOVg0VVlBZy1JcGhSTDAwcmdyWEpRUWhIZzFkdEQyYlBmb3B6cHAwd3kzaUgwU0ZvMzVrVjFONjQ3Y3M1SjJFRVJNaXJtU0owOUdacTQwSHdkN3dPcGxGQmpHZEdPRzQ?oc=5",
-      "published_at": "2026-12-03T15:31:20+00:00",
-      "first_observed_at": "2026-12-03T16:50:53.372576+00:00",
-      "sentiment": "NEUTRAL",
-      "score": 0,
-      "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "a88f661d76ad5c5b",
-      "source": "SEARCH_RADAR",
-      "title": "StarkWare pitches quantum-resistant 'vault' to replace Ethereum as Starknet's settlement layer - The Block",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPbHpmQTBLSkxPMHo5M0hsbHU1VHd3eXhGQU1LLWE5YUlhU1podFdRZHRSWF9fQW5SU0hNd09wQlRfTG5kWWxaOTgxek42cDR0Zi1YNnUyS2xINlRtdllCd0hRQnZWSHdhNjM1R25GeVZGS0ZNbG9SaDJsbC1XN3JIWGFiME5CU0ZJUGZIZEhzWFpQSUg0eUFhUVRtRUtIZk1fMDlKeVBYUU10cTgxWU43SkRzVlVwOGpaekpWVDFnNzJZQlYzVmphcmdCQzJtZUZmN2sxMHRxZUtabUk?oc=5",
-      "published_at": "2026-12-03T16:30:00+00:00",
-      "first_observed_at": "2026-12-03T16:50:53.372576+00:00",
-      "sentiment": "NEUTRAL",
-      "score": 0,
-      "classifier": "transparent keyword baseline; uncalibrated"
     }
   ],
   "paper_only": true,
   "access": "public sources only; legal disclosures only",
   "policy": "News is research-only; no news-triggered real-money or paper trades",
   "classifier": "transparent untrained keyword baseline, NOT an AI model",
-  "sources_up": 6,
+  "sources_up": 7,
   "sources_total": 8
 }
