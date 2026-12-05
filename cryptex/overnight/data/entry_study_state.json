@@ -1,43 +1,36 @@
 {
   "schema": 2,
   "mode": "PAPER_ONLY",
-  "last_ts": 1796466600,
+  "last_ts": 1796466900,
   "first_ts": 1793488500,
-  "observed_candles": 8549,
-  "signals": [],
-  "open": [
+  "observed_candles": 8550,
+  "signals": [
     {
       "gate": "LOW_HURDLE_CONTROL",
-      "symbol": "XLM",
-      "signal_ts": 1796464800,
-      "entry_ts": 1796465100,
-      "entry_mid": 0.107649,
-      "exit_ts": 1796466900
+      "symbol": "SOL",
+      "signal_ts": 1796466900,
+      "observed_move": 0.00911162
     },
     {
       "gate": "LOW_HURDLE_CONTROL",
       "symbol": "AAVE",
-      "signal_ts": 1796464800,
-      "entry_ts": 1796465100,
-      "entry_mid": 76.79,
-      "exit_ts": 1796466900
+      "signal_ts": 1796466900,
+      "observed_move": 0.00862182
     },
     {
       "gate": "LOW_HURDLE_CONTROL",
-      "symbol": "ETH",
-      "signal_ts": 1796464800,
-      "entry_ts": 1796465100,
-      "entry_mid": 1404.9,
-      "exit_ts": 1796466900
+      "symbol": "PEPE",
+      "signal_ts": 1796466900,
+      "observed_move": 0.00821429
     },
     {
       "gate": "LOW_HURDLE_CONTROL",
-      "symbol": "BNB",
-      "signal_ts": 1796464800,
-      "entry_ts": 1796465100,
-      "entry_mid": 443.69,
-      "exit_ts": 1796466900
-    },
+      "symbol": "XRP",
+      "signal_ts": 1796466900,
+      "observed_move": 0.00648913
+    }
+  ],
+  "open": [
     {
       "gate": "LOW_HURDLE_CONTROL",
       "symbol": "UNI",
@@ -48,58 +41,6 @@
     }
   ],
   "trades": [
-    {
-      "gate": "LOW_HURDLE_CONTROL",
-      "symbol": "UNI",
-      "signal_ts": 1793776500,
-      "entry_ts": 1793776800,
-      "exit_ts": 1793778600,
-      "gross_return": 0.00115413,
-      "net_return": -0.0196512343,
-      "fee_drag": 0.0158120769,
-      "slippage_drag": 0.0049932874,
-      "stress_net_return": -0.0245408153,
-      "paper": true
-    },
-    {
-      "gate": "LOW_HURDLE_CONTROL",
-      "symbol": "NEAR",
-      "signal_ts": 1793776500,
-      "entry_ts": 1793776800,
-      "exit_ts": 1793778600,
-      "gross_return": 0.0084843907,
-      "net_return": -0.0124733065,
-      "fee_drag": 0.0159278499,
-      "slippage_drag": 0.0050298473,
-      "stress_net_return": -0.0173986881,
-      "paper": true
-    },
-    {
-      "gate": "LOW_HURDLE_CONTROL",
-      "symbol": "SUI",
-      "signal_ts": 1793776800,
-      "entry_ts": 1793777100,
-      "exit_ts": 1793778900,
-      "gross_return": 0.0015543466,
-      "net_return": -0.0192593347,
-      "fee_drag": 0.0158183978,
-      "slippage_drag": 0.0049952835,
-      "stress_net_return": -0.0241508704,
-      "paper": true
-    },
-    {
-      "gate": "LOW_HURDLE_CONTROL",
-      "symbol": "LINK",
-      "signal_ts": 1793777100,
-      "entry_ts": 1793777400,
-      "exit_ts": 1793779200,
-      "gross_return": 0.0036199494,
-      "net_return": -0.017236658,
-      "fee_drag": 0.0158510216,
-      "slippage_drag": 0.0050055858,
-      "stress_net_return": -0.022138282,
-      "paper": true
-    },
     {
       "gate": "LOW_HURDLE_CONTROL",
       "symbol": "SUI",
@@ -20847,42 +20788,94 @@
       "slippage_drag": 0.0049055542,
       "stress_net_return": -0.0416798525,
       "paper": true
+    },
+    {
+      "gate": "LOW_HURDLE_CONTROL",
+      "symbol": "XLM",
+      "signal_ts": 1796464800,
+      "entry_ts": 1796465100,
+      "exit_ts": 1796466900,
+      "gross_return": 4.64472e-05,
+      "net_return": -0.0207358979,
+      "fee_drag": 0.0157945823,
+      "slippage_drag": 0.0049877628,
+      "stress_net_return": -0.025620069,
+      "paper": true
+    },
+    {
+      "gate": "LOW_HURDLE_CONTROL",
+      "symbol": "AAVE",
+      "signal_ts": 1796464800,
+      "entry_ts": 1796465100,
+      "exit_ts": 1796466900,
+      "gross_return": 0.0054694622,
+      "net_return": -0.0154255807,
+      "fee_drag": 0.0158802326,
+      "slippage_drag": 0.0050148103,
+      "stress_net_return": -0.0203362375,
+      "paper": true
+    },
+    {
+      "gate": "LOW_HURDLE_CONTROL",
+      "symbol": "ETH",
+      "signal_ts": 1796464800,
+      "entry_ts": 1796465100,
+      "exit_ts": 1796466900,
+      "gross_return": 0.0065983344,
+      "net_return": -0.014320168,
+      "fee_drag": 0.0158980618,
+      "slippage_drag": 0.0050204406,
+      "stress_net_return": -0.0192363382,
+      "paper": true
+    },
+    {
+      "gate": "LOW_HURDLE_CONTROL",
+      "symbol": "BNB",
+      "signal_ts": 1796464800,
+      "entry_ts": 1796465100,
+      "exit_ts": 1796466900,
+      "gross_return": -0.0100069869,
+      "net_return": -0.0305804077,
+      "fee_drag": 0.0156357999,
+      "slippage_drag": 0.004937621,
+      "stress_net_return": -0.0354154785,
+      "paper": true
     }
   ],
   "missed_fills": 121,
   "censored_exits": 50,
   "diagnostics": {
     "V4_TAKER_STRICT": {
-      "bars": 8437,
-      "liquid_candidates": 85325,
-      "move_below_gate": 85018,
-      "volume_below_gate": 64920,
+      "bars": 8438,
+      "liquid_candidates": 85344,
+      "move_below_gate": 85037,
+      "volume_below_gate": 64923,
       "qualified": 188,
       "queued": 64
     },
     "COST_AWARE": {
-      "bars": 8437,
-      "liquid_candidates": 85325,
-      "move_below_gate": 84954,
-      "volume_below_gate": 64023,
+      "bars": 8438,
+      "liquid_candidates": 85344,
+      "move_below_gate": 84973,
+      "volume_below_gate": 64026,
       "qualified": 226,
       "queued": 81
     },
     "BALANCED_TEST": {
-      "bars": 8437,
-      "liquid_candidates": 85325,
-      "move_below_gate": 83650,
-      "volume_below_gate": 64023,
+      "bars": 8438,
+      "liquid_candidates": 85344,
+      "move_below_gate": 83669,
+      "volume_below_gate": 64026,
       "qualified": 823,
       "queued": 362
     },
     "LOW_HURDLE_CONTROL": {
-      "bars": 8437,
-      "liquid_candidates": 85325,
-      "move_below_gate": 76857,
+      "bars": 8438,
+      "liquid_candidates": 85344,
+      "move_below_gate": 76869,
       "volume_below_gate": 63048,
-      "qualified": 3100,
-      "queued": 1407
+      "qualified": 3107,
+      "queued": 1411
     }
   },
   "horizon_open": [
