@@ -1,10 +1,23 @@
 {
   "schema": 2,
   "mode": "PAPER_ONLY",
-  "last_ts": 1796509200,
+  "last_ts": 1796509500,
   "first_ts": 1793488500,
-  "observed_candles": 8679,
-  "signals": [],
+  "observed_candles": 8680,
+  "signals": [
+    {
+      "gate": "BALANCED_TEST",
+      "symbol": "XLM",
+      "signal_ts": 1796509500,
+      "observed_move": 0.01692166
+    },
+    {
+      "gate": "LOW_HURDLE_CONTROL",
+      "symbol": "XLM",
+      "signal_ts": 1796509500,
+      "observed_move": 0.01692166
+    }
+  ],
   "open": [],
   "trades": [
     {
@@ -20812,36 +20825,36 @@
   "censored_exits": 50,
   "diagnostics": {
     "V4_TAKER_STRICT": {
-      "bars": 8567,
-      "liquid_candidates": 87386,
-      "move_below_gate": 87018,
-      "volume_below_gate": 66418,
+      "bars": 8568,
+      "liquid_candidates": 87397,
+      "move_below_gate": 87029,
+      "volume_below_gate": 66427,
       "qualified": 223,
       "queued": 73
     },
     "COST_AWARE": {
-      "bars": 8567,
-      "liquid_candidates": 87386,
-      "move_below_gate": 86946,
-      "volume_below_gate": 65496,
+      "bars": 8568,
+      "liquid_candidates": 87397,
+      "move_below_gate": 86957,
+      "volume_below_gate": 65505,
       "qualified": 263,
       "queued": 91
     },
     "BALANCED_TEST": {
-      "bars": 8567,
-      "liquid_candidates": 87386,
-      "move_below_gate": 85457,
-      "volume_below_gate": 65496,
-      "qualified": 907,
-      "queued": 386
+      "bars": 8568,
+      "liquid_candidates": 87397,
+      "move_below_gate": 85467,
+      "volume_below_gate": 65505,
+      "qualified": 908,
+      "queued": 387
     },
     "LOW_HURDLE_CONTROL": {
-      "bars": 8567,
-      "liquid_candidates": 87386,
-      "move_below_gate": 78307,
-      "volume_below_gate": 64489,
-      "qualified": 3275,
-      "queued": 1453
+      "bars": 8568,
+      "liquid_candidates": 87397,
+      "move_below_gate": 78317,
+      "volume_below_gate": 64498,
+      "qualified": 3276,
+      "queued": 1454
     }
   },
   "horizon_open": [
