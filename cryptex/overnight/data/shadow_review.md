@@ -2,7 +2,7 @@
 
 **PAPER ONLY. 11 separate 10-USD shadow accounts; the main 100-USD portfolio is unchanged.**
 
-Generated: 2026-12-05T23:40:38.631931+00:00
+Generated: 2026-12-05T23:45:39.498955+00:00
 
 Portfolio risk: ACTIVE; 5% daily / 15% peak shadow loss guard
 
@@ -10,8 +10,8 @@ Public research feeds reachable: 7 / 8 (failed feeds are not replaced with guess
 
 | Shadow hypothesis | Equity USD | Closed | Wins | Realized USD | Decision |
 | --- | ---: | ---: | ---: | ---: | --- |
-| FLUID_ADVECTION | 9.9503 | 5 | 0 | -0.0497 | HOLD DOGE |
-| FLUID_VISCOSITY | 9.9312 | 4 | 0 | -0.0688 | HOLD SUI |
+| FLUID_ADVECTION | 9.9503 | 5 | 0 | -0.0497 | HOLD SUI |
+| FLUID_VISCOSITY | 9.9312 | 4 | 0 | -0.0688 | HOLD TRX |
 | GEOMETRIC_DIVERSITY | 9.9370 | 6 | 1 | -0.0630 | HOLD XLM |
 | ERROR_CODE_CONSENSUS | 9.9105 | 9 | 1 | -0.0895 | HOLD XLM |
 | GRAPH_COHERENCE | 9.9467 | 7 | 1 | -0.0533 | HOLD XLM |
@@ -19,7 +19,7 @@ Public research feeds reachable: 7 / 8 (failed feeds are not replaced with guess
 | FREQTRADE_STYLE | 9.9128 | 9 | 1 | -0.0872 | HOLD XLM |
 | QLIB_STYLE | 9.9467 | 7 | 1 | -0.0533 | HOLD XLM |
 | HUMMINGBOT_FRICTION | 10.0000 | 0 | 0 | +0.0000 | HOLD |
-| LEAN_EVENT | 9.9242 | 8 | 1 | -0.0758 | HOLD XLM |
+| LEAN_EVENT | 9.9242 | 8 | 1 | -0.0758 | HOLD SUI |
 | NAUTILUS_REGIME | 9.9430 | 8 | 1 | -0.0570 | HOLD XLM |
 
 Full orders: shadow_trades.csv; every decision: shadow_decisions.csv.
