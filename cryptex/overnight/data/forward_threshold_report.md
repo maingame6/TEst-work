@@ -6,15 +6,15 @@ Frozen at 2026-11-01T19:30:00+00:00
 
 | Candidate | Move threshold | Completed hypotheses | Mean base-cost net | Stress-cost net | Promotable |
 |---|---:|---:|---:|---:|---|
-| STRICT_232BPS | 2.322% | 58 | -2.24131% | -2.72889% | No |
-| COST_AWARE_217BPS | 2.172% | 77 | -2.00691% | -2.49566% | No |
-| BALANCED_120BPS | 1.2% | 256 | -2.08738% | -2.57573% | No |
-| CONTROL_50BPS | 0.5% | 1420 | -1.98962% | -2.47846% | No |
+| STRICT_232BPS | 2.322% | 67 | -1.96974% | -2.45867% | No |
+| COST_AWARE_217BPS | 2.172% | 88 | -1.80488% | -2.29463% | No |
+| BALANCED_120BPS | 1.2% | 269 | -2.02057% | -2.50925% | No |
+| CONTROL_50BPS | 0.5% | 1432 | -1.9799% | -2.46878% | No |
 
 Censored entries: 27
 Censored exits: 65
 Gaps: 450
-Consecutive observed market-pair intervals: 39150 of 39600 observed transitions. These are NOT missing five-minute Kraken candles.
+Consecutive observed market-pair intervals: 39165 of 39615 observed transitions. These are NOT missing five-minute Kraken candles.
 
 Cash benchmark: zero assumed. Matched buy/hold and statistically robust comparison NOT YET verified.
 Fees are published-spot-tier or labeled assumptions; actual fills unverified.
