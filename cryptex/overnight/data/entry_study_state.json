@@ -1,27 +1,21 @@
 {
   "schema": 2,
   "mode": "PAPER_ONLY",
-  "last_ts": 1796447100,
+  "last_ts": 1796447400,
   "first_ts": 1793488500,
-  "observed_candles": 8484,
+  "observed_candles": 8485,
   "signals": [
     {
-      "gate": "BALANCED_TEST",
-      "symbol": "XRP",
-      "signal_ts": 1796447100,
-      "observed_move": 0.01349169
+      "gate": "LOW_HURDLE_CONTROL",
+      "symbol": "XLM",
+      "signal_ts": 1796447400,
+      "observed_move": 0.00900867
     },
     {
       "gate": "LOW_HURDLE_CONTROL",
-      "symbol": "XRP",
-      "signal_ts": 1796447100,
-      "observed_move": 0.01349169
-    },
-    {
-      "gate": "LOW_HURDLE_CONTROL",
-      "symbol": "ETH",
-      "signal_ts": 1796447100,
-      "observed_move": 0.00753131
+      "symbol": "ADA",
+      "signal_ts": 1796447400,
+      "observed_move": 0.00599838
     }
   ],
   "open": [
@@ -40,6 +34,30 @@
       "entry_ts": 1796447100,
       "entry_mid": 2.8384,
       "exit_ts": 1796448900
+    },
+    {
+      "gate": "BALANCED_TEST",
+      "symbol": "XRP",
+      "signal_ts": 1796447100,
+      "entry_ts": 1796447400,
+      "entry_mid": 0.74066,
+      "exit_ts": 1796449200
+    },
+    {
+      "gate": "LOW_HURDLE_CONTROL",
+      "symbol": "XRP",
+      "signal_ts": 1796447100,
+      "entry_ts": 1796447400,
+      "entry_mid": 0.74066,
+      "exit_ts": 1796449200
+    },
+    {
+      "gate": "LOW_HURDLE_CONTROL",
+      "symbol": "ETH",
+      "signal_ts": 1796447100,
+      "entry_ts": 1796447400,
+      "entry_mid": 1406.22,
+      "exit_ts": 1796449200
     }
   ],
   "trades": [
@@ -20848,36 +20866,36 @@
   "censored_exits": 50,
   "diagnostics": {
     "V4_TAKER_STRICT": {
-      "bars": 8372,
-      "liquid_candidates": 84460,
-      "move_below_gate": 84153,
-      "volume_below_gate": 64272,
+      "bars": 8373,
+      "liquid_candidates": 84474,
+      "move_below_gate": 84167,
+      "volume_below_gate": 64283,
       "qualified": 188,
       "queued": 64
     },
     "COST_AWARE": {
-      "bars": 8372,
-      "liquid_candidates": 84460,
-      "move_below_gate": 84090,
-      "volume_below_gate": 63383,
+      "bars": 8373,
+      "liquid_candidates": 84474,
+      "move_below_gate": 84104,
+      "volume_below_gate": 63394,
       "qualified": 225,
       "queued": 80
     },
     "BALANCED_TEST": {
-      "bars": 8372,
-      "liquid_candidates": 84460,
-      "move_below_gate": 82804,
-      "volume_below_gate": 63383,
+      "bars": 8373,
+      "liquid_candidates": 84474,
+      "move_below_gate": 82818,
+      "volume_below_gate": 63394,
       "qualified": 817,
       "queued": 358
     },
     "LOW_HURDLE_CONTROL": {
-      "bars": 8372,
-      "liquid_candidates": 84460,
-      "move_below_gate": 76160,
-      "volume_below_gate": 62420,
-      "qualified": 3056,
-      "queued": 1384
+      "bars": 8373,
+      "liquid_candidates": 84474,
+      "move_below_gate": 76166,
+      "volume_below_gate": 62431,
+      "qualified": 3058,
+      "queued": 1386
     }
   },
   "horizon_open": [
@@ -21231,14 +21249,6 @@
       "signal_ts": 1796432700,
       "entry_ts": 1796433000,
       "entry_mid": 33.62,
-      "hold_bars": 48
-    },
-    {
-      "gate": "BALANCED_TEST",
-      "symbol": "LTC",
-      "signal_ts": 1796432700,
-      "entry_ts": 1796433000,
-      "entry_mid": 33.62,
       "hold_bars": 288
     },
     {
@@ -21544,6 +21554,14 @@
       "entry_ts": 1796444100,
       "entry_mid": 34.13,
       "hold_bars": 288
+    },
+    {
+      "gate": "LOW_HURDLE_CONTROL",
+      "symbol": "ETH",
+      "signal_ts": 1796447100,
+      "entry_ts": 1796447400,
+      "entry_mid": 1406.22,
+      "hold_bars": 48
     }
   ],
   "horizon_trades": [
@@ -34818,6 +34836,18 @@
       "gross_return": 0.0282197538,
       "net_return": 0.0068519285,
       "stress_net_return": 0.0018301605
+    },
+    {
+      "gate": "BALANCED_TEST",
+      "symbol": "LTC",
+      "signal_ts": 1796432700,
+      "entry_ts": 1796433000,
+      "exit_ts": 1796447400,
+      "hold_bars": 48,
+      "paper": true,
+      "gross_return": 0.0217132659,
+      "net_return": 0.0004806544,
+      "stress_net_return": -0.0045093363
     }
   ],
   "horizon_censored": 719
