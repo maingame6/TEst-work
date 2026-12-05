@@ -2,7 +2,7 @@
 
 **PAPER ONLY; isolated shadow measurement, not the $210 portfolio.**
 
-Last observed closed candle: 1796477400; captured candles: 8585.
+Last observed closed candle: 1796477700; captured candles: 8586.
 Missed fills: 121; censored exits: 50.
 
 Base cost: **0.80% Kraken Tier-1 taker fee + 0.25% estimated slippage per side**; stress: 0.80% fee + 0.50% slippage per side.
@@ -17,10 +17,10 @@ Base cost: **0.80% Kraken Tier-1 taker fee + 0.25% estimated slippage per side**
 ## V4 gate diagnostics (from instrumentation onward; never reconstructed)
 | Gate | Qualified candidates | Below move threshold | Below volume threshold | Queued signals | Heldout closes | Heldout avg net | Max drawdown (unit-stake) |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| V4_TAKER_STRICT | 188 | 85674 | 65350 | 64 | 58 | -1.9650% | 68.606% |
-| COST_AWARE | 226 | 85608 | 64443 | 81 | 72 | -2.0428% | 77.559% |
-| BALANCED_TEST | 825 | 84274 | 64443 | 364 | 296 | -2.1253% | 99.831% |
-| LOW_HURDLE_CONTROL | 3118 | 77396 | 63453 | 1417 | 1174 | -2.0833% | 100.000% |
+| V4_TAKER_STRICT | 188 | 85693 | 65367 | 64 | 58 | -1.9650% | 68.606% |
+| COST_AWARE | 226 | 85627 | 64460 | 81 | 72 | -2.0428% | 77.559% |
+| BALANCED_TEST | 825 | 84293 | 64460 | 364 | 296 | -2.1253% | 99.831% |
+| LOW_HURDLE_CONTROL | 3118 | 77408 | 63470 | 1417 | 1174 | -2.0833% | 100.000% |
 
 ## Fixed-duration counterfactual research (30m versus 4h and 24h)
 Only exact same-signal pairs are eligible; heldout begins at the frozen +72h timestamp.
@@ -36,7 +36,7 @@ Gaps censor long holds. Figures below are not independent across correlated symb
 | BALANCED_TEST | 4h | 188 | 47 | -1.547% | +0.324% |
 | BALANCED_TEST | 24h | 69 | 11 | -2.954% | -0.695% |
 | LOW_HURDLE_CONTROL | 4h | 572 | 96 | -2.410% | -0.239% |
-| LOW_HURDLE_CONTROL | 24h | 155 | 14 | -4.113% | -1.746% |
+| LOW_HURDLE_CONTROL | 24h | 156 | 14 | -4.113% | -1.746% |
 
 A gate only places a *research candidate*, entered on a later observed candle.
 No trade or price is backfilled. No automatic rollout to real or $210 paper strategies.
