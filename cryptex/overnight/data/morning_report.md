@@ -2,14 +2,14 @@
 
 **Paper accounts only. No real balance, profit or exchange execution.**
 
-Checked: 2026-12-05T17:40:43.072134+00:00 (Europe/Dublin)
+Checked: 2026-12-05T17:45:39.446934+00:00 (Europe/Dublin)
 
 GitHub trigger: workflow_dispatch; independently scheduled trading CONFIRMED
 Last genuine scheduled execution: 2026-12-03T16:30:58.751164+00:00
 
-**Starting paper money $210.00 · Current estimated liquidation $194.2166 · P&L $-15.7834 (-7.52%)**
+**Starting paper money $210.00 · Current estimated liquidation $194.2248 · P&L $-15.7752 (-7.51%)**
 
-Realised $-15.7056; unrealised after estimated future sale costs $-0.0779.
+Realised $-15.7056; unrealised after estimated future sale costs $-0.0696.
 Open: 4; queued: 0; closed: 196; paper fills in current JSON: 396.
 
 Overnight status: MORNING_RECORDED
@@ -41,7 +41,7 @@ Do not claim profitability until fresh after-cost trades demonstrate out-of-samp
 | Portfolio | Start USD | Current USD | P&L USD | Realised USD | Closed | Open |
 |---|---:|---:|---:|---:|---:|---:|
 | Original ten traders | 100.00 | 84.7921 | -15.2079 | -15.2079 | 137 | 0 |
-| Eleven maths/OSS traders | 110.00 | 109.4245 | -0.5755 | -0.4977 | 59 | 4 |
+| Eleven maths/OSS traders | 110.00 | 109.4327 | -0.5673 | -0.4977 | 59 | 4 |
 
 ## Buy-and-hold benchmarks (not part of $210)
 
@@ -49,9 +49,9 @@ Three additional $10 paper references start at their FIRST verified mid-price an
 
 | Asset | First observed UTC | Paper benchmark value | Benchmark after-cost P&L |
 |---|---|---:|---:|
-| BTC | 2026-10-30T22:21:37.361980+00:00 | $5.7135 | $-4.2865 |
-| ETH | 2026-10-30T22:21:37.361980+00:00 | $6.0136 | $-3.9864 |
-| SOL | 2026-10-30T22:21:37.361980+00:00 | $5.8783 | $-4.1217 |
+| BTC | 2026-10-30T22:21:37.361980+00:00 | $5.7510 | $-4.2490 |
+| ETH | 2026-10-30T22:21:37.361980+00:00 | $6.0357 | $-3.9643 |
+| SOL | 2026-10-30T22:21:37.361980+00:00 | $5.8969 | $-4.1031 |
 
 ## 21-agent leaderboard
 
@@ -63,12 +63,12 @@ Three additional $10 paper references start at their FIRST verified mid-price an
 | 4 | FLUID_ADVECTION | research | 9.9503 | -0.0497 | -0.0497 | 5 | cash |
 | 5 | GRAPH_COHERENCE | research | 9.9467 | -0.0533 | -0.0533 | 7 | cash |
 | 6 | QLIB_STYLE | research | 9.9467 | -0.0533 | -0.0533 | 7 | cash |
-| 7 | NAUTILUS_REGIME | research | 9.9430 | -0.0570 | -0.0570 | 8 | cash |
-| 8 | GEOMETRIC_DIVERSITY | research | 9.9425 | -0.0575 | -0.0380 | 5 | XRP |
-| 9 | FLUID_VISCOSITY | research | 9.9312 | -0.0688 | -0.0688 | 4 | cash |
-| 10 | LEAN_EVENT | research | 9.9297 | -0.0703 | -0.0508 | 7 | XRP |
-| 11 | FREQTRADE_STYLE | research | 9.9183 | -0.0817 | -0.0623 | 8 | XRP |
-| 12 | ERROR_CODE_CONSENSUS | research | 9.9161 | -0.0839 | -0.0645 | 8 | XRP |
+| 7 | GEOMETRIC_DIVERSITY | research | 9.9446 | -0.0554 | -0.0380 | 5 | XRP |
+| 8 | NAUTILUS_REGIME | research | 9.9430 | -0.0570 | -0.0570 | 8 | cash |
+| 9 | LEAN_EVENT | research | 9.9318 | -0.0682 | -0.0508 | 7 | XRP |
+| 10 | FLUID_VISCOSITY | research | 9.9312 | -0.0688 | -0.0688 | 4 | cash |
+| 11 | FREQTRADE_STYLE | research | 9.9204 | -0.0796 | -0.0623 | 8 | XRP |
+| 12 | ERROR_CODE_CONSENSUS | research | 9.9181 | -0.0819 | -0.0645 | 8 | XRP |
 | 13 | MEME HUNTER | main | 9.6586 | -0.3414 | -0.3414 | 6 | cash |
 | 14 | SPY | main | 9.4959 | -0.5041 | -0.5041 | 7 | cash |
 | 15 | GAMBLER | main | 9.4785 | -0.5215 | -0.5215 | 5 | cash |
@@ -81,7 +81,7 @@ Three additional $10 paper references start at their FIRST verified mid-price an
 
 ## Reliability
 
-Latest main/shadow candle timestamps: 1796492100 / 1796492100
+Latest main/shadow candle timestamps: 1796492400 / 1796492400
 Warnings: none
 CURRENT COST MODEL: 0.80% taker fee and 0.25% assumed slippage EACH WAY; includes estimated liquidation on positions. Historical earlier fills retain V3 assumptions; overall P&L is MIXED-COST, not a V4-only backtest.
 Source of truth: portfolio_report.json, combined_equity.csv, overnight_sessions.json, trades.csv, shadow_trades.csv.
