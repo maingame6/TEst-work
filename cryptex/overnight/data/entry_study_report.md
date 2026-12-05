@@ -2,7 +2,7 @@
 
 **PAPER ONLY; isolated shadow measurement, not the $210 portfolio.**
 
-Last observed closed candle: 1796430900; captured candles: 8430.
+Last observed closed candle: 1796431200; captured candles: 8431.
 Missed fills: 121; censored exits: 50.
 
 Base cost: **0.80% Kraken Tier-1 taker fee + 0.25% estimated slippage per side**; stress: 0.80% fee + 0.50% slippage per side.
@@ -17,10 +17,10 @@ Base cost: **0.80% Kraken Tier-1 taker fee + 0.25% estimated slippage per side**
 ## V4 gate diagnostics (from instrumentation onward; never reconstructed)
 | Gate | Qualified candidates | Below move threshold | Below volume threshold | Queued signals | Heldout closes | Heldout avg net | Max drawdown (unit-stake) |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| V4_TAKER_STRICT | 177 | 83297 | 63595 | 59 | 54 | -1.8357% | 63.483% |
-| COST_AWARE | 212 | 83239 | 62716 | 75 | 67 | -1.9382% | 73.260% |
-| BALANCED_TEST | 782 | 82017 | 62716 | 341 | 286 | -2.1056% | 99.822% |
-| LOW_HURDLE_CONTROL | 2985 | 75531 | 61763 | 1359 | 1155 | -2.0682% | 100.000% |
+| V4_TAKER_STRICT | 177 | 83316 | 63609 | 59 | 54 | -1.8357% | 63.483% |
+| COST_AWARE | 212 | 83258 | 62730 | 75 | 67 | -1.9382% | 73.260% |
+| BALANCED_TEST | 782 | 82036 | 62730 | 341 | 286 | -2.1056% | 99.822% |
+| LOW_HURDLE_CONTROL | 2985 | 75550 | 61777 | 1359 | 1155 | -2.0682% | 100.000% |
 
 ## Fixed-duration counterfactual research (30m versus 4h and 24h)
 Only exact same-signal pairs are eligible; heldout begins at the frozen +72h timestamp.
@@ -33,7 +33,7 @@ Gaps censor long holds. Figures below are not independent across correlated symb
 | V4_TAKER_STRICT | 24h | 15 | 5 | -3.550% | -1.360% |
 | COST_AWARE | 4h | 38 | 16 | -1.809% | +0.375% |
 | COST_AWARE | 24h | 17 | 6 | -3.180% | -1.065% |
-| BALANCED_TEST | 4h | 181 | 47 | -1.627% | +0.438% |
+| BALANCED_TEST | 4h | 182 | 47 | -1.627% | +0.438% |
 | BALANCED_TEST | 24h | 59 | 10 | -1.650% | +0.489% |
 | LOW_HURDLE_CONTROL | 4h | 571 | 96 | -2.426% | -0.230% |
 | LOW_HURDLE_CONTROL | 24h | 144 | 13 | -2.557% | -0.295% |

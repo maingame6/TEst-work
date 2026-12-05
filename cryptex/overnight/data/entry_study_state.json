@@ -1,9 +1,9 @@
 {
   "schema": 2,
   "mode": "PAPER_ONLY",
-  "last_ts": 1796430900,
+  "last_ts": 1796431200,
   "first_ts": 1793488500,
-  "observed_candles": 8430,
+  "observed_candles": 8431,
   "signals": [],
   "open": [
     {
@@ -20845,34 +20845,34 @@
   "censored_exits": 50,
   "diagnostics": {
     "V4_TAKER_STRICT": {
-      "bars": 8318,
-      "liquid_candidates": 83580,
-      "move_below_gate": 83297,
-      "volume_below_gate": 63595,
+      "bars": 8319,
+      "liquid_candidates": 83599,
+      "move_below_gate": 83316,
+      "volume_below_gate": 63609,
       "qualified": 177,
       "queued": 59
     },
     "COST_AWARE": {
-      "bars": 8318,
-      "liquid_candidates": 83580,
-      "move_below_gate": 83239,
-      "volume_below_gate": 62716,
+      "bars": 8319,
+      "liquid_candidates": 83599,
+      "move_below_gate": 83258,
+      "volume_below_gate": 62730,
       "qualified": 212,
       "queued": 75
     },
     "BALANCED_TEST": {
-      "bars": 8318,
-      "liquid_candidates": 83580,
-      "move_below_gate": 82017,
-      "volume_below_gate": 62716,
+      "bars": 8319,
+      "liquid_candidates": 83599,
+      "move_below_gate": 82036,
+      "volume_below_gate": 62730,
       "qualified": 782,
       "queued": 341
     },
     "LOW_HURDLE_CONTROL": {
-      "bars": 8318,
-      "liquid_candidates": 83580,
-      "move_below_gate": 75531,
-      "volume_below_gate": 61763,
+      "bars": 8319,
+      "liquid_candidates": 83599,
+      "move_below_gate": 75550,
+      "volume_below_gate": 61777,
       "qualified": 2985,
       "queued": 1359
     }
@@ -21149,14 +21149,6 @@
       "entry_ts": 1796409300,
       "entry_mid": 87.72,
       "hold_bars": 288
-    },
-    {
-      "gate": "BALANCED_TEST",
-      "symbol": "UNI",
-      "signal_ts": 1796416500,
-      "entry_ts": 1796416800,
-      "entry_mid": 4.0755,
-      "hold_bars": 48
     },
     {
       "gate": "LOW_HURDLE_CONTROL",
@@ -34375,6 +34367,18 @@
       "gross_return": -0.0630829937,
       "net_return": -0.082553422,
       "stress_net_return": -0.0871292724
+    },
+    {
+      "gate": "BALANCED_TEST",
+      "symbol": "UNI",
+      "signal_ts": 1796416500,
+      "entry_ts": 1796416800,
+      "exit_ts": 1796431200,
+      "hold_bars": 48,
+      "paper": true,
+      "gross_return": -0.0999877316,
+      "net_return": -0.1186912284,
+      "stress_net_return": -0.1230868382
     }
   ],
   "horizon_censored": 719
