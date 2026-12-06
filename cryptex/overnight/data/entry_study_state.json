@@ -1,9 +1,9 @@
 {
   "schema": 2,
   "mode": "PAPER_ONLY",
-  "last_ts": 1796537100,
+  "last_ts": 1796537400,
   "first_ts": 1793488500,
-  "observed_candles": 8772,
+  "observed_candles": 8773,
   "signals": [],
   "open": [],
   "trades": [
@@ -20812,34 +20812,34 @@
   "censored_exits": 50,
   "diagnostics": {
     "V4_TAKER_STRICT": {
-      "bars": 8660,
-      "liquid_candidates": 88498,
-      "move_below_gate": 88130,
-      "volume_below_gate": 67235,
+      "bars": 8661,
+      "liquid_candidates": 88508,
+      "move_below_gate": 88140,
+      "volume_below_gate": 67244,
       "qualified": 223,
       "queued": 73
     },
     "COST_AWARE": {
-      "bars": 8660,
-      "liquid_candidates": 88498,
-      "move_below_gate": 88057,
-      "volume_below_gate": 66304,
+      "bars": 8661,
+      "liquid_candidates": 88508,
+      "move_below_gate": 88067,
+      "volume_below_gate": 66313,
       "qualified": 264,
       "queued": 92
     },
     "BALANCED_TEST": {
-      "bars": 8660,
-      "liquid_candidates": 88498,
-      "move_below_gate": 86549,
-      "volume_below_gate": 66304,
+      "bars": 8661,
+      "liquid_candidates": 88508,
+      "move_below_gate": 86559,
+      "volume_below_gate": 66313,
       "qualified": 917,
       "queued": 393
     },
     "LOW_HURDLE_CONTROL": {
-      "bars": 8660,
-      "liquid_candidates": 88498,
-      "move_below_gate": 79219,
-      "volume_below_gate": 65287,
+      "bars": 8661,
+      "liquid_candidates": 88508,
+      "move_below_gate": 79228,
+      "volume_below_gate": 65295,
       "qualified": 3348,
       "queued": 1481
     }
@@ -21012,14 +21012,6 @@
       "entry_ts": 1796520300,
       "entry_mid": 0.74291,
       "hold_bars": 288
-    },
-    {
-      "gate": "LOW_HURDLE_CONTROL",
-      "symbol": "ETH",
-      "signal_ts": 1796522700,
-      "entry_ts": 1796523000,
-      "entry_mid": 1359.95,
-      "hold_bars": 48
     },
     {
       "gate": "LOW_HURDLE_CONTROL",
@@ -35714,6 +35706,18 @@
       "gross_return": -0.0102076734,
       "net_return": -0.0307769237,
       "stress_net_return": -0.0356110143
+    },
+    {
+      "gate": "LOW_HURDLE_CONTROL",
+      "symbol": "ETH",
+      "signal_ts": 1796522700,
+      "entry_ts": 1796523000,
+      "exit_ts": 1796537400,
+      "hold_bars": 48,
+      "paper": true,
+      "gross_return": 0.0215596162,
+      "net_return": 0.0003301977,
+      "stress_net_return": -0.0046590425
     }
   ],
   "horizon_censored": 814

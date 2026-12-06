@@ -2,7 +2,7 @@
 
 **PAPER ONLY. 11 separate 10-USD shadow accounts; the main 100-USD portfolio is unchanged.**
 
-Generated: 2026-12-06T06:10:35.670521+00:00
+Generated: 2026-12-06T06:15:48.246115+00:00
 
 Portfolio risk: ACTIVE; 5% daily / 15% peak shadow loss guard
 
@@ -10,7 +10,7 @@ Public research feeds reachable: 7 / 8 (failed feeds are not replaced with guess
 
 | Shadow hypothesis | Equity USD | Closed | Wins | Realized USD | Decision |
 | --- | ---: | ---: | ---: | ---: | --- |
-| FLUID_ADVECTION | 9.9503 | 5 | 0 | -0.0497 | HOLD SUI |
+| FLUID_ADVECTION | 9.9503 | 5 | 0 | -0.0497 | HOLD SOL |
 | FLUID_VISCOSITY | 9.9312 | 4 | 0 | -0.0688 | HOLD DOGE |
 | GEOMETRIC_DIVERSITY | 9.9370 | 6 | 1 | -0.0630 | HOLD DOGE |
 | ERROR_CODE_CONSENSUS | 9.9105 | 9 | 1 | -0.0895 | HOLD DOGE |
@@ -19,8 +19,8 @@ Public research feeds reachable: 7 / 8 (failed feeds are not replaced with guess
 | FREQTRADE_STYLE | 9.9128 | 9 | 1 | -0.0872 | HOLD DOGE |
 | QLIB_STYLE | 9.9467 | 7 | 1 | -0.0533 | HOLD DOGE |
 | HUMMINGBOT_FRICTION | 10.0000 | 0 | 0 | +0.0000 | HOLD |
-| LEAN_EVENT | 9.9242 | 8 | 1 | -0.0758 | HOLD ETH |
-| NAUTILUS_REGIME | 9.9430 | 8 | 1 | -0.0570 | HOLD BTC |
+| LEAN_EVENT | 9.9242 | 8 | 1 | -0.0758 | HOLD DOGE |
+| NAUTILUS_REGIME | 9.9430 | 8 | 1 | -0.0570 | HOLD DOGE |
 
 Full orders: shadow_trades.csv; every decision: shadow_decisions.csv.
 Public RSS headline archive with timestamps: public_research.json.
