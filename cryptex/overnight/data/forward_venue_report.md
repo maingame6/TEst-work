@@ -4,21 +4,21 @@
 
 This is NOT every-five-minute cross-exchange execution.
 
-Markets with genuine post-deployment observations: 645
-Distinct forward observations: 3483
+Markets with genuine post-deployment observations: 647
+Distinct forward observations: 3508
 Completed hypothetical round trips: 2
 Censored entries: 65; censored exits: 0
 
-Cash reference: 0%; fee-adjusted buy/hold markets: 23; mean after costs: -38.6326%.
+Cash reference: 0%; fee-adjusted buy/hold markets: 23; mean after costs: -39.38642%.
 Buy/hold holding periods differ and cannot establish strategy superiority.
 
 | Exchange | Markets observed | Forward observations | Completed simulations |
 |---|---:|---:|---:|
-| kraken | 29 | 821 | 2 |
-| coinbase | 397 | 991 | 0 |
-| bitstamp | 10 | 670 | 0 |
-| okx | 52 | 448 | 0 |
-| kucoin | 157 | 553 | 0 |
+| kraken | 29 | 827 | 2 |
+| coinbase | 399 | 999 | 0 |
+| bitstamp | 10 | 675 | 0 |
+| okx | 52 | 451 | 0 |
+| kucoin | 157 | 556 | 0 |
 
 | Prespecified gate | Completed | After-cost wins | Mean after costs | Stress mean | Max unit-stake DD |
 |---|---:|---:|---:|---:|---:|
