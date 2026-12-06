@@ -1,35 +1,10 @@
 {
   "schema": 2,
   "mode": "PAPER_ONLY",
-  "last_ts": 1796553000,
+  "last_ts": 1796553300,
   "first_ts": 1793488500,
-  "observed_candles": 8825,
-  "signals": [
-    {
-      "gate": "BALANCED_TEST",
-      "symbol": "BCH",
-      "signal_ts": 1796553000,
-      "observed_move": 0.01517371
-    },
-    {
-      "gate": "BALANCED_TEST",
-      "symbol": "AAVE",
-      "signal_ts": 1796553000,
-      "observed_move": 0.01274204
-    },
-    {
-      "gate": "LOW_HURDLE_CONTROL",
-      "symbol": "BCH",
-      "signal_ts": 1796553000,
-      "observed_move": 0.01517371
-    },
-    {
-      "gate": "LOW_HURDLE_CONTROL",
-      "symbol": "AAVE",
-      "signal_ts": 1796553000,
-      "observed_move": 0.01274204
-    }
-  ],
+  "observed_candles": 8826,
+  "signals": [],
   "open": [
     {
       "gate": "LOW_HURDLE_CONTROL",
@@ -54,6 +29,38 @@
       "entry_ts": 1796553000,
       "entry_mid": 0.124386,
       "exit_ts": 1796554800
+    },
+    {
+      "gate": "BALANCED_TEST",
+      "symbol": "BCH",
+      "signal_ts": 1796553000,
+      "entry_ts": 1796553300,
+      "entry_mid": 174.65,
+      "exit_ts": 1796555100
+    },
+    {
+      "gate": "BALANCED_TEST",
+      "symbol": "AAVE",
+      "signal_ts": 1796553000,
+      "entry_ts": 1796553300,
+      "entry_mid": 81.16,
+      "exit_ts": 1796555100
+    },
+    {
+      "gate": "LOW_HURDLE_CONTROL",
+      "symbol": "BCH",
+      "signal_ts": 1796553000,
+      "entry_ts": 1796553300,
+      "entry_mid": 174.65,
+      "exit_ts": 1796555100
+    },
+    {
+      "gate": "LOW_HURDLE_CONTROL",
+      "symbol": "AAVE",
+      "signal_ts": 1796553000,
+      "entry_ts": 1796553300,
+      "entry_mid": 81.16,
+      "exit_ts": 1796555100
     }
   ],
   "trades": [
@@ -20862,35 +20869,35 @@
   "censored_exits": 50,
   "diagnostics": {
     "V4_TAKER_STRICT": {
-      "bars": 8713,
-      "liquid_candidates": 89055,
-      "move_below_gate": 88687,
-      "volume_below_gate": 67635,
+      "bars": 8714,
+      "liquid_candidates": 89071,
+      "move_below_gate": 88703,
+      "volume_below_gate": 67640,
       "qualified": 223,
       "queued": 73
     },
     "COST_AWARE": {
-      "bars": 8713,
-      "liquid_candidates": 89055,
-      "move_below_gate": 88614,
-      "volume_below_gate": 66700,
+      "bars": 8714,
+      "liquid_candidates": 89071,
+      "move_below_gate": 88630,
+      "volume_below_gate": 66705,
       "qualified": 264,
       "queued": 92
     },
     "BALANCED_TEST": {
-      "bars": 8713,
-      "liquid_candidates": 89055,
-      "move_below_gate": 87101,
-      "volume_below_gate": 66700,
-      "qualified": 921,
+      "bars": 8714,
+      "liquid_candidates": 89071,
+      "move_below_gate": 87116,
+      "volume_below_gate": 66705,
+      "qualified": 922,
       "queued": 397
     },
     "LOW_HURDLE_CONTROL": {
-      "bars": 8713,
-      "liquid_candidates": 89055,
-      "move_below_gate": 79674,
-      "volume_below_gate": 65676,
-      "qualified": 3395,
+      "bars": 8714,
+      "liquid_candidates": 89071,
+      "move_below_gate": 79688,
+      "volume_below_gate": 65681,
+      "qualified": 3397,
       "queued": 1503
     }
   },
@@ -21198,6 +21205,54 @@
       "entry_ts": 1796553000,
       "entry_mid": 0.124386,
       "hold_bars": 48
+    },
+    {
+      "gate": "BALANCED_TEST",
+      "symbol": "BCH",
+      "signal_ts": 1796553000,
+      "entry_ts": 1796553300,
+      "entry_mid": 174.65,
+      "hold_bars": 48
+    },
+    {
+      "gate": "BALANCED_TEST",
+      "symbol": "BCH",
+      "signal_ts": 1796553000,
+      "entry_ts": 1796553300,
+      "entry_mid": 174.65,
+      "hold_bars": 288
+    },
+    {
+      "gate": "BALANCED_TEST",
+      "symbol": "AAVE",
+      "signal_ts": 1796553000,
+      "entry_ts": 1796553300,
+      "entry_mid": 81.16,
+      "hold_bars": 48
+    },
+    {
+      "gate": "BALANCED_TEST",
+      "symbol": "AAVE",
+      "signal_ts": 1796553000,
+      "entry_ts": 1796553300,
+      "entry_mid": 81.16,
+      "hold_bars": 288
+    },
+    {
+      "gate": "LOW_HURDLE_CONTROL",
+      "symbol": "AAVE",
+      "signal_ts": 1796553000,
+      "entry_ts": 1796553300,
+      "entry_mid": 81.16,
+      "hold_bars": 48
+    },
+    {
+      "gate": "LOW_HURDLE_CONTROL",
+      "symbol": "AAVE",
+      "signal_ts": 1796553000,
+      "entry_ts": 1796553300,
+      "entry_mid": 81.16,
+      "hold_bars": 288
     }
   ],
   "horizon_trades": [
