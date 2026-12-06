@@ -2,9 +2,9 @@
 
 **PAPER RESEARCH ONLY. No orders and no changes to the $210 experiment.**
 
-Recorded 5724 symbol-hours, 4068 missing.
+Recorded 5736 symbol-hours, 4068 missing.
 Research-only: 28 signal families x 3 windows = 84 fixed candidates across 12 symbols.
-Closed 7623 hypothetical outcomes; censored 8705.
+Closed 7626 hypothetical outcomes; censored 8705.
 Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 
 | Candidate | Closed | Wins after fees | Mean net % | Stress net % | Holdout |
@@ -17,7 +17,7 @@ Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 | aroon_uptrend_8 | 112 | 15 | -3.3785 | -3.8604 | 112 |
 | atr_pullback_16 | 146 | 32 | -3.4800 | -3.9615 | 146 |
 | atr_pullback_32 | 137 | 28 | -3.6764 | -4.1568 | 137 |
-| atr_pullback_8 | 145 | 29 | -3.6191 | -4.0998 | 145 |
+| atr_pullback_8 | 146 | 30 | -3.5602 | -4.0412 | 146 |
 | bollinger_breakout_16 | 45 | 2 | -3.4396 | -3.9212 | 45 |
 | bollinger_breakout_32 | 36 | 0 | -4.5424 | -5.0185 | 36 |
 | bollinger_breakout_8 | 44 | 1 | -3.6909 | -4.1713 | 44 |
@@ -41,7 +41,7 @@ Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 | efficiency_trend_8 | 94 | 12 | -3.2181 | -3.7008 | 94 |
 | ema_trend_16 | 76 | 13 | -3.1429 | -3.6260 | 76 |
 | ema_trend_32 | 55 | 5 | -4.2492 | -4.7268 | 55 |
-| ema_trend_8 | 87 | 15 | -3.5720 | -4.0530 | 87 |
+| ema_trend_8 | 88 | 16 | -3.4451 | -3.9267 | 88 |
 | keltner_breakout_16 | 43 | 1 | -4.3905 | -4.8674 | 43 |
 | keltner_breakout_32 | 42 | 2 | -3.9696 | -4.4485 | 42 |
 | keltner_breakout_8 | 14 | 0 | -7.2415 | -7.7041 | 14 |
@@ -54,7 +54,7 @@ Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 | macd_trend_16 | 86 | 10 | -3.0086 | -3.4924 | 86 |
 | macd_trend_32 | 86 | 10 | -3.0086 | -3.4924 | 86 |
 | macd_trend_8 | 86 | 10 | -3.0086 | -3.4924 | 86 |
-| mfi_recovery_16 | 113 | 23 | -3.4640 | -3.9454 | 113 |
+| mfi_recovery_16 | 114 | 24 | -3.2985 | -3.7808 | 114 |
 | mfi_recovery_32 | 89 | 17 | -3.8929 | -4.3722 | 89 |
 | mfi_recovery_8 | 139 | 33 | -3.2184 | -3.7012 | 139 |
 | momentum_16 | 89 | 19 | -3.5373 | -4.0184 | 89 |
