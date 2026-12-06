@@ -1,27 +1,39 @@
 {
   "schema": 2,
   "mode": "PAPER_ONLY",
-  "last_ts": 1796570400,
+  "last_ts": 1796570700,
   "first_ts": 1793488500,
-  "observed_candles": 8883,
+  "observed_candles": 8884,
   "signals": [
     {
+      "gate": "V4_TAKER_STRICT",
+      "symbol": "DOGE",
+      "signal_ts": 1796570700,
+      "observed_move": 0.02564638
+    },
+    {
+      "gate": "COST_AWARE",
+      "symbol": "DOGE",
+      "signal_ts": 1796570700,
+      "observed_move": 0.02564638
+    },
+    {
       "gate": "BALANCED_TEST",
-      "symbol": "ADA",
-      "signal_ts": 1796570400,
-      "observed_move": 0.01400814
+      "symbol": "AVAX",
+      "signal_ts": 1796570700,
+      "observed_move": 0.01596877
     },
     {
-      "gate": "LOW_HURDLE_CONTROL",
-      "symbol": "ADA",
-      "signal_ts": 1796570400,
-      "observed_move": 0.01400814
+      "gate": "BALANCED_TEST",
+      "symbol": "XRP",
+      "signal_ts": 1796570700,
+      "observed_move": 0.01583837
     },
     {
-      "gate": "LOW_HURDLE_CONTROL",
-      "symbol": "LTC",
-      "signal_ts": 1796570400,
-      "observed_move": 0.01142514
+      "gate": "BALANCED_TEST",
+      "symbol": "BTC",
+      "signal_ts": 1796570700,
+      "observed_move": 0.0141063
     }
   ],
   "open": [
@@ -56,6 +68,30 @@
       "entry_ts": 1796570400,
       "entry_mid": 2.9702,
       "exit_ts": 1796572200
+    },
+    {
+      "gate": "BALANCED_TEST",
+      "symbol": "ADA",
+      "signal_ts": 1796570400,
+      "entry_ts": 1796570700,
+      "entry_mid": 0.129836,
+      "exit_ts": 1796572500
+    },
+    {
+      "gate": "LOW_HURDLE_CONTROL",
+      "symbol": "ADA",
+      "signal_ts": 1796570400,
+      "entry_ts": 1796570700,
+      "entry_mid": 0.129836,
+      "exit_ts": 1796572500
+    },
+    {
+      "gate": "LOW_HURDLE_CONTROL",
+      "symbol": "LTC",
+      "signal_ts": 1796570400,
+      "entry_ts": 1796570700,
+      "entry_mid": 33.79,
+      "exit_ts": 1796572500
     }
   ],
   "trades": [
@@ -20864,35 +20900,35 @@
   "censored_exits": 50,
   "diagnostics": {
     "V4_TAKER_STRICT": {
-      "bars": 8771,
-      "liquid_candidates": 89929,
-      "move_below_gate": 89544,
-      "volume_below_gate": 68282,
-      "qualified": 236,
-      "queued": 78
+      "bars": 8772,
+      "liquid_candidates": 89943,
+      "move_below_gate": 89557,
+      "volume_below_gate": 68284,
+      "qualified": 237,
+      "queued": 79
     },
     "COST_AWARE": {
-      "bars": 8771,
-      "liquid_candidates": 89929,
-      "move_below_gate": 89468,
-      "volume_below_gate": 67338,
-      "qualified": 282,
-      "queued": 97
+      "bars": 8772,
+      "liquid_candidates": 89943,
+      "move_below_gate": 89481,
+      "volume_below_gate": 67340,
+      "qualified": 283,
+      "queued": 98
     },
     "BALANCED_TEST": {
-      "bars": 8771,
-      "liquid_candidates": 89929,
-      "move_below_gate": 87909,
-      "volume_below_gate": 67338,
-      "qualified": 973,
-      "queued": 409
+      "bars": 8772,
+      "liquid_candidates": 89943,
+      "move_below_gate": 87916,
+      "volume_below_gate": 67340,
+      "qualified": 978,
+      "queued": 412
     },
     "LOW_HURDLE_CONTROL": {
-      "bars": 8771,
-      "liquid_candidates": 89929,
-      "move_below_gate": 80309,
-      "volume_below_gate": 66303,
-      "qualified": 3514,
+      "bars": 8772,
+      "liquid_candidates": 89943,
+      "move_below_gate": 80311,
+      "volume_below_gate": 66305,
+      "qualified": 3524,
       "queued": 1532
     }
   },
@@ -21455,6 +21491,30 @@
       "signal_ts": 1796570100,
       "entry_ts": 1796570400,
       "entry_mid": 0.049162,
+      "hold_bars": 48
+    },
+    {
+      "gate": "BALANCED_TEST",
+      "symbol": "ADA",
+      "signal_ts": 1796570400,
+      "entry_ts": 1796570700,
+      "entry_mid": 0.129836,
+      "hold_bars": 48
+    },
+    {
+      "gate": "LOW_HURDLE_CONTROL",
+      "symbol": "ADA",
+      "signal_ts": 1796570400,
+      "entry_ts": 1796570700,
+      "entry_mid": 0.129836,
+      "hold_bars": 48
+    },
+    {
+      "gate": "LOW_HURDLE_CONTROL",
+      "symbol": "LTC",
+      "signal_ts": 1796570400,
+      "entry_ts": 1796570700,
+      "entry_mid": 33.79,
       "hold_bars": 48
     }
   ],
