@@ -1,35 +1,18 @@
 {
   "schema": 2,
   "mode": "PAPER_ONLY",
-  "last_ts": 1796569200,
+  "last_ts": 1796569500,
   "first_ts": 1793488500,
-  "observed_candles": 8879,
-  "signals": [],
-  "open": [
-    {
-      "gate": "BALANCED_TEST",
-      "symbol": "XLM",
-      "signal_ts": 1796567400,
-      "entry_ts": 1796567700,
-      "entry_mid": 0.119797,
-      "exit_ts": 1796569500
-    },
-    {
-      "gate": "BALANCED_TEST",
-      "symbol": "LINK",
-      "signal_ts": 1796567400,
-      "entry_ts": 1796567700,
-      "entry_mid": 7.55924,
-      "exit_ts": 1796569500
-    },
+  "observed_candles": 8880,
+  "signals": [
     {
       "gate": "LOW_HURDLE_CONTROL",
-      "symbol": "LINK",
-      "signal_ts": 1796567400,
-      "entry_ts": 1796567700,
-      "entry_mid": 7.55924,
-      "exit_ts": 1796569500
-    },
+      "symbol": "XLM",
+      "signal_ts": 1796569500,
+      "observed_move": 0.00564631
+    }
+  ],
+  "open": [
     {
       "gate": "BALANCED_TEST",
       "symbol": "PEPE",
@@ -48,45 +31,6 @@
     }
   ],
   "trades": [
-    {
-      "gate": "LOW_HURDLE_CONTROL",
-      "symbol": "NEAR",
-      "signal_ts": 1794222900,
-      "entry_ts": 1794223200,
-      "exit_ts": 1794225000,
-      "gross_return": -0.0050811854,
-      "net_return": -0.0257569713,
-      "fee_drag": 0.0157135972,
-      "slippage_drag": 0.0049621886,
-      "stress_net_return": -0.0306160993,
-      "paper": true
-    },
-    {
-      "gate": "LOW_HURDLE_CONTROL",
-      "symbol": "SUI",
-      "signal_ts": 1794222900,
-      "entry_ts": 1794223200,
-      "exit_ts": 1794225000,
-      "gross_return": -0.0042306298,
-      "net_return": -0.0249240913,
-      "fee_drag": 0.0157270308,
-      "slippage_drag": 0.0049664308,
-      "stress_net_return": -0.0297873734,
-      "paper": true
-    },
-    {
-      "gate": "LOW_HURDLE_CONTROL",
-      "symbol": "SOL",
-      "signal_ts": 1794222900,
-      "entry_ts": 1794223200,
-      "exit_ts": 1794225000,
-      "gross_return": -0.0052035153,
-      "net_return": -0.0258767589,
-      "fee_drag": 0.0157116652,
-      "slippage_drag": 0.0049615785,
-      "stress_net_return": -0.0307352895,
-      "paper": true
-    },
     {
       "gate": "LOW_HURDLE_CONTROL",
       "symbol": "ETH",
@@ -20847,42 +20791,81 @@
       "slippage_drag": 0.0049422141,
       "stress_net_return": -0.0345182039,
       "paper": true
+    },
+    {
+      "gate": "BALANCED_TEST",
+      "symbol": "XLM",
+      "signal_ts": 1796567400,
+      "entry_ts": 1796567700,
+      "exit_ts": 1796569500,
+      "gross_return": 0.0020618212,
+      "net_return": -0.0187624061,
+      "fee_drag": 0.0158264128,
+      "slippage_drag": 0.0049978146,
+      "stress_net_return": -0.0236564202,
+      "paper": true
+    },
+    {
+      "gate": "BALANCED_TEST",
+      "symbol": "LINK",
+      "signal_ts": 1796567400,
+      "entry_ts": 1796567700,
+      "exit_ts": 1796569500,
+      "gross_return": 0.0019935867,
+      "net_return": -0.0188292227,
+      "fee_drag": 0.0158253351,
+      "slippage_drag": 0.0049974742,
+      "stress_net_return": -0.0237229036,
+      "paper": true
+    },
+    {
+      "gate": "LOW_HURDLE_CONTROL",
+      "symbol": "LINK",
+      "signal_ts": 1796567400,
+      "entry_ts": 1796567700,
+      "exit_ts": 1796569500,
+      "gross_return": 0.0019935867,
+      "net_return": -0.0188292227,
+      "fee_drag": 0.0158253351,
+      "slippage_drag": 0.0049974742,
+      "stress_net_return": -0.0237229036,
+      "paper": true
     }
   ],
   "missed_fills": 121,
   "censored_exits": 50,
   "diagnostics": {
     "V4_TAKER_STRICT": {
-      "bars": 8767,
-      "liquid_candidates": 89875,
-      "move_below_gate": 89490,
-      "volume_below_gate": 68241,
+      "bars": 8768,
+      "liquid_candidates": 89889,
+      "move_below_gate": 89504,
+      "volume_below_gate": 68249,
       "qualified": 236,
       "queued": 78
     },
     "COST_AWARE": {
-      "bars": 8767,
-      "liquid_candidates": 89875,
-      "move_below_gate": 89414,
-      "volume_below_gate": 67297,
+      "bars": 8768,
+      "liquid_candidates": 89889,
+      "move_below_gate": 89428,
+      "volume_below_gate": 67305,
       "qualified": 282,
       "queued": 97
     },
     "BALANCED_TEST": {
-      "bars": 8767,
-      "liquid_candidates": 89875,
-      "move_below_gate": 87858,
-      "volume_below_gate": 67297,
+      "bars": 8768,
+      "liquid_candidates": 89889,
+      "move_below_gate": 87872,
+      "volume_below_gate": 67305,
       "qualified": 970,
       "queued": 407
     },
     "LOW_HURDLE_CONTROL": {
-      "bars": 8767,
-      "liquid_candidates": 89875,
-      "move_below_gate": 80285,
-      "volume_below_gate": 66264,
-      "qualified": 3506,
-      "queued": 1527
+      "bars": 8768,
+      "liquid_candidates": 89889,
+      "move_below_gate": 80295,
+      "volume_below_gate": 66272,
+      "qualified": 3507,
+      "queued": 1528
     }
   },
   "horizon_open": [
@@ -21117,14 +21100,6 @@
       "entry_ts": 1796553300,
       "entry_mid": 81.16,
       "hold_bars": 288
-    },
-    {
-      "gate": "BALANCED_TEST",
-      "symbol": "SUI",
-      "signal_ts": 1796554800,
-      "entry_ts": 1796555100,
-      "entry_mid": 0.5794,
-      "hold_bars": 48
     },
     {
       "gate": "LOW_HURDLE_CONTROL",
@@ -36311,6 +36286,18 @@
       "gross_return": 0.0272301626,
       "net_return": 0.0058829024,
       "stress_net_return": 0.0008659675
+    },
+    {
+      "gate": "BALANCED_TEST",
+      "symbol": "SUI",
+      "signal_ts": 1796554800,
+      "entry_ts": 1796555100,
+      "exit_ts": 1796569500,
+      "hold_bars": 48,
+      "paper": true,
+      "gross_return": 0.0248532965,
+      "net_return": 0.0035554308,
+      "stress_net_return": -0.0014498956
     }
   ],
   "horizon_censored": 814
