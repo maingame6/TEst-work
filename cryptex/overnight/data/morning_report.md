@@ -2,7 +2,7 @@
 
 **Paper accounts only. No real balance, profit or exchange execution.**
 
-Checked: 2026-12-06T00:45:44.484731+00:00 (Europe/Dublin)
+Checked: 2026-12-06T00:50:42.232238+00:00 (Europe/Dublin)
 
 GitHub trigger: workflow_dispatch; independently scheduled trading CONFIRMED
 Last genuine scheduled execution: 2026-12-03T16:30:58.751164+00:00
@@ -20,7 +20,7 @@ Read **[the detailed morning debrief](morning_briefing.md)** for all 21 traders,
 The extended [machine-readable briefing](morning_briefing.json) has the same independently auditable data; it is updated by each successful run but a missing briefing must never stop paper trading.
 
 First observed overnight starting balance $194.1944 at 2026-12-05T21:00:43.334178+00:00 (NOT backdated to 21:00).
-Overnight P&L $+0.0000 as of 2026-12-06T00:45:44.484731+00:00.
+Overnight P&L $+0.0000 as of 2026-12-06T00:50:42.232238+00:00.
 New paper fills since session started: 0.
 
 ## Price prediction versus trading costs
@@ -49,9 +49,9 @@ Three additional $10 paper references start at their FIRST verified mid-price an
 
 | Asset | First observed UTC | Paper benchmark value | Benchmark after-cost P&L |
 |---|---|---:|---:|
-| BTC | 2026-10-30T22:21:37.361980+00:00 | $5.5731 | $-4.4269 |
-| ETH | 2026-10-30T22:21:37.361980+00:00 | $5.9134 | $-4.0866 |
-| SOL | 2026-10-30T22:21:37.361980+00:00 | $5.9362 | $-4.0638 |
+| BTC | 2026-10-30T22:21:37.361980+00:00 | $5.5456 | $-4.4544 |
+| ETH | 2026-10-30T22:21:37.361980+00:00 | $5.8885 | $-4.1115 |
+| SOL | 2026-10-30T22:21:37.361980+00:00 | $5.9176 | $-4.0824 |
 
 ## 21-agent leaderboard
 
@@ -81,7 +81,7 @@ Three additional $10 paper references start at their FIRST verified mid-price an
 
 ## Reliability
 
-Latest main/shadow candle timestamps: 1796517600 / 1796517600
+Latest main/shadow candle timestamps: 1796517900 / 1796517900
 Warnings: none
 CURRENT COST MODEL: 0.80% taker fee and 0.25% assumed slippage EACH WAY; includes estimated liquidation on positions. Historical earlier fills retain V3 assumptions; overall P&L is MIXED-COST, not a V4-only backtest.
 Source of truth: portfolio_report.json, combined_equity.csv, overnight_sessions.json, trades.csv, shadow_trades.csv.
