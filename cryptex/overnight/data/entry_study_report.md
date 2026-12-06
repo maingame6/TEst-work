@@ -2,7 +2,7 @@
 
 **PAPER ONLY; isolated shadow measurement, not the $210 portfolio.**
 
-Last observed closed candle: 1796554500; captured candles: 8830.
+Last observed closed candle: 1796554800; captured candles: 8831.
 Missed fills: 121; censored exits: 50.
 
 Base cost: **0.80% Kraken Tier-1 taker fee + 0.25% estimated slippage per side**; stress: 0.80% fee + 0.50% slippage per side.
@@ -10,17 +10,17 @@ Base cost: **0.80% Kraken Tier-1 taker fee + 0.25% estimated slippage per side**
 | Gate | Signal threshold | Closed | Net wins | Mean net | Stress mean net | Gross winners that became net losers | Active |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | V4_TAKER_STRICT | 2.322% | 67 | 6 | -1.8924% | -2.3817% | 26 | 0 |
-| COST_AWARE | 2.172% | 83 | 7 | -1.9266% | -2.4158% | 30 | 0 |
+| COST_AWARE | 2.172% | 82 | 7 | -1.9022% | -2.3914% | 30 | 0 |
 | BALANCED_TEST | 1.200% | 309 | 12 | -2.0643% | -2.5528% | 125 | 3 |
-| LOW_HURDLE_CONTROL | 0.500% | 1141 | 27 | -2.0387% | -2.5273% | 509 | 4 |
+| LOW_HURDLE_CONTROL | 0.500% | 1142 | 27 | -2.0385% | -2.5271% | 510 | 4 |
 
 ## V4 gate diagnostics (from instrumentation onward; never reconstructed)
 | Gate | Qualified candidates | Below move threshold | Below volume threshold | Queued signals | Heldout closes | Heldout avg net | Max drawdown (unit-stake) |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| V4_TAKER_STRICT | 223 | 88766 | 67693 | 73 | 67 | -1.8924% | 72.465% |
-| COST_AWARE | 264 | 88692 | 66758 | 92 | 83 | -1.9266% | 80.323% |
-| BALANCED_TEST | 923 | 87177 | 66758 | 398 | 309 | -2.0643% | 99.845% |
-| LOW_HURDLE_CONTROL | 3401 | 79743 | 65734 | 1505 | 1141 | -2.0387% | 100.000% |
+| V4_TAKER_STRICT | 223 | 88781 | 67702 | 73 | 67 | -1.8924% | 72.465% |
+| COST_AWARE | 264 | 88707 | 66767 | 92 | 82 | -1.9022% | 79.517% |
+| BALANCED_TEST | 924 | 87190 | 66767 | 399 | 309 | -2.0643% | 99.845% |
+| LOW_HURDLE_CONTROL | 3406 | 79751 | 65743 | 1506 | 1142 | -2.0385% | 100.000% |
 
 ## Fixed-duration counterfactual research (30m versus 4h and 24h)
 Only exact same-signal pairs are eligible; heldout begins at the frozen +72h timestamp.
@@ -31,7 +31,7 @@ Gaps censor long holds. Figures below are not independent across correlated symb
 |---|---:|---:|---:|---:|---:|
 | V4_TAKER_STRICT | 4h | 42 | 16 | -1.690% | -0.057% |
 | V4_TAKER_STRICT | 24h | 17 | 6 | -5.981% | -3.564% |
-| COST_AWARE | 4h | 49 | 19 | -1.485% | +0.248% |
+| COST_AWARE | 4h | 48 | 19 | -1.417% | +0.341% |
 | COST_AWARE | 24h | 20 | 7 | -5.317% | -2.997% |
 | BALANCED_TEST | 4h | 189 | 45 | -1.417% | +0.443% |
 | BALANCED_TEST | 24h | 70 | 10 | -3.203% | -0.889% |
