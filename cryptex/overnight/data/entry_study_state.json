@@ -1,18 +1,20 @@
 {
   "schema": 2,
   "mode": "PAPER_ONLY",
-  "last_ts": 1796532600,
+  "last_ts": 1796532900,
   "first_ts": 1793488500,
-  "observed_candles": 8757,
-  "signals": [
+  "observed_candles": 8758,
+  "signals": [],
+  "open": [
     {
       "gate": "LOW_HURDLE_CONTROL",
       "symbol": "NEAR",
       "signal_ts": 1796532600,
-      "observed_move": 0.00956887
+      "entry_ts": 1796532900,
+      "entry_mid": 2.833,
+      "exit_ts": 1796534700
     }
   ],
-  "open": [],
   "trades": [
     {
       "gate": "LOW_HURDLE_CONTROL",
@@ -20819,35 +20821,35 @@
   "censored_exits": 50,
   "diagnostics": {
     "V4_TAKER_STRICT": {
-      "bars": 8645,
-      "liquid_candidates": 88332,
-      "move_below_gate": 87964,
-      "volume_below_gate": 67106,
+      "bars": 8646,
+      "liquid_candidates": 88342,
+      "move_below_gate": 87974,
+      "volume_below_gate": 67109,
       "qualified": 223,
       "queued": 73
     },
     "COST_AWARE": {
-      "bars": 8645,
-      "liquid_candidates": 88332,
-      "move_below_gate": 87891,
-      "volume_below_gate": 66176,
+      "bars": 8646,
+      "liquid_candidates": 88342,
+      "move_below_gate": 87901,
+      "volume_below_gate": 66178,
       "qualified": 264,
       "queued": 92
     },
     "BALANCED_TEST": {
-      "bars": 8645,
-      "liquid_candidates": 88332,
-      "move_below_gate": 86383,
-      "volume_below_gate": 66176,
+      "bars": 8646,
+      "liquid_candidates": 88342,
+      "move_below_gate": 86393,
+      "volume_below_gate": 66178,
       "qualified": 917,
       "queued": 393
     },
     "LOW_HURDLE_CONTROL": {
-      "bars": 8645,
-      "liquid_candidates": 88332,
-      "move_below_gate": 79059,
-      "volume_below_gate": 65161,
-      "qualified": 3345,
+      "bars": 8646,
+      "liquid_candidates": 88342,
+      "move_below_gate": 79068,
+      "volume_below_gate": 65163,
+      "qualified": 3346,
       "queued": 1480
     }
   },
@@ -21115,6 +21117,14 @@
       "entry_ts": 1796527800,
       "entry_mid": 1395.87,
       "hold_bars": 288
+    },
+    {
+      "gate": "LOW_HURDLE_CONTROL",
+      "symbol": "NEAR",
+      "signal_ts": 1796532600,
+      "entry_ts": 1796532900,
+      "entry_mid": 2.833,
+      "hold_bars": 48
     }
   ],
   "horizon_trades": [
