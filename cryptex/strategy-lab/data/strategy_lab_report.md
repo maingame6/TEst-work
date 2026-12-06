@@ -2,9 +2,9 @@
 
 **PAPER RESEARCH ONLY. No orders and no changes to the $210 experiment.**
 
-Recorded 5520 symbol-hours, 4068 missing.
+Recorded 5532 symbol-hours, 4068 missing.
 Research-only: 28 signal families x 3 windows = 84 fixed candidates across 12 symbols.
-Closed 7247 hypothetical outcomes; censored 8705.
+Closed 7266 hypothetical outcomes; censored 8705.
 Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 
 | Candidate | Closed | Wins after fees | Mean net % | Stress net % | Holdout |
@@ -17,16 +17,16 @@ Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 | aroon_uptrend_8 | 105 | 13 | -3.5531 | -4.0341 | 105 |
 | atr_pullback_16 | 135 | 26 | -3.9378 | -4.4169 | 135 |
 | atr_pullback_32 | 125 | 24 | -4.0293 | -4.5080 | 125 |
-| atr_pullback_8 | 134 | 24 | -4.0957 | -4.5740 | 134 |
+| atr_pullback_8 | 135 | 24 | -4.0804 | -4.5588 | 135 |
 | bollinger_breakout_16 | 44 | 1 | -3.6650 | -4.1455 | 44 |
 | bollinger_breakout_32 | 36 | 0 | -4.5424 | -5.0185 | 36 |
 | bollinger_breakout_8 | 44 | 1 | -3.6909 | -4.1713 | 44 |
-| bollinger_rebound_16 | 78 | 16 | -3.7570 | -4.2371 | 78 |
-| bollinger_rebound_32 | 59 | 7 | -4.8101 | -5.2848 | 59 |
+| bollinger_rebound_16 | 80 | 16 | -3.7598 | -4.2398 | 80 |
+| bollinger_rebound_32 | 61 | 7 | -4.7792 | -5.2541 | 61 |
 | bollinger_rebound_8 | 26 | 6 | -2.4071 | -2.8938 | 26 |
 | cci_rebound_16 | 129 | 25 | -3.9716 | -4.4506 | 129 |
 | cci_rebound_32 | 105 | 14 | -4.0642 | -4.5427 | 105 |
-| cci_rebound_8 | 131 | 19 | -4.1305 | -4.6086 | 131 |
+| cci_rebound_8 | 132 | 20 | -4.0904 | -4.5687 | 132 |
 | cci_trend_16 | 89 | 5 | -4.3950 | -4.8718 | 89 |
 | cci_trend_32 | 59 | 4 | -3.1560 | -3.6390 | 59 |
 | cci_trend_8 | 107 | 8 | -3.5021 | -3.9834 | 107 |
@@ -54,8 +54,8 @@ Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 | macd_trend_16 | 86 | 10 | -3.0086 | -3.4924 | 86 |
 | macd_trend_32 | 86 | 10 | -3.0086 | -3.4924 | 86 |
 | macd_trend_8 | 86 | 10 | -3.0086 | -3.4924 | 86 |
-| mfi_recovery_16 | 109 | 21 | -3.6371 | -4.1177 | 109 |
-| mfi_recovery_32 | 82 | 14 | -4.1874 | -4.6653 | 82 |
+| mfi_recovery_16 | 111 | 22 | -3.5829 | -4.0638 | 111 |
+| mfi_recovery_32 | 86 | 15 | -4.0977 | -4.5760 | 86 |
 | mfi_recovery_8 | 130 | 24 | -3.8233 | -4.3030 | 130 |
 | momentum_16 | 81 | 11 | -4.2815 | -4.7589 | 81 |
 | momentum_32 | 69 | 16 | -2.2942 | -2.7815 | 69 |
@@ -67,7 +67,7 @@ Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 | roc_acceleration_32 | 84 | 10 | -3.0016 | -3.4854 | 84 |
 | roc_acceleration_8 | 116 | 17 | -3.5140 | -3.9952 | 116 |
 | rsi_rebound_16 | 118 | 21 | -4.1860 | -4.6639 | 118 |
-| rsi_rebound_32 | 86 | 5 | -5.0865 | -5.5599 | 86 |
+| rsi_rebound_32 | 91 | 7 | -4.8299 | -5.3046 | 91 |
 | rsi_rebound_8 | 130 | 24 | -4.0409 | -4.5195 | 130 |
 | rsi_trend_16 | 110 | 18 | -3.9360 | -4.4152 | 110 |
 | rsi_trend_32 | 81 | 14 | -2.8485 | -3.3331 | 81 |
@@ -79,7 +79,7 @@ Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 | squeeze_breakout_32 | 40 | 1 | -4.3156 | -4.7928 | 40 |
 | squeeze_breakout_8 | 81 | 6 | -3.3126 | -3.7948 | 81 |
 | stochastic_rebound_16 | 102 | 18 | -4.6288 | -5.1045 | 102 |
-| stochastic_rebound_32 | 95 | 11 | -4.7604 | -5.2354 | 95 |
+| stochastic_rebound_32 | 96 | 11 | -4.7315 | -5.2067 | 96 |
 | stochastic_rebound_8 | 87 | 16 | -4.6740 | -5.1495 | 87 |
 | vol_target_momentum_16 | 93 | 15 | -3.9433 | -4.4223 | 93 |
 | vol_target_momentum_32 | 79 | 14 | -2.6265 | -3.1122 | 79 |
@@ -92,7 +92,7 @@ Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 | vwap_reclaim_8 | 124 | 22 | -3.3986 | -3.8804 | 124 |
 | williams_rebound_16 | 138 | 26 | -3.8783 | -4.3578 | 138 |
 | williams_rebound_32 | 122 | 16 | -4.4958 | -4.9722 | 122 |
-| williams_rebound_8 | 137 | 22 | -4.0466 | -4.5252 | 137 |
+| williams_rebound_8 | 138 | 22 | -4.0320 | -4.5106 | 138 |
 
 No winner is approved. OHLCV closes are NOT executable fills.
 A sweep of correlated indicators inflates false positives; require purged walk-forward, block-bootstrap/multiplicity checks, cost stress and independent validation.
