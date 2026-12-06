@@ -2,7 +2,7 @@
 
 **PAPER ONLY; isolated shadow measurement, not the $210 portfolio.**
 
-Last observed closed candle: 1796594700; captured candles: 8964.
+Last observed closed candle: 1796595000; captured candles: 8965.
 Missed fills: 121; censored exits: 50.
 
 Base cost: **0.80% Kraken Tier-1 taker fee + 0.25% estimated slippage per side**; stress: 0.80% fee + 0.50% slippage per side.
@@ -17,10 +17,10 @@ Base cost: **0.80% Kraken Tier-1 taker fee + 0.25% estimated slippage per side**
 ## V4 gate diagnostics (from instrumentation onward; never reconstructed)
 | Gate | Qualified candidates | Below move threshold | Below volume threshold | Queued signals | Heldout closes | Heldout avg net | Max drawdown (unit-stake) |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| V4_TAKER_STRICT | 238 | 90536 | 69010 | 80 | 71 | -1.9308% | 75.190% |
-| COST_AWARE | 284 | 90460 | 68055 | 99 | 85 | -1.9037% | 80.683% |
-| BALANCED_TEST | 986 | 88883 | 68055 | 417 | 312 | -2.0486% | 99.847% |
-| LOW_HURDLE_CONTROL | 3575 | 81185 | 67008 | 1552 | 1132 | -2.0341% | 100.000% |
+| V4_TAKER_STRICT | 238 | 90548 | 69020 | 80 | 71 | -1.9308% | 75.190% |
+| COST_AWARE | 284 | 90472 | 68065 | 99 | 85 | -1.9037% | 80.683% |
+| BALANCED_TEST | 986 | 88895 | 68065 | 417 | 312 | -2.0486% | 99.847% |
+| LOW_HURDLE_CONTROL | 3576 | 81196 | 67018 | 1553 | 1132 | -2.0341% | 100.000% |
 
 ## Fixed-duration counterfactual research (30m versus 4h and 24h)
 Only exact same-signal pairs are eligible; heldout begins at the frozen +72h timestamp.
@@ -35,7 +35,7 @@ Gaps censor long holds. Figures below are not independent across correlated symb
 | COST_AWARE | 24h | 21 | 8 | -4.408% | -2.216% |
 | BALANCED_TEST | 4h | 194 | 44 | -1.459% | +0.442% |
 | BALANCED_TEST | 24h | 74 | 11 | -2.356% | -0.058% |
-| LOW_HURDLE_CONTROL | 4h | 545 | 84 | -2.319% | -0.134% |
+| LOW_HURDLE_CONTROL | 4h | 546 | 84 | -2.319% | -0.134% |
 | LOW_HURDLE_CONTROL | 24h | 156 | 13 | -3.204% | -0.922% |
 
 A gate only places a *research candidate*, entered on a later observed candle.
