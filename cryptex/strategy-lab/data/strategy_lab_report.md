@@ -2,9 +2,9 @@
 
 **PAPER RESEARCH ONLY. No orders and no changes to the $210 experiment.**
 
-Recorded 5484 symbol-hours, 4068 missing.
+Recorded 5496 symbol-hours, 4068 missing.
 Research-only: 28 signal families x 3 windows = 84 fixed candidates across 12 symbols.
-Closed 7222 hypothetical outcomes; censored 8705.
+Closed 7247 hypothetical outcomes; censored 8705.
 Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 
 | Candidate | Closed | Wins after fees | Mean net % | Stress net % | Holdout |
@@ -15,15 +15,15 @@ Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 | aroon_uptrend_16 | 86 | 7 | -4.8894 | -5.3638 | 86 |
 | aroon_uptrend_32 | 59 | 9 | -3.0482 | -3.5318 | 59 |
 | aroon_uptrend_8 | 105 | 13 | -3.5531 | -4.0341 | 105 |
-| atr_pullback_16 | 134 | 26 | -3.9449 | -4.4240 | 134 |
+| atr_pullback_16 | 135 | 26 | -3.9378 | -4.4169 | 135 |
 | atr_pullback_32 | 125 | 24 | -4.0293 | -4.5080 | 125 |
 | atr_pullback_8 | 134 | 24 | -4.0957 | -4.5740 | 134 |
 | bollinger_breakout_16 | 44 | 1 | -3.6650 | -4.1455 | 44 |
 | bollinger_breakout_32 | 36 | 0 | -4.5424 | -5.0185 | 36 |
 | bollinger_breakout_8 | 44 | 1 | -3.6909 | -4.1713 | 44 |
-| bollinger_rebound_16 | 77 | 16 | -3.7233 | -4.2035 | 77 |
-| bollinger_rebound_32 | 57 | 6 | -5.0554 | -5.5290 | 57 |
-| bollinger_rebound_8 | 23 | 5 | -2.8920 | -3.3763 | 23 |
+| bollinger_rebound_16 | 78 | 16 | -3.7570 | -4.2371 | 78 |
+| bollinger_rebound_32 | 59 | 7 | -4.8101 | -5.2848 | 59 |
+| bollinger_rebound_8 | 26 | 6 | -2.4071 | -2.8938 | 26 |
 | cci_rebound_16 | 129 | 25 | -3.9716 | -4.4506 | 129 |
 | cci_rebound_32 | 105 | 14 | -4.0642 | -4.5427 | 105 |
 | cci_rebound_8 | 131 | 19 | -4.1305 | -4.6086 | 131 |
@@ -54,8 +54,8 @@ Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 | macd_trend_16 | 86 | 10 | -3.0086 | -3.4924 | 86 |
 | macd_trend_32 | 86 | 10 | -3.0086 | -3.4924 | 86 |
 | macd_trend_8 | 86 | 10 | -3.0086 | -3.4924 | 86 |
-| mfi_recovery_16 | 108 | 20 | -3.6719 | -4.1523 | 108 |
-| mfi_recovery_32 | 79 | 13 | -4.2620 | -4.7395 | 79 |
+| mfi_recovery_16 | 109 | 21 | -3.6371 | -4.1177 | 109 |
+| mfi_recovery_32 | 82 | 14 | -4.1874 | -4.6653 | 82 |
 | mfi_recovery_8 | 130 | 24 | -3.8233 | -4.3030 | 130 |
 | momentum_16 | 81 | 11 | -4.2815 | -4.7589 | 81 |
 | momentum_32 | 69 | 16 | -2.2942 | -2.7815 | 69 |
@@ -79,20 +79,20 @@ Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 | squeeze_breakout_32 | 40 | 1 | -4.3156 | -4.7928 | 40 |
 | squeeze_breakout_8 | 81 | 6 | -3.3126 | -3.7948 | 81 |
 | stochastic_rebound_16 | 102 | 18 | -4.6288 | -5.1045 | 102 |
-| stochastic_rebound_32 | 93 | 11 | -4.7623 | -5.2373 | 93 |
+| stochastic_rebound_32 | 95 | 11 | -4.7604 | -5.2354 | 95 |
 | stochastic_rebound_8 | 87 | 16 | -4.6740 | -5.1495 | 87 |
 | vol_target_momentum_16 | 93 | 15 | -3.9433 | -4.4223 | 93 |
 | vol_target_momentum_32 | 79 | 14 | -2.6265 | -3.1122 | 79 |
 | vol_target_momentum_8 | 98 | 11 | -3.4245 | -3.9061 | 98 |
-| volume_breakout_16 | 66 | 6 | -3.5505 | -4.0316 | 66 |
-| volume_breakout_32 | 67 | 4 | -3.6953 | -4.1756 | 67 |
-| volume_breakout_8 | 54 | 4 | -3.5128 | -3.9941 | 54 |
+| volume_breakout_16 | 69 | 7 | -3.4377 | -3.9193 | 69 |
+| volume_breakout_32 | 70 | 5 | -3.5779 | -4.0588 | 70 |
+| volume_breakout_8 | 55 | 4 | -3.5033 | -3.9845 | 55 |
 | vwap_reclaim_16 | 106 | 23 | -3.4912 | -3.9726 | 106 |
 | vwap_reclaim_32 | 82 | 14 | -2.2948 | -2.7822 | 82 |
 | vwap_reclaim_8 | 124 | 22 | -3.3986 | -3.8804 | 124 |
-| williams_rebound_16 | 137 | 26 | -3.8849 | -4.3642 | 137 |
-| williams_rebound_32 | 120 | 15 | -4.5468 | -5.0229 | 120 |
-| williams_rebound_8 | 135 | 21 | -4.0853 | -4.5637 | 135 |
+| williams_rebound_16 | 138 | 26 | -3.8783 | -4.3578 | 138 |
+| williams_rebound_32 | 122 | 16 | -4.4958 | -4.9722 | 122 |
+| williams_rebound_8 | 137 | 22 | -4.0466 | -4.5252 | 137 |
 
 No winner is approved. OHLCV closes are NOT executable fills.
 A sweep of correlated indicators inflates false positives; require purged walk-forward, block-bootstrap/multiplicity checks, cost stress and independent validation.
