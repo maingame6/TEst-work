@@ -7,36 +7,55 @@
       "symbol": "BTC/USDT",
       "first_mid": 78160.0,
       "first_ts": 1793523000000,
-      "last_ts": 1796510400000,
-      "last_mid": 43467.6,
+      "last_ts": 1796527500000,
+      "last_mid": 44445.6,
       "fee_per_side_assumed": 0.003,
-      "signals": {},
+      "signals": {
+        "LOW_HURDLE_CONTROL": {
+          "signal_ts": 1796527500000,
+          "observed_move": 0.0084976322
+        }
+      },
       "open": {},
-      "observations": 128
+      "observations": 129
     },
     "kucoin|ETH/USDT": {
       "venue": "kucoin",
       "symbol": "ETH/USDT",
       "first_mid": 2274.08,
       "first_ts": 1793523000000,
-      "last_ts": 1796510400000,
-      "last_mid": 1334.75,
+      "last_ts": 1796527500000,
+      "last_mid": 1402.23,
       "fee_per_side_assumed": 0.003,
-      "signals": {},
+      "signals": {
+        "STRICT_COST": {
+          "signal_ts": 1796527500000,
+          "observed_move": 0.0147777191
+        },
+        "LOW_HURDLE_CONTROL": {
+          "signal_ts": 1796527500000,
+          "observed_move": 0.0147777191
+        }
+      },
       "open": {},
-      "observations": 128
+      "observations": 129
     },
     "kucoin|SOL/USDT": {
       "venue": "kucoin",
       "symbol": "SOL/USDT",
       "first_mid": 95.76,
       "first_ts": 1793523000000,
-      "last_ts": 1796510400000,
-      "last_mid": 56.67,
+      "last_ts": 1796527500000,
+      "last_mid": 59.47,
       "fee_per_side_assumed": 0.003,
-      "signals": {},
+      "signals": {
+        "LOW_HURDLE_CONTROL": {
+          "signal_ts": 1796527500000,
+          "observed_move": 0.005240027
+        }
+      },
       "open": {},
-      "observations": 128
+      "observations": 129
     },
     "kucoin|MASK/USDT": {
       "venue": "kucoin",
@@ -535,48 +554,63 @@
       "symbol": "BTC/USD",
       "first_mid": 78040.29,
       "first_ts": 1793523000000,
-      "last_ts": 1796510400000,
-      "last_mid": 43404.78,
+      "last_ts": 1796527500000,
+      "last_mid": 44387.68,
       "fee_per_side_assumed": 0.015,
-      "signals": {},
+      "signals": {
+        "LOW_HURDLE_CONTROL": {
+          "signal_ts": 1796527500000,
+          "observed_move": 0.0085463949
+        }
+      },
       "open": {},
-      "observations": 128
+      "observations": 129
     },
     "coinbase|ETH/USD": {
       "venue": "coinbase",
       "symbol": "ETH/USD",
       "first_mid": 2270.77,
       "first_ts": 1793523000000,
-      "last_ts": 1796510400000,
-      "last_mid": 1333.43,
+      "last_ts": 1796527500000,
+      "last_mid": 1400.69,
       "fee_per_side_assumed": 0.015,
-      "signals": {},
+      "signals": {
+        "LOW_HURDLE_CONTROL": {
+          "signal_ts": 1796527500000,
+          "observed_move": 0.0147868548
+        }
+      },
       "open": {},
-      "observations": 128
+      "observations": 129
     },
     "coinbase|SOL/USD": {
       "venue": "coinbase",
       "symbol": "SOL/USD",
       "first_mid": 95.64,
       "first_ts": 1793523000000,
-      "last_ts": 1796510400000,
-      "last_mid": 56.64,
+      "last_ts": 1796527500000,
+      "last_mid": 59.43,
       "fee_per_side_assumed": 0.015,
-      "signals": {},
+      "signals": {
+        "LOW_HURDLE_CONTROL": {
+          "signal_ts": 1796527500000,
+          "observed_move": 0.0060944642
+        }
+      },
       "open": {},
-      "observations": 128
+      "observations": 129
     },
     "coinbase|SOL/USDT": {
       "venue": "coinbase",
       "symbol": "SOL/USDT",
       "first_mid": 95.85,
       "first_ts": 1793522400000,
-      "last_ts": 1796510400000,
-      "last_mid": 56.69,
+      "last_ts": 1796527500000,
+      "last_mid": 59.48,
       "fee_per_side_assumed": 0.015,
       "signals": {},
       "open": {},
-      "observations": 69
+      "observations": 70
     },
     "coinbase|COTI/USD": {
       "venue": "coinbase",
@@ -679,168 +713,202 @@
       "symbol": "BTC/USD",
       "first_mid": 78071.4,
       "first_ts": 1793523000000,
-      "last_ts": 1796510400000,
-      "last_mid": 43400.0,
+      "last_ts": 1796527500000,
+      "last_mid": 44383.9,
       "fee_per_side_assumed": 0.008,
       "signals": {},
       "open": {},
-      "observations": 128
+      "observations": 129
     },
     "kraken|ETH/USD": {
       "venue": "kraken",
       "symbol": "ETH/USD",
       "first_mid": 2270.6,
       "first_ts": 1793523000000,
-      "last_ts": 1796510400000,
-      "last_mid": 1333.29,
+      "last_ts": 1796527500000,
+      "last_mid": 1399.95,
       "fee_per_side_assumed": 0.008,
-      "signals": {},
+      "signals": {
+        "LOW_HURDLE_CONTROL": {
+          "signal_ts": 1796527500000,
+          "observed_move": 0.0144271181
+        }
+      },
       "open": {},
-      "observations": 128
+      "observations": 129
     },
     "kraken|SOL/USD": {
       "venue": "kraken",
       "symbol": "SOL/USD",
       "first_mid": 95.66,
       "first_ts": 1793523000000,
-      "last_ts": 1796510400000,
-      "last_mid": 56.63,
+      "last_ts": 1796527500000,
+      "last_mid": 59.42,
       "fee_per_side_assumed": 0.008,
-      "signals": {},
+      "signals": {
+        "LOW_HURDLE_CONTROL": {
+          "signal_ts": 1796527500000,
+          "observed_move": 0.0059251735
+        }
+      },
       "open": {},
-      "observations": 128
+      "observations": 129
     },
     "kraken|BTC/USDT": {
       "venue": "kraken",
       "symbol": "BTC/USDT",
       "first_mid": 78161.0,
       "first_ts": 1793523000000,
-      "last_ts": 1796510400000,
-      "last_mid": 43498.8,
+      "last_ts": 1796527500000,
+      "last_mid": 44454.6,
       "fee_per_side_assumed": 0.008,
-      "signals": {},
+      "signals": {
+        "LOW_HURDLE_CONTROL": {
+          "signal_ts": 1796527500000,
+          "observed_move": 0.0091025478
+        }
+      },
       "open": {},
-      "observations": 128
+      "observations": 129
     },
     "kraken|ETH/USDT": {
       "venue": "kraken",
       "symbol": "ETH/USDT",
       "first_mid": 2274.14,
       "first_ts": 1793523000000,
-      "last_ts": 1796510400000,
-      "last_mid": 1334.77,
+      "last_ts": 1796527500000,
+      "last_mid": 1401.91,
       "fee_per_side_assumed": 0.008,
       "signals": {},
       "open": {},
-      "observations": 128
+      "observations": 129
     },
     "kraken|SOL/USDT": {
       "venue": "kraken",
       "symbol": "SOL/USDT",
       "first_mid": 95.84,
       "first_ts": 1793523000000,
-      "last_ts": 1796510400000,
-      "last_mid": 56.73,
+      "last_ts": 1796527500000,
+      "last_mid": 59.51,
       "fee_per_side_assumed": 0.008,
       "signals": {},
       "open": {},
-      "observations": 128
+      "observations": 129
     },
     "okx|BTC/USDT": {
       "venue": "okx",
       "symbol": "BTC/USDT",
       "first_mid": 78166.5,
       "first_ts": 1793523000000,
-      "last_ts": 1796510400000,
-      "last_mid": 43467.7,
+      "last_ts": 1796527500000,
+      "last_mid": 44437.3,
       "fee_per_side_assumed": 0.002,
       "signals": {},
       "open": {},
-      "observations": 128
+      "observations": 129
     },
     "okx|ETH/USDT": {
       "venue": "okx",
       "symbol": "ETH/USDT",
       "first_mid": 2273.8,
       "first_ts": 1793523000000,
-      "last_ts": 1796510400000,
-      "last_mid": 1335.1,
+      "last_ts": 1796527500000,
+      "last_mid": 1402.15,
       "fee_per_side_assumed": 0.002,
-      "signals": {},
+      "signals": {
+        "STRICT_COST": {
+          "signal_ts": 1796527500000,
+          "observed_move": 0.0146096848
+        },
+        "LOW_HURDLE_CONTROL": {
+          "signal_ts": 1796527500000,
+          "observed_move": 0.0146096848
+        }
+      },
       "open": {},
-      "observations": 128
+      "observations": 129
     },
     "okx|SOL/USDT": {
       "venue": "okx",
       "symbol": "SOL/USDT",
       "first_mid": 95.79,
       "first_ts": 1793523000000,
-      "last_ts": 1796510400000,
-      "last_mid": 56.7,
+      "last_ts": 1796527500000,
+      "last_mid": 59.49,
       "fee_per_side_assumed": 0.002,
-      "signals": {},
+      "signals": {
+        "LOW_HURDLE_CONTROL": {
+          "signal_ts": 1796527500000,
+          "observed_move": 0.0059181603
+        }
+      },
       "open": {},
-      "observations": 128
+      "observations": 129
     },
     "bitstamp|BTC/USD": {
       "venue": "bitstamp",
       "symbol": "BTC/USD",
       "first_mid": 78055.59,
       "first_ts": 1793523000000,
-      "last_ts": 1796510400000,
-      "last_mid": 43398.13,
+      "last_ts": 1796527500000,
+      "last_mid": 44397.32,
       "fee_per_side_assumed": 0.008,
       "signals": {},
       "open": {},
-      "observations": 128
+      "observations": 129
     },
     "bitstamp|ETH/USD": {
       "venue": "bitstamp",
       "symbol": "ETH/USD",
       "first_mid": 2270.88,
       "first_ts": 1793523000000,
-      "last_ts": 1796510400000,
-      "last_mid": 1333.01,
+      "last_ts": 1796527500000,
+      "last_mid": 1400.5,
       "fee_per_side_assumed": 0.008,
-      "signals": {},
+      "signals": {
+        "LOW_HURDLE_CONTROL": {
+          "signal_ts": 1796527500000,
+          "observed_move": 0.0147668319
+        }
+      },
       "open": {},
-      "observations": 128
+      "observations": 129
     },
     "bitstamp|SOL/USD": {
       "venue": "bitstamp",
       "symbol": "SOL/USD",
       "first_mid": 95.661,
       "first_ts": 1793523000000,
-      "last_ts": 1796510400000,
-      "last_mid": 56.629,
+      "last_ts": 1796527500000,
+      "last_mid": 59.398,
       "fee_per_side_assumed": 0.008,
       "signals": {},
       "open": {},
-      "observations": 128
+      "observations": 129
     },
     "bitstamp|BTC/USDT": {
       "venue": "bitstamp",
       "symbol": "BTC/USDT",
       "first_mid": 78168.49,
       "first_ts": 1793523000000,
-      "last_ts": 1796510400000,
-      "last_mid": 43703.73,
+      "last_ts": 1796527500000,
+      "last_mid": 44458.34,
       "fee_per_side_assumed": 0.008,
       "signals": {},
       "open": {},
-      "observations": 128
+      "observations": 129
     },
     "bitstamp|ETH/USDT": {
       "venue": "bitstamp",
       "symbol": "ETH/USDT",
       "first_mid": 2253.31,
       "first_ts": 1793523000000,
-      "last_ts": 1796510400000,
-      "last_mid": 1344.44,
+      "last_ts": 1796527500000,
+      "last_mid": 1347.84,
       "fee_per_side_assumed": 0.008,
       "signals": {},
       "open": {},
-      "observations": 128
+      "observations": 129
     },
     "kucoin|WOO/USDT": {
       "venue": "kucoin",
@@ -2227,12 +2295,17 @@
       "symbol": "BTC/USDT",
       "first_mid": 77936.48,
       "first_ts": 1793574000000,
-      "last_ts": 1796510400000,
-      "last_mid": 43527.95,
+      "last_ts": 1796527500000,
+      "last_mid": 44418.73,
       "fee_per_side_assumed": 0.015,
-      "signals": {},
+      "signals": {
+        "LOW_HURDLE_CONTROL": {
+          "signal_ts": 1796527500000,
+          "observed_move": 0.0083279098
+        }
+      },
       "open": {},
-      "observations": 45
+      "observations": 46
     },
     "coinbase|CTX/USD": {
       "venue": "coinbase",
@@ -3337,12 +3410,17 @@
       "symbol": "ETH/USDT",
       "first_mid": 2320.64,
       "first_ts": 1793801400000,
-      "last_ts": 1796510400000,
-      "last_mid": 1336.11,
+      "last_ts": 1796527500000,
+      "last_mid": 1402.69,
       "fee_per_side_assumed": 0.015,
-      "signals": {},
+      "signals": {
+        "LOW_HURDLE_CONTROL": {
+          "signal_ts": 1796527500000,
+          "observed_move": 0.016707257
+        }
+      },
       "open": {},
-      "observations": 72
+      "observations": 73
     },
     "coinbase|GRASS/USD": {
       "venue": "coinbase",
@@ -7747,6 +7825,6 @@
   ],
   "censored_entries": 38,
   "censored_exits": 0,
-  "observations": 3364,
-  "last_recorded_at": "2026-12-05T22:49:47.756186+00:00"
+  "observations": 3387,
+  "last_recorded_at": "2026-12-06T03:34:06.157407+00:00"
 }
