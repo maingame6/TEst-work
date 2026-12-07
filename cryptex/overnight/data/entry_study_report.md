@@ -2,7 +2,7 @@
 
 **PAPER ONLY; isolated shadow measurement, not the $210 portfolio.**
 
-Last observed closed candle: 1796653500; captured candles: 9160.
+Last observed closed candle: 1796653800; captured candles: 9161.
 Missed fills: 121; censored exits: 50.
 
 Base cost: **0.80% Kraken Tier-1 taker fee + 0.25% estimated slippage per side**; stress: 0.80% fee + 0.50% slippage per side.
@@ -17,10 +17,10 @@ Base cost: **0.80% Kraken Tier-1 taker fee + 0.25% estimated slippage per side**
 ## V4 gate diagnostics (from instrumentation onward; never reconstructed)
 | Gate | Qualified candidates | Below move threshold | Below volume threshold | Queued signals | Heldout closes | Heldout avg net | Max drawdown (unit-stake) |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| V4_TAKER_STRICT | 238 | 92851 | 70760 | 80 | 70 | -1.9153% | 74.420% |
-| COST_AWARE | 284 | 92775 | 69783 | 99 | 84 | -1.8905% | 80.084% |
-| BALANCED_TEST | 1004 | 91170 | 69783 | 428 | 320 | -2.0528% | 99.872% |
-| LOW_HURDLE_CONTROL | 3677 | 83217 | 68705 | 1600 | 1126 | -2.0247% | 100.000% |
+| V4_TAKER_STRICT | 238 | 92866 | 70764 | 80 | 70 | -1.9153% | 74.420% |
+| COST_AWARE | 284 | 92790 | 69787 | 99 | 84 | -1.8905% | 80.084% |
+| BALANCED_TEST | 1004 | 91185 | 69787 | 428 | 320 | -2.0528% | 99.872% |
+| LOW_HURDLE_CONTROL | 3677 | 83232 | 68709 | 1600 | 1126 | -2.0247% | 100.000% |
 
 ## Fixed-duration counterfactual research (30m versus 4h and 24h)
 Only exact same-signal pairs are eligible; heldout begins at the frozen +72h timestamp.
@@ -35,7 +35,7 @@ Gaps censor long holds. Figures below are not independent across correlated symb
 | COST_AWARE | 24h | 27 | 8 | -4.408% | -2.216% |
 | BALANCED_TEST | 4h | 202 | 46 | -1.412% | +0.509% |
 | BALANCED_TEST | 24h | 82 | 11 | -2.356% | -0.058% |
-| LOW_HURDLE_CONTROL | 4h | 557 | 85 | -2.281% | -0.076% |
+| LOW_HURDLE_CONTROL | 4h | 558 | 86 | -2.293% | -0.103% |
 | LOW_HURDLE_CONTROL | 24h | 163 | 13 | -3.204% | -0.922% |
 
 A gate only places a *research candidate*, entered on a later observed candle.
