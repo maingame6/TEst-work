@@ -1,17 +1,10 @@
 {
   "schema": 2,
   "mode": "PAPER_ONLY",
-  "last_ts": 1796632500,
+  "last_ts": 1796632800,
   "first_ts": 1793488500,
-  "observed_candles": 9090,
-  "signals": [
-    {
-      "gate": "BALANCED_TEST",
-      "symbol": "XRP",
-      "signal_ts": 1796632500,
-      "observed_move": 0.01663518
-    }
-  ],
+  "observed_candles": 9091,
+  "signals": [],
   "open": [
     {
       "gate": "LOW_HURDLE_CONTROL",
@@ -52,6 +45,14 @@
       "entry_ts": 1796632500,
       "entry_mid": 48416.5,
       "exit_ts": 1796634300
+    },
+    {
+      "gate": "BALANCED_TEST",
+      "symbol": "XRP",
+      "signal_ts": 1796632500,
+      "entry_ts": 1796632800,
+      "entry_mid": 0.80638,
+      "exit_ts": 1796634600
     }
   ],
   "trades": [
@@ -20860,34 +20861,34 @@
   "censored_exits": 50,
   "diagnostics": {
     "V4_TAKER_STRICT": {
-      "bars": 8978,
-      "liquid_candidates": 92359,
-      "move_below_gate": 91972,
-      "volume_below_gate": 70097,
+      "bars": 8979,
+      "liquid_candidates": 92371,
+      "move_below_gate": 91984,
+      "volume_below_gate": 70107,
       "qualified": 238,
       "queued": 80
     },
     "COST_AWARE": {
-      "bars": 8978,
-      "liquid_candidates": 92359,
-      "move_below_gate": 91896,
-      "volume_below_gate": 69130,
+      "bars": 8979,
+      "liquid_candidates": 92371,
+      "move_below_gate": 91908,
+      "volume_below_gate": 69140,
       "qualified": 284,
       "queued": 99
     },
     "BALANCED_TEST": {
-      "bars": 8978,
-      "liquid_candidates": 92359,
-      "move_below_gate": 90293,
-      "volume_below_gate": 69130,
+      "bars": 8979,
+      "liquid_candidates": 92371,
+      "move_below_gate": 90305,
+      "volume_below_gate": 69140,
       "qualified": 1003,
       "queued": 427
     },
     "LOW_HURDLE_CONTROL": {
-      "bars": 8978,
-      "liquid_candidates": 92359,
-      "move_below_gate": 82377,
-      "volume_below_gate": 68061,
+      "bars": 8979,
+      "liquid_candidates": 92371,
+      "move_below_gate": 82383,
+      "volume_below_gate": 68071,
       "qualified": 3667,
       "queued": 1592
     }
@@ -21276,6 +21277,22 @@
       "entry_ts": 1796632500,
       "entry_mid": 0.80731,
       "hold_bars": 48
+    },
+    {
+      "gate": "BALANCED_TEST",
+      "symbol": "XRP",
+      "signal_ts": 1796632500,
+      "entry_ts": 1796632800,
+      "entry_mid": 0.80638,
+      "hold_bars": 48
+    },
+    {
+      "gate": "BALANCED_TEST",
+      "symbol": "XRP",
+      "signal_ts": 1796632500,
+      "entry_ts": 1796632800,
+      "entry_mid": 0.80638,
+      "hold_bars": 288
     }
   ],
   "horizon_trades": [
