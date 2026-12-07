@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T23:18:41.268282+00:00",
+  "generated_at": "2026-12-07T02:07:28.973820+00:00",
   "mode": "PAPER_ONLY",
   "scanner": "CCXT FIVE VENUE CLOSED-CANDLE HISTORY",
   "not_real_orders": true,
@@ -9,9 +9,9 @@
   "unique_exchange_market_metadata_checked": 4267,
   "unique_ohlcv_requested": 4267,
   "unique_ohlcv_validated_pairs": 4159,
-  "markets_with_any_historical_signal": 250,
+  "markets_with_any_historical_signal": 249,
   "coverage_pct": 100.0,
-  "batches": 178,
+  "batches": 179,
   "venues": {
     "kraken": {
       "discovered": 1208,
@@ -21,7 +21,7 @@
       "validated_ohlcv_distinct": 1208,
       "last_attempt_valid": 1208,
       "latest_failed": 0,
-      "next_cursor": 1033
+      "next_cursor": 1039
     },
     "coinbase": {
       "discovered": 852,
@@ -31,7 +31,7 @@
       "validated_ohlcv_distinct": 744,
       "last_attempt_valid": 744,
       "latest_failed": 108,
-      "next_cursor": 381
+      "next_cursor": 466
     },
     "bitstamp": {
       "discovered": 237,
@@ -41,7 +41,7 @@
       "validated_ohlcv_distinct": 237,
       "last_attempt_valid": 237,
       "latest_failed": 0,
-      "next_cursor": 164
+      "next_cursor": 169
     },
     "okx": {
       "discovered": 1086,
@@ -51,7 +51,7 @@
       "validated_ohlcv_distinct": 1086,
       "last_attempt_valid": 1086,
       "latest_failed": 0,
-      "next_cursor": 464
+      "next_cursor": 467
     },
     "kucoin": {
       "discovered": 884,
@@ -61,37 +61,37 @@
       "validated_ohlcv_distinct": 884,
       "last_attempt_valid": 884,
       "latest_failed": 0,
-      "next_cursor": 863
+      "next_cursor": 866
     }
   },
   "strategies": {
     "momentum_05": {
-      "historical_samples": 508,
-      "net_winners": 44,
-      "gross_up_net_down": 162,
-      "weighted_mean_net_pct": -2.45001,
-      "markets_with_samples": 205
+      "historical_samples": 494,
+      "net_winners": 35,
+      "gross_up_net_down": 164,
+      "weighted_mean_net_pct": -2.521233,
+      "markets_with_samples": 204
     },
     "cost_aware_momentum": {
-      "historical_samples": 131,
+      "historical_samples": 120,
       "net_winners": 23,
-      "gross_up_net_down": 21,
-      "weighted_mean_net_pct": -2.34313,
-      "markets_with_samples": 77
+      "gross_up_net_down": 18,
+      "weighted_mean_net_pct": -2.407651,
+      "markets_with_samples": 70
     },
     "breakout": {
-      "historical_samples": 497,
-      "net_winners": 41,
-      "gross_up_net_down": 159,
-      "weighted_mean_net_pct": -2.215975,
-      "markets_with_samples": 222
+      "historical_samples": 466,
+      "net_winners": 34,
+      "gross_up_net_down": 153,
+      "weighted_mean_net_pct": -2.268584,
+      "markets_with_samples": 221
     },
     "dip_recovery": {
-      "historical_samples": 129,
+      "historical_samples": 137,
       "net_winners": 14,
-      "gross_up_net_down": 56,
-      "weighted_mean_net_pct": -2.459617,
-      "markets_with_samples": 92
+      "gross_up_net_down": 62,
+      "weighted_mean_net_pct": -2.386632,
+      "markets_with_samples": 98
     }
   },
   "fees": {
@@ -127,15 +127,15 @@
   "simulation_limitations": "Signals use historical closed 5m bars, next completed-bar simulated entries, six-bar holds, no missing candles. Overlapping venues/correlated assets and historical-only evaluation do not prove profitability. No funding, FX-conversion, withdrawal, price-impact or exchange outage guarantee. This is not real-time execution.",
   "last_batch": {
     "attempted": 102,
-    "validated": 25,
-    "unavailable": 77
+    "validated": 23,
+    "unavailable": 79
   },
   "latest_unavailable_pairs": 108,
   "current_spread_snapshots": 126,
   "spread_usage": "Spread snapshots are contemporary diagnostics only; never retroactively applied to historical candles.",
   "forward_observation_lab": {
     "markets_observed": 647,
-    "forward_observations": 3508,
+    "forward_observations": 3531,
     "completed": 2,
     "sample_frequency_note": "This is NOT every-five-minute cross-exchange execution."
   }
