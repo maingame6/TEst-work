@@ -2,25 +2,25 @@
 
 **PAPER ONLY; isolated shadow measurement, not the $210 portfolio.**
 
-Last observed closed candle: 1796659800; captured candles: 9181.
+Last observed closed candle: 1796660100; captured candles: 9182.
 Missed fills: 121; censored exits: 50.
 
 Base cost: **0.80% Kraken Tier-1 taker fee + 0.25% estimated slippage per side**; stress: 0.80% fee + 0.50% slippage per side.
 
 | Gate | Signal threshold | Closed | Net wins | Mean net | Stress mean net | Gross winners that became net losers | Active |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| V4_TAKER_STRICT | 2.322% | 69 | 6 | -1.9430% | -2.4321% | 26 | 1 |
-| COST_AWARE | 2.172% | 82 | 7 | -1.9073% | -2.3965% | 30 | 1 |
+| V4_TAKER_STRICT | 2.322% | 70 | 6 | -1.9652% | -2.4541% | 26 | 0 |
+| COST_AWARE | 2.172% | 83 | 7 | -1.9264% | -2.4156% | 30 | 0 |
 | BALANCED_TEST | 1.200% | 326 | 15 | -2.0352% | -2.5238% | 134 | 0 |
-| LOW_HURDLE_CONTROL | 0.500% | 1123 | 31 | -2.0244% | -2.5130% | 505 | 0 |
+| LOW_HURDLE_CONTROL | 0.500% | 1121 | 31 | -2.0246% | -2.5132% | 504 | 0 |
 
 ## V4 gate diagnostics (from instrumentation onward; never reconstructed)
 | Gate | Qualified candidates | Below move threshold | Below volume threshold | Queued signals | Heldout closes | Heldout avg net | Max drawdown (unit-stake) |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| V4_TAKER_STRICT | 240 | 93181 | 71003 | 82 | 69 | -1.9430% | 74.425% |
-| COST_AWARE | 286 | 93104 | 70025 | 101 | 82 | -1.9073% | 79.598% |
-| BALANCED_TEST | 1031 | 91458 | 70025 | 438 | 326 | -2.0352% | 99.881% |
-| LOW_HURDLE_CONTROL | 3722 | 83441 | 68945 | 1610 | 1123 | -2.0244% | 100.000% |
+| V4_TAKER_STRICT | 240 | 93195 | 71016 | 82 | 70 | -1.9652% | 75.320% |
+| COST_AWARE | 286 | 93118 | 70038 | 101 | 83 | -1.9264% | 80.311% |
+| BALANCED_TEST | 1031 | 91472 | 70038 | 438 | 326 | -2.0352% | 99.881% |
+| LOW_HURDLE_CONTROL | 3722 | 83455 | 68958 | 1610 | 1121 | -2.0246% | 100.000% |
 
 ## Fixed-duration counterfactual research (30m versus 4h and 24h)
 Only exact same-signal pairs are eligible; heldout begins at the frozen +72h timestamp.
@@ -35,7 +35,7 @@ Gaps censor long holds. Figures below are not independent across correlated symb
 | COST_AWARE | 24h | 28 | 8 | -4.408% | -2.216% |
 | BALANCED_TEST | 4h | 199 | 45 | -1.392% | +0.519% |
 | BALANCED_TEST | 24h | 85 | 11 | -2.356% | -0.058% |
-| LOW_HURDLE_CONTROL | 4h | 553 | 85 | -2.288% | -0.110% |
+| LOW_HURDLE_CONTROL | 4h | 552 | 85 | -2.292% | -0.111% |
 | LOW_HURDLE_CONTROL | 24h | 163 | 13 | -3.204% | -0.922% |
 
 A gate only places a *research candidate*, entered on a later observed candle.
