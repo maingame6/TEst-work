@@ -1,10 +1,23 @@
 {
   "schema": 2,
   "mode": "PAPER_ONLY",
-  "last_ts": 1796705400,
+  "last_ts": 1796705700,
   "first_ts": 1793488500,
-  "observed_candles": 9269,
-  "signals": [],
+  "observed_candles": 9270,
+  "signals": [
+    {
+      "gate": "BALANCED_TEST",
+      "symbol": "NEAR",
+      "signal_ts": 1796705700,
+      "observed_move": 0.012358
+    },
+    {
+      "gate": "LOW_HURDLE_CONTROL",
+      "symbol": "NEAR",
+      "signal_ts": 1796705700,
+      "observed_move": 0.012358
+    }
+  ],
   "open": [],
   "trades": [
     {
@@ -20812,36 +20825,36 @@
   "censored_exits": 50,
   "diagnostics": {
     "V4_TAKER_STRICT": {
-      "bars": 9157,
-      "liquid_candidates": 94473,
-      "move_below_gate": 94084,
-      "volume_below_gate": 71709,
+      "bars": 9158,
+      "liquid_candidates": 94478,
+      "move_below_gate": 94089,
+      "volume_below_gate": 71712,
       "qualified": 240,
       "queued": 82
     },
     "COST_AWARE": {
-      "bars": 9157,
-      "liquid_candidates": 94473,
-      "move_below_gate": 94007,
-      "volume_below_gate": 70726,
+      "bars": 9158,
+      "liquid_candidates": 94478,
+      "move_below_gate": 94012,
+      "volume_below_gate": 70729,
       "qualified": 286,
       "queued": 101
     },
     "BALANCED_TEST": {
-      "bars": 9157,
-      "liquid_candidates": 94473,
-      "move_below_gate": 92349,
-      "volume_below_gate": 70726,
-      "qualified": 1038,
-      "queued": 443
+      "bars": 9158,
+      "liquid_candidates": 94478,
+      "move_below_gate": 92353,
+      "volume_below_gate": 70729,
+      "qualified": 1039,
+      "queued": 444
     },
     "LOW_HURDLE_CONTROL": {
-      "bars": 9157,
-      "liquid_candidates": 94473,
-      "move_below_gate": 84221,
-      "volume_below_gate": 69637,
-      "qualified": 3771,
-      "queued": 1629
+      "bars": 9158,
+      "liquid_candidates": 94478,
+      "move_below_gate": 84225,
+      "volume_below_gate": 69640,
+      "qualified": 3772,
+      "queued": 1630
     }
   },
   "horizon_open": [
