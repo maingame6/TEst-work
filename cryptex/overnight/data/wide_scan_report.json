@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-08T11:15:50.319653+00:00",
+  "generated_at": "2026-12-08T20:22:13.076341+00:00",
   "mode": "PAPER_ONLY",
   "scanner": "CCXT FIVE VENUE CLOSED-CANDLE HISTORY",
   "not_real_orders": true,
-  "discovered_listing_total": 4235,
-  "catalogue_source_listings": 4235,
+  "discovered_listing_total": 4236,
+  "catalogue_source_listings": 4236,
   "unique_tested_venue_pairs": 4235,
   "unique_exchange_market_metadata_checked": 4235,
   "unique_ohlcv_requested": 4235,
   "unique_ohlcv_validated_pairs": 4129,
-  "markets_with_any_historical_signal": 249,
-  "coverage_pct": 100.0,
-  "batches": 185,
+  "markets_with_any_historical_signal": 250,
+  "coverage_pct": 99.976,
+  "batches": 186,
   "venues": {
     "kraken": {
-      "discovered": 1190,
+      "discovered": 1191,
       "attempted_distinct": 1190,
       "metadata_checked_distinct": 1190,
       "ohlcv_requested_distinct": 1190,
       "validated_ohlcv_distinct": 1190,
       "last_attempt_valid": 1190,
       "latest_failed": 0,
-      "next_cursor": 1075
+      "next_cursor": 1081
     },
     "coinbase": {
       "discovered": 850,
@@ -31,7 +31,7 @@
       "validated_ohlcv_distinct": 744,
       "last_attempt_valid": 744,
       "latest_failed": 106,
-      "next_cursor": 126
+      "next_cursor": 211
     },
     "bitstamp": {
       "discovered": 237,
@@ -41,7 +41,7 @@
       "validated_ohlcv_distinct": 237,
       "last_attempt_valid": 237,
       "latest_failed": 0,
-      "next_cursor": 199
+      "next_cursor": 204
     },
     "okx": {
       "discovered": 1086,
@@ -51,7 +51,7 @@
       "validated_ohlcv_distinct": 1086,
       "last_attempt_valid": 1086,
       "latest_failed": 0,
-      "next_cursor": 485
+      "next_cursor": 488
     },
     "kucoin": {
       "discovered": 872,
@@ -61,37 +61,37 @@
       "validated_ohlcv_distinct": 872,
       "last_attempt_valid": 872,
       "latest_failed": 0,
-      "next_cursor": 12
+      "next_cursor": 15
     }
   },
   "strategies": {
     "momentum_05": {
-      "historical_samples": 452,
-      "net_winners": 35,
-      "gross_up_net_down": 155,
-      "weighted_mean_net_pct": -2.546665,
-      "markets_with_samples": 201
+      "historical_samples": 491,
+      "net_winners": 37,
+      "gross_up_net_down": 181,
+      "weighted_mean_net_pct": -2.481701,
+      "markets_with_samples": 205
     },
     "cost_aware_momentum": {
-      "historical_samples": 113,
+      "historical_samples": 118,
       "net_winners": 23,
-      "gross_up_net_down": 17,
-      "weighted_mean_net_pct": -2.483552,
-      "markets_with_samples": 66
+      "gross_up_net_down": 21,
+      "weighted_mean_net_pct": -2.41442,
+      "markets_with_samples": 71
     },
     "breakout": {
-      "historical_samples": 487,
-      "net_winners": 34,
-      "gross_up_net_down": 167,
-      "weighted_mean_net_pct": -2.267533,
-      "markets_with_samples": 221
+      "historical_samples": 489,
+      "net_winners": 36,
+      "gross_up_net_down": 182,
+      "weighted_mean_net_pct": -2.222052,
+      "markets_with_samples": 222
     },
     "dip_recovery": {
-      "historical_samples": 113,
+      "historical_samples": 131,
       "net_winners": 14,
-      "gross_up_net_down": 48,
-      "weighted_mean_net_pct": -2.472972,
-      "markets_with_samples": 82
+      "gross_up_net_down": 51,
+      "weighted_mean_net_pct": -2.426069,
+      "markets_with_samples": 94
     }
   },
   "fees": {
@@ -135,7 +135,7 @@
   "spread_usage": "Spread snapshots are contemporary diagnostics only; never retroactively applied to historical candles.",
   "forward_observation_lab": {
     "markets_observed": 649,
-    "forward_observations": 3671,
+    "forward_observations": 3694,
     "completed": 2,
     "sample_frequency_note": "This is NOT every-five-minute cross-exchange execution."
   }
