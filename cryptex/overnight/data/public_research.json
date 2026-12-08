@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-08T04:50:47.251791+00:00",
+  "checked_at": "2026-12-08T05:55:38.787648+00:00",
   "scouts": [
     {
       "source": "CRYPTODESK",
@@ -48,10 +48,76 @@
       "purpose": "public forum RSS where permitted",
       "status": "UNAVAILABLE",
       "items": 0,
-      "error": "HTTPError:HTTP Error 404: Not Found"
+      "error": "HTTPError:HTTP Error 429: Too Many Requests"
     }
   ],
   "articles": [
+    {
+      "id": "5455d5c255434ebf",
+      "source": "CRYPTODESK",
+      "title": "Fed's December rate hike is priced in. Projections for 2027 are the real test",
+      "url": "https://www.coindesk.com/markets/2026/12/08/fed-s-december-rate-hike-is-priced-in-projections-for-2027-are-the-real-test",
+      "published_at": "2026-12-08T05:29:43+00:00",
+      "first_observed_at": "2026-12-08T05:55:38.787648+00:00",
+      "sentiment": "NEUTRAL",
+      "score": 0,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
+    {
+      "id": "275888843325e1de",
+      "source": "CRYPTODESK",
+      "title": "Bitcoin crash prompted four firms to sell or hand over 1,100 BTC to repay loans",
+      "url": "https://www.coindesk.com/markets/2026/12/08/bitcoin-crash-prompted-four-firms-to-sell-or-hand-over-1-100-btc-to-repay-loans",
+      "published_at": "2026-12-08T05:21:11+00:00",
+      "first_observed_at": "2026-12-08T05:55:38.787648+00:00",
+      "sentiment": "NEGATIVE",
+      "score": -1,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
+    {
+      "id": "5339a4829720a482",
+      "source": "COINTELEGRAPH",
+      "title": "Bitcoin devs pitch high-level design for upgrading Bitcoin’s cryptography",
+      "url": "https://cointelegraph.com/news/bitcoin-devs-pitch-high-level-design-for-upgrading-bitcoins-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published_at": "2026-12-08T04:57:35+00:00",
+      "first_observed_at": "2026-12-08T05:55:38.787648+00:00",
+      "sentiment": "NEUTRAL",
+      "score": 0,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
+    {
+      "id": "6201e5daed009637",
+      "source": "THE_BLOCK",
+      "title": "Bitcoin developers detail post-quantum upgrade as industry giants pledge support for security efforts",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-08-bitcoin-developers-post-quantum-upgrade-proposal-451186",
+      "published_at": "2026-12-08T05:11:37+00:00",
+      "first_observed_at": "2026-12-08T05:55:38.787648+00:00",
+      "sentiment": "NEUTRAL",
+      "score": 0,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
+    {
+      "id": "73a57b6ab5b35222",
+      "source": "SEARCH_RADAR",
+      "title": "Buterin Casts Doubt on Safety of Ethereum's Cryptography - Gizmodo",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPM3FFY3JBUGdSOTdpMGppbGRTSEVSOEl3Tk9EdVZuOUxwXzlZQTN1M2hHYkc3eVJZM3BXZ2JiYzYzNHdkS25iVmpDVmx5OWF2dVUwUjZzTHJwaUxSUGxpOEJMMkNxMEhMaTFQMUtSQ0NmbTctenV3UFp5TmtVZGMyNHVSdnNXV3M1aENSczJWblhtWDJ1UmFRMWJ0RVo3UzNLYS1MdEFxZXJpdDNjdks2Z0dVbWdES0k?oc=5",
+      "published_at": "2026-12-07T22:28:46+00:00",
+      "first_observed_at": "2026-12-08T05:55:38.787648+00:00",
+      "sentiment": "NEUTRAL",
+      "score": 0,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
+    {
+      "id": "e90d56c5a641381f",
+      "source": "SEARCH_RADAR",
+      "title": "Bitcoin crash prompted four firms to sell or hand over 1,100 BTC to repay loans - CoinDesk",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVVBZRFRrVkdhVFRZZGtEQzl6Yk1Ga190Z0VYd3FKV18zNGhSaXVYTkxsS0tBaHhId2wzNzYxWlBsZnNqdUJGR0NodzRjVWJ6ZTdUZjZYZnN6cURNdXM4Z0FlcGh2N21Pa2h6aVc0OHhRWUYwaUxkeHE4a2ZqZDkxUUdnb3J3UE93bHBZQVNrWGMteWxqMDd5U1NFRW5GbXk1U1RtczIyYUNPTjhwX21Iei1Hc2Etc0U3YXVzdnl2bHA?oc=5",
+      "published_at": "2026-12-08T05:36:13+00:00",
+      "first_observed_at": "2026-12-08T05:55:38.787648+00:00",
+      "sentiment": "NEGATIVE",
+      "score": -1,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
     {
       "id": "3763e48a1d1cb18e",
       "source": "CRYPTODESK",
@@ -2732,72 +2798,6 @@
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOci03U0dtX0RWLS1JLWpCUEEtQTExbkluTF9Fd3R0d00wWmotMVA1TlVXNlZLZGZRUkUwa1NFOXNva1dpbVFJZ3BJMXlXTFdVYVA3bTFrM3lhOG5VNFl6MEo3Y21YbU04OGl2OFZKWnV5OUo0RVJ6bktkVzNkTjYwa3g0TEVXMFlicW4xck4yZzU5cG5sOE5UV0JNeFdmWjlBaExUUGRadkN0SEhGWWVxRmN3NkM1elY0YUtNSUdLa2xhUQ?oc=5",
       "published_at": "2026-12-06T16:31:23+00:00",
       "first_observed_at": "2026-12-06T16:35:39.707714+00:00",
-      "sentiment": "NEUTRAL",
-      "score": 0,
-      "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "5527d44b1b6d36ef",
-      "source": "SEARCH_RADAR",
-      "title": "Why Bitcoin Faces Its 'First Real Existential Crisis' - Benzinga",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPamxzOWZIa21GX01GSzJ4OTVyZGxPVHhONTZpcDY2UWpBX2hsdFZrOEhMNjJraWt3d0JxbWplTHNtMnNnTWJrdFNjdFV1UHVFQUVZY3lxaXdnNHU0c0VwbU1iN29VUWFyWU1YWGFlTmlzZklEalhZVVhyNWsxY3JSTHc3OVpHYk15REMxTFlaLUdpbkt0aWJyWWNtUWRmUzV0RDNnUDUxaENZbnJlNW1IbTNwOA?oc=5",
-      "published_at": "2026-12-06T15:30:08+00:00",
-      "first_observed_at": "2026-12-06T16:35:39.707714+00:00",
-      "sentiment": "NEUTRAL",
-      "score": 0,
-      "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "fce113cccfb5d709",
-      "source": "SEARCH_RADAR",
-      "title": "Metaplanet Opens Door to Selling 15% of Its Bitcoin, Drops 100,000 BTC Goal - Bitcoin Magazine",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1pWlBqZl96endaeXd0bmpwQktwa2ZQbFBmeGN5SnJ2M0dzUHVOVFZRTlhxZDgtYmRVeHJDaDQ4ekF2dUpoa3BacDRmdDBYVVA1WXhqUENPX3paUWtCZlpqS0d5dV9mVDh6TFh2N2RQVVEzTGJMMVE?oc=5",
-      "published_at": "2026-12-06T13:01:47+00:00",
-      "first_observed_at": "2026-12-06T16:35:39.707714+00:00",
-      "sentiment": "NEUTRAL",
-      "score": 0,
-      "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "db5651e92428b7ba",
-      "source": "SEARCH_RADAR",
-      "title": "Bitcoin Steadies After Reassurances Over AI Encryption Threats - Yahoo! Finance Canada",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVFJmaUFqcHNFazhucHlMamlieVE3bktjU1A2TnFaME5Md1FxUDJ6WmtSUVhuQ2pua3haSXB4cWZGcU5WZjZybGREN1c3SXBpbkRsbjVfN00zeUQ2MmE0MFp6Q0hHeHNTSHV0RHFwb0dfRGZmWXp4N3pYQTlKV0lBRml3YlRCN3VVRTljU1BDQQ?oc=5",
-      "published_at": "2026-12-06T14:24:08+00:00",
-      "first_observed_at": "2026-12-06T16:35:39.707714+00:00",
-      "sentiment": "NEUTRAL",
-      "score": 0,
-      "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "d396bab662d090f6",
-      "source": "COINTELEGRAPH",
-      "title": "Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings",
-      "url": "https://cointelegraph.com/news/metaplanet-withdraws-bitcoin-accumulation-target-btc-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published_at": "2026-12-04T07:52:32+00:00",
-      "first_observed_at": "2026-12-06T15:30:41.594945+00:00",
-      "sentiment": "NEUTRAL",
-      "score": 0,
-      "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "92e1825d6e0e6c8a",
-      "source": "SEARCH_RADAR",
-      "title": "Bitcoin Steadies After Reassurances Over AI Encryption Threats - Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOR0lBTjc4MWpWa2hsUy1yMkFubHNadWxmNDZfLVc1aTNscEtMeng3ZEcwYUdTNGVNRDhSaE96aTJJckk2dFhDQnlUb0RsMk0zeVl0WTZIUVRBTkQxMHdMOG9ZYzUtazlHazlEcG80eDZVenJkTk5mOXVsaFBaaFJBaF9SNFBLbXVRa1JhVkZ3Z2RmZ2F6VDk3cWhNTXF3cXlfTnNOckhONHA1dW1RTzdzYmNxUQ?oc=5",
-      "published_at": "2026-12-06T14:24:08+00:00",
-      "first_observed_at": "2026-12-06T15:30:41.594945+00:00",
-      "sentiment": "NEUTRAL",
-      "score": 0,
-      "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "06f90f603dc3f707",
-      "source": "SEARCH_RADAR",
-      "title": "Bitcoin rebounds after testing $40K (BTC-USD:Cryptocurrency) - Seeking Alpha",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9idWpMeUhqbTQwbnJ2b0FiQm5SbEJuZ1RxSHNwS1NwcmJZZzBZUjdvN0FkT3draWkycmFzREZFMTNDNWY2c1g1NGVZNkgyRE5HQUluZU00YTYwYVhNNVZRVVBwZ013QmZ5SDI1d19SZ0VWeDBrUUlISUJ2a1g?oc=5",
-      "published_at": "2026-12-06T13:15:28+00:00",
-      "first_observed_at": "2026-12-06T15:30:41.594945+00:00",
       "sentiment": "NEUTRAL",
       "score": 0,
       "classifier": "transparent keyword baseline; uncalibrated"
