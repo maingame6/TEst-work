@@ -2,7 +2,7 @@
 
 **Paper accounts only. No real balance, profit or exchange execution.**
 
-Checked: 2026-12-08T11:50:45.829278+00:00 (Europe/Dublin)
+Checked: 2026-12-08T11:55:46.604915+00:00 (Europe/Dublin)
 
 GitHub trigger: workflow_dispatch; independently scheduled trading CONFIRMED
 Last genuine scheduled execution: 2026-12-08T00:37:25.706182+00:00
@@ -46,9 +46,9 @@ Three additional $10 paper references start at their FIRST verified mid-price an
 
 | Asset | First observed UTC | Paper benchmark value | Benchmark after-cost P&L |
 |---|---|---:|---:|
-| BTC | 2026-10-30T22:21:37.361980+00:00 | $6.1569 | $-3.8431 |
-| ETH | 2026-10-30T22:21:37.361980+00:00 | $6.4418 | $-3.5582 |
-| SOL | 2026-10-30T22:21:37.361980+00:00 | $6.2371 | $-3.7629 |
+| BTC | 2026-10-30T22:21:37.361980+00:00 | $6.1487 | $-3.8513 |
+| ETH | 2026-10-30T22:21:37.361980+00:00 | $6.4385 | $-3.5615 |
+| SOL | 2026-10-30T22:21:37.361980+00:00 | $6.2247 | $-3.7753 |
 
 ## 21-agent leaderboard
 
@@ -78,7 +78,7 @@ Three additional $10 paper references start at their FIRST verified mid-price an
 
 ## Reliability
 
-Latest main/shadow candle timestamps: 1796730300 / 1796730300
+Latest main/shadow candle timestamps: 1796730600 / 1796730600
 Warnings: none
 CURRENT COST MODEL: 0.80% taker fee and 0.25% assumed slippage EACH WAY; includes estimated liquidation on positions. Historical earlier fills retain V3 assumptions; overall P&L is MIXED-COST, not a V4-only backtest.
 Source of truth: portfolio_report.json, combined_equity.csv, overnight_sessions.json, trades.csv, shadow_trades.csv.
