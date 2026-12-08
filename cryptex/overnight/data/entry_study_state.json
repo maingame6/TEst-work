@@ -1,9 +1,9 @@
 {
   "schema": 2,
   "mode": "PAPER_ONLY",
-  "last_ts": 1796734200,
+  "last_ts": 1796734500,
   "first_ts": 1793488500,
-  "observed_candles": 9365,
+  "observed_candles": 9366,
   "signals": [],
   "open": [],
   "trades": [
@@ -20812,34 +20812,34 @@
   "censored_exits": 50,
   "diagnostics": {
     "V4_TAKER_STRICT": {
-      "bars": 9253,
-      "liquid_candidates": 95258,
-      "move_below_gate": 94867,
-      "volume_below_gate": 72310,
+      "bars": 9254,
+      "liquid_candidates": 95265,
+      "move_below_gate": 94874,
+      "volume_below_gate": 72315,
       "qualified": 242,
       "queued": 83
     },
     "COST_AWARE": {
-      "bars": 9253,
-      "liquid_candidates": 95258,
-      "move_below_gate": 94790,
-      "volume_below_gate": 71317,
+      "bars": 9254,
+      "liquid_candidates": 95265,
+      "move_below_gate": 94797,
+      "volume_below_gate": 71322,
       "qualified": 288,
       "queued": 102
     },
     "BALANCED_TEST": {
-      "bars": 9253,
-      "liquid_candidates": 95258,
-      "move_below_gate": 93125,
-      "volume_below_gate": 71317,
+      "bars": 9254,
+      "liquid_candidates": 95265,
+      "move_below_gate": 93132,
+      "volume_below_gate": 71322,
       "qualified": 1045,
       "queued": 448
     },
     "LOW_HURDLE_CONTROL": {
-      "bars": 9253,
-      "liquid_candidates": 95258,
-      "move_below_gate": 84915,
-      "volume_below_gate": 70225,
+      "bars": 9254,
+      "liquid_candidates": 95265,
+      "move_below_gate": 84921,
+      "volume_below_gate": 70230,
       "qualified": 3816,
       "queued": 1656
     }
@@ -20956,14 +20956,6 @@
       "entry_ts": 1796719800,
       "entry_mid": 35.73,
       "hold_bars": 288
-    },
-    {
-      "gate": "BALANCED_TEST",
-      "symbol": "PEPE",
-      "signal_ts": 1796719800,
-      "entry_ts": 1796720100,
-      "entry_mid": 3.708e-06,
-      "hold_bars": 48
     },
     {
       "gate": "BALANCED_TEST",
@@ -37794,6 +37786,18 @@
       "gross_return": -0.003381395,
       "net_return": -0.0240925048,
       "stress_net_return": -0.0289599346
+    },
+    {
+      "gate": "BALANCED_TEST",
+      "symbol": "PEPE",
+      "signal_ts": 1796719800,
+      "entry_ts": 1796720100,
+      "exit_ts": 1796734500,
+      "hold_bars": 48,
+      "paper": true,
+      "gross_return": -0.0026968716,
+      "net_return": -0.0234222068,
+      "stress_net_return": -0.0282929797
     }
   ],
   "horizon_censored": 858
