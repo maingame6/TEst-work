@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-08T07:25:43.500166+00:00",
-  "local_time": "2026-12-08T07:25:43.500166+00:00",
+  "generated_at": "2026-12-08T07:30:42.221268+00:00",
+  "local_time": "2026-12-08T07:30:42.221268+00:00",
   "mode": "PAPER_ONLY",
   "real_money": false,
   "initial": 210.0,
@@ -231,7 +231,7 @@
       "wins": 0,
       "position": null,
       "pending": null,
-      "last_decision": "HOLD NEAR",
+      "last_decision": "HOLD SOL",
       "missing_quote": false
     },
     {
@@ -249,7 +249,7 @@
       "wins": 0,
       "position": null,
       "pending": null,
-      "last_decision": "HOLD PEPE",
+      "last_decision": "HOLD XLM",
       "missing_quote": false
     },
     {
@@ -267,7 +267,7 @@
       "wins": 1,
       "position": null,
       "pending": null,
-      "last_decision": "HOLD PEPE",
+      "last_decision": "HOLD XLM",
       "missing_quote": false
     },
     {
@@ -285,7 +285,7 @@
       "wins": 1,
       "position": null,
       "pending": null,
-      "last_decision": "HOLD PEPE",
+      "last_decision": "HOLD XLM",
       "missing_quote": false
     },
     {
@@ -303,7 +303,7 @@
       "wins": 1,
       "position": null,
       "pending": null,
-      "last_decision": "HOLD PEPE",
+      "last_decision": "HOLD XLM",
       "missing_quote": false
     },
     {
@@ -321,7 +321,7 @@
       "wins": 0,
       "position": null,
       "pending": null,
-      "last_decision": "HOLD XLM",
+      "last_decision": "HOLD XRP",
       "missing_quote": false
     },
     {
@@ -339,7 +339,7 @@
       "wins": 1,
       "position": null,
       "pending": null,
-      "last_decision": "HOLD PEPE",
+      "last_decision": "HOLD XLM",
       "missing_quote": false
     },
     {
@@ -357,7 +357,7 @@
       "wins": 1,
       "position": null,
       "pending": null,
-      "last_decision": "HOLD PEPE",
+      "last_decision": "HOLD XLM",
       "missing_quote": false
     },
     {
@@ -393,7 +393,7 @@
       "wins": 1,
       "position": null,
       "pending": null,
-      "last_decision": "HOLD XLM",
+      "last_decision": "HOLD XRP",
       "missing_quote": false
     },
     {
@@ -411,7 +411,7 @@
       "wins": 1,
       "position": null,
       "pending": null,
-      "last_decision": "HOLD XLM",
+      "last_decision": "HOLD XRP",
       "missing_quote": false
     }
   ],
@@ -423,8 +423,8 @@
     "main_status": "HEALTHY: paper trading on completed Kraken candles",
     "research_status": "OK"
   },
-  "last_candle_main": 1796714400,
-  "last_candle_research": 1796714400,
+  "last_candle_main": 1796714700,
+  "last_candle_research": 1796714700,
   "total_open": 0,
   "total_queued": 0,
   "total_completed": 200,
@@ -464,7 +464,7 @@
   "actual_trigger_event": "workflow_dispatch",
   "schedule_confirmed": true,
   "last_schedule_run": "2026-12-08T00:37:25.706182+00:00",
-  "github_run_id": "48010464364",
+  "github_run_id": "48011170672",
   "valuation_note": "Simulated paper equity at closed-candle prices including hypothetical future sell fee and slippage, NOT an executable quote.",
   "overnight": {
     "date": "2026-12-07",
@@ -479,33 +479,33 @@
         "status": "PAPER_ONLY",
         "started_at": "2026-10-30T22:21:37.361980+00:00",
         "entry_mid": 76586.0,
-        "current_mid": 47320.3,
+        "current_mid": 47446.2,
         "start": 10.0,
-        "equity": 6.08958,
-        "pnl": -3.91042,
-        "return_pct": -39.1042,
+        "equity": 6.105782,
+        "pnl": -3.894218,
+        "return_pct": -38.9422,
         "holding": "buy-and-hold; hypothetical sale costs included"
       },
       "ETH": {
         "status": "PAPER_ONLY",
         "started_at": "2026-10-30T22:21:37.361980+00:00",
         "entry_mid": 2230.44,
-        "current_mid": 1432.74,
+        "current_mid": 1436.5,
         "start": 10.0,
-        "equity": 6.330909,
-        "pnl": -3.669091,
-        "return_pct": -36.6909,
+        "equity": 6.347524,
+        "pnl": -3.652476,
+        "return_pct": -36.5248,
         "holding": "buy-and-hold; hypothetical sale costs included"
       },
       "SOL": {
         "status": "PAPER_ONLY",
         "started_at": "2026-10-30T22:21:37.361980+00:00",
         "entry_mid": 95.3,
-        "current_mid": 59.13,
+        "current_mid": 59.28,
         "start": 10.0,
-        "equity": 6.115109,
-        "pnl": -3.884891,
-        "return_pct": -38.8489,
+        "equity": 6.130622,
+        "pnl": -3.869378,
+        "return_pct": -38.6938,
         "holding": "buy-and-hold; hypothetical sale costs included"
       }
     },
@@ -525,22 +525,22 @@
       "ETH",
       "SOL"
     ],
-    "candle_utc": 1796714400,
-    "at": "2026-12-08T07:25:43.500166+00:00",
-    "balance": 18.535598,
-    "pnl": -11.464402,
+    "candle_utc": 1796714700,
+    "at": "2026-12-08T07:30:42.221268+00:00",
+    "balance": 18.583928,
+    "pnl": -11.416072,
     "coins": {
-      "BTC": 6.08958,
-      "ETH": 6.330909,
-      "SOL": 6.115109
+      "BTC": 6.105782,
+      "ETH": 6.347524,
+      "SOL": 6.130622
     },
     "entries": {
       "BTC": "2026-10-30T22:21:37.361980+00:00",
       "ETH": "2026-10-30T22:21:37.361980+00:00",
       "SOL": "2026-10-30T22:21:37.361980+00:00"
     },
-    "observations": 8808,
-    "last_move_usd": -0.012634
+    "observations": 8809,
+    "last_move_usd": 0.04833
   },
   "pilot_evidence": {
     "mode": "PAPER_ONLY",
