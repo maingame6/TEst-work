@@ -1,9 +1,9 @@
 {
   "schema": 2,
   "mode": "PAPER_ONLY",
-  "last_ts": 1796709900,
+  "last_ts": 1796710200,
   "first_ts": 1793488500,
-  "observed_candles": 9284,
+  "observed_candles": 9285,
   "signals": [],
   "open": [
     {
@@ -20853,34 +20853,34 @@
   "censored_exits": 50,
   "diagnostics": {
     "V4_TAKER_STRICT": {
-      "bars": 9172,
-      "liquid_candidates": 94583,
-      "move_below_gate": 94194,
-      "volume_below_gate": 71793,
+      "bars": 9173,
+      "liquid_candidates": 94590,
+      "move_below_gate": 94201,
+      "volume_below_gate": 71800,
       "qualified": 240,
       "queued": 82
     },
     "COST_AWARE": {
-      "bars": 9172,
-      "liquid_candidates": 94583,
-      "move_below_gate": 94117,
-      "volume_below_gate": 70809,
+      "bars": 9173,
+      "liquid_candidates": 94590,
+      "move_below_gate": 94124,
+      "volume_below_gate": 70816,
       "qualified": 286,
       "queued": 101
     },
     "BALANCED_TEST": {
-      "bars": 9172,
-      "liquid_candidates": 94583,
-      "move_below_gate": 92457,
-      "volume_below_gate": 70809,
+      "bars": 9173,
+      "liquid_candidates": 94590,
+      "move_below_gate": 92464,
+      "volume_below_gate": 70816,
       "qualified": 1040,
       "queued": 444
     },
     "LOW_HURDLE_CONTROL": {
-      "bars": 9172,
-      "liquid_candidates": 94583,
-      "move_below_gate": 84314,
-      "volume_below_gate": 69719,
+      "bars": 9173,
+      "liquid_candidates": 94590,
+      "move_below_gate": 84321,
+      "volume_below_gate": 69726,
       "qualified": 3781,
       "queued": 1636
     }
@@ -20908,23 +20908,7 @@
       "signal_ts": 1796695500,
       "entry_ts": 1796695800,
       "entry_mid": 2.9397,
-      "hold_bars": 48
-    },
-    {
-      "gate": "LOW_HURDLE_CONTROL",
-      "symbol": "NEAR",
-      "signal_ts": 1796695500,
-      "entry_ts": 1796695800,
-      "entry_mid": 2.9397,
       "hold_bars": 288
-    },
-    {
-      "gate": "LOW_HURDLE_CONTROL",
-      "symbol": "SOL",
-      "signal_ts": 1796695500,
-      "entry_ts": 1796695800,
-      "entry_mid": 59.43,
-      "hold_bars": 48
     },
     {
       "gate": "LOW_HURDLE_CONTROL",
@@ -20940,23 +20924,7 @@
       "signal_ts": 1796695500,
       "entry_ts": 1796695800,
       "entry_mid": 47149.6,
-      "hold_bars": 48
-    },
-    {
-      "gate": "LOW_HURDLE_CONTROL",
-      "symbol": "BTC",
-      "signal_ts": 1796695500,
-      "entry_ts": 1796695800,
-      "entry_mid": 47149.6,
       "hold_bars": 288
-    },
-    {
-      "gate": "LOW_HURDLE_CONTROL",
-      "symbol": "ETH",
-      "signal_ts": 1796695500,
-      "entry_ts": 1796695800,
-      "entry_mid": 1437.91,
-      "hold_bars": 48
     },
     {
       "gate": "LOW_HURDLE_CONTROL",
@@ -37599,6 +37567,54 @@
       "gross_return": -0.0017078093,
       "net_return": -0.0224536986,
       "stress_net_return": -0.027329302
+    },
+    {
+      "gate": "LOW_HURDLE_CONTROL",
+      "symbol": "NEAR",
+      "signal_ts": 1796695500,
+      "entry_ts": 1796695800,
+      "exit_ts": 1796710200,
+      "hold_bars": 48,
+      "paper": true,
+      "gross_return": 0.0060550396,
+      "net_return": -0.0148521723,
+      "stress_net_return": -0.0197656891
+    },
+    {
+      "gate": "LOW_HURDLE_CONTROL",
+      "symbol": "SOL",
+      "signal_ts": 1796695500,
+      "entry_ts": 1796695800,
+      "exit_ts": 1796710200,
+      "hold_bars": 48,
+      "paper": true,
+      "gross_return": 0.0067306074,
+      "net_return": -0.0141906438,
+      "stress_net_return": -0.01910746
+    },
+    {
+      "gate": "LOW_HURDLE_CONTROL",
+      "symbol": "BTC",
+      "signal_ts": 1796695500,
+      "entry_ts": 1796695800,
+      "exit_ts": 1796710200,
+      "hold_bars": 48,
+      "paper": true,
+      "gross_return": 0.0068781071,
+      "net_return": -0.0140462093,
+      "stress_net_return": -0.0189637459
+    },
+    {
+      "gate": "LOW_HURDLE_CONTROL",
+      "symbol": "ETH",
+      "signal_ts": 1796695500,
+      "entry_ts": 1796695800,
+      "exit_ts": 1796710200,
+      "hold_bars": 48,
+      "paper": true,
+      "gross_return": 0.007107538,
+      "net_return": -0.0138215463,
+      "stress_net_return": -0.0187402034
     }
   ],
   "horizon_censored": 858
