@@ -2,14 +2,14 @@
 
 **PAPER ONLY. All balances, profits and orders are simulated; no exchange execution.**
 
-Recorded: 2026-12-08T04:15:44.642543+00:00 | Dublin overnight session: 2026-12-07
+Recorded: 2026-12-08T04:20:42.747850+00:00 | Dublin overnight session: 2026-12-07
 Morning checkpoint: **AWAITING_START**. Not the final morning balance yet.
 
 ## 1. The money
 
 Initial fake competition capital **$210.00**; current estimated liquidation **$194.1944**, total after-cost P&L **$-15.8056**.
 Realised $-15.8056; unrealised after estimated selling costs $+0.0000.
-From the first REAL recorded overnight balance at 2026-12-08T04:15:44.642543+00:00: **not recorded**.
+From the first REAL recorded overnight balance at 2026-12-08T04:20:42.747850+00:00: **not recorded**.
 Main ten: $84.7921 ($-15.2079); eleven maths/OSS agents: $109.4023 ($-0.5977).
 
 ## 2. What the 21 traders actually did
@@ -66,42 +66,42 @@ Positive gross trades 0 versus after-cost winners 0. Trading frequently is NOT p
 
 | Asset | Actual baseline time | First price | Latest price | Observed change |
 |---|---|---:|---:|---:|
-| AAVE | 2026-12-08T00:37:25.706161+00:00 | 85.26 | 85.83 | +0.67% |
-| LTC | 2026-12-08T00:37:25.706161+00:00 | 35.27 | 35.5 | +0.65% |
+| LTC | 2026-12-08T00:37:25.706161+00:00 | 35.27 | 35.54 | +0.77% |
+| AAVE | 2026-12-08T00:37:25.706161+00:00 | 85.26 | 85.87 | +0.72% |
+| AVAX | 2026-12-08T00:37:25.706161+00:00 | 5.586 | 5.617 | +0.56% |
 | SUI | 2026-12-08T00:37:25.706161+00:00 | 0.5894 | 0.5925 | +0.53% |
-| AVAX | 2026-12-08T00:37:25.706161+00:00 | 5.586 | 5.61 | +0.43% |
-| XRP | 2026-12-08T00:37:25.706161+00:00 | 0.785 | 0.78807 | +0.39% |
-| UNI | 2026-12-08T00:37:25.706161+00:00 | 3.9047 | 3.9165 | +0.30% |
-| SOL | 2026-12-08T00:37:25.706161+00:00 | 59.15 | 59.3 | +0.25% |
-| DOT | 2026-12-08T00:37:25.706161+00:00 | 0.5281 | 0.529 | +0.17% |
-| ETH | 2026-12-08T00:37:25.706161+00:00 | 1437.25 | 1438.5 | +0.09% |
-| TRX | 2026-12-08T00:37:25.706161+00:00 | 0.265637 | 0.265813 | +0.07% |
-| LINK | 2026-12-08T00:37:25.706161+00:00 | 7.40405 | 7.40253 | -0.02% |
-| BTC | 2026-12-08T00:37:25.706161+00:00 | 47089.3 | 47055 | -0.07% |
-| SHIB | 2026-12-08T00:37:25.706161+00:00 | 3.284e-06 | 3.281e-06 | -0.09% |
-| PEPE | 2026-12-08T00:37:25.706161+00:00 | 3.592e-06 | 3.585e-06 | -0.19% |
-| BNB | 2026-12-08T00:37:25.706161+00:00 | 449.4 | 448.48 | -0.20% |
+| XRP | 2026-12-08T00:37:25.706161+00:00 | 0.785 | 0.78798 | +0.38% |
+| SOL | 2026-12-08T00:37:25.706161+00:00 | 59.15 | 59.35 | +0.34% |
+| DOT | 2026-12-08T00:37:25.706161+00:00 | 0.5281 | 0.5294 | +0.25% |
+| UNI | 2026-12-08T00:37:25.706161+00:00 | 3.9047 | 3.9124 | +0.20% |
+| SHIB | 2026-12-08T00:37:25.706161+00:00 | 3.284e-06 | 3.289e-06 | +0.15% |
+| LINK | 2026-12-08T00:37:25.706161+00:00 | 7.40405 | 7.41444 | +0.14% |
+| ETH | 2026-12-08T00:37:25.706161+00:00 | 1437.25 | 1439.26 | +0.14% |
+| TRX | 2026-12-08T00:37:25.706161+00:00 | 0.265637 | 0.265872 | +0.09% |
+| BTC | 2026-12-08T00:37:25.706161+00:00 | 47089.3 | 47039.3 | -0.11% |
+| BNB | 2026-12-08T00:37:25.706161+00:00 | 449.4 | 448.84 | -0.12% |
+| DOGE | 2026-12-08T00:37:25.706161+00:00 | 0.0484192 | 0.0482976 | -0.25% |
 | FLOKI | 2026-12-08T00:37:25.706161+00:00 | 1.443e-05 | 1.439e-05 | -0.28% |
-| DOGE | 2026-12-08T00:37:25.706161+00:00 | 0.0484192 | 0.0482631 | -0.32% |
+| PEPE | 2026-12-08T00:37:25.706161+00:00 | 3.592e-06 | 3.581e-06 | -0.31% |
+| ADA | 2026-12-08T00:37:25.706161+00:00 | 0.128893 | 0.128484 | -0.32% |
 | BONK | 2026-12-08T00:37:25.706161+00:00 | 1.932e-06 | 1.925e-06 | -0.36% |
-| ADA | 2026-12-08T00:37:25.706161+00:00 | 0.128893 | 0.128403 | -0.38% |
-| TON | 2026-12-08T00:37:25.706161+00:00 | 0.793 | 0.787 | -0.76% |
-| XLM | 2026-12-08T00:37:25.706161+00:00 | 0.123072 | 0.122119 | -0.77% |
+| TON | 2026-12-08T00:37:25.706161+00:00 | 0.793 | 0.79 | -0.38% |
+| XLM | 2026-12-08T00:37:25.706161+00:00 | 0.123072 | 0.1218 | -1.03% |
 | BCH | 2026-12-08T00:37:25.706161+00:00 | 185.67 | 183.74 | -1.04% |
-| NEAR | 2026-12-08T00:37:25.706161+00:00 | 2.9446 | 2.9001 | -1.51% |
+| NEAR | 2026-12-08T00:37:25.706161+00:00 | 2.9446 | 2.897 | -1.62% |
 | WIF | 2026-12-08T00:37:25.706161+00:00 | 0.1244 | 0.1222 | -1.77% |
 
 Observed paper equity samples: 1. Observed range $194.194439–$194.194439, sampled maximum drawdown 0.0%, largest recorded gap 0 minutes.
 
 Benchmarks are comparison-only and excluded from the $210 bankroll.
-- BTC: $10 fake reference now $6.0554; since 2026-10-30T22:21:37.361980+00:00, including estimated buy and sale costs.
-- ETH: $10 fake reference now $6.3564; since 2026-10-30T22:21:37.361980+00:00, including estimated buy and sale costs.
-- SOL: $10 fake reference now $6.1327; since 2026-10-30T22:21:37.361980+00:00, including estimated buy and sale costs.
+- BTC: $10 fake reference now $6.0534; since 2026-10-30T22:21:37.361980+00:00, including estimated buy and sale costs.
+- ETH: $10 fake reference now $6.3597; since 2026-10-30T22:21:37.361980+00:00, including estimated buy and sale costs.
+- SOL: $10 fake reference now $6.1379; since 2026-10-30T22:21:37.361980+00:00, including estimated buy and sale costs.
 
 ## 5. Broad market radar — monitoring only, NOT new trades
 
 Kraken USD spot market discovery covers majors, L1, DeFi, AI/data, L2/gaming, memes, stablecoin pairs, tokenised-gold proxies and FX references.
-Status FRESH; requested 72, confirmed 71, observed 71; source polled 2026-12-08T03:50:42.916763+00:00; age 25.03 minutes.
+Status FRESH; requested 72, confirmed 71, observed 71; source polled 2026-12-08T03:50:42.916763+00:00; age 30.0 minutes.
 **This does not expand the bounded 24-asset simulated execution universe.**
 Mover percentages compare with Kraken's **UTC opening price**, not a rolling 24-hour change. 24h turnover is an approximation of last price multiplied by 24h base volume.
 
@@ -231,19 +231,19 @@ Unavailable feeds: PUBLIC_FORUM
 The 640 specialists are correlated, transparent rule reviews across the ten parent traders, not separately trained language models.
 | Parent | Action | Support | Opposition | Vetoes |
 |---|---|---:|---:|---:|
-| GAMBLER | HOLD | 22 | 6 | 0 |
-| HOUSE | HOLD | 10 | 18 | 0 |
-| SPY | HOLD | 7 | 16 | 0 |
-| MEME HUNTER | HOLD | 14 | 11 | 1 |
-| BREAKOUT | HOLD | 22 | 6 | 0 |
-| CONTRARIAN | HOLD | 10 | 18 | 0 |
-| ROTATOR | HOLD | 22 | 6 | 0 |
-| VORTEX | HOLD | 22 | 6 | 0 |
-| FRACTAL | HOLD | 22 | 6 | 0 |
-| SHOCKWAVE | HOLD | 14 | 11 | 1 |
+| GAMBLER | HOLD | 21 | 4 | 0 |
+| HOUSE | HOLD | 10 | 15 | 0 |
+| SPY | HOLD | 19 | 9 | 1 |
+| MEME HUNTER | HOLD | 17 | 9 | 1 |
+| BREAKOUT | HOLD | 21 | 4 | 0 |
+| CONTRARIAN | HOLD | 10 | 15 | 0 |
+| ROTATOR | HOLD | 21 | 4 | 0 |
+| VORTEX | HOLD | 21 | 4 | 0 |
+| FRACTAL | HOLD | 21 | 4 | 0 |
+| SHOCKWAVE | HOLD | 17 | 9 | 1 |
 
 Main paper risk limit: HALTED. Shadow risk limit: not triggered.
-Last trigger workflow_dispatch; run 47985116473. Native 5-minute cron independently verified: YES.
+Last trigger workflow_dispatch; run 47985759765. Native 5-minute cron independently verified: YES.
 Market-data flags: {'main_stale': False, 'research_stale': False, 'missing_quotes': False, 'time_misaligned': False, 'main_status': 'HEALTHY: paper trading on completed Kraken candles', 'research_status': 'OK'}. Missing 5-minute candles cannot be manufactured. GitHub jobs can be late or skipped.
 
 ## 8. Research distillation gate — do not deploy a winner yet
