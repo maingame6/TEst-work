@@ -2,7 +2,7 @@
 
 **PAPER ONLY. 11 separate 10-USD shadow accounts; the main 100-USD portfolio is unchanged.**
 
-Generated: 2026-12-08T00:45:38.609216+00:00
+Generated: 2026-12-08T00:50:39.417189+00:00
 
 Portfolio risk: ACTIVE; 5% daily / 15% peak shadow loss guard
 
@@ -10,11 +10,11 @@ Public research feeds reachable: 7 / 8 (failed feeds are not replaced with guess
 
 | Shadow hypothesis | Equity USD | Closed | Wins | Realized USD | Decision |
 | --- | ---: | ---: | ---: | ---: | --- |
-| FLUID_ADVECTION | 9.9503 | 5 | 0 | -0.0497 | HOLD ETH |
+| FLUID_ADVECTION | 9.9503 | 5 | 0 | -0.0497 | HOLD XLM |
 | FLUID_VISCOSITY | 9.9312 | 4 | 0 | -0.0688 | HOLD SOL |
-| GEOMETRIC_DIVERSITY | 9.9370 | 6 | 1 | -0.0630 | HOLD SOL |
-| ERROR_CODE_CONSENSUS | 9.9105 | 9 | 1 | -0.0895 | HOLD SOL |
-| GRAPH_COHERENCE | 9.9467 | 7 | 1 | -0.0533 | HOLD SOL |
+| GEOMETRIC_DIVERSITY | 9.9370 | 6 | 1 | -0.0630 | HOLD NEAR |
+| ERROR_CODE_CONSENSUS | 9.9105 | 9 | 1 | -0.0895 | HOLD NEAR |
+| GRAPH_COHERENCE | 9.9467 | 7 | 1 | -0.0533 | HOLD NEAR |
 | LATTICE_ANALOG | 10.0000 | 0 | 0 | +0.0000 | HOLD XRP |
 | FREQTRADE_STYLE | 9.9128 | 9 | 1 | -0.0872 | HOLD NEAR |
 | QLIB_STYLE | 9.9467 | 7 | 1 | -0.0533 | HOLD SOL |
