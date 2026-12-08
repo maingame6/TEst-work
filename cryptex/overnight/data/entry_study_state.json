@@ -1,15 +1,15 @@
 {
   "schema": 2,
   "mode": "PAPER_ONLY",
-  "last_ts": 1796737200,
+  "last_ts": 1796737500,
   "first_ts": 1793488500,
-  "observed_candles": 9375,
+  "observed_candles": 9376,
   "signals": [
     {
       "gate": "LOW_HURDLE_CONTROL",
-      "symbol": "BTC",
-      "signal_ts": 1796737200,
-      "observed_move": 0.00514753
+      "symbol": "XRP",
+      "signal_ts": 1796737500,
+      "observed_move": 0.00577535
     }
   ],
   "open": [
@@ -20,6 +20,14 @@
       "entry_ts": 1796736300,
       "entry_mid": 0.788,
       "exit_ts": 1796738100
+    },
+    {
+      "gate": "LOW_HURDLE_CONTROL",
+      "symbol": "BTC",
+      "signal_ts": 1796737200,
+      "entry_ts": 1796737500,
+      "entry_mid": 47633.2,
+      "exit_ts": 1796739300
     }
   ],
   "trades": [
@@ -20828,36 +20836,36 @@
   "censored_exits": 50,
   "diagnostics": {
     "V4_TAKER_STRICT": {
-      "bars": 9263,
-      "liquid_candidates": 95357,
-      "move_below_gate": 94966,
-      "volume_below_gate": 72381,
+      "bars": 9264,
+      "liquid_candidates": 95365,
+      "move_below_gate": 94974,
+      "volume_below_gate": 72389,
       "qualified": 242,
       "queued": 83
     },
     "COST_AWARE": {
-      "bars": 9263,
-      "liquid_candidates": 95357,
-      "move_below_gate": 94889,
-      "volume_below_gate": 71388,
+      "bars": 9264,
+      "liquid_candidates": 95365,
+      "move_below_gate": 94897,
+      "volume_below_gate": 71395,
       "qualified": 288,
       "queued": 102
     },
     "BALANCED_TEST": {
-      "bars": 9263,
-      "liquid_candidates": 95357,
-      "move_below_gate": 93224,
-      "volume_below_gate": 71388,
+      "bars": 9264,
+      "liquid_candidates": 95365,
+      "move_below_gate": 93232,
+      "volume_below_gate": 71395,
       "qualified": 1045,
       "queued": 448
     },
     "LOW_HURDLE_CONTROL": {
-      "bars": 9263,
-      "liquid_candidates": 95357,
-      "move_below_gate": 85010,
-      "volume_below_gate": 70296,
-      "qualified": 3819,
-      "queued": 1659
+      "bars": 9264,
+      "liquid_candidates": 95365,
+      "move_below_gate": 85017,
+      "volume_below_gate": 70303,
+      "qualified": 3820,
+      "queued": 1660
     }
   },
   "horizon_open": [
@@ -21044,6 +21052,14 @@
       "entry_ts": 1796736300,
       "entry_mid": 0.788,
       "hold_bars": 288
+    },
+    {
+      "gate": "LOW_HURDLE_CONTROL",
+      "symbol": "BTC",
+      "signal_ts": 1796737200,
+      "entry_ts": 1796737500,
+      "entry_mid": 47633.2,
+      "hold_bars": 48
     }
   ],
   "horizon_trades": [
