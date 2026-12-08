@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-07T19:10:44.615222+00:00",
+  "generated_at": "2026-12-08T00:37:25.706161+00:00",
   "paper_only": true,
   "sample_status": "REVIEW_ONLY",
   "execution": "next observed completed candle only; six-bar exits",
   "first_candle_ts": 1793488500,
-  "last_candle_ts": 1796670300,
-  "observed_candles": 9216,
+  "last_candle_ts": 1796689800,
+  "observed_candles": 9217,
   "missed_fills": 121,
   "censored_exits": 50,
   "fees_slippage_per_side_pct": 1.05,
@@ -43,10 +43,10 @@
       "queued": 0,
       "threshold_move_pct": 2.322,
       "diagnostics_since_instrumentation": {
-        "bars": 9104,
-        "liquid_candidates": 94018,
-        "move_below_gate": 93629,
-        "volume_below_gate": 71356,
+        "bars": 9105,
+        "liquid_candidates": 94029,
+        "move_below_gate": 93640,
+        "volume_below_gate": 71365,
         "qualified": 240,
         "queued": 82
       },
@@ -72,10 +72,10 @@
       "queued": 0,
       "threshold_move_pct": 2.172,
       "diagnostics_since_instrumentation": {
-        "bars": 9104,
-        "liquid_candidates": 94018,
-        "move_below_gate": 93552,
-        "volume_below_gate": 70376,
+        "bars": 9105,
+        "liquid_candidates": 94029,
+        "move_below_gate": 93563,
+        "volume_below_gate": 70385,
         "qualified": 286,
         "queued": 101
       },
@@ -101,10 +101,10 @@
       "queued": 0,
       "threshold_move_pct": 1.2,
       "diagnostics_since_instrumentation": {
-        "bars": 9104,
-        "liquid_candidates": 94018,
-        "move_below_gate": 91894,
-        "volume_below_gate": 70376,
+        "bars": 9105,
+        "liquid_candidates": 94029,
+        "move_below_gate": 91905,
+        "volume_below_gate": 70385,
         "qualified": 1038,
         "queued": 443
       },
@@ -130,10 +130,10 @@
       "queued": 0,
       "threshold_move_pct": 0.5,
       "diagnostics_since_instrumentation": {
-        "bars": 9104,
-        "liquid_candidates": 94018,
-        "move_below_gate": 83807,
-        "volume_below_gate": 69292,
+        "bars": 9105,
+        "liquid_candidates": 94029,
+        "move_below_gate": 83818,
+        "volume_below_gate": 69301,
         "qualified": 3757,
         "queued": 1621
       },
@@ -148,7 +148,7 @@
   "horizon_comparisons": {
     "hypotheses_frozen": "Identical next observed completed candle entries, 30m vs 4h vs 24h",
     "heldout_start_ts": 1793747700,
-    "censored_longer_holds": 814,
+    "censored_longer_holds": 858,
     "no_auto_promotion": true,
     "caveat": "Candle-gap censoring is strict. Samples are correlated even with non-overlap. No intrabar stop simulation, broker fill proof or buy-and-hold win established. Never claim edge from this table alone.",
     "gates": {
