@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-08T19:25:43.558658+00:00",
+  "checked_at": "2026-12-08T20:30:51.532668+00:00",
   "scouts": [
     {
       "source": "CRYPTODESK",
@@ -40,8 +40,9 @@
     {
       "source": "SEARCH_RADAR",
       "purpose": "public indexed crypto headlines",
-      "status": "OK",
-      "items": 18
+      "status": "UNAVAILABLE",
+      "items": 0,
+      "error": "HTTPError:HTTP Error 429: Too Many Requests"
     },
     {
       "source": "PUBLIC_FORUM",
@@ -52,6 +53,39 @@
     }
   ],
   "articles": [
+    {
+      "id": "297d1b0390cd4a30",
+      "source": "COINTELEGRAPH",
+      "title": "Tether plans stake in Ethena Labs to widen its DeFi reach",
+      "url": "https://cointelegraph.com/news/tether-invest-ethena-labs-widen-defi-stablecoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published_at": "2026-12-08T19:36:24+00:00",
+      "first_observed_at": "2026-12-08T20:30:51.532668+00:00",
+      "sentiment": "NEUTRAL",
+      "score": 0,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
+    {
+      "id": "ed5b25594e2e0aad",
+      "source": "THE_BLOCK",
+      "title": "Department of Labor clears regulatory path for crypto in 401(k)s despite volatility concerns",
+      "url": "https://www.theblock.co/news/regulation/2026-12-08-department-of-labor-clears-regulatory-path-for-crypto-in-401ks-despite-volatility-concerns-451607",
+      "published_at": "2026-12-08T19:38:12+00:00",
+      "first_observed_at": "2026-12-08T20:30:51.532668+00:00",
+      "sentiment": "NEUTRAL",
+      "score": 0,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
+    {
+      "id": "bcfdc7c232bad362",
+      "source": "SEC_REGULATORY",
+      "title": "SEC Charges Morgan Stanley Entities with Security-Based Swap Reporting Violations",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-119-sec-charges-morgan-stanley-entities-security-based-swap-reporting-violations",
+      "published_at": "2026-12-01T21:00:52+00:00",
+      "first_observed_at": "2026-12-08T20:30:51.532668+00:00",
+      "sentiment": "NEUTRAL",
+      "score": 0,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
     {
       "id": "e78ec75059b7b932",
       "source": "CRYPTODESK",
@@ -2768,45 +2802,12 @@
       "sentiment": "NEUTRAL",
       "score": 0,
       "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "83bc4d1d08511d50",
-      "source": "COINTELEGRAPH",
-      "title": "Why Metaplanet might sell Bitcoin to buy back its stock",
-      "url": "https://cointelegraph.com/news/why-metaplanet-might-sell-bitcoin-to-buy-back-its-stock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published_at": "2026-12-04T22:46:06+00:00",
-      "first_observed_at": "2026-12-07T09:15:45.937091+00:00",
-      "sentiment": "NEUTRAL",
-      "score": 0,
-      "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "ecaebb594e60f682",
-      "source": "THE_BLOCK",
-      "title": "Twenty One Capital leapfrogs Metaplanet as second-largest bitcoin treasury as BTC sinks to $48,000",
-      "url": "https://www.theblock.co/news/business/2026-12-04-twenty-one-capital-leapfrogs-metaplanet-second-largest-bitcoin-treasury-btc-sinks-48000-450750",
-      "published_at": "2026-12-04T22:50:41+00:00",
-      "first_observed_at": "2026-12-07T09:15:45.937091+00:00",
-      "sentiment": "NEUTRAL",
-      "score": 0,
-      "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "e65c128ba27d8f90",
-      "source": "THE_BLOCK",
-      "title": "Strategy’s MSTR stock continues fall as unrealized bitcoin losses near $23 billion",
-      "url": "https://www.theblock.co/news/markets/2026-12-04-strategy-mstr-stock-lowest-since-2024-bitcoin-unrealized-losses-450739",
-      "published_at": "2026-12-04T22:13:31+00:00",
-      "first_observed_at": "2026-12-07T09:15:45.937091+00:00",
-      "sentiment": "NEUTRAL",
-      "score": 0,
-      "classifier": "transparent keyword baseline; uncalibrated"
     }
   ],
   "paper_only": true,
   "access": "public sources only; legal disclosures only",
   "policy": "News is research-only; no news-triggered real-money or paper trades",
   "classifier": "transparent untrained keyword baseline, NOT an AI model",
-  "sources_up": 7,
+  "sources_up": 6,
   "sources_total": 8
 }
