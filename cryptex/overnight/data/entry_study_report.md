@@ -2,7 +2,7 @@
 
 **PAPER ONLY; isolated shadow measurement, not the $210 portfolio.**
 
-Last observed closed candle: 1796725200; captured candles: 9335.
+Last observed closed candle: 1796725500; captured candles: 9336.
 Missed fills: 121; censored exits: 50.
 
 Base cost: **0.80% Kraken Tier-1 taker fee + 0.25% estimated slippage per side**; stress: 0.80% fee + 0.50% slippage per side.
@@ -17,10 +17,10 @@ Base cost: **0.80% Kraken Tier-1 taker fee + 0.25% estimated slippage per side**
 ## V4 gate diagnostics (from instrumentation onward; never reconstructed)
 | Gate | Qualified candidates | Below move threshold | Below volume threshold | Queued signals | Heldout closes | Heldout avg net | Max drawdown (unit-stake) |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| V4_TAKER_STRICT | 242 | 94677 | 72174 | 83 | 71 | -1.9655% | 75.810% |
-| COST_AWARE | 288 | 94600 | 71183 | 102 | 84 | -1.9271% | 80.703% |
-| BALANCED_TEST | 1045 | 92935 | 71183 | 448 | 326 | -2.0404% | 99.883% |
-| LOW_HURDLE_CONTROL | 3801 | 84751 | 70091 | 1645 | 1119 | -2.0241% | 100.000% |
+| V4_TAKER_STRICT | 242 | 94684 | 72180 | 83 | 71 | -1.9655% | 75.810% |
+| COST_AWARE | 288 | 94607 | 71189 | 102 | 84 | -1.9271% | 80.703% |
+| BALANCED_TEST | 1045 | 92942 | 71189 | 448 | 326 | -2.0404% | 99.883% |
+| LOW_HURDLE_CONTROL | 3802 | 84757 | 70097 | 1646 | 1119 | -2.0241% | 100.000% |
 
 ## Fixed-duration counterfactual research (30m versus 4h and 24h)
 Only exact same-signal pairs are eligible; heldout begins at the frozen +72h timestamp.
