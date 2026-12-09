@@ -2,9 +2,9 @@
 
 **PAPER RESEARCH ONLY. No orders and no changes to the $210 experiment.**
 
-Recorded 6312 symbol-hours, 4104 missing.
+Recorded 6324 symbol-hours, 4104 missing.
 Research-only: 28 signal families x 3 windows = 84 fixed candidates across 12 symbols.
-Closed 8344 hypothetical outcomes; censored 9260.
+Closed 8349 hypothetical outcomes; censored 9260.
 Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 
 | Candidate | Closed | Wins after fees | Mean net % | Stress net % | Holdout |
@@ -30,7 +30,7 @@ Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 | cci_trend_16 | 103 | 16 | -3.3773 | -3.8592 | 103 |
 | cci_trend_32 | 71 | 11 | -2.4290 | -2.9157 | 71 |
 | cci_trend_8 | 126 | 21 | -2.6775 | -3.1629 | 126 |
-| cmf_accumulation_16 | 90 | 20 | -1.8949 | -2.3843 | 90 |
+| cmf_accumulation_16 | 91 | 20 | -1.9010 | -2.3903 | 91 |
 | cmf_accumulation_32 | 55 | 9 | -3.0651 | -3.5486 | 55 |
 | cmf_accumulation_8 | 124 | 27 | -2.7682 | -3.2532 | 124 |
 | donchian_breakout_16 | 65 | 7 | -2.7787 | -3.2636 | 65 |
@@ -45,7 +45,7 @@ Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 | keltner_breakout_16 | 52 | 4 | -3.6933 | -4.1737 | 52 |
 | keltner_breakout_32 | 47 | 4 | -3.6175 | -4.0982 | 47 |
 | keltner_breakout_8 | 17 | 1 | -6.0683 | -6.5368 | 17 |
-| low_vol_trend_16 | 127 | 33 | -2.9008 | -3.3851 | 127 |
+| low_vol_trend_16 | 128 | 33 | -2.8796 | -3.3640 | 128 |
 | low_vol_trend_32 | 105 | 24 | -2.1510 | -2.6390 | 105 |
 | low_vol_trend_8 | 138 | 31 | -2.4189 | -2.9056 | 138 |
 | macd_acceleration_16 | 109 | 18 | -3.1773 | -3.6602 | 109 |
@@ -58,9 +58,9 @@ Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 | mfi_recovery_32 | 96 | 23 | -3.2894 | -3.7717 | 96 |
 | mfi_recovery_8 | 141 | 35 | -3.0958 | -3.5791 | 141 |
 | momentum_16 | 94 | 23 | -3.1186 | -3.6018 | 94 |
-| momentum_32 | 81 | 23 | -1.7506 | -2.2406 | 81 |
+| momentum_32 | 83 | 23 | -1.7621 | -2.2521 | 83 |
 | momentum_8 | 115 | 22 | -2.8931 | -3.3774 | 115 |
-| obv_confirmation_16 | 123 | 27 | -3.0656 | -3.5490 | 123 |
+| obv_confirmation_16 | 124 | 27 | -3.0424 | -3.5260 | 124 |
 | obv_confirmation_32 | 105 | 29 | -2.4381 | -2.9247 | 105 |
 | obv_confirmation_8 | 142 | 27 | -2.7125 | -3.1977 | 142 |
 | roc_acceleration_16 | 116 | 28 | -2.9980 | -3.4818 | 116 |
