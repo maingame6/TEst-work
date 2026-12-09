@@ -2,7 +2,7 @@
 
 **PAPER ONLY. All balances, profits and orders are simulated; no exchange execution.**
 
-Recorded: 2026-12-09T08:00:42.356706+00:00 | Dublin overnight session: 2026-12-08
+Recorded: 2026-12-09T08:05:43.767760+00:00 | Dublin overnight session: 2026-12-08
 Morning checkpoint: **MORNING_RECORDED**. A fresh after-08:00 snapshot has been captured.
 
 ## 1. The money
@@ -66,42 +66,42 @@ Positive gross trades 0 versus after-cost winners 0. Trading frequently is NOT p
 
 | Asset | Actual baseline time | First price | Latest price | Observed change |
 |---|---|---:|---:|---:|
-| BTC | 2026-12-08T21:00:47.928610+00:00 | 47442.3 | 48231 | +1.66% |
-| XRP | 2026-12-08T21:00:47.928610+00:00 | 0.79013 | 0.79675 | +0.84% |
-| BNB | 2026-12-08T21:00:47.928610+00:00 | 446.38 | 449.6 | +0.72% |
-| SOL | 2026-12-08T21:00:47.928610+00:00 | 59.86 | 60.27 | +0.68% |
-| TRX | 2026-12-08T21:00:47.928610+00:00 | 0.268464 | 0.269281 | +0.30% |
-| ETH | 2026-12-08T21:00:47.928610+00:00 | 1433.43 | 1437.24 | +0.27% |
-| SHIB | 2026-12-08T21:00:47.928610+00:00 | 3.3e-06 | 3.305e-06 | +0.15% |
+| BTC | 2026-12-08T21:00:47.928610+00:00 | 47442.3 | 48175.1 | +1.54% |
+| XRP | 2026-12-08T21:00:47.928610+00:00 | 0.79013 | 0.79636 | +0.79% |
+| BNB | 2026-12-08T21:00:47.928610+00:00 | 446.38 | 449.26 | +0.65% |
+| SOL | 2026-12-08T21:00:47.928610+00:00 | 59.86 | 60.09 | +0.38% |
+| TRX | 2026-12-08T21:00:47.928610+00:00 | 0.268464 | 0.269135 | +0.25% |
+| ETH | 2026-12-08T21:00:47.928610+00:00 | 1433.43 | 1434.18 | +0.05% |
+| SHIB | 2026-12-08T21:00:47.928610+00:00 | 3.3e-06 | 3.3e-06 | +0.00% |
 | BONK | 2026-12-08T21:00:47.928610+00:00 | 1.894e-06 | 1.892e-06 | -0.11% |
 | FLOKI | 2026-12-08T21:00:47.928610+00:00 | 1.43e-05 | 1.425e-05 | -0.35% |
-| AVAX | 2026-12-08T21:00:47.928610+00:00 | 5.707 | 5.682 | -0.44% |
-| BCH | 2026-12-08T21:00:47.928610+00:00 | 187.17 | 186.33 | -0.45% |
-| XLM | 2026-12-08T21:00:47.928610+00:00 | 0.12178 | 0.121173 | -0.50% |
-| DOGE | 2026-12-08T21:00:47.928610+00:00 | 0.048994 | 0.0487172 | -0.56% |
+| BCH | 2026-12-08T21:00:47.928610+00:00 | 187.17 | 186.38 | -0.42% |
+| XLM | 2026-12-08T21:00:47.928610+00:00 | 0.12178 | 0.121198 | -0.48% |
 | TON | 2026-12-08T21:00:47.928610+00:00 | 0.76 | 0.755 | -0.66% |
-| ADA | 2026-12-08T21:00:47.928610+00:00 | 0.129281 | 0.128314 | -0.75% |
-| SUI | 2026-12-08T21:00:47.928610+00:00 | 0.592 | 0.5873 | -0.79% |
-| UNI | 2026-12-08T21:00:47.928610+00:00 | 3.8756 | 3.8416 | -0.88% |
-| LTC | 2026-12-08T21:00:47.928610+00:00 | 35.25 | 34.9 | -0.99% |
-| PEPE | 2026-12-08T21:00:47.928610+00:00 | 3.763e-06 | 3.719e-06 | -1.17% |
-| LINK | 2026-12-08T21:00:47.928610+00:00 | 7.34258 | 7.25369 | -1.21% |
-| AAVE | 2026-12-08T21:00:47.928610+00:00 | 89.85 | 88.3 | -1.73% |
-| DOT | 2026-12-08T21:00:47.928610+00:00 | 0.5301 | 0.516 | -2.66% |
-| WIF | 2026-12-08T21:00:47.928610+00:00 | 0.1219 | 0.1183 | -2.95% |
-| NEAR | 2026-12-08T21:00:47.928610+00:00 | 2.9819 | 2.8595 | -4.10% |
+| AVAX | 2026-12-08T21:00:47.928610+00:00 | 5.707 | 5.666 | -0.72% |
+| DOGE | 2026-12-08T21:00:47.928610+00:00 | 0.048994 | 0.048581 | -0.84% |
+| ADA | 2026-12-08T21:00:47.928610+00:00 | 0.129281 | 0.12814 | -0.88% |
+| LTC | 2026-12-08T21:00:47.928610+00:00 | 35.25 | 34.91 | -0.96% |
+| SUI | 2026-12-08T21:00:47.928610+00:00 | 0.592 | 0.586 | -1.01% |
+| UNI | 2026-12-08T21:00:47.928610+00:00 | 3.8756 | 3.8328 | -1.10% |
+| LINK | 2026-12-08T21:00:47.928610+00:00 | 7.34258 | 7.23762 | -1.43% |
+| PEPE | 2026-12-08T21:00:47.928610+00:00 | 3.763e-06 | 3.703e-06 | -1.59% |
+| AAVE | 2026-12-08T21:00:47.928610+00:00 | 89.85 | 88.32 | -1.70% |
+| DOT | 2026-12-08T21:00:47.928610+00:00 | 0.5301 | 0.5156 | -2.74% |
+| WIF | 2026-12-08T21:00:47.928610+00:00 | 0.1219 | 0.1172 | -3.86% |
+| NEAR | 2026-12-08T21:00:47.928610+00:00 | 2.9819 | 2.8489 | -4.46% |
 
-Observed paper equity samples: 133. Observed range $194.194439–$194.194439, sampled maximum drawdown 0.0%, largest recorded gap 5.4 minutes.
+Observed paper equity samples: 134. Observed range $194.194439–$194.194439, sampled maximum drawdown 0.0%, largest recorded gap 5.4 minutes.
 
 Benchmarks are comparison-only and excluded from the $210 bankroll.
-- BTC: $10 fake reference now $6.2068; since 2026-10-30T22:21:37.361980+00:00, including estimated buy and sale costs.
-- ETH: $10 fake reference now $6.3508; since 2026-10-30T22:21:37.361980+00:00, including estimated buy and sale costs.
-- SOL: $10 fake reference now $6.2330; since 2026-10-30T22:21:37.361980+00:00, including estimated buy and sale costs.
+- BTC: $10 fake reference now $6.1996; since 2026-10-30T22:21:37.361980+00:00, including estimated buy and sale costs.
+- ETH: $10 fake reference now $6.3373; since 2026-10-30T22:21:37.361980+00:00, including estimated buy and sale costs.
+- SOL: $10 fake reference now $6.2144; since 2026-10-30T22:21:37.361980+00:00, including estimated buy and sale costs.
 
 ## 5. Broad market radar — monitoring only, NOT new trades
 
 Kraken USD spot market discovery covers majors, L1, DeFi, AI/data, L2/gaming, memes, stablecoin pairs, tokenised-gold proxies and FX references.
-Status FRESH; requested 72, confirmed 71, observed 71; source polled 2026-12-09T07:10:40.240332+00:00; age 50.04 minutes.
+Status FRESH; requested 72, confirmed 71, observed 71; source polled 2026-12-09T07:10:40.240332+00:00; age 55.06 minutes.
 **This does not expand the bounded 24-asset simulated execution universe.**
 Mover percentages compare with Kraken's **UTC opening price**, not a rolling 24-hour change. 24h turnover is an approximation of last price multiplied by 24h base volume.
 
@@ -219,10 +219,15 @@ Validated direct USD market quotes: 614; source status OK. One Kraken public fet
 
 ## 6. Public news and research findings
 
-Last public-source poll: 2026-12-09T07:00:56.460747+00:00. Available 7/8 research scouts.
-46 headline(s) first observed within the session. Weak **keyword-only**, uncalibrated sentiment: {'NEUTRAL': 46}.
+Last public-source poll: 2026-12-09T08:05:38.906771+00:00. Available 7/8 research scouts.
+51 headline(s) first observed within the session. Weak **keyword-only**, uncalibrated sentiment: {'NEUTRAL': 51}.
 These are unverified third-party headlines, NOT insider information or automatic trade triggers.
 
+- [Ethereum Foundation enters 'war mode' to protect network against quantum and AI attacks](https://www.coindesk.com/tech/2026/12/09/ethereum-foundation-enters-war-mode-to-protect-network-against-quantum-and-ai-attacks) — CRYPTODESK (seen 2026-12-09T08:05:38.906771+00:00, keyword NEUTRAL)
+- [A 2009 miner moved 19,300 bitcoin, and not a single coin went to an exchange](https://www.coindesk.com/markets/2026/12/09/a-2009-miner-moved-19-300-bitcoin-and-not-a-single-coin-went-to-an-exchange) — CRYPTODESK (seen 2026-12-09T08:05:38.906771+00:00, keyword NEUTRAL)
+- [Ethereum Foundation enters 'war mode' to protect network against quantum and AI attacks - CoinDesk](https://news.google.com/rss/articles/CBMixAFBVV95cUxQV1V3cjV2M2hwdDdlU2xKLXEtNGNMMDBFSE91T0FmMnRTSFFfUS02UlZwU0ZMdW5yTTJNT3VoQVVhSWJHN2dZb05hQWx4Vk81Q2tWZTF2cXBMQ1p5N05Sb1ZsdnZWV2NRLThHUUFnUHFacGpIbnJpeXpwZGhJOVhQd3hNUUZxRkhlQjlwWFczNm50SEtfaUJieWQ2OHZsQ0NEMU04XzdUMW1TLWV4aXBwVDNqSVRsaTJIVHJSZ2F6cGVFeFFk?oc=5) — SEARCH_RADAR (seen 2026-12-09T08:05:38.906771+00:00, keyword NEUTRAL)
+- [Musk’s bitcoin bet at Tesla and SpaceX is starting to look like a bad idea - Moomoo](https://news.google.com/rss/articles/CBMipwFBVV95cUxObkh6Rkt5V096Yl9SSEl1X3IzOGxPOFBURHRpRzBweXBTOFRieHZzdHBaY21MTzdRdjZGWWJDZ09mRXJJd2dudG9VRXdRZzdwOEduQmV0M0lwOXFFTU83aXBBaTdpUF91dDdtOUNVZUliV3NWYWRSMlUtVnMxcmdDTC10VXdINU0yU3NvMmI0bW9LUGhZYzd1Qnc5WVhMX3ZDQXVHN1hPWQ?oc=5) — SEARCH_RADAR (seen 2026-12-09T08:05:38.906771+00:00, keyword NEUTRAL)
+- [2009 Bitcoin miner moved $900 million in BTC. Zero went to exchanges - CoinDesk](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMUEyUkxTUHBQZ1RSY1JMMzM5QVZrTEoxUHY4aGN0U3QxV1dYTnNfUy1td1laa21KbGhuS1NzVlN3ZlQyR3JqUVhjLXJxWHg3OThkWnZwVER0ZEhBdHZmWDduOGpwMV9Ic2xzV1NxRWlyYkVNTUFMR2l2cjBmMXgxZHdqeUF1UGx5czFMR3VtRGUtSHpDNGtPdTRhUV8zVjdDUGpUOHBFbGlRVWY3ekFEWG5mWWJoSkM0d1c4?oc=5) — SEARCH_RADAR (seen 2026-12-09T08:05:38.906771+00:00, keyword NEUTRAL)
 - [Ethereum’s post-quantum testnet hums along 18 hours after launch](https://cointelegraph.com/news/ethereums-post-quantum-testnet-hums-along-for-18-hours-and-counting?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — COINTELEGRAPH (seen 2026-12-09T07:00:56.460747+00:00, keyword NEUTRAL)
 - [Anthropic bars Claude from cryptography-breaking work, Bitcoin developers outline post-quantum plan, and more](https://www.theblock.co/newsletters/the-daily/2026-12-09-anthropic-claude-cryptography-bitcoin-developers-outline-post-quantum-plan-more-crypto-news-451620) — THE_BLOCK (seen 2026-12-09T07:00:56.460747+00:00, keyword NEUTRAL)
 - [BlackRock Bitcoin ETF Filing Flags Quantum Risk Its CFO Did Not Mention - Yahoo Finance](https://news.google.com/rss/articles/CBMioAFBVV95cUxNcWluckxlUkdNb3FOWHk4YTVEdklkU0NFaDBwak9IR3NNNjl1T01XVHRGd0ZiU3Z3Q0JkaTdPdjVubG5PZF9tWHU5SlhBajJ2RFlIOGhrdHVIM1kwX0F0MlZ5a2dVRTNNaTJBaXNyYUZMVTRWcGtYcnI3QllJWW5hWGNNOC1TRFlxTTBTS3N1YUs2ak0yQjlaOEVPQWtPU3la?oc=5) — SEARCH_RADAR (seen 2026-12-09T07:00:56.460747+00:00, keyword NEUTRAL)
@@ -230,11 +235,6 @@ These are unverified third-party headlines, NOT insider information or automatic
 - [Crypto trading firm Amber Group is looking for a buyer ‘well below’ previous valuation](https://www.coindesk.com/business/2026/12/09/crypto-trading-firm-amber-group-looking-for-a-buyer-at-well-below-previous-valuation) — CRYPTODESK (seen 2026-12-09T05:55:40.018931+00:00, keyword NEUTRAL)
 - [Ethereum’s post-quantum testnet hums along for 18 hours and counting](https://cointelegraph.com/news/ethereums-post-quantum-testnet-hums-along-for-18-hours-and-counting?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — COINTELEGRAPH (seen 2026-12-09T05:55:40.018931+00:00, keyword NEUTRAL)
 - [GameStop empties bitcoin treasury, selling 3,858 BTC at $85,200 per coin - The Block](https://news.google.com/rss/articles/CBMikAFBVV95cUxPUi1TN2FhdXRxc2hDU0hiMEV0ZFA1MjlnZWZiWTJkUkFfbS1wTG1pc3N1WVRDNXp0Q0FNR0xnLXJJLUFubXZSZC1mV0s5N0tqd0U5WTMxUFpBSEFBYWxtSU14YWxfYWdRMlVBMHZiRW5XTzZZbndRSW5DazZ2cEt3X0toRk5Mc3hINElCUThRLTg?oc=5) — SEARCH_RADAR (seen 2026-12-09T05:55:40.018931+00:00, keyword NEUTRAL)
-- [GameStop Dumps 3,858 BTC, Exiting Bitcoin Below Its Buy Price - Bitbo](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9INEdRXzMtdk1vTFJwU1NRUXdUSW9VQ24yTmRjNXFoM3J3UnlqVVpJcUUtTl9JUV9TcEFsd3g5NVdRNUhBblkyR2R1NmtDdk0xUDZCSjBSZWN0cjBXeFVHMmlycXQ?oc=5) — SEARCH_RADAR (seen 2026-12-09T05:55:40.018931+00:00, keyword NEUTRAL)
-- [How a 50 BTC transfer sparked a dispute over Polymarket's $21 million 'Satoshi moves bitcoin' bet](https://www.coindesk.com/markets/2026/12/09/how-a-50-btc-transfer-sparked-a-dispute-over-polymarket-s-usd21-million-satoshi-moves-bitcoin-bet) — CRYPTODESK (seen 2026-12-09T04:50:38.464550+00:00, keyword NEUTRAL)
-- [Megaport confirms 5 Latitude.sh servers breached amid crypto theft claims](https://cointelegraph.com/news/megaport-confirms-5-latitudesh-servers-compromised-amid-crypto-theft-reports?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — COINTELEGRAPH (seen 2026-12-09T04:50:38.464550+00:00, keyword NEUTRAL)
-- [Nexo eyes 2 crypto exchange deals before year-end as funding tightens](https://cointelegraph.com/news/nexo-two-crypto-exchange-deals-year-end-2026-funding-tightens?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — COINTELEGRAPH (seen 2026-12-09T04:50:38.464550+00:00, keyword NEUTRAL)
-- [GameStop empties bitcoin treasury, selling 3,858 BTC at $85,200 per coin](https://www.theblock.co/news/business/2026-12-08-gamestop-exits-bitcoin-treasury-452545) — THE_BLOCK (seen 2026-12-09T04:50:38.464550+00:00, keyword NEUTRAL)
 Unavailable feeds: PUBLIC_FORUM
 
 ## 7. Specialist consensus and risk
@@ -242,19 +242,19 @@ Unavailable feeds: PUBLIC_FORUM
 The 640 specialists are correlated, transparent rule reviews across the ten parent traders, not separately trained language models.
 | Parent | Action | Support | Opposition | Vetoes |
 |---|---|---:|---:|---:|
-| GAMBLER | HOLD | 22 | 13 | 0 |
-| HOUSE | HOLD | 12 | 23 | 0 |
-| SPY | HOLD | 21 | 12 | 0 |
-| MEME HUNTER | HOLD | 21 | 12 | 1 |
-| BREAKOUT | HOLD | 22 | 13 | 0 |
-| CONTRARIAN | HOLD | 12 | 23 | 0 |
-| ROTATOR | HOLD | 22 | 13 | 0 |
-| VORTEX | HOLD | 22 | 13 | 0 |
-| FRACTAL | HOLD | 22 | 13 | 0 |
-| SHOCKWAVE | HOLD | 21 | 12 | 1 |
+| GAMBLER | HOLD | 21 | 10 | 0 |
+| HOUSE | HOLD | 9 | 22 | 0 |
+| SPY | HOLD | 19 | 18 | 0 |
+| MEME HUNTER | HOLD | 19 | 19 | 0 |
+| BREAKOUT | HOLD | 21 | 10 | 0 |
+| CONTRARIAN | HOLD | 9 | 22 | 0 |
+| ROTATOR | HOLD | 21 | 10 | 0 |
+| VORTEX | HOLD | 21 | 10 | 0 |
+| FRACTAL | HOLD | 21 | 10 | 0 |
+| SHOCKWAVE | HOLD | 19 | 19 | 0 |
 
 Main paper risk limit: HALTED. Shadow risk limit: not triggered.
-Last trigger workflow_dispatch; run 48256818515. Native 5-minute cron independently verified: YES.
+Last trigger workflow_dispatch; run 48257581410. Native 5-minute cron independently verified: YES.
 Market-data flags: {'main_stale': False, 'research_stale': False, 'missing_quotes': False, 'time_misaligned': False, 'main_status': 'HEALTHY: paper trading on completed Kraken candles', 'research_status': 'OK'}. Missing 5-minute candles cannot be manufactured. GitHub jobs can be late or skipped.
 
 ## 8. Research distillation gate — do not deploy a winner yet
