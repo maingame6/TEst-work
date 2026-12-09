@@ -2,9 +2,9 @@
 
 **PAPER RESEARCH ONLY. No orders and no changes to the $210 experiment.**
 
-Recorded 6468 symbol-hours, 4104 missing.
+Recorded 6480 symbol-hours, 4104 missing.
 Research-only: 28 signal families x 3 windows = 84 fixed candidates across 12 symbols.
-Closed 8810 hypothetical outcomes; censored 9260.
+Closed 8813 hypothetical outcomes; censored 9260.
 Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 
 | Candidate | Closed | Wins after fees | Mean net % | Stress net % | Holdout |
@@ -14,7 +14,7 @@ Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 | adx_uptrend_8 | 162 | 34 | -2.6819 | -3.1673 | 162 |
 | aroon_uptrend_16 | 105 | 19 | -3.7160 | -4.1963 | 105 |
 | aroon_uptrend_32 | 73 | 14 | -2.6024 | -3.0881 | 73 |
-| aroon_uptrend_8 | 135 | 24 | -2.7393 | -3.2244 | 135 |
+| aroon_uptrend_8 | 136 | 24 | -2.7208 | -3.2060 | 136 |
 | atr_pullback_16 | 157 | 33 | -3.3970 | -3.8788 | 157 |
 | atr_pullback_32 | 147 | 32 | -3.4314 | -3.9131 | 147 |
 | atr_pullback_8 | 156 | 30 | -3.4950 | -3.9763 | 156 |
@@ -41,7 +41,7 @@ Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 | efficiency_trend_8 | 116 | 19 | -2.6584 | -3.1439 | 116 |
 | ema_trend_16 | 88 | 14 | -3.0679 | -3.5514 | 88 |
 | ema_trend_32 | 57 | 5 | -4.1764 | -4.6543 | 57 |
-| ema_trend_8 | 109 | 25 | -2.7256 | -3.2108 | 109 |
+| ema_trend_8 | 110 | 25 | -2.7029 | -3.1881 | 110 |
 | keltner_breakout_16 | 54 | 4 | -3.7052 | -4.1855 | 54 |
 | keltner_breakout_32 | 51 | 4 | -3.7373 | -4.2174 | 51 |
 | keltner_breakout_8 | 17 | 1 | -6.0683 | -6.5368 | 17 |
@@ -74,7 +74,7 @@ Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 | rsi_trend_8 | 146 | 33 | -2.3449 | -2.8320 | 146 |
 | sma_trend_16 | 96 | 12 | -2.8796 | -3.3640 | 96 |
 | sma_trend_32 | 60 | 4 | -3.8757 | -4.3551 | 60 |
-| sma_trend_8 | 120 | 27 | -3.3550 | -3.8371 | 120 |
+| sma_trend_8 | 121 | 27 | -3.3292 | -3.8113 | 121 |
 | squeeze_breakout_16 | 79 | 8 | -2.7592 | -3.2442 | 79 |
 | squeeze_breakout_32 | 44 | 2 | -4.1417 | -4.6198 | 44 |
 | squeeze_breakout_8 | 105 | 17 | -2.4830 | -2.9694 | 105 |
