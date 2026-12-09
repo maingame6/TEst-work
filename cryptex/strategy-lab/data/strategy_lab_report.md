@@ -2,9 +2,9 @@
 
 **PAPER RESEARCH ONLY. No orders and no changes to the $210 experiment.**
 
-Recorded 6516 symbol-hours, 4104 missing.
+Recorded 6528 symbol-hours, 4104 missing.
 Research-only: 28 signal families x 3 windows = 84 fixed candidates across 12 symbols.
-Closed 8814 hypothetical outcomes; censored 9260.
+Closed 8816 hypothetical outcomes; censored 9260.
 Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 
 | Candidate | Closed | Wins after fees | Mean net % | Stress net % | Holdout |
@@ -21,7 +21,7 @@ Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 | bollinger_breakout_16 | 59 | 7 | -2.8383 | -3.3229 | 59 |
 | bollinger_breakout_32 | 46 | 3 | -3.9798 | -4.4587 | 46 |
 | bollinger_breakout_8 | 57 | 5 | -3.1334 | -3.6165 | 57 |
-| bollinger_rebound_16 | 82 | 16 | -3.7362 | -4.2163 | 82 |
+| bollinger_rebound_16 | 83 | 17 | -3.6799 | -4.1602 | 83 |
 | bollinger_rebound_32 | 64 | 7 | -4.6772 | -5.1526 | 64 |
 | bollinger_rebound_8 | 27 | 7 | -1.8973 | -2.3866 | 27 |
 | cci_rebound_16 | 150 | 34 | -3.1882 | -3.6711 | 150 |
@@ -55,7 +55,7 @@ Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 | macd_trend_32 | 107 | 17 | -2.5505 | -3.0366 | 107 |
 | macd_trend_8 | 107 | 17 | -2.5505 | -3.0366 | 107 |
 | mfi_recovery_16 | 126 | 29 | -3.0087 | -3.4924 | 126 |
-| mfi_recovery_32 | 100 | 23 | -3.3047 | -3.7870 | 100 |
+| mfi_recovery_32 | 101 | 24 | -3.2627 | -3.7452 | 101 |
 | mfi_recovery_8 | 150 | 35 | -3.0597 | -3.5432 | 150 |
 | momentum_16 | 100 | 23 | -3.1403 | -3.6234 | 100 |
 | momentum_32 | 86 | 23 | -1.8177 | -2.3074 | 86 |
