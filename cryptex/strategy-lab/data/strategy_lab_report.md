@@ -2,9 +2,9 @@
 
 **PAPER RESEARCH ONLY. No orders and no changes to the $210 experiment.**
 
-Recorded 6576 symbol-hours, 4104 missing.
+Recorded 6588 symbol-hours, 4104 missing.
 Research-only: 28 signal families x 3 windows = 84 fixed candidates across 12 symbols.
-Closed 8870 hypothetical outcomes; censored 9260.
+Closed 8873 hypothetical outcomes; censored 9260.
 Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 
 | Candidate | Closed | Wins after fees | Mean net % | Stress net % | Holdout |
@@ -16,7 +16,7 @@ Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 | aroon_uptrend_32 | 73 | 14 | -2.6024 | -3.0881 | 73 |
 | aroon_uptrend_8 | 136 | 24 | -2.7208 | -3.2060 | 136 |
 | atr_pullback_16 | 159 | 33 | -3.3669 | -3.8489 | 159 |
-| atr_pullback_32 | 148 | 33 | -3.3764 | -3.8583 | 148 |
+| atr_pullback_32 | 149 | 33 | -3.3631 | -3.8451 | 149 |
 | atr_pullback_8 | 158 | 30 | -3.4635 | -3.9450 | 158 |
 | bollinger_breakout_16 | 59 | 7 | -2.8383 | -3.3229 | 59 |
 | bollinger_breakout_32 | 46 | 3 | -3.9798 | -4.4587 | 46 |
@@ -24,7 +24,7 @@ Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 | bollinger_rebound_16 | 83 | 17 | -3.6799 | -4.1602 | 83 |
 | bollinger_rebound_32 | 64 | 7 | -4.6772 | -5.1526 | 64 |
 | bollinger_rebound_8 | 27 | 7 | -1.8973 | -2.3866 | 27 |
-| cci_rebound_16 | 152 | 34 | -3.1595 | -3.6425 | 152 |
+| cci_rebound_16 | 153 | 35 | -3.1339 | -3.6170 | 153 |
 | cci_rebound_32 | 124 | 22 | -3.3854 | -3.8673 | 124 |
 | cci_rebound_8 | 154 | 29 | -3.2837 | -3.7661 | 154 |
 | cci_trend_16 | 110 | 16 | -3.3339 | -3.8160 | 110 |
@@ -54,7 +54,7 @@ Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 | macd_trend_16 | 107 | 17 | -2.5505 | -3.0366 | 107 |
 | macd_trend_32 | 107 | 17 | -2.5505 | -3.0366 | 107 |
 | macd_trend_8 | 107 | 17 | -2.5505 | -3.0366 | 107 |
-| mfi_recovery_16 | 126 | 29 | -3.0087 | -3.4924 | 126 |
+| mfi_recovery_16 | 127 | 29 | -2.9960 | -3.4798 | 127 |
 | mfi_recovery_32 | 102 | 25 | -3.2287 | -3.7113 | 102 |
 | mfi_recovery_8 | 153 | 36 | -3.0025 | -3.4863 | 153 |
 | momentum_16 | 102 | 24 | -3.0947 | -3.5780 | 102 |
