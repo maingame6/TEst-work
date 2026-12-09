@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-09T04:50:38.464550+00:00",
+  "checked_at": "2026-12-09T05:55:40.018931+00:00",
   "scouts": [
     {
       "source": "CRYPTODESK",
@@ -16,8 +16,9 @@
     {
       "source": "THE_BLOCK",
       "purpose": "crypto sector reporting",
-      "status": "OK",
-      "items": 13
+      "status": "UNAVAILABLE",
+      "items": 0,
+      "error": "TimeoutError:The read operation timed out"
     },
     {
       "source": "EXCHANGE_BLOG",
@@ -52,6 +53,50 @@
     }
   ],
   "articles": [
+    {
+      "id": "66aa774778ad1d26",
+      "source": "CRYPTODESK",
+      "title": "Crypto trading firm Amber Group is looking for a buyer ‘well below’ previous valuation",
+      "url": "https://www.coindesk.com/business/2026/12/09/crypto-trading-firm-amber-group-looking-for-a-buyer-at-well-below-previous-valuation",
+      "published_at": "2026-12-09T05:16:10+00:00",
+      "first_observed_at": "2026-12-09T05:55:40.018931+00:00",
+      "sentiment": "NEUTRAL",
+      "score": 0,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
+    {
+      "id": "c6e354b27539b868",
+      "source": "COINTELEGRAPH",
+      "title": "Ethereum’s post-quantum testnet hums along for 18 hours and counting",
+      "url": "https://cointelegraph.com/news/ethereums-post-quantum-testnet-hums-along-for-18-hours-and-counting?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published_at": "2026-12-09T05:44:07+00:00",
+      "first_observed_at": "2026-12-09T05:55:40.018931+00:00",
+      "sentiment": "NEUTRAL",
+      "score": 0,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
+    {
+      "id": "3c6517afd2389df7",
+      "source": "SEARCH_RADAR",
+      "title": "GameStop empties bitcoin treasury, selling 3,858 BTC at $85,200 per coin - The Block",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUi1TN2FhdXRxc2hDU0hiMEV0ZFA1MjlnZWZiWTJkUkFfbS1wTG1pc3N1WVRDNXp0Q0FNR0xnLXJJLUFubXZSZC1mV0s5N0tqd0U5WTMxUFpBSEFBYWxtSU14YWxfYWdRMlVBMHZiRW5XTzZZbndRSW5DazZ2cEt3X0toRk5Mc3hINElCUThRLTg?oc=5",
+      "published_at": "2026-12-09T04:14:00+00:00",
+      "first_observed_at": "2026-12-09T05:55:40.018931+00:00",
+      "sentiment": "NEUTRAL",
+      "score": 0,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
+    {
+      "id": "b78f492282827e5f",
+      "source": "SEARCH_RADAR",
+      "title": "GameStop Dumps 3,858 BTC, Exiting Bitcoin Below Its Buy Price - Bitbo",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9INEdRXzMtdk1vTFJwU1NRUXdUSW9VQ24yTmRjNXFoM3J3UnlqVVpJcUUtTl9JUV9TcEFsd3g5NVdRNUhBblkyR2R1NmtDdk0xUDZCSjBSZWN0cjBXeFVHMmlycXQ?oc=5",
+      "published_at": "2026-12-09T05:15:00+00:00",
+      "first_observed_at": "2026-12-09T05:55:40.018931+00:00",
+      "sentiment": "NEUTRAL",
+      "score": 0,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
     {
       "id": "537ab272d2cbbe85",
       "source": "CRYPTODESK",
@@ -2757,56 +2802,12 @@
       "sentiment": "NEUTRAL",
       "score": 0,
       "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "ffc0a038e69089e7",
-      "source": "CRYPTODESK",
-      "title": "Bitcoin’s price crash may be nearing bottom as it drops through key Fibonacci level",
-      "url": "https://www.coindesk.com/daybook-us/2026/12/07/bitcoin-s-price-crash-may-be-nearing-bottom-as-it-drops-through-key-fibonacci-level",
-      "published_at": "2026-12-07T12:27:04+00:00",
-      "first_observed_at": "2026-12-07T13:25:47.660993+00:00",
-      "sentiment": "NEGATIVE",
-      "score": -1,
-      "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "c115da643a755c27",
-      "source": "CRYPTODESK",
-      "title": "Live updates: Modest bounce for bitcoin as markets brace for Fed rate hike",
-      "url": "https://www.coindesk.com/tech/2026/12/07/live-news-bitcoin-recovers-from-weekend-rout-as-tech-futures-slip",
-      "published_at": "2026-12-07T11:49:40+00:00",
-      "first_observed_at": "2026-12-07T13:25:47.660993+00:00",
-      "sentiment": "NEUTRAL",
-      "score": 0,
-      "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "125ee4aca1ad1821",
-      "source": "CRYPTODESK",
-      "title": "Lottura unveils blockchain-based transparent global lottery powered by crypto",
-      "url": "https://www.coindesk.com/business/2026/12/05/lottura-unveils-blockchain-based-transparent-global-lottery-powered-by-crypto",
-      "published_at": "2026-12-05T09:00:00+00:00",
-      "first_observed_at": "2026-12-07T13:25:47.660993+00:00",
-      "sentiment": "NEUTRAL",
-      "score": 0,
-      "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "ceadd60ed48d4d9a",
-      "source": "COINTELEGRAPH",
-      "title": "Bitcoin’s AI security risks are harder to predict than quantum threats",
-      "url": "https://cointelegraph.com/news/bitcoins-ai-security-risk-vs-quantum-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published_at": "2026-12-07T13:08:46+00:00",
-      "first_observed_at": "2026-12-07T13:25:47.660993+00:00",
-      "sentiment": "NEUTRAL",
-      "score": 0,
-      "classifier": "transparent keyword baseline; uncalibrated"
     }
   ],
   "paper_only": true,
   "access": "public sources only; legal disclosures only",
   "policy": "News is research-only; no news-triggered real-money or paper trades",
   "classifier": "transparent untrained keyword baseline, NOT an AI model",
-  "sources_up": 7,
+  "sources_up": 6,
   "sources_total": 8
 }
