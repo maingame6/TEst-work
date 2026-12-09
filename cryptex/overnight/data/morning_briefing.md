@@ -2,7 +2,7 @@
 
 **PAPER ONLY. All balances, profits and orders are simulated; no exchange execution.**
 
-Recorded: 2026-12-09T00:50:45.029246+00:00 | Dublin overnight session: 2026-12-08
+Recorded: 2026-12-09T00:56:01.138053+00:00 | Dublin overnight session: 2026-12-08
 Morning checkpoint: **IN_PROGRESS**. Not the final morning balance yet.
 
 ## 1. The money
@@ -66,42 +66,42 @@ Positive gross trades 0 versus after-cost winners 0. Trading frequently is NOT p
 
 | Asset | Actual baseline time | First price | Latest price | Observed change |
 |---|---|---:|---:|---:|
-| BNB | 2026-12-08T21:00:47.928610+00:00 | 446.38 | 448.08 | +0.38% |
-| BCH | 2026-12-08T21:00:47.928610+00:00 | 187.17 | 187.77 | +0.32% |
-| TRX | 2026-12-08T21:00:47.928610+00:00 | 0.268464 | 0.26923 | +0.29% |
-| SOL | 2026-12-08T21:00:47.928610+00:00 | 59.86 | 60.01 | +0.25% |
-| XLM | 2026-12-08T21:00:47.928610+00:00 | 0.12178 | 0.122003 | +0.18% |
+| BCH | 2026-12-08T21:00:47.928610+00:00 | 187.17 | 187.72 | +0.29% |
+| TRX | 2026-12-08T21:00:47.928610+00:00 | 0.268464 | 0.269229 | +0.28% |
+| BNB | 2026-12-08T21:00:47.928610+00:00 | 446.38 | 447.45 | +0.24% |
+| XLM | 2026-12-08T21:00:47.928610+00:00 | 0.12178 | 0.122059 | +0.23% |
+| SOL | 2026-12-08T21:00:47.928610+00:00 | 59.86 | 59.95 | +0.15% |
 | BONK | 2026-12-08T21:00:47.928610+00:00 | 1.894e-06 | 1.896e-06 | +0.11% |
-| BTC | 2026-12-08T21:00:47.928610+00:00 | 47442.3 | 47483.5 | +0.09% |
+| BTC | 2026-12-08T21:00:47.928610+00:00 | 47442.3 | 47473.9 | +0.07% |
 | SHIB | 2026-12-08T21:00:47.928610+00:00 | 3.3e-06 | 3.301e-06 | +0.03% |
 | SUI | 2026-12-08T21:00:47.928610+00:00 | 0.592 | 0.592 | +0.00% |
-| XRP | 2026-12-08T21:00:47.928610+00:00 | 0.79013 | 0.79006 | -0.01% |
-| ETH | 2026-12-08T21:00:47.928610+00:00 | 1433.43 | 1432.88 | -0.04% |
-| UNI | 2026-12-08T21:00:47.928610+00:00 | 3.8756 | 3.8653 | -0.27% |
-| AVAX | 2026-12-08T21:00:47.928610+00:00 | 5.707 | 5.687 | -0.35% |
-| FLOKI | 2026-12-08T21:00:47.928610+00:00 | 1.43e-05 | 1.421e-05 | -0.63% |
+| ETH | 2026-12-08T21:00:47.928610+00:00 | 1433.43 | 1432.13 | -0.09% |
+| XRP | 2026-12-08T21:00:47.928610+00:00 | 0.79013 | 0.78939 | -0.09% |
+| UNI | 2026-12-08T21:00:47.928610+00:00 | 3.8756 | 3.8672 | -0.22% |
+| AVAX | 2026-12-08T21:00:47.928610+00:00 | 5.707 | 5.684 | -0.40% |
 | LTC | 2026-12-08T21:00:47.928610+00:00 | 35.25 | 35.01 | -0.68% |
-| DOGE | 2026-12-08T21:00:47.928610+00:00 | 0.048994 | 0.0486592 | -0.68% |
-| LINK | 2026-12-08T21:00:47.928610+00:00 | 7.34258 | 7.28853 | -0.74% |
+| FLOKI | 2026-12-08T21:00:47.928610+00:00 | 1.43e-05 | 1.42e-05 | -0.70% |
+| LINK | 2026-12-08T21:00:47.928610+00:00 | 7.34258 | 7.29 | -0.72% |
+| DOGE | 2026-12-08T21:00:47.928610+00:00 | 0.048994 | 0.0486245 | -0.75% |
 | TON | 2026-12-08T21:00:47.928610+00:00 | 0.76 | 0.754 | -0.79% |
-| ADA | 2026-12-08T21:00:47.928610+00:00 | 0.129281 | 0.12809 | -0.92% |
-| DOT | 2026-12-08T21:00:47.928610+00:00 | 0.5301 | 0.5252 | -0.92% |
-| AAVE | 2026-12-08T21:00:47.928610+00:00 | 89.85 | 88.91 | -1.05% |
-| PEPE | 2026-12-08T21:00:47.928610+00:00 | 3.763e-06 | 3.72e-06 | -1.14% |
-| NEAR | 2026-12-08T21:00:47.928610+00:00 | 2.9819 | 2.9453 | -1.23% |
-| WIF | 2026-12-08T21:00:47.928610+00:00 | 0.1219 | 0.12 | -1.56% |
+| PEPE | 2026-12-08T21:00:47.928610+00:00 | 3.763e-06 | 3.73e-06 | -0.88% |
+| DOT | 2026-12-08T21:00:47.928610+00:00 | 0.5301 | 0.5251 | -0.94% |
+| ADA | 2026-12-08T21:00:47.928610+00:00 | 0.129281 | 0.128039 | -0.96% |
+| AAVE | 2026-12-08T21:00:47.928610+00:00 | 89.85 | 88.8 | -1.17% |
+| NEAR | 2026-12-08T21:00:47.928610+00:00 | 2.9819 | 2.9398 | -1.41% |
+| WIF | 2026-12-08T21:00:47.928610+00:00 | 0.1219 | 0.1201 | -1.48% |
 
-Observed paper equity samples: 47. Observed range $194.194439–$194.194439, sampled maximum drawdown 0.0%, largest recorded gap 5.3 minutes.
+Observed paper equity samples: 48. Observed range $194.194439–$194.194439, sampled maximum drawdown 0.0%, largest recorded gap 5.3 minutes.
 
 Benchmarks are comparison-only and excluded from the $210 bankroll.
-- BTC: $10 fake reference now $6.1106; since 2026-10-30T22:21:37.361980+00:00, including estimated buy and sale costs.
-- ETH: $10 fake reference now $6.3315; since 2026-10-30T22:21:37.361980+00:00, including estimated buy and sale costs.
-- SOL: $10 fake reference now $6.2061; since 2026-10-30T22:21:37.361980+00:00, including estimated buy and sale costs.
+- BTC: $10 fake reference now $6.1093; since 2026-10-30T22:21:37.361980+00:00, including estimated buy and sale costs.
+- ETH: $10 fake reference now $6.3282; since 2026-10-30T22:21:37.361980+00:00, including estimated buy and sale costs.
+- SOL: $10 fake reference now $6.1999; since 2026-10-30T22:21:37.361980+00:00, including estimated buy and sale costs.
 
 ## 5. Broad market radar — monitoring only, NOT new trades
 
 Kraken USD spot market discovery covers majors, L1, DeFi, AI/data, L2/gaming, memes, stablecoin pairs, tokenised-gold proxies and FX references.
-Status FRESH; requested 72, confirmed 71, observed 71; source polled 2026-12-09T00:40:45.733779+00:00; age 9.99 minutes.
+Status FRESH; requested 72, confirmed 71, observed 71; source polled 2026-12-09T00:40:45.733779+00:00; age 15.26 minutes.
 **This does not expand the bounded 24-asset simulated execution universe.**
 Mover percentages compare with Kraken's **UTC opening price**, not a rolling 24-hour change. 24h turnover is an approximation of last price multiplied by 24h base volume.
 
@@ -171,16 +171,16 @@ Public market-data archive: market_radar.json and market_radar_snapshots.csv.
 ### CCXT unified market catalogue — public market discovery
 
 CCXT is an open-source unified market API with more than 100 supported exchange integrations; this run intentionally surveys five public spot venues, not every exchange worldwide.
-Catalogue status: OK; first-party checked venues: 5; last scan: 2026-12-08T18:50:42.756406+00:00.
-Discovered exchange market records: 9299; qualifying spot USD/USDT/USDC/EUR listings 4236; unique spot symbols 2919; unique base tickers 1280.
+Catalogue status: OK; first-party checked venues: 5; last scan: 2026-12-09T00:55:41.409819+00:00.
+Discovered exchange market records: 9314; qualifying spot USD/USDT/USDC/EUR listings 4236; unique spot symbols 2919; unique base tickers 1280.
 **Important: CCXT catalogues are symbol metadata, not current quoted prices.** A discovered market cannot enter simulated trading unless independently verified in the 24-asset, quality-gated completed-candle engine.
 
 | Exchange | Discovery status | All returned markets | Spot watch candidates |
 |---|---|---:|---:|
-| kraken | OK | 1437 | 1191 |
+| kraken | OK | 1438 | 1191 |
 | coinbase | OK | 1132 | 850 |
 | bitstamp | OK | 276 | 237 |
-| okx | OK | 4756 | 1086 |
+| okx | OK | 4770 | 1086 |
 | kucoin | OK | 1698 | 872 |
 
 Most widely listed asset tickers across the checked venues:
@@ -198,21 +198,21 @@ Most widely listed asset tickers across the checked venues:
 - AXS: 5 exchange(s)
 
 ### Extra real public Kraken USD quotes from CCXT
-Validated direct USD market quotes: 613; source status OK. One Kraken public fetch-tickers batch only every six hours.
+Validated direct USD market quotes: 615; source status OK. One Kraken public fetch-tickers batch only every six hours.
 | Pair | Bid | Ask | Approx 24h USD turnover |
 |---|---:|---:|---:|
-| BTC/USD | 47524.7 | 47524.8 | $368,889,780 |
-| USDT/USD | 0.99913 | 0.99914 | $168,318,704 |
-| USDC/USD | 0.9999 | 1 | $84,164,033 |
-| ETH/USD | 1437.15 | 1437.16 | $75,432,225 |
-| EUR/USD | 1.08595 | 1.08596 | $57,635,034 |
-| SOL/USD | 60.69 | 60.7 | $39,556,308 |
-| XRP/USD | 0.79829 | 0.79833 | $23,192,945 |
-| ZEC/USD | 761.17 | 761.46 | $20,907,660 |
-| GBP/USD | 1.30095 | 1.30098 | $12,692,430 |
-| NEAR/USD | 2.996 | 2.9967 | $9,407,308 |
-| HYPE/USD | 60.2 | 60.22 | $7,012,889 |
-| STRK/USD | 0.04931 | 0.04938 | $6,712,909 |
+| BTC/USD | 47437.2 | 47437.3 | $324,470,311 |
+| USDT/USD | 0.99911 | 0.99912 | $160,754,310 |
+| USDC/USD | 0.9998 | 0.9999 | $92,982,718 |
+| ETH/USD | 1431.14 | 1431.15 | $64,952,166 |
+| EUR/USD | 1.08578 | 1.0858 | $53,599,138 |
+| SOL/USD | 59.89 | 59.9 | $34,896,952 |
+| XRP/USD | 0.78897 | 0.78898 | $21,271,269 |
+| ZEC/USD | 766.71 | 767.16 | $17,227,346 |
+| GBP/USD | 1.3014 | 1.30142 | $12,347,900 |
+| NEAR/USD | 2.9356 | 2.9367 | $7,648,936 |
+| HYPE/USD | 59.55 | 59.56 | $6,650,759 |
+| STRK/USD | 0.04874 | 0.04891 | $6,308,692 |
 
 [Full public multi-exchange market list](ccxt_universe.json).
 
@@ -242,19 +242,19 @@ Unavailable feeds: PUBLIC_FORUM
 The 640 specialists are correlated, transparent rule reviews across the ten parent traders, not separately trained language models.
 | Parent | Action | Support | Opposition | Vetoes |
 |---|---|---:|---:|---:|
-| GAMBLER | HOLD | 21 | 4 | 0 |
-| HOUSE | HOLD | 5 | 20 | 0 |
-| SPY | HOLD | 20 | 5 | 0 |
-| MEME HUNTER | HOLD | 9 | 16 | 2 |
-| BREAKOUT | HOLD | 21 | 4 | 0 |
-| CONTRARIAN | HOLD | 5 | 20 | 0 |
-| ROTATOR | HOLD | 21 | 4 | 0 |
-| VORTEX | HOLD | 21 | 4 | 0 |
-| FRACTAL | HOLD | 21 | 4 | 0 |
-| SHOCKWAVE | HOLD | 9 | 16 | 2 |
+| GAMBLER | HOLD | 14 | 8 | 0 |
+| HOUSE | HOLD | 7 | 15 | 0 |
+| SPY | HOLD | 11 | 12 | 0 |
+| MEME HUNTER | HOLD | 5 | 21 | 2 |
+| BREAKOUT | HOLD | 14 | 8 | 0 |
+| CONTRARIAN | HOLD | 7 | 15 | 0 |
+| ROTATOR | HOLD | 14 | 8 | 0 |
+| VORTEX | HOLD | 14 | 8 | 0 |
+| FRACTAL | HOLD | 14 | 8 | 0 |
+| SHOCKWAVE | HOLD | 5 | 21 | 2 |
 
 Main paper risk limit: HALTED. Shadow risk limit: not triggered.
-Last trigger workflow_dispatch; run 48199554630. Native 5-minute cron independently verified: YES.
+Last trigger workflow_dispatch; run 48200299304. Native 5-minute cron independently verified: YES.
 Market-data flags: {'main_stale': False, 'research_stale': False, 'missing_quotes': False, 'time_misaligned': False, 'main_status': 'HEALTHY: paper trading on completed Kraken candles', 'research_status': 'OK'}. Missing 5-minute candles cannot be manufactured. GitHub jobs can be late or skipped.
 
 ## 8. Research distillation gate — do not deploy a winner yet
