@@ -1,42 +1,52 @@
 {
   "schema": 2,
   "mode": "PAPER_ONLY",
-  "last_ts": 1796844900,
+  "last_ts": 1796845200,
   "first_ts": 1793488500,
-  "observed_candles": 9734,
-  "signals": [
+  "observed_candles": 9735,
+  "signals": [],
+  "open": [
     {
       "gate": "LOW_HURDLE_CONTROL",
       "symbol": "AAVE",
       "signal_ts": 1796844900,
-      "observed_move": 0.00882189
+      "entry_ts": 1796845200,
+      "entry_mid": 90.31,
+      "exit_ts": 1796847000
     },
     {
       "gate": "LOW_HURDLE_CONTROL",
       "symbol": "ETH",
       "signal_ts": 1796844900,
-      "observed_move": 0.00824289
+      "entry_ts": 1796845200,
+      "entry_mid": 1485.86,
+      "exit_ts": 1796847000
     },
     {
       "gate": "LOW_HURDLE_CONTROL",
       "symbol": "AVAX",
       "signal_ts": 1796844900,
-      "observed_move": 0.00665732
+      "entry_ts": 1796845200,
+      "entry_mid": 5.734,
+      "exit_ts": 1796847000
     },
     {
       "gate": "LOW_HURDLE_CONTROL",
       "symbol": "SUI",
       "signal_ts": 1796844900,
-      "observed_move": 0.00649684
+      "entry_ts": 1796845200,
+      "entry_mid": 0.5886,
+      "exit_ts": 1796847000
     },
     {
       "gate": "LOW_HURDLE_CONTROL",
       "symbol": "NEAR",
       "signal_ts": 1796844900,
-      "observed_move": 0.00614642
+      "entry_ts": 1796845200,
+      "entry_mid": 2.7422,
+      "exit_ts": 1796847000
     }
   ],
-  "open": [],
   "trades": [
     {
       "gate": "COST_AWARE",
@@ -20843,34 +20853,34 @@
   "censored_exits": 50,
   "diagnostics": {
     "V4_TAKER_STRICT": {
-      "bars": 9622,
-      "liquid_candidates": 98909,
-      "move_below_gate": 98517,
-      "volume_below_gate": 75057,
+      "bars": 9623,
+      "liquid_candidates": 98926,
+      "move_below_gate": 98534,
+      "volume_below_gate": 75072,
       "qualified": 243,
       "queued": 84
     },
     "COST_AWARE": {
-      "bars": 9622,
-      "liquid_candidates": 98909,
-      "move_below_gate": 98438,
-      "volume_below_gate": 74033,
+      "bars": 9623,
+      "liquid_candidates": 98926,
+      "move_below_gate": 98455,
+      "volume_below_gate": 74048,
       "qualified": 290,
       "queued": 104
     },
     "BALANCED_TEST": {
-      "bars": 9622,
-      "liquid_candidates": 98909,
-      "move_below_gate": 96685,
-      "volume_below_gate": 74033,
+      "bars": 9623,
+      "liquid_candidates": 98926,
+      "move_below_gate": 96702,
+      "volume_below_gate": 74048,
       "qualified": 1104,
       "queued": 471
     },
     "LOW_HURDLE_CONTROL": {
-      "bars": 9622,
-      "liquid_candidates": 98909,
-      "move_below_gate": 88163,
-      "volume_below_gate": 72898,
+      "bars": 9623,
+      "liquid_candidates": 98926,
+      "move_below_gate": 88172,
+      "volume_below_gate": 72913,
       "qualified": 4005,
       "queued": 1721
     }
@@ -21066,6 +21076,46 @@
       "signal_ts": 1796842200,
       "entry_ts": 1796842500,
       "entry_mid": 62.46,
+      "hold_bars": 48
+    },
+    {
+      "gate": "LOW_HURDLE_CONTROL",
+      "symbol": "AAVE",
+      "signal_ts": 1796844900,
+      "entry_ts": 1796845200,
+      "entry_mid": 90.31,
+      "hold_bars": 48
+    },
+    {
+      "gate": "LOW_HURDLE_CONTROL",
+      "symbol": "ETH",
+      "signal_ts": 1796844900,
+      "entry_ts": 1796845200,
+      "entry_mid": 1485.86,
+      "hold_bars": 48
+    },
+    {
+      "gate": "LOW_HURDLE_CONTROL",
+      "symbol": "AVAX",
+      "signal_ts": 1796844900,
+      "entry_ts": 1796845200,
+      "entry_mid": 5.734,
+      "hold_bars": 48
+    },
+    {
+      "gate": "LOW_HURDLE_CONTROL",
+      "symbol": "SUI",
+      "signal_ts": 1796844900,
+      "entry_ts": 1796845200,
+      "entry_mid": 0.5886,
+      "hold_bars": 48
+    },
+    {
+      "gate": "LOW_HURDLE_CONTROL",
+      "symbol": "NEAR",
+      "signal_ts": 1796844900,
+      "entry_ts": 1796845200,
+      "entry_mid": 2.7422,
       "hold_bars": 48
     }
   ],
