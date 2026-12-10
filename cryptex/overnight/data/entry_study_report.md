@@ -2,7 +2,7 @@
 
 **PAPER ONLY; isolated shadow measurement, not the $210 portfolio.**
 
-Last observed closed candle: 1796913600; captured candles: 9963.
+Last observed closed candle: 1796913900; captured candles: 9964.
 Missed fills: 121; censored exits: 50.
 
 Base cost: **0.80% Kraken Tier-1 taker fee + 0.25% estimated slippage per side**; stress: 0.80% fee + 0.50% slippage per side.
@@ -17,10 +17,10 @@ Base cost: **0.80% Kraken Tier-1 taker fee + 0.25% estimated slippage per side**
 ## V4 gate diagnostics (from instrumentation onward; never reconstructed)
 | Gate | Qualified candidates | Below move threshold | Below volume threshold | Queued signals | Heldout closes | Heldout avg net | Max drawdown (unit-stake) |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| V4_TAKER_STRICT | 243 | 100509 | 76610 | 84 | 64 | -1.9544% | 71.992% |
-| COST_AWARE | 290 | 100430 | 75565 | 104 | 75 | -1.8790% | 76.135% |
-| BALANCED_TEST | 1106 | 98673 | 75565 | 473 | 328 | -2.0397% | 99.887% |
-| LOW_HURDLE_CONTROL | 4059 | 89968 | 74411 | 1750 | 1133 | -2.0091% | 100.000% |
+| V4_TAKER_STRICT | 243 | 100518 | 76618 | 84 | 64 | -1.9544% | 71.992% |
+| COST_AWARE | 290 | 100439 | 75573 | 104 | 75 | -1.8790% | 76.135% |
+| BALANCED_TEST | 1106 | 98682 | 75573 | 473 | 328 | -2.0397% | 99.887% |
+| LOW_HURDLE_CONTROL | 4059 | 89977 | 74418 | 1750 | 1133 | -2.0091% | 100.000% |
 
 ## Fixed-duration counterfactual research (30m versus 4h and 24h)
 Only exact same-signal pairs are eligible; heldout begins at the frozen +72h timestamp.
@@ -32,9 +32,9 @@ Gaps censor long holds. Figures below are not independent across correlated symb
 | V4_TAKER_STRICT | 4h | 46 | 16 | -2.027% | -0.369% |
 | V4_TAKER_STRICT | 24h | 25 | 8 | -5.384% | -3.161% |
 | COST_AWARE | 4h | 53 | 20 | -1.886% | -0.106% |
-| COST_AWARE | 24h | 29 | 9 | -4.934% | -2.764% |
+| COST_AWARE | 24h | 30 | 10 | -4.974% | -2.816% |
 | BALANCED_TEST | 4h | 222 | 50 | -1.437% | +0.440% |
-| BALANCED_TEST | 24h | 98 | 13 | -2.591% | -0.326% |
+| BALANCED_TEST | 24h | 99 | 13 | -2.591% | -0.326% |
 | LOW_HURDLE_CONTROL | 4h | 617 | 94 | -2.256% | -0.109% |
 | LOW_HURDLE_CONTROL | 24h | 190 | 15 | -3.218% | -0.908% |
 
