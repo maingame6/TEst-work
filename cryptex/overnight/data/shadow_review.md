@@ -2,7 +2,7 @@
 
 **PAPER ONLY. 11 separate 10-USD shadow accounts; the main 100-USD portfolio is unchanged.**
 
-Generated: 2026-12-10T11:35:38.930806+00:00
+Generated: 2026-12-10T11:40:42.851585+00:00
 
 Portfolio risk: ACTIVE; 5% daily / 15% peak shadow loss guard
 
@@ -19,8 +19,8 @@ Public research feeds reachable: 7 / 8 (failed feeds are not replaced with guess
 | FREQTRADE_STYLE | 9.9128 | 9 | 1 | -0.0872 | HOLD NEAR |
 | QLIB_STYLE | 9.9467 | 7 | 1 | -0.0533 | HOLD NEAR |
 | HUMMINGBOT_FRICTION | 10.0000 | 0 | 0 | +0.0000 | HOLD |
-| LEAN_EVENT | 9.9242 | 8 | 1 | -0.0758 | HOLD XRP |
-| NAUTILUS_REGIME | 9.9430 | 8 | 1 | -0.0570 | HOLD NEAR |
+| LEAN_EVENT | 9.9242 | 8 | 1 | -0.0758 | HOLD XLM |
+| NAUTILUS_REGIME | 9.9430 | 8 | 1 | -0.0570 | HOLD BTC |
 
 Full orders: shadow_trades.csv; every decision: shadow_decisions.csv.
 Public RSS headline archive with timestamps: public_research.json.
