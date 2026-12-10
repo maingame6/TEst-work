@@ -2,28 +2,28 @@
 
 **These are historic, per-venue 5-minute candle evaluations; no real orders and no changes to the original $210 PAPER ledger.**
 
-Last batch: 2026-12-09T20:45:35.953225+00:00; scanning cycles: 189.
+Last batch: 2026-12-10T09:31:24.274980+00:00; scanning cycles: 190.
 Discovered: 4239 distinct venue/pair listings.
-Selected in scan batches: **4233**.
-Checked against exchange metadata: **4233**.
-Real 5m OHLCV requests attempted: **4233**.
-Validated recent closed-candle histories: **4135**.
-Venue/pairs producing historical strategy samples: **251**.
+Selected in scan batches: **4239**.
+Checked against exchange metadata: **4239**.
+Real 5m OHLCV requests attempted: **4239**.
+Validated recent closed-candle histories: **4141**.
+Venue/pairs producing historical strategy samples: **256**.
 
 | Venue | Discovered | Attempted | Valid OHLCV | Last attempts failed |
 |---|---:|---:|---:|---:|
-| kraken | 1192 | 1191 | 1191 | 0 |
+| kraken | 1192 | 1192 | 1192 | 0 |
 | coinbase | 850 | 850 | 752 | 98 |
 | bitstamp | 237 | 237 | 237 | 0 |
-| okx | 1086 | 1083 | 1083 | 0 |
-| kucoin | 874 | 872 | 872 | 0 |
+| okx | 1086 | 1086 | 1086 | 0 |
+| kucoin | 874 | 874 | 874 | 0 |
 
 | Hypothesis | Historical examples | Net winners | Gross winners turned into losses | Weighted average net % |
 |---|---:|---:|---:|---:|
-| momentum_05 | 513 | 43 | 180 | -2.46330% |
-| cost_aware_momentum | 124 | 24 | 23 | -2.34458% |
-| breakout | 503 | 42 | 167 | -2.24341% |
-| dip_recovery | 118 | 14 | 53 | -2.39077% |
+| momentum_05 | 535 | 50 | 184 | -2.40223% |
+| cost_aware_momentum | 138 | 31 | 24 | -2.14175% |
+| breakout | 514 | 46 | 167 | -2.22095% |
+| dip_recovery | 139 | 20 | 55 | -2.24732% |
 
 **Fees:** each venue's rate and source/status is machine-readable in wide_scan_report.json. All entries and exits subtract fees AND slippage each way.
 **Caveat:** Coinbase and Bitstamp currently use high-cost unverified assumptions. OKX and KuCoin have varying jurisdictions/fee classes. No venue-specific profitability claim until tier/depth confirmed.
