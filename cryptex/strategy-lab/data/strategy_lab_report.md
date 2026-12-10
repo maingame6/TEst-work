@@ -2,9 +2,9 @@
 
 **PAPER RESEARCH ONLY. No orders and no changes to the $210 experiment.**
 
-Recorded 6600 symbol-hours, 4104 missing.
+Recorded 6612 symbol-hours, 4104 missing.
 Research-only: 28 signal families x 3 windows = 84 fixed candidates across 12 symbols.
-Closed 8877 hypothetical outcomes; censored 9260.
+Closed 8882 hypothetical outcomes; censored 9260.
 Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 
 | Candidate | Closed | Wins after fees | Mean net % | Stress net % | Holdout |
@@ -32,7 +32,7 @@ Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 | cci_trend_8 | 135 | 21 | -2.6986 | -3.1839 | 135 |
 | cmf_accumulation_16 | 93 | 21 | -1.8863 | -2.3757 | 93 |
 | cmf_accumulation_32 | 55 | 9 | -3.0651 | -3.5486 | 55 |
-| cmf_accumulation_8 | 132 | 27 | -2.7478 | -3.2329 | 132 |
+| cmf_accumulation_8 | 133 | 27 | -2.7509 | -3.2359 | 133 |
 | donchian_breakout_16 | 69 | 8 | -2.8218 | -3.3065 | 69 |
 | donchian_breakout_32 | 43 | 5 | -3.6007 | -4.0815 | 43 |
 | donchian_breakout_8 | 92 | 14 | -2.9190 | -3.4032 | 92 |
@@ -62,7 +62,7 @@ Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 | momentum_8 | 122 | 23 | -2.8901 | -3.3744 | 122 |
 | obv_confirmation_16 | 130 | 28 | -2.9938 | -3.4776 | 130 |
 | obv_confirmation_32 | 108 | 30 | -2.4082 | -2.8950 | 108 |
-| obv_confirmation_8 | 147 | 27 | -2.7286 | -3.2137 | 147 |
+| obv_confirmation_8 | 150 | 29 | -2.6740 | -3.1594 | 150 |
 | roc_acceleration_16 | 124 | 28 | -2.9500 | -3.4340 | 124 |
 | roc_acceleration_32 | 102 | 20 | -2.3565 | -2.8435 | 102 |
 | roc_acceleration_8 | 146 | 31 | -2.6846 | -3.1700 | 146 |
@@ -83,7 +83,7 @@ Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 | stochastic_rebound_8 | 104 | 22 | -3.8204 | -4.3001 | 104 |
 | vol_target_momentum_16 | 116 | 28 | -2.8497 | -3.3343 | 116 |
 | vol_target_momentum_32 | 98 | 20 | -2.1793 | -2.6672 | 98 |
-| vol_target_momentum_8 | 133 | 23 | -2.6358 | -3.1214 | 133 |
+| vol_target_momentum_8 | 134 | 24 | -2.5948 | -3.0806 | 134 |
 | volume_breakout_16 | 87 | 15 | -2.4685 | -2.9550 | 87 |
 | volume_breakout_32 | 85 | 10 | -2.8755 | -3.3600 | 85 |
 | volume_breakout_8 | 75 | 17 | -2.1100 | -2.5983 | 75 |

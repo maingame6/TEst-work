@@ -4,7 +4,7 @@
   "real_orders": false,
   "independent_of_210_paper_wallets": true,
   "writer_access": false,
-  "generated_at": "2026-12-10T00:11:18.269449+00:00",
+  "generated_at": "2026-12-10T01:11:14.230060+00:00",
   "config_hash": "43936e93e138e0b1db1c2c09da43d7aa28bf38f33625589802fbccb6a9a65f5e",
   "family_count": 28,
   "candidate_count": 84,
@@ -23,29 +23,29 @@
     "XLM"
   ],
   "latest_observed_hour_ts_by_symbol": {
-    "BTC": 1796857200,
-    "ETH": 1796857200,
-    "SOL": 1796857200,
-    "XRP": 1796857200,
-    "ADA": 1796857200,
-    "DOGE": 1796857200,
-    "LTC": 1796857200,
-    "LINK": 1796857200,
-    "BCH": 1796857200,
-    "DOT": 1796857200,
-    "AVAX": 1796857200,
-    "XLM": 1796857200
+    "BTC": 1796860800,
+    "ETH": 1796860800,
+    "SOL": 1796860800,
+    "XRP": 1796860800,
+    "ADA": 1796860800,
+    "DOGE": 1796860800,
+    "LTC": 1796860800,
+    "LINK": 1796860800,
+    "BCH": 1796860800,
+    "DOT": 1796860800,
+    "AVAX": 1796860800,
+    "XLM": 1796860800
   },
   "indicator_count": 47,
-  "observed_symbol_hours": 6600,
+  "observed_symbol_hours": 6612,
   "missing_symbol_hours": 4104,
-  "observation_coverage_pct": 61.6592,
-  "closed_hypotheses": 8877,
+  "observation_coverage_pct": 61.7021,
+  "closed_hypotheses": 8882,
   "censored_hypotheses": 9260,
-  "open_hypotheses": 787,
-  "queued_hypotheses": 6,
-  "signals": 18930,
-  "days_observed": 37.108,
+  "open_hypotheses": 788,
+  "queued_hypotheses": 2,
+  "signals": 18932,
+  "days_observed": 37.15,
   "heldout_starts_at": "2026-11-10T00:00:00+00:00",
   "review_minimum_closes_per_candidate": 60,
   "review_minimum_days": 30,
@@ -141,12 +141,12 @@
       "eligible_to_promote": false
     },
     "vol_target_momentum_8": {
-      "closed": 133,
-      "holdout_closed": 133,
-      "wins_after_cost": 23,
-      "mean_after_cost_pct": -2.6358,
-      "mean_stress_pct": -3.12141,
-      "mean_heldout_pct": -2.6358,
+      "closed": 134,
+      "holdout_closed": 134,
+      "wins_after_cost": 24,
+      "mean_after_cost_pct": -2.59483,
+      "mean_stress_pct": -3.08065,
+      "mean_heldout_pct": -2.59483,
       "eligible_to_promote": false
     },
     "vol_target_momentum_16": {
@@ -492,12 +492,12 @@
       "eligible_to_promote": false
     },
     "obv_confirmation_8": {
-      "closed": 147,
-      "holdout_closed": 147,
-      "wins_after_cost": 27,
-      "mean_after_cost_pct": -2.72856,
-      "mean_stress_pct": -3.21371,
-      "mean_heldout_pct": -2.72856,
+      "closed": 150,
+      "holdout_closed": 150,
+      "wins_after_cost": 29,
+      "mean_after_cost_pct": -2.67397,
+      "mean_stress_pct": -3.1594,
+      "mean_heldout_pct": -2.67397,
       "eligible_to_promote": false
     },
     "obv_confirmation_16": {
@@ -708,12 +708,12 @@
       "eligible_to_promote": false
     },
     "cmf_accumulation_8": {
-      "closed": 132,
-      "holdout_closed": 132,
+      "closed": 133,
+      "holdout_closed": 133,
       "wins_after_cost": 27,
-      "mean_after_cost_pct": -2.74783,
-      "mean_stress_pct": -3.23288,
-      "mean_heldout_pct": -2.74783,
+      "mean_after_cost_pct": -2.75091,
+      "mean_stress_pct": -3.23595,
+      "mean_heldout_pct": -2.75091,
       "eligible_to_promote": false
     },
     "cmf_accumulation_16": {
@@ -832,7 +832,7 @@
   ],
   "failed_symbols": {},
   "source": "Kraken public OHLC 60; no private APIs",
-  "archived_hourly_records": 6588,
-  "archive_hash_chain_head": "f4c4cc232040dcbf89501210082233c84788c70ad85edce39b27f66378e400b3",
+  "archived_hourly_records": 6600,
+  "archive_hash_chain_head": "4450c2eebc1c64b066d889f74ff3128639fd481f5e55bbaefb7760b4ffd2ef30",
   "archive_begins_after_first_initial_run": true
 }
