@@ -1,10 +1,17 @@
 {
   "schema": 2,
   "mode": "PAPER_ONLY",
-  "last_ts": 1796911200,
+  "last_ts": 1796911500,
   "first_ts": 1793488500,
-  "observed_candles": 9955,
-  "signals": [],
+  "observed_candles": 9956,
+  "signals": [
+    {
+      "gate": "LOW_HURDLE_CONTROL",
+      "symbol": "XLM",
+      "signal_ts": 1796911500,
+      "observed_move": 0.00639583
+    }
+  ],
   "open": [
     {
       "gate": "LOW_HURDLE_CONTROL",
@@ -20821,47 +20828,39 @@
   "censored_exits": 50,
   "diagnostics": {
     "V4_TAKER_STRICT": {
-      "bars": 9843,
-      "liquid_candidates": 100784,
-      "move_below_gate": 100392,
-      "volume_below_gate": 76516,
+      "bars": 9844,
+      "liquid_candidates": 100800,
+      "move_below_gate": 100408,
+      "volume_below_gate": 76530,
       "qualified": 243,
       "queued": 84
     },
     "COST_AWARE": {
-      "bars": 9843,
-      "liquid_candidates": 100784,
-      "move_below_gate": 100313,
-      "volume_below_gate": 75471,
+      "bars": 9844,
+      "liquid_candidates": 100800,
+      "move_below_gate": 100329,
+      "volume_below_gate": 75485,
       "qualified": 290,
       "queued": 104
     },
     "BALANCED_TEST": {
-      "bars": 9843,
-      "liquid_candidates": 100784,
-      "move_below_gate": 98556,
-      "volume_below_gate": 75471,
+      "bars": 9844,
+      "liquid_candidates": 100800,
+      "move_below_gate": 98572,
+      "volume_below_gate": 75485,
       "qualified": 1106,
       "queued": 473
     },
     "LOW_HURDLE_CONTROL": {
-      "bars": 9843,
-      "liquid_candidates": 100784,
-      "move_below_gate": 89854,
-      "volume_below_gate": 74317,
-      "qualified": 4057,
-      "queued": 1749
+      "bars": 9844,
+      "liquid_candidates": 100800,
+      "move_below_gate": 89869,
+      "volume_below_gate": 74331,
+      "qualified": 4058,
+      "queued": 1750
     }
   },
   "horizon_open": [
-    {
-      "gate": "LOW_HURDLE_CONTROL",
-      "symbol": "AAVE",
-      "signal_ts": 1796824800,
-      "entry_ts": 1796825100,
-      "entry_mid": 91.14,
-      "hold_bars": 288
-    },
     {
       "gate": "LOW_HURDLE_CONTROL",
       "symbol": "AVAX",
@@ -39235,6 +39234,18 @@
       "gross_return": -0.0104412802,
       "net_return": -0.0310056758,
       "stress_net_return": -0.0358386255
+    },
+    {
+      "gate": "LOW_HURDLE_CONTROL",
+      "symbol": "AAVE",
+      "signal_ts": 1796824800,
+      "entry_ts": 1796825100,
+      "exit_ts": 1796911500,
+      "hold_bars": 288,
+      "paper": true,
+      "gross_return": 0.0365371955,
+      "net_return": 0.0149965223,
+      "stress_net_return": 0.0099341324
     }
   ],
   "horizon_censored": 858
