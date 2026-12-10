@@ -2,7 +2,7 @@
 
 **PAPER ONLY; isolated shadow measurement, not the $210 portfolio.**
 
-Last observed closed candle: 1796935800; captured candles: 10037.
+Last observed closed candle: 1796936100; captured candles: 10038.
 Missed fills: 121; censored exits: 50.
 
 Base cost: **0.80% Kraken Tier-1 taker fee + 0.25% estimated slippage per side**; stress: 0.80% fee + 0.50% slippage per side.
@@ -17,10 +17,10 @@ Base cost: **0.80% Kraken Tier-1 taker fee + 0.25% estimated slippage per side**
 ## V4 gate diagnostics (from instrumentation onward; never reconstructed)
 | Gate | Qualified candidates | Below move threshold | Below volume threshold | Queued signals | Heldout closes | Heldout avg net | Max drawdown (unit-stake) |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| V4_TAKER_STRICT | 243 | 101153 | 77093 | 84 | 64 | -1.9544% | 71.992% |
-| COST_AWARE | 290 | 101074 | 76044 | 104 | 75 | -1.8790% | 76.135% |
-| BALANCED_TEST | 1106 | 99317 | 76044 | 473 | 328 | -2.0397% | 99.887% |
-| LOW_HURDLE_CONTROL | 4066 | 90575 | 74878 | 1755 | 1133 | -2.0092% | 100.000% |
+| V4_TAKER_STRICT | 243 | 101164 | 77100 | 84 | 64 | -1.9544% | 71.992% |
+| COST_AWARE | 290 | 101085 | 76051 | 104 | 75 | -1.8790% | 76.135% |
+| BALANCED_TEST | 1106 | 99328 | 76051 | 473 | 328 | -2.0397% | 99.887% |
+| LOW_HURDLE_CONTROL | 4066 | 90586 | 74885 | 1755 | 1133 | -2.0092% | 100.000% |
 
 ## Fixed-duration counterfactual research (30m versus 4h and 24h)
 Only exact same-signal pairs are eligible; heldout begins at the frozen +72h timestamp.
@@ -35,7 +35,7 @@ Gaps censor long holds. Figures below are not independent across correlated symb
 | COST_AWARE | 24h | 30 | 10 | -4.974% | -2.816% |
 | BALANCED_TEST | 4h | 223 | 51 | -1.505% | +0.387% |
 | BALANCED_TEST | 24h | 99 | 13 | -2.591% | -0.326% |
-| LOW_HURDLE_CONTROL | 4h | 624 | 96 | -2.240% | -0.093% |
+| LOW_HURDLE_CONTROL | 4h | 625 | 96 | -2.240% | -0.093% |
 | LOW_HURDLE_CONTROL | 24h | 191 | 15 | -3.218% | -0.908% |
 
 A gate only places a *research candidate*, entered on a later observed candle.
