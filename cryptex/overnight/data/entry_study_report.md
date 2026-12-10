@@ -2,7 +2,7 @@
 
 **PAPER ONLY; isolated shadow measurement, not the $210 portfolio.**
 
-Last observed closed candle: 1796875200; captured candles: 9835.
+Last observed closed candle: 1796875500; captured candles: 9836.
 Missed fills: 121; censored exits: 50.
 
 Base cost: **0.80% Kraken Tier-1 taker fee + 0.25% estimated slippage per side**; stress: 0.80% fee + 0.50% slippage per side.
@@ -10,17 +10,17 @@ Base cost: **0.80% Kraken Tier-1 taker fee + 0.25% estimated slippage per side**
 | Gate | Signal threshold | Closed | Net wins | Mean net | Stress mean net | Gross winners that became net losers | Active |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | V4_TAKER_STRICT | 2.322% | 64 | 6 | -1.9544% | -2.4434% | 22 | 0 |
-| COST_AWARE | 2.172% | 78 | 7 | -1.8671% | -2.3566% | 30 | 0 |
+| COST_AWARE | 2.172% | 77 | 7 | -1.8716% | -2.3610% | 29 | 0 |
 | BALANCED_TEST | 1.200% | 331 | 14 | -2.0307% | -2.5194% | 142 | 0 |
-| LOW_HURDLE_CONTROL | 0.500% | 1127 | 32 | -2.0041% | -2.4929% | 532 | 1 |
+| LOW_HURDLE_CONTROL | 0.500% | 1128 | 32 | -2.0044% | -2.4932% | 532 | 0 |
 
 ## V4 gate diagnostics (from instrumentation onward; never reconstructed)
 | Gate | Qualified candidates | Below move threshold | Below volume threshold | Queued signals | Heldout closes | Heldout avg net | Max drawdown (unit-stake) |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| V4_TAKER_STRICT | 243 | 99505 | 75850 | 84 | 64 | -1.9544% | 71.992% |
-| COST_AWARE | 290 | 99426 | 74815 | 104 | 78 | -1.8671% | 77.241% |
-| BALANCED_TEST | 1105 | 97670 | 74815 | 472 | 331 | -2.0307% | 99.891% |
-| LOW_HURDLE_CONTROL | 4042 | 89016 | 73667 | 1738 | 1127 | -2.0041% | 100.000% |
+| V4_TAKER_STRICT | 243 | 99511 | 75855 | 84 | 64 | -1.9544% | 71.992% |
+| COST_AWARE | 290 | 99432 | 74820 | 104 | 77 | -1.8716% | 76.889% |
+| BALANCED_TEST | 1105 | 97676 | 74820 | 472 | 331 | -2.0307% | 99.891% |
+| LOW_HURDLE_CONTROL | 4042 | 89022 | 73672 | 1738 | 1128 | -2.0044% | 100.000% |
 
 ## Fixed-duration counterfactual research (30m versus 4h and 24h)
 Only exact same-signal pairs are eligible; heldout begins at the frozen +72h timestamp.
