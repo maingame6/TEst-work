@@ -2,9 +2,9 @@
 
 **PAPER RESEARCH ONLY. No orders and no changes to the $210 experiment.**
 
-Recorded 6828 symbol-hours, 4104 missing.
+Recorded 6840 symbol-hours, 4104 missing.
 Research-only: 28 signal families x 3 windows = 84 fixed candidates across 12 symbols.
-Closed 9622 hypothetical outcomes; censored 9260.
+Closed 9631 hypothetical outcomes; censored 9260.
 Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 
 | Candidate | Closed | Wins after fees | Mean net % | Stress net % | Holdout |
@@ -17,7 +17,7 @@ Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 | aroon_uptrend_8 | 148 | 25 | -2.6780 | -3.1635 | 148 |
 | atr_pullback_16 | 168 | 38 | -3.1848 | -3.6676 | 168 |
 | atr_pullback_32 | 159 | 40 | -3.1208 | -3.6040 | 159 |
-| atr_pullback_8 | 166 | 35 | -3.2952 | -3.7775 | 166 |
+| atr_pullback_8 | 167 | 35 | -3.2821 | -3.7645 | 167 |
 | bollinger_breakout_16 | 71 | 7 | -3.0135 | -3.4972 | 71 |
 | bollinger_breakout_32 | 57 | 3 | -4.2632 | -4.7407 | 57 |
 | bollinger_breakout_8 | 67 | 5 | -3.3235 | -3.8057 | 67 |
@@ -30,7 +30,7 @@ Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 | cci_trend_16 | 122 | 16 | -3.3200 | -3.8022 | 122 |
 | cci_trend_32 | 88 | 11 | -2.7050 | -3.1902 | 88 |
 | cci_trend_8 | 147 | 22 | -2.6218 | -3.1075 | 147 |
-| cmf_accumulation_16 | 100 | 21 | -1.9776 | -2.4665 | 100 |
+| cmf_accumulation_16 | 101 | 21 | -1.9933 | -2.4821 | 101 |
 | cmf_accumulation_32 | 55 | 9 | -3.0651 | -3.5486 | 55 |
 | cmf_accumulation_8 | 142 | 27 | -2.7570 | -3.2420 | 142 |
 | donchian_breakout_16 | 79 | 8 | -2.9314 | -3.4155 | 79 |
@@ -60,7 +60,7 @@ Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 | momentum_16 | 112 | 24 | -3.1743 | -3.6572 | 112 |
 | momentum_32 | 97 | 23 | -2.0545 | -2.5431 | 97 |
 | momentum_8 | 134 | 23 | -2.8615 | -3.3460 | 134 |
-| obv_confirmation_16 | 140 | 28 | -2.9549 | -3.4389 | 140 |
+| obv_confirmation_16 | 141 | 28 | -2.9752 | -3.4591 | 141 |
 | obv_confirmation_32 | 118 | 30 | -2.4004 | -2.8872 | 118 |
 | obv_confirmation_8 | 159 | 30 | -2.6224 | -3.1081 | 159 |
 | roc_acceleration_16 | 136 | 28 | -2.9585 | -3.4425 | 136 |
@@ -72,7 +72,7 @@ Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 | rsi_trend_16 | 146 | 30 | -2.9686 | -3.4526 | 146 |
 | rsi_trend_32 | 111 | 21 | -2.5090 | -2.9953 | 111 |
 | rsi_trend_8 | 158 | 34 | -2.3457 | -2.8328 | 158 |
-| sma_trend_16 | 104 | 12 | -2.9325 | -3.4166 | 104 |
+| sma_trend_16 | 106 | 12 | -2.9563 | -3.4403 | 106 |
 | sma_trend_32 | 71 | 5 | -3.6060 | -4.0868 | 71 |
 | sma_trend_8 | 133 | 28 | -3.3427 | -3.8248 | 133 |
 | squeeze_breakout_16 | 91 | 9 | -2.7705 | -3.2554 | 91 |
@@ -81,7 +81,7 @@ Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 | stochastic_rebound_16 | 125 | 28 | -3.5133 | -3.9946 | 125 |
 | stochastic_rebound_32 | 120 | 26 | -3.5439 | -4.0250 | 120 |
 | stochastic_rebound_8 | 105 | 23 | -3.7695 | -4.2494 | 105 |
-| vol_target_momentum_16 | 126 | 28 | -2.8709 | -3.3553 | 126 |
+| vol_target_momentum_16 | 127 | 28 | -2.8797 | -3.3641 | 127 |
 | vol_target_momentum_32 | 109 | 20 | -2.3419 | -2.8290 | 109 |
 | vol_target_momentum_8 | 145 | 25 | -2.5827 | -3.0686 | 145 |
 | volume_breakout_16 | 94 | 15 | -2.7189 | -3.2041 | 94 |
@@ -90,9 +90,9 @@ Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 | vwap_reclaim_16 | 143 | 35 | -2.6270 | -3.1127 | 143 |
 | vwap_reclaim_32 | 113 | 24 | -1.8125 | -2.3022 | 113 |
 | vwap_reclaim_8 | 168 | 37 | -2.5459 | -3.0319 | 168 |
-| williams_rebound_16 | 168 | 34 | -3.3122 | -3.7945 | 168 |
-| williams_rebound_32 | 152 | 27 | -3.4799 | -3.9613 | 152 |
-| williams_rebound_8 | 168 | 33 | -3.2731 | -3.7555 | 168 |
+| williams_rebound_16 | 169 | 34 | -3.3152 | -3.7975 | 169 |
+| williams_rebound_32 | 153 | 27 | -3.4822 | -3.9636 | 153 |
+| williams_rebound_8 | 169 | 33 | -3.2603 | -3.7428 | 169 |
 
 No winner is approved. OHLCV closes are NOT executable fills.
 A sweep of correlated indicators inflates false positives; require purged walk-forward, block-bootstrap/multiplicity checks, cost stress and independent validation.
