@@ -1,24 +1,28 @@
 {
   "schema": 2,
   "mode": "PAPER_ONLY",
-  "last_ts": 1796944200,
+  "last_ts": 1796944500,
   "first_ts": 1793488500,
-  "observed_candles": 10065,
-  "signals": [
+  "observed_candles": 10066,
+  "signals": [],
+  "open": [
     {
       "gate": "LOW_HURDLE_CONTROL",
       "symbol": "BTC",
       "signal_ts": 1796944200,
-      "observed_move": 0.00596953
+      "entry_ts": 1796944500,
+      "entry_mid": 47111.8,
+      "exit_ts": 1796946300
     },
     {
       "gate": "LOW_HURDLE_CONTROL",
       "symbol": "AAVE",
       "signal_ts": 1796944200,
-      "observed_move": 0.00500668
+      "entry_ts": 1796944500,
+      "entry_mid": 90.32,
+      "exit_ts": 1796946300
     }
   ],
-  "open": [],
   "trades": [
     {
       "gate": "LOW_HURDLE_CONTROL",
@@ -20825,34 +20829,34 @@
   "censored_exits": 50,
   "diagnostics": {
     "V4_TAKER_STRICT": {
-      "bars": 9953,
-      "liquid_candidates": 101831,
-      "move_below_gate": 101439,
-      "volume_below_gate": 77311,
+      "bars": 9954,
+      "liquid_candidates": 101841,
+      "move_below_gate": 101449,
+      "volume_below_gate": 77320,
       "qualified": 243,
       "queued": 84
     },
     "COST_AWARE": {
-      "bars": 9953,
-      "liquid_candidates": 101831,
-      "move_below_gate": 101360,
-      "volume_below_gate": 76260,
+      "bars": 9954,
+      "liquid_candidates": 101841,
+      "move_below_gate": 101370,
+      "volume_below_gate": 76268,
       "qualified": 290,
       "queued": 104
     },
     "BALANCED_TEST": {
-      "bars": 9953,
-      "liquid_candidates": 101831,
-      "move_below_gate": 99602,
-      "volume_below_gate": 76260,
+      "bars": 9954,
+      "liquid_candidates": 101841,
+      "move_below_gate": 99612,
+      "volume_below_gate": 76268,
       "qualified": 1106,
       "queued": 473
     },
     "LOW_HURDLE_CONTROL": {
-      "bars": 9953,
-      "liquid_candidates": 101831,
-      "move_below_gate": 90853,
-      "volume_below_gate": 75089,
+      "bars": 9954,
+      "liquid_candidates": 101841,
+      "move_below_gate": 90863,
+      "volume_below_gate": 75097,
       "qualified": 4070,
       "queued": 1759
     }
@@ -20937,6 +20941,30 @@
       "entry_ts": 1796940300,
       "entry_mid": 36.24,
       "hold_bars": 48
+    },
+    {
+      "gate": "LOW_HURDLE_CONTROL",
+      "symbol": "BTC",
+      "signal_ts": 1796944200,
+      "entry_ts": 1796944500,
+      "entry_mid": 47111.8,
+      "hold_bars": 48
+    },
+    {
+      "gate": "LOW_HURDLE_CONTROL",
+      "symbol": "AAVE",
+      "signal_ts": 1796944200,
+      "entry_ts": 1796944500,
+      "entry_mid": 90.32,
+      "hold_bars": 48
+    },
+    {
+      "gate": "LOW_HURDLE_CONTROL",
+      "symbol": "AAVE",
+      "signal_ts": 1796944200,
+      "entry_ts": 1796944500,
+      "entry_mid": 90.32,
+      "hold_bars": 288
     }
   ],
   "horizon_trades": [
