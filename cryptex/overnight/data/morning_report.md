@@ -2,9 +2,9 @@
 
 **Paper accounts only. No real balance, profit or exchange execution.**
 
-Checked: 2026-12-10T10:00:47.263666+00:00 (Europe/Dublin)
+Checked: 2026-12-10T10:01:27.782398+00:00 (Europe/Dublin)
 
-GitHub trigger: schedule; independently scheduled trading CONFIRMED
+GitHub trigger: workflow_dispatch; independently scheduled trading CONFIRMED
 Last genuine scheduled execution: 2026-12-10T10:00:47.263696+00:00
 
 **Starting paper money $210.00 · Current estimated liquidation $194.1944 · P&L $-15.8056 (-7.53%)**
