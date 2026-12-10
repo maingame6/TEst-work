@@ -4,153 +4,98 @@
   "freeze": "2026-11-01T19:30:00+00:00",
   "last_by_market": {
     "kraken|BTC/USD": {
-      "time": 1796942179.656,
-      "mid": 47283.350000000006,
+      "time": 1796943073.858,
+      "mid": 47102.75,
       "good": true,
-      "at": "2026-12-10T22:36:19.656000+00:00"
+      "at": "2026-12-10T22:51:13.858000+00:00"
     },
     "kraken|ETH/USD": {
-      "time": 1796942182.067,
-      "mid": 1456.775,
+      "time": 1796943076.25,
+      "mid": 1451.395,
       "good": true,
-      "at": "2026-12-10T22:36:22.067000+00:00"
+      "at": "2026-12-10T22:51:16.250000+00:00"
     },
     "kraken|SOL/USD": {
-      "time": 1796942184.474,
-      "mid": 58.735,
+      "time": 1796943078.66,
+      "mid": 58.260000000000005,
       "good": true,
-      "at": "2026-12-10T22:36:24.474000+00:00"
+      "at": "2026-12-10T22:51:18.660000+00:00"
     },
     "coinbase|BTC/USD": {
-      "time": 1796942187.033,
-      "mid": 47283.925,
-      "good": true,
-      "at": "2026-12-10T22:36:27.033000+00:00"
+      "time": 1796943081.164,
+      "mid": null,
+      "good": false,
+      "at": "2026-12-10T22:51:21.164000+00:00"
     },
     "coinbase|ETH/USD": {
-      "time": 1796942187.301,
-      "mid": 1456.845,
+      "time": 1796943081.344,
+      "mid": 1450.62,
       "good": true,
-      "at": "2026-12-10T22:36:27.301000+00:00"
+      "at": "2026-12-10T22:51:21.344000+00:00"
     },
     "coinbase|SOL/USD": {
-      "time": 1796942187.547,
-      "mid": 58.739999999999995,
+      "time": 1796943081.656,
+      "mid": 58.25,
       "good": true,
-      "at": "2026-12-10T22:36:27.547000+00:00"
+      "at": "2026-12-10T22:51:21.656000+00:00"
     },
     "bitstamp|BTC/USD": {
-      "time": 1796942188.017,
-      "mid": 47279.805,
+      "time": 1796943082.601,
+      "mid": 47057.315,
       "good": true,
-      "at": "2026-12-10T22:36:28.017000+00:00"
+      "at": "2026-12-10T22:51:22.601000+00:00"
     },
     "bitstamp|ETH/USD": {
-      "time": 1796942188.574,
-      "mid": 1456.815,
+      "time": 1796943082.933,
+      "mid": 1450.7350000000001,
       "good": true,
-      "at": "2026-12-10T22:36:28.574000+00:00"
+      "at": "2026-12-10T22:51:22.933000+00:00"
     },
     "bitstamp|SOL/USD": {
-      "time": 1796942188.746,
-      "mid": 58.7415,
+      "time": 1796943083.244,
+      "mid": 58.2495,
       "good": true,
-      "at": "2026-12-10T22:36:28.746000+00:00"
+      "at": "2026-12-10T22:51:23.244000+00:00"
     },
     "okx|BTC/USDT": {
-      "time": 1796942190.312,
-      "mid": 47315.05,
+      "time": 1796943085.336,
+      "mid": 47089.25,
       "good": true,
-      "at": "2026-12-10T22:36:30.312000+00:00"
+      "at": "2026-12-10T22:51:25.336000+00:00"
     },
     "okx|ETH/USDT": {
-      "time": 1796942190.555,
-      "mid": 1458.105,
+      "time": 1796943085.777,
+      "mid": 1452.005,
       "good": true,
-      "at": "2026-12-10T22:36:30.555000+00:00"
+      "at": "2026-12-10T22:51:25.777000+00:00"
     },
     "okx|SOL/USDT": {
-      "time": 1796942190.809,
-      "mid": 58.785,
+      "time": 1796943086.182,
+      "mid": 58.295,
       "good": true,
-      "at": "2026-12-10T22:36:30.809000+00:00"
+      "at": "2026-12-10T22:51:26.182000+00:00"
     },
     "kucoin|BTC/USDT": {
-      "time": 1796942192.045,
-      "mid": 47313.95,
+      "time": 1796943088.664,
+      "mid": 47091.25,
       "good": true,
-      "at": "2026-12-10T22:36:32.045000+00:00"
+      "at": "2026-12-10T22:51:28.664000+00:00"
     },
     "kucoin|ETH/USDT": {
-      "time": 1796942192.267,
-      "mid": 1457.975,
+      "time": 1796943089.048,
+      "mid": 1451.165,
       "good": true,
-      "at": "2026-12-10T22:36:32.267000+00:00"
+      "at": "2026-12-10T22:51:29.048000+00:00"
     },
     "kucoin|SOL/USDT": {
-      "time": 1796942192.489,
-      "mid": 58.785,
+      "time": 1796943089.432,
+      "mid": 58.265,
       "good": true,
-      "at": "2026-12-10T22:36:32.489000+00:00"
+      "at": "2026-12-10T22:51:29.432000+00:00"
     }
   },
   "signals": [],
-  "positions": [
-    {
-      "key": "kraken|BTC/USD",
-      "gate": "CONTROL_50BPS",
-      "signal_time": "2026-12-10T21:36:25.039000+00:00",
-      "entry_time": "2026-12-10T21:51:23.949000+00:00",
-      "entry_mid": 47346.05,
-      "entry_buy": 47346.1,
-      "remaining": 1
-    },
-    {
-      "key": "coinbase|BTC/USD",
-      "gate": "CONTROL_50BPS",
-      "signal_time": "2026-12-10T21:36:32.102000+00:00",
-      "entry_time": "2026-12-10T21:51:31.016000+00:00",
-      "entry_mid": 47323.195,
-      "entry_buy": 47323.2,
-      "remaining": 1
-    },
-    {
-      "key": "bitstamp|BTC/USD",
-      "gate": "CONTROL_50BPS",
-      "signal_time": "2026-12-10T21:36:33.111000+00:00",
-      "entry_time": "2026-12-10T21:51:31.951000+00:00",
-      "entry_mid": 47320.634999999995,
-      "entry_buy": 47320.64,
-      "remaining": 1
-    },
-    {
-      "key": "okx|BTC/USDT",
-      "gate": "CONTROL_50BPS",
-      "signal_time": "2026-12-10T21:36:35.397000+00:00",
-      "entry_time": "2026-12-10T21:51:34.245000+00:00",
-      "entry_mid": 47352.05,
-      "entry_buy": 47352.1,
-      "remaining": 1
-    },
-    {
-      "key": "kucoin|BTC/USDT",
-      "gate": "CONTROL_50BPS",
-      "signal_time": "2026-12-10T21:36:38.198000+00:00",
-      "entry_time": "2026-12-10T21:51:36.496000+00:00",
-      "entry_mid": 47346.05,
-      "entry_buy": 47346.1,
-      "remaining": 1
-    },
-    {
-      "key": "kucoin|SOL/USDT",
-      "gate": "CONTROL_50BPS",
-      "signal_time": "2026-12-10T21:36:38.901000+00:00",
-      "entry_time": "2026-12-10T21:51:37.216000+00:00",
-      "entry_mid": 58.745000000000005,
-      "entry_buy": 58.75,
-      "remaining": 1
-    }
-  ],
+  "positions": [],
   "completed": [
     {
       "gate": "CONTROL_50BPS",
@@ -41079,14 +41024,94 @@
       "fee_per_side_assumed": 0.003,
       "paper_only": true,
       "executable_fill_proven": false
+    },
+    {
+      "gate": "CONTROL_50BPS",
+      "venue": "kraken",
+      "symbol": "BTC/USD",
+      "signal_time": "2026-12-10T21:36:25.039000+00:00",
+      "entry_time": "2026-12-10T21:51:23.949000+00:00",
+      "exit_time": "2026-12-10T22:51:13.858000+00:00",
+      "entry_buy_estimate": 47346.1,
+      "exit_sell_estimate": 47102.7,
+      "gross_mid_pct": -0.5139816,
+      "net_base_pct": -2.5815413,
+      "net_stress_pct": -3.0674249,
+      "fee_per_side_assumed": 0.008,
+      "paper_only": true,
+      "executable_fill_proven": false
+    },
+    {
+      "gate": "CONTROL_50BPS",
+      "venue": "bitstamp",
+      "symbol": "BTC/USD",
+      "signal_time": "2026-12-10T21:36:33.111000+00:00",
+      "entry_time": "2026-12-10T21:51:31.951000+00:00",
+      "exit_time": "2026-12-10T22:51:22.601000+00:00",
+      "entry_buy_estimate": 47320.64,
+      "exit_sell_estimate": 47057.2999708135,
+      "gross_mid_pct": -0.5564908,
+      "net_base_pct": -2.6230745,
+      "net_stress_pct": -3.108751,
+      "fee_per_side_assumed": 0.008,
+      "paper_only": true,
+      "executable_fill_proven": false
+    },
+    {
+      "gate": "CONTROL_50BPS",
+      "venue": "okx",
+      "symbol": "BTC/USDT",
+      "signal_time": "2026-12-10T21:36:35.397000+00:00",
+      "entry_time": "2026-12-10T21:51:34.245000+00:00",
+      "exit_time": "2026-12-10T22:51:25.336000+00:00",
+      "entry_buy_estimate": 47352.1,
+      "exit_sell_estimate": 47089.2,
+      "gross_mid_pct": -0.5550974,
+      "net_base_pct": -1.4461917,
+      "net_stress_pct": -1.937738,
+      "fee_per_side_assumed": 0.002,
+      "paper_only": true,
+      "executable_fill_proven": false
+    },
+    {
+      "gate": "CONTROL_50BPS",
+      "venue": "kucoin",
+      "symbol": "BTC/USDT",
+      "signal_time": "2026-12-10T21:36:38.198000+00:00",
+      "entry_time": "2026-12-10T21:51:36.496000+00:00",
+      "exit_time": "2026-12-10T22:51:28.664000+00:00",
+      "entry_buy_estimate": 47346.1,
+      "exit_sell_estimate": 47091.2,
+      "gross_mid_pct": -0.5382709,
+      "net_base_pct": -1.6264612,
+      "net_stress_pct": -2.1171084,
+      "fee_per_side_assumed": 0.003,
+      "paper_only": true,
+      "executable_fill_proven": false
+    },
+    {
+      "gate": "CONTROL_50BPS",
+      "venue": "kucoin",
+      "symbol": "SOL/USDT",
+      "signal_time": "2026-12-10T21:36:38.901000+00:00",
+      "entry_time": "2026-12-10T21:51:37.216000+00:00",
+      "exit_time": "2026-12-10T22:51:29.432000+00:00",
+      "entry_buy_estimate": 58.75,
+      "exit_sell_estimate": 58.26,
+      "gross_mid_pct": -0.8256022,
+      "net_base_pct": -1.9188933,
+      "net_stress_pct": -2.4080819,
+      "fee_per_side_assumed": 0.003,
+      "paper_only": true,
+      "executable_fill_proven": false
     }
   ],
   "counters": {
-    "snapshots": 47580,
-    "stale_or_bad": 327,
+    "snapshots": 47595,
+    "stale_or_bad": 328,
     "entry_censored": 29,
-    "exit_censored": 103,
-    "signal_candidates": 46470,
+    "exit_censored": 104,
+    "signal_candidates": 46484,
     "gaps": 480,
     "gap_too_short": 0,
     "gap_too_long": 330
@@ -41882,6 +41907,12 @@
       "key": "coinbase|BTC/USD",
       "gate": "CONTROL_50BPS",
       "signal_time": "2026-12-09T19:46:25.984000+00:00",
+      "reason": "MISSING_EXIT_BOOK"
+    },
+    {
+      "key": "coinbase|BTC/USD",
+      "gate": "CONTROL_50BPS",
+      "signal_time": "2026-12-10T21:36:32.102000+00:00",
       "reason": "MISSING_EXIT_BOOK"
     }
   ]
