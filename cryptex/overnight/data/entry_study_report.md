@@ -2,7 +2,7 @@
 
 **PAPER ONLY; isolated shadow measurement, not the $210 portfolio.**
 
-Last observed closed candle: 1796873700; captured candles: 9830.
+Last observed closed candle: 1796874000; captured candles: 9831.
 Missed fills: 121; censored exits: 50.
 
 Base cost: **0.80% Kraken Tier-1 taker fee + 0.25% estimated slippage per side**; stress: 0.80% fee + 0.50% slippage per side.
@@ -17,10 +17,10 @@ Base cost: **0.80% Kraken Tier-1 taker fee + 0.25% estimated slippage per side**
 ## V4 gate diagnostics (from instrumentation onward; never reconstructed)
 | Gate | Qualified candidates | Below move threshold | Below volume threshold | Queued signals | Heldout closes | Heldout avg net | Max drawdown (unit-stake) |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| V4_TAKER_STRICT | 243 | 99475 | 75829 | 84 | 64 | -1.9544% | 71.992% |
-| COST_AWARE | 290 | 99396 | 74794 | 104 | 78 | -1.8671% | 77.241% |
-| BALANCED_TEST | 1105 | 97640 | 74794 | 472 | 331 | -2.0307% | 99.891% |
-| LOW_HURDLE_CONTROL | 4042 | 88986 | 73647 | 1738 | 1127 | -2.0041% | 100.000% |
+| V4_TAKER_STRICT | 243 | 99481 | 75835 | 84 | 64 | -1.9544% | 71.992% |
+| COST_AWARE | 290 | 99402 | 74800 | 104 | 78 | -1.8671% | 77.241% |
+| BALANCED_TEST | 1105 | 97646 | 74800 | 472 | 331 | -2.0307% | 99.891% |
+| LOW_HURDLE_CONTROL | 4042 | 88992 | 73653 | 1738 | 1127 | -2.0041% | 100.000% |
 
 ## Fixed-duration counterfactual research (30m versus 4h and 24h)
 Only exact same-signal pairs are eligible; heldout begins at the frozen +72h timestamp.
@@ -35,7 +35,7 @@ Gaps censor long holds. Figures below are not independent across correlated symb
 | COST_AWARE | 24h | 29 | 9 | -4.934% | -2.764% |
 | BALANCED_TEST | 4h | 222 | 50 | -1.437% | +0.440% |
 | BALANCED_TEST | 24h | 92 | 12 | -2.669% | -0.377% |
-| LOW_HURDLE_CONTROL | 4h | 607 | 92 | -2.217% | -0.081% |
+| LOW_HURDLE_CONTROL | 4h | 610 | 93 | -2.248% | -0.105% |
 | LOW_HURDLE_CONTROL | 24h | 177 | 14 | -3.162% | -0.872% |
 
 A gate only places a *research candidate*, entered on a later observed candle.
