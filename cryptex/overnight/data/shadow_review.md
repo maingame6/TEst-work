@@ -2,7 +2,7 @@
 
 **PAPER ONLY. 11 separate 10-USD shadow accounts; the main 100-USD portfolio is unchanged.**
 
-Generated: 2026-12-10T02:05:39.978324+00:00
+Generated: 2026-12-10T02:10:40.254888+00:00
 
 Portfolio risk: ACTIVE; 5% daily / 15% peak shadow loss guard
 
@@ -10,17 +10,17 @@ Public research feeds reachable: 7 / 8 (failed feeds are not replaced with guess
 
 | Shadow hypothesis | Equity USD | Closed | Wins | Realized USD | Decision |
 | --- | ---: | ---: | ---: | ---: | --- |
-| FLUID_ADVECTION | 9.9503 | 5 | 0 | -0.0497 | HOLD NEAR |
-| FLUID_VISCOSITY | 9.9312 | 4 | 0 | -0.0688 | HOLD LTC |
-| GEOMETRIC_DIVERSITY | 9.9370 | 6 | 1 | -0.0630 | HOLD LTC |
-| ERROR_CODE_CONSENSUS | 9.9105 | 9 | 1 | -0.0895 | HOLD LTC |
-| GRAPH_COHERENCE | 9.9467 | 7 | 1 | -0.0533 | HOLD LTC |
+| FLUID_ADVECTION | 9.9503 | 5 | 0 | -0.0497 | HOLD AAVE |
+| FLUID_VISCOSITY | 9.9312 | 4 | 0 | -0.0688 | HOLD ADA |
+| GEOMETRIC_DIVERSITY | 9.9370 | 6 | 1 | -0.0630 | HOLD AAVE |
+| ERROR_CODE_CONSENSUS | 9.9105 | 9 | 1 | -0.0895 | HOLD AAVE |
+| GRAPH_COHERENCE | 9.9467 | 7 | 1 | -0.0533 | HOLD AAVE |
 | LATTICE_ANALOG | 10.0000 | 0 | 0 | +0.0000 | HOLD XRP |
-| FREQTRADE_STYLE | 9.9128 | 9 | 1 | -0.0872 | HOLD LTC |
-| QLIB_STYLE | 9.9467 | 7 | 1 | -0.0533 | HOLD LTC |
+| FREQTRADE_STYLE | 9.9128 | 9 | 1 | -0.0872 | HOLD AAVE |
+| QLIB_STYLE | 9.9467 | 7 | 1 | -0.0533 | HOLD AAVE |
 | HUMMINGBOT_FRICTION | 10.0000 | 0 | 0 | +0.0000 | HOLD |
-| LEAN_EVENT | 9.9242 | 8 | 1 | -0.0758 | HOLD XRP |
-| NAUTILUS_REGIME | 9.9430 | 8 | 1 | -0.0570 | HOLD AAVE |
+| LEAN_EVENT | 9.9242 | 8 | 1 | -0.0758 | HOLD AAVE |
+| NAUTILUS_REGIME | 9.9430 | 8 | 1 | -0.0570 | HOLD LTC |
 
 Full orders: shadow_trades.csv; every decision: shadow_decisions.csv.
 Public RSS headline archive with timestamps: public_research.json.

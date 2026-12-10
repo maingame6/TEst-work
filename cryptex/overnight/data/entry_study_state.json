@@ -1,18 +1,27 @@
 {
   "schema": 2,
   "mode": "PAPER_ONLY",
-  "last_ts": 1796868000,
+  "last_ts": 1796868300,
   "first_ts": 1793488500,
-  "observed_candles": 9811,
+  "observed_candles": 9812,
   "signals": [
+    {
+      "gate": "LOW_HURDLE_CONTROL",
+      "symbol": "LTC",
+      "signal_ts": 1796868300,
+      "observed_move": 0.00710227
+    }
+  ],
+  "open": [
     {
       "gate": "LOW_HURDLE_CONTROL",
       "symbol": "ETH",
       "signal_ts": 1796868000,
-      "observed_move": 0.00558287
+      "entry_ts": 1796868300,
+      "entry_mid": 1478.14,
+      "exit_ts": 1796870100
     }
   ],
-  "open": [],
   "trades": [
     {
       "gate": "V4_TAKER_STRICT",
@@ -20819,36 +20828,36 @@
   "censored_exits": 50,
   "diagnostics": {
     "V4_TAKER_STRICT": {
-      "bars": 9699,
-      "liquid_candidates": 99727,
-      "move_below_gate": 99335,
-      "volume_below_gate": 75714,
+      "bars": 9700,
+      "liquid_candidates": 99735,
+      "move_below_gate": 99343,
+      "volume_below_gate": 75721,
       "qualified": 243,
       "queued": 84
     },
     "COST_AWARE": {
-      "bars": 9699,
-      "liquid_candidates": 99727,
-      "move_below_gate": 99256,
-      "volume_below_gate": 74680,
+      "bars": 9700,
+      "liquid_candidates": 99735,
+      "move_below_gate": 99264,
+      "volume_below_gate": 74687,
       "qualified": 290,
       "queued": 104
     },
     "BALANCED_TEST": {
-      "bars": 9699,
-      "liquid_candidates": 99727,
-      "move_below_gate": 97501,
-      "volume_below_gate": 74680,
+      "bars": 9700,
+      "liquid_candidates": 99735,
+      "move_below_gate": 97509,
+      "volume_below_gate": 74687,
       "qualified": 1105,
       "queued": 472
     },
     "LOW_HURDLE_CONTROL": {
-      "bars": 9699,
-      "liquid_candidates": 99727,
-      "move_below_gate": 88866,
-      "volume_below_gate": 73534,
-      "qualified": 4036,
-      "queued": 1733
+      "bars": 9700,
+      "liquid_candidates": 99735,
+      "move_below_gate": 88870,
+      "volume_below_gate": 73541,
+      "qualified": 4037,
+      "queued": 1734
     }
   },
   "horizon_open": [
@@ -21066,6 +21075,14 @@
       "signal_ts": 1796859600,
       "entry_ts": 1796859900,
       "entry_mid": 35.91,
+      "hold_bars": 48
+    },
+    {
+      "gate": "LOW_HURDLE_CONTROL",
+      "symbol": "ETH",
+      "signal_ts": 1796868000,
+      "entry_ts": 1796868300,
+      "entry_mid": 1478.14,
       "hold_bars": 48
     }
   ],
