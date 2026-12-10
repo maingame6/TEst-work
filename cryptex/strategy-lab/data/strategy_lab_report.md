@@ -2,9 +2,9 @@
 
 **PAPER RESEARCH ONLY. No orders and no changes to the $210 experiment.**
 
-Recorded 6588 symbol-hours, 4104 missing.
+Recorded 6600 symbol-hours, 4104 missing.
 Research-only: 28 signal families x 3 windows = 84 fixed candidates across 12 symbols.
-Closed 8873 hypothetical outcomes; censored 9260.
+Closed 8877 hypothetical outcomes; censored 9260.
 Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 
 | Candidate | Closed | Wins after fees | Mean net % | Stress net % | Holdout |
@@ -41,7 +41,7 @@ Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 | efficiency_trend_8 | 116 | 19 | -2.6584 | -3.1439 | 116 |
 | ema_trend_16 | 88 | 14 | -3.0679 | -3.5514 | 88 |
 | ema_trend_32 | 57 | 5 | -4.1764 | -4.6543 | 57 |
-| ema_trend_8 | 110 | 25 | -2.7029 | -3.1881 | 110 |
+| ema_trend_8 | 111 | 26 | -2.6579 | -3.1434 | 111 |
 | keltner_breakout_16 | 54 | 4 | -3.7052 | -4.1855 | 54 |
 | keltner_breakout_32 | 51 | 4 | -3.7373 | -4.2174 | 51 |
 | keltner_breakout_8 | 17 | 1 | -6.0683 | -6.5368 | 17 |
@@ -54,14 +54,14 @@ Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 | macd_trend_16 | 107 | 17 | -2.5505 | -3.0366 | 107 |
 | macd_trend_32 | 107 | 17 | -2.5505 | -3.0366 | 107 |
 | macd_trend_8 | 107 | 17 | -2.5505 | -3.0366 | 107 |
-| mfi_recovery_16 | 127 | 29 | -2.9960 | -3.4798 | 127 |
+| mfi_recovery_16 | 128 | 30 | -2.9450 | -3.4290 | 128 |
 | mfi_recovery_32 | 102 | 25 | -3.2287 | -3.7113 | 102 |
 | mfi_recovery_8 | 153 | 36 | -3.0025 | -3.4863 | 153 |
 | momentum_16 | 102 | 24 | -3.0947 | -3.5780 | 102 |
-| momentum_32 | 86 | 23 | -1.8177 | -2.3074 | 86 |
+| momentum_32 | 87 | 23 | -1.8003 | -2.2901 | 87 |
 | momentum_8 | 122 | 23 | -2.8901 | -3.3744 | 122 |
 | obv_confirmation_16 | 130 | 28 | -2.9938 | -3.4776 | 130 |
-| obv_confirmation_32 | 107 | 29 | -2.4722 | -2.9586 | 107 |
+| obv_confirmation_32 | 108 | 30 | -2.4082 | -2.8950 | 108 |
 | obv_confirmation_8 | 147 | 27 | -2.7286 | -3.2137 | 147 |
 | roc_acceleration_16 | 124 | 28 | -2.9500 | -3.4340 | 124 |
 | roc_acceleration_32 | 102 | 20 | -2.3565 | -2.8435 | 102 |
