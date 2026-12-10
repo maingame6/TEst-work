@@ -1,9 +1,9 @@
 {
   "schema": 2,
   "mode": "PAPER_ONLY",
-  "last_ts": 1796903700,
+  "last_ts": 1796904000,
   "first_ts": 1793488500,
-  "observed_candles": 9930,
+  "observed_candles": 9931,
   "signals": [],
   "open": [],
   "trades": [
@@ -20812,47 +20812,39 @@
   "censored_exits": 50,
   "diagnostics": {
     "V4_TAKER_STRICT": {
-      "bars": 9818,
-      "liquid_candidates": 100552,
-      "move_below_gate": 100160,
-      "volume_below_gate": 76362,
+      "bars": 9819,
+      "liquid_candidates": 100558,
+      "move_below_gate": 100166,
+      "volume_below_gate": 76368,
       "qualified": 243,
       "queued": 84
     },
     "COST_AWARE": {
-      "bars": 9818,
-      "liquid_candidates": 100552,
-      "move_below_gate": 100081,
-      "volume_below_gate": 75319,
+      "bars": 9819,
+      "liquid_candidates": 100558,
+      "move_below_gate": 100087,
+      "volume_below_gate": 75325,
       "qualified": 290,
       "queued": 104
     },
     "BALANCED_TEST": {
-      "bars": 9818,
-      "liquid_candidates": 100552,
-      "move_below_gate": 98324,
-      "volume_below_gate": 75319,
+      "bars": 9819,
+      "liquid_candidates": 100558,
+      "move_below_gate": 98330,
+      "volume_below_gate": 75325,
       "qualified": 1106,
       "queued": 473
     },
     "LOW_HURDLE_CONTROL": {
-      "bars": 9818,
-      "liquid_candidates": 100552,
-      "move_below_gate": 89634,
-      "volume_below_gate": 74166,
+      "bars": 9819,
+      "liquid_candidates": 100558,
+      "move_below_gate": 89640,
+      "volume_below_gate": 74172,
       "qualified": 4053,
       "queued": 1746
     }
   },
   "horizon_open": [
-    {
-      "gate": "LOW_HURDLE_CONTROL",
-      "symbol": "DOT",
-      "signal_ts": 1796817300,
-      "entry_ts": 1796817600,
-      "entry_mid": 0.5206,
-      "hold_bars": 288
-    },
     {
       "gate": "BALANCED_TEST",
       "symbol": "LINK",
@@ -39190,6 +39182,18 @@
       "gross_return": -0.0230655287,
       "net_return": -0.043367575,
       "stress_net_return": -0.0481388686
+    },
+    {
+      "gate": "LOW_HURDLE_CONTROL",
+      "symbol": "DOT",
+      "signal_ts": 1796817300,
+      "entry_ts": 1796817600,
+      "exit_ts": 1796904000,
+      "hold_bars": 288,
+      "paper": true,
+      "gross_return": 0.045908567,
+      "net_return": 0.0241731438,
+      "stress_net_return": 0.0190649846
     }
   ],
   "horizon_censored": 858
