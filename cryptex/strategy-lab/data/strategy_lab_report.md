@@ -2,21 +2,21 @@
 
 **PAPER RESEARCH ONLY. No orders and no changes to the $210 experiment.**
 
-Recorded 7032 symbol-hours, 4104 missing.
+Recorded 7044 symbol-hours, 4104 missing.
 Research-only: 28 signal families x 3 windows = 84 fixed candidates across 12 symbols.
-Closed 9819 hypothetical outcomes; censored 9260.
+Closed 9839 hypothetical outcomes; censored 9260.
 Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 
 | Candidate | Closed | Wins after fees | Mean net % | Stress net % | Holdout |
 |---|---:|---:|---:|---:|---:|
 | adx_uptrend_16 | 138 | 34 | -3.0460 | -3.5296 | 138 |
 | adx_uptrend_32 | 79 | 18 | -2.1994 | -2.6871 | 79 |
-| adx_uptrend_8 | 175 | 36 | -2.5843 | -3.0701 | 175 |
+| adx_uptrend_8 | 176 | 36 | -2.5713 | -3.0573 | 176 |
 | aroon_uptrend_16 | 117 | 19 | -3.8774 | -4.3568 | 117 |
 | aroon_uptrend_32 | 76 | 14 | -2.6508 | -3.1364 | 76 |
 | aroon_uptrend_8 | 148 | 25 | -2.6780 | -3.1635 | 148 |
-| atr_pullback_16 | 177 | 38 | -3.2797 | -3.7621 | 177 |
-| atr_pullback_32 | 169 | 40 | -3.2338 | -3.7164 | 169 |
+| atr_pullback_16 | 178 | 39 | -3.2486 | -3.7312 | 178 |
+| atr_pullback_32 | 170 | 41 | -3.2016 | -3.6843 | 170 |
 | atr_pullback_8 | 176 | 35 | -3.3654 | -3.8473 | 176 |
 | bollinger_breakout_16 | 71 | 7 | -3.0135 | -3.4972 | 71 |
 | bollinger_breakout_32 | 58 | 3 | -4.2991 | -4.7764 | 58 |
@@ -26,7 +26,7 @@ Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 | bollinger_rebound_8 | 31 | 7 | -2.3015 | -2.7888 | 31 |
 | cci_rebound_16 | 170 | 39 | -3.0918 | -3.5751 | 170 |
 | cci_rebound_32 | 138 | 27 | -3.1618 | -3.6448 | 138 |
-| cci_rebound_8 | 171 | 33 | -3.2183 | -3.7010 | 171 |
+| cci_rebound_8 | 172 | 33 | -3.2260 | -3.7087 | 172 |
 | cci_trend_16 | 122 | 16 | -3.3200 | -3.8022 | 122 |
 | cci_trend_32 | 88 | 11 | -2.7050 | -3.1902 | 88 |
 | cci_trend_8 | 148 | 22 | -2.6195 | -3.1052 | 148 |
@@ -46,7 +46,7 @@ Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 | keltner_breakout_32 | 63 | 4 | -3.8775 | -4.3569 | 63 |
 | keltner_breakout_8 | 18 | 1 | -6.0990 | -6.5674 | 18 |
 | low_vol_trend_16 | 148 | 34 | -2.8807 | -3.3651 | 148 |
-| low_vol_trend_32 | 119 | 25 | -2.2109 | -2.6987 | 119 |
+| low_vol_trend_32 | 120 | 25 | -2.2369 | -2.7245 | 120 |
 | low_vol_trend_8 | 157 | 33 | -2.3956 | -2.8824 | 157 |
 | macd_acceleration_16 | 126 | 20 | -3.0847 | -3.5680 | 126 |
 | macd_acceleration_32 | 126 | 20 | -3.0847 | -3.5680 | 126 |
@@ -61,26 +61,26 @@ Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 | momentum_32 | 99 | 23 | -2.0769 | -2.5653 | 99 |
 | momentum_8 | 134 | 23 | -2.8615 | -3.3460 | 134 |
 | obv_confirmation_16 | 141 | 28 | -2.9752 | -3.4591 | 141 |
-| obv_confirmation_32 | 122 | 30 | -2.5393 | -3.0254 | 122 |
+| obv_confirmation_32 | 123 | 30 | -2.5620 | -3.0480 | 123 |
 | obv_confirmation_8 | 163 | 30 | -2.6566 | -3.1421 | 163 |
 | roc_acceleration_16 | 136 | 28 | -2.9585 | -3.4425 | 136 |
 | roc_acceleration_32 | 114 | 20 | -2.4425 | -2.9291 | 114 |
 | roc_acceleration_8 | 158 | 32 | -2.6505 | -3.1360 | 158 |
 | rsi_rebound_16 | 156 | 34 | -3.3100 | -3.7922 | 156 |
 | rsi_rebound_32 | 115 | 23 | -3.4733 | -3.9547 | 115 |
-| rsi_rebound_8 | 166 | 36 | -3.4185 | -3.9002 | 166 |
+| rsi_rebound_8 | 167 | 36 | -3.4280 | -3.9096 | 167 |
 | rsi_trend_16 | 146 | 30 | -2.9686 | -3.4526 | 146 |
 | rsi_trend_32 | 112 | 21 | -2.5136 | -2.9998 | 112 |
-| rsi_trend_8 | 158 | 34 | -2.3457 | -2.8328 | 158 |
+| rsi_trend_8 | 159 | 34 | -2.3329 | -2.8200 | 159 |
 | sma_trend_16 | 109 | 12 | -2.9811 | -3.4650 | 109 |
-| sma_trend_32 | 72 | 5 | -3.6477 | -4.1283 | 72 |
+| sma_trend_32 | 73 | 5 | -3.6708 | -4.1512 | 73 |
 | sma_trend_8 | 133 | 28 | -3.3427 | -3.8248 | 133 |
 | squeeze_breakout_16 | 91 | 9 | -2.7705 | -3.2554 | 91 |
 | squeeze_breakout_32 | 54 | 2 | -4.2201 | -4.6978 | 54 |
 | squeeze_breakout_8 | 117 | 17 | -2.5548 | -3.0408 | 117 |
-| stochastic_rebound_16 | 131 | 28 | -3.5910 | -4.0718 | 131 |
+| stochastic_rebound_16 | 133 | 29 | -3.5576 | -4.0386 | 133 |
 | stochastic_rebound_32 | 125 | 26 | -3.5955 | -4.0764 | 125 |
-| stochastic_rebound_8 | 110 | 23 | -3.8549 | -4.3345 | 110 |
+| stochastic_rebound_8 | 114 | 24 | -3.7762 | -4.2562 | 114 |
 | vol_target_momentum_16 | 128 | 28 | -2.9115 | -3.3958 | 128 |
 | vol_target_momentum_32 | 113 | 20 | -2.4020 | -2.8888 | 113 |
 | vol_target_momentum_8 | 145 | 25 | -2.5827 | -3.0686 | 145 |
@@ -89,10 +89,10 @@ Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 | volume_breakout_8 | 82 | 17 | -2.3412 | -2.8283 | 82 |
 | vwap_reclaim_16 | 143 | 35 | -2.6270 | -3.1127 | 143 |
 | vwap_reclaim_32 | 113 | 24 | -1.8125 | -2.3022 | 113 |
-| vwap_reclaim_8 | 169 | 37 | -2.5443 | -3.0304 | 169 |
+| vwap_reclaim_8 | 170 | 37 | -2.5607 | -3.0467 | 170 |
 | williams_rebound_16 | 180 | 34 | -3.3865 | -3.8684 | 180 |
-| williams_rebound_32 | 163 | 27 | -3.5500 | -4.0310 | 163 |
-| williams_rebound_8 | 176 | 33 | -3.3207 | -3.8029 | 176 |
+| williams_rebound_32 | 164 | 28 | -3.5146 | -3.9959 | 164 |
+| williams_rebound_8 | 179 | 33 | -3.3546 | -3.8366 | 179 |
 
 No winner is approved. OHLCV closes are NOT executable fills.
 A sweep of correlated indicators inflates false positives; require purged walk-forward, block-bootstrap/multiplicity checks, cost stress and independent validation.
