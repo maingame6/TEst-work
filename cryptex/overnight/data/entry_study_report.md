@@ -2,7 +2,7 @@
 
 **PAPER ONLY; isolated shadow measurement, not the $210 portfolio.**
 
-Last observed closed candle: 1796962200; captured candles: 10125.
+Last observed closed candle: 1796962500; captured candles: 10126.
 Missed fills: 121; censored exits: 50.
 
 Base cost: **0.80% Kraken Tier-1 taker fee + 0.25% estimated slippage per side**; stress: 0.80% fee + 0.50% slippage per side.
@@ -10,17 +10,17 @@ Base cost: **0.80% Kraken Tier-1 taker fee + 0.25% estimated slippage per side**
 | Gate | Signal threshold | Closed | Net wins | Mean net | Stress mean net | Gross winners that became net losers | Active |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | V4_TAKER_STRICT | 2.322% | 64 | 6 | -1.9544% | -2.4434% | 22 | 0 |
-| COST_AWARE | 2.172% | 75 | 7 | -1.8790% | -2.3684% | 27 | 0 |
-| BALANCED_TEST | 1.200% | 328 | 14 | -2.0397% | -2.5282% | 138 | 1 |
-| LOW_HURDLE_CONTROL | 0.500% | 1133 | 32 | -2.0139% | -2.5026% | 521 | 1 |
+| COST_AWARE | 2.172% | 75 | 7 | -1.8790% | -2.3684% | 27 | 1 |
+| BALANCED_TEST | 1.200% | 328 | 14 | -2.0397% | -2.5282% | 138 | 3 |
+| LOW_HURDLE_CONTROL | 0.500% | 1133 | 32 | -2.0139% | -2.5026% | 521 | 5 |
 
 ## V4 gate diagnostics (from instrumentation onward; never reconstructed)
 | Gate | Qualified candidates | Below move threshold | Below volume threshold | Queued signals | Heldout closes | Heldout avg net | Max drawdown (unit-stake) |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| V4_TAKER_STRICT | 243 | 101891 | 77662 | 84 | 64 | -1.9544% | 71.992% |
-| COST_AWARE | 291 | 101811 | 76604 | 105 | 75 | -1.8790% | 76.135% |
-| BALANCED_TEST | 1110 | 100050 | 76604 | 476 | 328 | -2.0397% | 99.887% |
-| LOW_HURDLE_CONTROL | 4091 | 91250 | 75432 | 1773 | 1133 | -2.0139% | 100.000% |
+| V4_TAKER_STRICT | 244 | 101899 | 77669 | 85 | 64 | -1.9544% | 71.992% |
+| COST_AWARE | 292 | 101819 | 76611 | 105 | 75 | -1.8790% | 76.135% |
+| BALANCED_TEST | 1112 | 100057 | 76611 | 476 | 328 | -2.0397% | 99.887% |
+| LOW_HURDLE_CONTROL | 4093 | 91250 | 75439 | 1773 | 1133 | -2.0139% | 100.000% |
 
 ## Fixed-duration counterfactual research (30m versus 4h and 24h)
 Only exact same-signal pairs are eligible; heldout begins at the frozen +72h timestamp.
