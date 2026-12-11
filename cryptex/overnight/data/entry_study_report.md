@@ -2,7 +2,7 @@
 
 **PAPER ONLY; isolated shadow measurement, not the $210 portfolio.**
 
-Last observed closed candle: 1796992200; captured candles: 10225.
+Last observed closed candle: 1796992500; captured candles: 10226.
 Missed fills: 121; censored exits: 50.
 
 Base cost: **0.80% Kraken Tier-1 taker fee + 0.25% estimated slippage per side**; stress: 0.80% fee + 0.50% slippage per side.
@@ -17,10 +17,10 @@ Base cost: **0.80% Kraken Tier-1 taker fee + 0.25% estimated slippage per side**
 ## V4 gate diagnostics (from instrumentation onward; never reconstructed)
 | Gate | Qualified candidates | Below move threshold | Below volume threshold | Queued signals | Heldout closes | Heldout avg net | Max drawdown (unit-stake) |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| V4_TAKER_STRICT | 245 | 102736 | 78321 | 86 | 65 | -1.9409% | 72.294% |
-| COST_AWARE | 293 | 102656 | 77258 | 106 | 76 | -1.8767% | 76.543% |
-| BALANCED_TEST | 1117 | 100886 | 77258 | 479 | 328 | -2.0366% | 99.886% |
-| LOW_HURDLE_CONTROL | 4114 | 92007 | 76076 | 1790 | 1131 | -2.0163% | 100.000% |
+| V4_TAKER_STRICT | 245 | 102744 | 78325 | 86 | 65 | -1.9409% | 72.294% |
+| COST_AWARE | 293 | 102664 | 77262 | 106 | 76 | -1.8767% | 76.543% |
+| BALANCED_TEST | 1117 | 100894 | 77262 | 479 | 328 | -2.0366% | 99.886% |
+| LOW_HURDLE_CONTROL | 4115 | 92013 | 76080 | 1790 | 1131 | -2.0163% | 100.000% |
 
 ## Fixed-duration counterfactual research (30m versus 4h and 24h)
 Only exact same-signal pairs are eligible; heldout begins at the frozen +72h timestamp.
@@ -35,7 +35,7 @@ Gaps censor long holds. Figures below are not independent across correlated symb
 | COST_AWARE | 24h | 29 | 9 | -5.255% | -3.126% |
 | BALANCED_TEST | 4h | 223 | 52 | -1.625% | +0.280% |
 | BALANCED_TEST | 24h | 97 | 14 | -3.202% | -0.875% |
-| LOW_HURDLE_CONTROL | 4h | 632 | 97 | -2.330% | -0.182% |
+| LOW_HURDLE_CONTROL | 4h | 633 | 98 | -2.325% | -0.174% |
 | LOW_HURDLE_CONTROL | 24h | 187 | 16 | -3.743% | -1.356% |
 
 A gate only places a *research candidate*, entered on a later observed candle.
