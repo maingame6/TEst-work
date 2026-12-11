@@ -4,8 +4,8 @@
 
 This is NOT every-five-minute cross-exchange execution.
 
-Markets with genuine post-deployment observations: 668
-Distinct forward observations: 3782
+Markets with genuine post-deployment observations: 670
+Distinct forward observations: 3784
 Completed hypothetical round trips: 2
 Censored entries: 96; censored exits: 0
 
@@ -16,7 +16,7 @@ Buy/hold holding periods differ and cannot establish strategy superiority.
 |---|---:|---:|---:|
 | kraken | 31 | 895 | 2 |
 | coinbase | 413 | 1079 | 0 |
-| bitstamp | 10 | 730 | 0 |
+| bitstamp | 12 | 732 | 0 |
 | okx | 55 | 487 | 0 |
 | kucoin | 159 | 591 | 0 |
 
