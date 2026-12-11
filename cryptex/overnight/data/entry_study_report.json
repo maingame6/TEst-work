@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-11T21:10:55.290570+00:00",
+  "generated_at": "2026-12-11T21:15:42.194204+00:00",
   "paper_only": true,
   "sample_status": "REVIEW_ONLY",
   "execution": "next observed completed candle only; six-bar exits",
   "first_candle_ts": 1793488500,
-  "last_candle_ts": 1797023100,
-  "observed_candles": 10328,
+  "last_candle_ts": 1797023400,
+  "observed_candles": 10329,
   "missed_fills": 121,
   "censored_exits": 50,
   "fees_slippage_per_side_pct": 1.05,
@@ -43,10 +43,10 @@
       "queued": 0,
       "threshold_move_pct": 2.322,
       "diagnostics_since_instrumentation": {
-        "bars": 10216,
-        "liquid_candidates": 104168,
-        "move_below_gate": 103773,
-        "volume_below_gate": 79085,
+        "bars": 10217,
+        "liquid_candidates": 104178,
+        "move_below_gate": 103783,
+        "volume_below_gate": 79092,
         "qualified": 246,
         "queued": 87
       },
@@ -72,10 +72,10 @@
       "queued": 0,
       "threshold_move_pct": 2.172,
       "diagnostics_since_instrumentation": {
-        "bars": 10216,
-        "liquid_candidates": 104168,
-        "move_below_gate": 103690,
-        "volume_below_gate": 78008,
+        "bars": 10217,
+        "liquid_candidates": 104178,
+        "move_below_gate": 103700,
+        "volume_below_gate": 78014,
         "qualified": 295,
         "queued": 108
       },
@@ -101,10 +101,10 @@
       "queued": 0,
       "threshold_move_pct": 1.2,
       "diagnostics_since_instrumentation": {
-        "bars": 10216,
-        "liquid_candidates": 104168,
-        "move_below_gate": 101903,
-        "volume_below_gate": 78008,
+        "bars": 10217,
+        "liquid_candidates": 104178,
+        "move_below_gate": 101913,
+        "volume_below_gate": 78014,
         "qualified": 1129,
         "queued": 488
       },
@@ -127,15 +127,15 @@
       "mean_gross_pct": 0.06188,
       "net_sum_unit_stakes_pct": -2273.77505,
       "open": 2,
-      "queued": 0,
+      "queued": 1,
       "threshold_move_pct": 0.5,
       "diagnostics_since_instrumentation": {
-        "bars": 10216,
-        "liquid_candidates": 104168,
-        "move_below_gate": 92877,
-        "volume_below_gate": 76818,
-        "qualified": 4170,
-        "queued": 1817
+        "bars": 10217,
+        "liquid_candidates": 104178,
+        "move_below_gate": 92884,
+        "volume_below_gate": 76824,
+        "qualified": 4171,
+        "queued": 1818
       },
       "max_compounded_unit_stake_drawdown_pct": 100.0,
       "heldout_boundary_ts": 1793747700,
@@ -155,13 +155,13 @@
       "V4_TAKER_STRICT": {
         "48": {
           "duration_hours": 4.0,
-          "paired_observations": 46,
-          "heldout_pairs": 46,
-          "heldout_nonoverlap_pairs": 16,
+          "paired_observations": 47,
+          "heldout_pairs": 47,
+          "heldout_nonoverlap_pairs": 17,
           "heldout_distinct_utc_days": 11,
-          "mean_heldout_net_pct": -2.22411,
-          "mean_heldout_stress_net_pct": -2.71178,
-          "mean_heldout_advantage_over_30m_pct": -0.57989,
+          "mean_heldout_net_pct": -2.15318,
+          "mean_heldout_stress_net_pct": -2.6412,
+          "mean_heldout_advantage_over_30m_pct": -0.49627,
           "heldout_after_cost_winners": 2,
           "assessment": "INSUFFICIENT_EVIDENCE",
           "paper_only": true
@@ -183,13 +183,13 @@
       "COST_AWARE": {
         "48": {
           "duration_hours": 4.0,
-          "paired_observations": 53,
-          "heldout_pairs": 53,
-          "heldout_nonoverlap_pairs": 20,
+          "paired_observations": 54,
+          "heldout_pairs": 54,
+          "heldout_nonoverlap_pairs": 21,
           "heldout_distinct_utc_days": 13,
-          "mean_heldout_net_pct": -2.0435,
-          "mean_heldout_stress_net_pct": -2.53207,
-          "mean_heldout_advantage_over_30m_pct": -0.24291,
+          "mean_heldout_net_pct": -1.99468,
+          "mean_heldout_stress_net_pct": -2.48349,
+          "mean_heldout_advantage_over_30m_pct": -0.19127,
           "heldout_after_cost_winners": 3,
           "assessment": "INSUFFICIENT_EVIDENCE",
           "paper_only": true
@@ -211,8 +211,8 @@
       "BALANCED_TEST": {
         "48": {
           "duration_hours": 4.0,
-          "paired_observations": 221,
-          "heldout_pairs": 221,
+          "paired_observations": 223,
+          "heldout_pairs": 223,
           "heldout_nonoverlap_pairs": 52,
           "heldout_distinct_utc_days": 22,
           "mean_heldout_net_pct": -1.52451,
@@ -239,8 +239,8 @@
       "LOW_HURDLE_CONTROL": {
         "48": {
           "duration_hours": 4.0,
-          "paired_observations": 630,
-          "heldout_pairs": 630,
+          "paired_observations": 631,
+          "heldout_pairs": 631,
           "heldout_nonoverlap_pairs": 96,
           "heldout_distinct_utc_days": 23,
           "mean_heldout_net_pct": -2.24105,
