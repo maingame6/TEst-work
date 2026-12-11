@@ -1,10 +1,23 @@
 {
   "schema": 2,
   "mode": "PAPER_ONLY",
-  "last_ts": 1796970300,
+  "last_ts": 1796970600,
   "first_ts": 1793488500,
-  "observed_candles": 10152,
-  "signals": [],
+  "observed_candles": 10153,
+  "signals": [
+    {
+      "gate": "LOW_HURDLE_CONTROL",
+      "symbol": "XLM",
+      "signal_ts": 1796970600,
+      "observed_move": 0.014696
+    },
+    {
+      "gate": "LOW_HURDLE_CONTROL",
+      "symbol": "XRP",
+      "signal_ts": 1796970600,
+      "observed_move": 0.00628438
+    }
+  ],
   "open": [
     {
       "gate": "BALANCED_TEST",
@@ -20837,36 +20850,36 @@
   "censored_exits": 50,
   "diagnostics": {
     "V4_TAKER_STRICT": {
-      "bars": 10040,
-      "liquid_candidates": 102486,
-      "move_below_gate": 102092,
-      "volume_below_gate": 77818,
+      "bars": 10041,
+      "liquid_candidates": 102493,
+      "move_below_gate": 102099,
+      "volume_below_gate": 77822,
       "qualified": 245,
       "queued": 86
     },
     "COST_AWARE": {
-      "bars": 10040,
-      "liquid_candidates": 102486,
-      "move_below_gate": 102012,
-      "volume_below_gate": 76759,
+      "bars": 10041,
+      "liquid_candidates": 102493,
+      "move_below_gate": 102019,
+      "volume_below_gate": 76763,
       "qualified": 293,
       "queued": 106
     },
     "BALANCED_TEST": {
-      "bars": 10040,
-      "liquid_candidates": 102486,
-      "move_below_gate": 100247,
-      "volume_below_gate": 76759,
+      "bars": 10041,
+      "liquid_candidates": 102493,
+      "move_below_gate": 100253,
+      "volume_below_gate": 76763,
       "qualified": 1115,
       "queued": 477
     },
     "LOW_HURDLE_CONTROL": {
-      "bars": 10040,
-      "liquid_candidates": 102486,
-      "move_below_gate": 91431,
-      "volume_below_gate": 75583,
-      "qualified": 4097,
-      "queued": 1774
+      "bars": 10041,
+      "liquid_candidates": 102493,
+      "move_below_gate": 91435,
+      "volume_below_gate": 75586,
+      "qualified": 4099,
+      "queued": 1776
     }
   },
   "horizon_open": [
