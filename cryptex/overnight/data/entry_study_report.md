@@ -2,7 +2,7 @@
 
 **PAPER ONLY; isolated shadow measurement, not the $210 portfolio.**
 
-Last observed closed candle: 1797012600; captured candles: 10293.
+Last observed closed candle: 1797012900; captured candles: 10294.
 Missed fills: 121; censored exits: 50.
 
 Base cost: **0.80% Kraken Tier-1 taker fee + 0.25% estimated slippage per side**; stress: 0.80% fee + 0.50% slippage per side.
@@ -10,17 +10,17 @@ Base cost: **0.80% Kraken Tier-1 taker fee + 0.25% estimated slippage per side**
 | Gate | Signal threshold | Closed | Net wins | Mean net | Stress mean net | Gross winners that became net losers | Active |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | V4_TAKER_STRICT | 2.322% | 66 | 6 | -1.9397% | -2.4288% | 24 | 0 |
-| COST_AWARE | 2.172% | 77 | 7 | -1.8765% | -2.3659% | 29 | 1 |
-| BALANCED_TEST | 1.200% | 326 | 15 | -2.0276% | -2.5163% | 138 | 2 |
-| LOW_HURDLE_CONTROL | 0.500% | 1131 | 34 | -2.0178% | -2.5065% | 512 | 3 |
+| COST_AWARE | 2.172% | 78 | 7 | -1.8841% | -2.3735% | 29 | 0 |
+| BALANCED_TEST | 1.200% | 327 | 15 | -2.0290% | -2.5176% | 138 | 1 |
+| LOW_HURDLE_CONTROL | 0.500% | 1129 | 34 | -2.0168% | -2.5055% | 511 | 2 |
 
 ## V4 gate diagnostics (from instrumentation onward; never reconstructed)
 | Gate | Qualified candidates | Below move threshold | Below volume threshold | Queued signals | Heldout closes | Heldout avg net | Max drawdown (unit-stake) |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| V4_TAKER_STRICT | 246 | 103472 | 78852 | 87 | 66 | -1.9397% | 72.809% |
-| COST_AWARE | 295 | 103389 | 77780 | 108 | 77 | -1.8765% | 76.979% |
-| BALANCED_TEST | 1127 | 101604 | 77780 | 486 | 326 | -2.0276% | 99.877% |
-| LOW_HURDLE_CONTROL | 4165 | 92590 | 76591 | 1814 | 1131 | -2.0178% | 100.000% |
+| V4_TAKER_STRICT | 246 | 103482 | 78861 | 87 | 66 | -1.9397% | 72.809% |
+| COST_AWARE | 295 | 103399 | 77789 | 108 | 78 | -1.8841% | 77.548% |
+| BALANCED_TEST | 1127 | 101614 | 77789 | 486 | 327 | -2.0290% | 99.881% |
+| LOW_HURDLE_CONTROL | 4165 | 92600 | 76600 | 1814 | 1129 | -2.0168% | 100.000% |
 
 ## Fixed-duration counterfactual research (30m versus 4h and 24h)
 Only exact same-signal pairs are eligible; heldout begins at the frozen +72h timestamp.
@@ -35,7 +35,7 @@ Gaps censor long holds. Figures below are not independent across correlated symb
 | COST_AWARE | 24h | 29 | 9 | -5.255% | -3.126% |
 | BALANCED_TEST | 4h | 219 | 51 | -1.559% | +0.341% |
 | BALANCED_TEST | 24h | 92 | 13 | -3.111% | -0.785% |
-| LOW_HURDLE_CONTROL | 4h | 625 | 96 | -2.244% | -0.103% |
+| LOW_HURDLE_CONTROL | 4h | 624 | 96 | -2.262% | -0.121% |
 | LOW_HURDLE_CONTROL | 24h | 185 | 15 | -4.023% | -1.651% |
 
 A gate only places a *research candidate*, entered on a later observed candle.
