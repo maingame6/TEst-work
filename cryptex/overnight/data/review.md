@@ -2,8 +2,8 @@
 
 **SIMULATED TRADING ONLY: no actual orders, earnings or exchange balances.**
 
-Generated: 2026-12-11T03:05:51.846748+00:00
-Data status: HEALTHY: paper trading on completed Kraken candles
+Generated: 2026-12-11T03:06:31.807212+00:00
+Data status: HEALTHY: waiting for a newly closed Kraken candle
 Paper equity: USD 84.79; initial USD 100.00; change USD -15.21.
 Closed trades: 137; wins 8; losses/breakevens 129.
 
