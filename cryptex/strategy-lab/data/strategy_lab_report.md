@@ -2,9 +2,9 @@
 
 **PAPER RESEARCH ONLY. No orders and no changes to the $210 experiment.**
 
-Recorded 6900 symbol-hours, 4104 missing.
+Recorded 6912 symbol-hours, 4104 missing.
 Research-only: 28 signal families x 3 windows = 84 fixed candidates across 12 symbols.
-Closed 9670 hypothetical outcomes; censored 9260.
+Closed 9672 hypothetical outcomes; censored 9260.
 Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 
 | Candidate | Closed | Wins after fees | Mean net % | Stress net % | Holdout |
@@ -32,7 +32,7 @@ Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 | cci_trend_8 | 147 | 22 | -2.6218 | -3.1075 | 147 |
 | cmf_accumulation_16 | 101 | 21 | -1.9933 | -2.4821 | 101 |
 | cmf_accumulation_32 | 57 | 9 | -3.2006 | -3.6835 | 57 |
-| cmf_accumulation_8 | 142 | 27 | -2.7570 | -3.2420 | 142 |
+| cmf_accumulation_8 | 143 | 27 | -2.7393 | -3.2243 | 143 |
 | donchian_breakout_16 | 79 | 8 | -2.9314 | -3.4155 | 79 |
 | donchian_breakout_32 | 52 | 5 | -3.7976 | -4.2775 | 52 |
 | donchian_breakout_8 | 102 | 14 | -2.9190 | -3.4032 | 102 |
@@ -58,7 +58,7 @@ Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 | mfi_recovery_32 | 108 | 28 | -3.0336 | -3.5173 | 108 |
 | mfi_recovery_8 | 162 | 41 | -2.8481 | -3.3326 | 162 |
 | momentum_16 | 114 | 24 | -3.2393 | -3.7220 | 114 |
-| momentum_32 | 97 | 23 | -2.0545 | -2.5431 | 97 |
+| momentum_32 | 98 | 23 | -2.0581 | -2.5466 | 98 |
 | momentum_8 | 134 | 23 | -2.8615 | -3.3460 | 134 |
 | obv_confirmation_16 | 141 | 28 | -2.9752 | -3.4591 | 141 |
 | obv_confirmation_32 | 120 | 30 | -2.4758 | -2.9623 | 120 |
