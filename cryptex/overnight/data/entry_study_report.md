@@ -2,25 +2,25 @@
 
 **PAPER ONLY; isolated shadow measurement, not the $210 portfolio.**
 
-Last observed closed candle: 1796970900; captured candles: 10154.
+Last observed closed candle: 1796971200; captured candles: 10155.
 Missed fills: 121; censored exits: 50.
 
 Base cost: **0.80% Kraken Tier-1 taker fee + 0.25% estimated slippage per side**; stress: 0.80% fee + 0.50% slippage per side.
 
 | Gate | Signal threshold | Closed | Net wins | Mean net | Stress mean net | Gross winners that became net losers | Active |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| V4_TAKER_STRICT | 2.322% | 65 | 6 | -1.9581% | -2.4471% | 22 | 1 |
-| COST_AWARE | 2.172% | 76 | 7 | -1.8914% | -2.3808% | 27 | 1 |
+| V4_TAKER_STRICT | 2.322% | 66 | 6 | -1.9481% | -2.4371% | 23 | 0 |
+| COST_AWARE | 2.172% | 77 | 7 | -1.8837% | -2.3731% | 28 | 0 |
 | BALANCED_TEST | 1.200% | 330 | 14 | -2.0341% | -2.5227% | 139 | 0 |
-| LOW_HURDLE_CONTROL | 0.500% | 1129 | 33 | -2.0120% | -2.5008% | 518 | 2 |
+| LOW_HURDLE_CONTROL | 0.500% | 1127 | 33 | -2.0126% | -2.5013% | 516 | 2 |
 
 ## V4 gate diagnostics (from instrumentation onward; never reconstructed)
 | Gate | Qualified candidates | Below move threshold | Below volume threshold | Queued signals | Heldout closes | Heldout avg net | Max drawdown (unit-stake) |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| V4_TAKER_STRICT | 245 | 102106 | 77827 | 86 | 65 | -1.9581% | 72.607% |
-| COST_AWARE | 293 | 102026 | 76768 | 106 | 76 | -1.8914% | 76.808% |
-| BALANCED_TEST | 1115 | 100260 | 76768 | 477 | 330 | -2.0341% | 99.890% |
-| LOW_HURDLE_CONTROL | 4099 | 91442 | 75591 | 1776 | 1129 | -2.0120% | 100.000% |
+| V4_TAKER_STRICT | 245 | 102114 | 77833 | 86 | 66 | -1.9481% | 72.963% |
+| COST_AWARE | 293 | 102034 | 76774 | 106 | 77 | -1.8837% | 77.109% |
+| BALANCED_TEST | 1115 | 100268 | 76774 | 477 | 330 | -2.0341% | 99.890% |
+| LOW_HURDLE_CONTROL | 4099 | 91448 | 75597 | 1776 | 1127 | -2.0126% | 100.000% |
 
 ## Fixed-duration counterfactual research (30m versus 4h and 24h)
 Only exact same-signal pairs are eligible; heldout begins at the frozen +72h timestamp.
