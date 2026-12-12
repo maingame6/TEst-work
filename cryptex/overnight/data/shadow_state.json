@@ -1,8 +1,8 @@
 {
   "version": 1,
   "mode": "PAPER_ONLY",
-  "last_ts": 1797070800,
-  "cycles": 10388,
+  "last_ts": 1797071100,
+  "cycles": 10389,
   "initial_capital": 110,
   "bots": {
     "FLUID_ADVECTION": {
@@ -19,7 +19,7 @@
         -0.0099383857190255,
         -0.019176540104710482
       ],
-      "last_decision": "HOLD LINK",
+      "last_decision": "HOLD LTC",
       "qualified_v4_closed": 1
     },
     "FLUID_VISCOSITY": {
@@ -173,7 +173,7 @@
         0.0058390076542618186,
         -0.02500783859029576
       ],
-      "last_decision": "HOLD LTC",
+      "last_decision": "HOLD ADA",
       "qualified_v4_closed": 5
     },
     "NAUTILUS_REGIME": {
@@ -2336,6 +2336,105 @@
     }
   ],
   "decisions": [
+    {
+      "ts": 1797071100,
+      "model": "NAUTILUS_REGIME",
+      "action": "HOLD",
+      "symbol": "LTC",
+      "reason": "Deterministic volatility regime guard (NautilusTrader-inspired); score=+0.794, gate=0.14; after-cost candidate screen (not a forecast)",
+      "score": 0.79387,
+      "paper": true
+    },
+    {
+      "ts": 1797071100,
+      "model": "LEAN_EVENT",
+      "action": "HOLD",
+      "symbol": "ADA",
+      "reason": "Event-driven completed-candle confirmation (LEAN-inspired); score=+0.259, gate=0.14; after-cost candidate screen (not a forecast)",
+      "score": 0.25943,
+      "paper": true
+    },
+    {
+      "ts": 1797071100,
+      "model": "HUMMINGBOT_FRICTION",
+      "action": "HOLD",
+      "symbol": null,
+      "reason": "No verified L2 order book, bid/ask or queue position: market maker disallowed",
+      "score": 0.0,
+      "paper": true
+    },
+    {
+      "ts": 1797071100,
+      "model": "QLIB_STYLE",
+      "action": "HOLD",
+      "symbol": "LTC",
+      "reason": "Cross-sectional factor rank concept inspired by Microsoft Qlib; score=+0.900, gate=0.09; after-cost candidate screen (not a forecast)",
+      "score": 0.9,
+      "paper": true
+    },
+    {
+      "ts": 1797071100,
+      "model": "FREQTRADE_STYLE",
+      "action": "HOLD",
+      "symbol": "LTC",
+      "reason": "Own EMA/momentum trend score inspired by Freqtrade strategy testing; score=+0.762, gate=0.14; after-cost candidate screen (not a forecast)",
+      "score": 0.76229,
+      "paper": true
+    },
+    {
+      "ts": 1797071100,
+      "model": "LATTICE_ANALOG",
+      "action": "HOLD",
+      "symbol": "XRP",
+      "reason": "Historical nearest-vector analog, 0/9 after-cost positives in old samples; score=-1.000, gate=0.14; after-cost candidate screen (not a forecast)",
+      "score": -1.0,
+      "paper": true
+    },
+    {
+      "ts": 1797071100,
+      "model": "GRAPH_COHERENCE",
+      "action": "HOLD",
+      "symbol": "LTC",
+      "reason": "Relative-strength shock in asset co-movement graph; score=+0.720, gate=0.09; after-cost candidate screen (not a forecast)",
+      "score": 0.72,
+      "paper": true
+    },
+    {
+      "ts": 1797071100,
+      "model": "ERROR_CODE_CONSENSUS",
+      "action": "HOLD",
+      "symbol": "XRP",
+      "reason": "Agreement across three return horizons (code redundancy analogy); score=+1.000, gate=0.14; after-cost candidate screen (not a forecast)",
+      "score": 1.0,
+      "paper": true
+    },
+    {
+      "ts": 1797071100,
+      "model": "GEOMETRIC_DIVERSITY",
+      "action": "HOLD",
+      "symbol": "LTC",
+      "reason": "Cross-asset decorrelation penalty (sphere-packing analogy); score=+0.476, gate=0.14; after-cost candidate screen (not a forecast)",
+      "score": 0.47632,
+      "paper": true
+    },
+    {
+      "ts": 1797071100,
+      "model": "FLUID_VISCOSITY",
+      "action": "HOLD",
+      "symbol": "LTC",
+      "reason": "Momentum less empirical log-return diffusion/noise; score=+0.070, gate=0.14; after-cost candidate screen (not a forecast)",
+      "score": 0.06979,
+      "paper": true
+    },
+    {
+      "ts": 1797071100,
+      "model": "FLUID_ADVECTION",
+      "action": "HOLD",
+      "symbol": "LTC",
+      "reason": "Volume-weighted 5m momentum acceleration (fluid-flow analogy); score=+0.102, gate=0.09; after-cost candidate screen (not a forecast)",
+      "score": 0.102,
+      "paper": true
+    },
     {
       "ts": 1797070800,
       "model": "NAUTILUS_REGIME",
@@ -5836,153 +5935,54 @@
       "reason": "Cross-sectional factor rank concept inspired by Microsoft Qlib; score=+0.900, gate=0.09; after-cost candidate screen (not a forecast)",
       "score": 0.9,
       "paper": true
-    },
-    {
-      "ts": 1797016200,
-      "model": "FREQTRADE_STYLE",
-      "action": "HOLD",
-      "symbol": "DOGE",
-      "reason": "Own EMA/momentum trend score inspired by Freqtrade strategy testing; score=+0.145, gate=0.14; after-cost candidate screen (not a forecast)",
-      "score": 0.14468,
-      "paper": true
-    },
-    {
-      "ts": 1797016200,
-      "model": "LATTICE_ANALOG",
-      "action": "HOLD",
-      "symbol": "XRP",
-      "reason": "Historical nearest-vector analog, 0/9 after-cost positives in old samples; score=-1.000, gate=0.14; after-cost candidate screen (not a forecast)",
-      "score": -1.0,
-      "paper": true
-    },
-    {
-      "ts": 1797016200,
-      "model": "GRAPH_COHERENCE",
-      "action": "HOLD",
-      "symbol": "XLM",
-      "reason": "Relative-strength shock in asset co-movement graph; score=+0.338, gate=0.09; after-cost candidate screen (not a forecast)",
-      "score": 0.33768,
-      "paper": true
-    },
-    {
-      "ts": 1797016200,
-      "model": "ERROR_CODE_CONSENSUS",
-      "action": "HOLD",
-      "symbol": "XRP",
-      "reason": "Agreement across three return horizons (code redundancy analogy); score=+1.000, gate=0.14; after-cost candidate screen (not a forecast)",
-      "score": 1.0,
-      "paper": true
-    },
-    {
-      "ts": 1797016200,
-      "model": "GEOMETRIC_DIVERSITY",
-      "action": "HOLD",
-      "symbol": "XLM",
-      "reason": "Cross-asset decorrelation penalty (sphere-packing analogy); score=+0.092, gate=0.14; after-cost candidate screen (not a forecast)",
-      "score": 0.09159,
-      "paper": true
-    },
-    {
-      "ts": 1797016200,
-      "model": "FLUID_VISCOSITY",
-      "action": "HOLD",
-      "symbol": "TRX",
-      "reason": "Momentum less empirical log-return diffusion/noise; score=-0.074, gate=0.14; after-cost candidate screen (not a forecast)",
-      "score": -0.0738,
-      "paper": true
-    },
-    {
-      "ts": 1797016200,
-      "model": "FLUID_ADVECTION",
-      "action": "HOLD",
-      "symbol": "XLM",
-      "reason": "Volume-weighted 5m momentum acceleration (fluid-flow analogy); score=+0.331, gate=0.09; after-cost candidate screen (not a forecast)",
-      "score": 0.33138,
-      "paper": true
-    },
-    {
-      "ts": 1797015900,
-      "model": "NAUTILUS_REGIME",
-      "action": "HOLD",
-      "symbol": "LTC",
-      "reason": "Deterministic volatility regime guard (NautilusTrader-inspired); score=+0.182, gate=0.14; after-cost candidate screen (not a forecast)",
-      "score": 0.18186,
-      "paper": true
-    },
-    {
-      "ts": 1797015900,
-      "model": "LEAN_EVENT",
-      "action": "HOLD",
-      "symbol": "DOGE",
-      "reason": "Event-driven completed-candle confirmation (LEAN-inspired); score=+0.178, gate=0.14; after-cost candidate screen (not a forecast)",
-      "score": 0.17846,
-      "paper": true
-    },
-    {
-      "ts": 1797015900,
-      "model": "HUMMINGBOT_FRICTION",
-      "action": "HOLD",
-      "symbol": null,
-      "reason": "No verified L2 order book, bid/ask or queue position: market maker disallowed",
-      "score": 0.0,
-      "paper": true
-    },
-    {
-      "ts": 1797015900,
-      "model": "QLIB_STYLE",
-      "action": "HOLD",
-      "symbol": "DOGE",
-      "reason": "Cross-sectional factor rank concept inspired by Microsoft Qlib; score=+0.900, gate=0.09; after-cost candidate screen (not a forecast)",
-      "score": 0.9,
-      "paper": true
     }
   ],
   "last_prices": {
-    "BTC": 47719.9,
-    "ETH": 1463.18,
-    "SOL": 57.98,
-    "BNB": 449.72,
-    "XRP": 0.78052,
-    "ADA": 0.1253,
-    "DOGE": 0.0476951,
+    "BTC": 47671.5,
+    "ETH": 1462.24,
+    "SOL": 57.94,
+    "BNB": 449.56,
+    "XRP": 0.78055,
+    "ADA": 0.125468,
+    "DOGE": 0.0476987,
     "SHIB": 3.223e-06,
-    "PEPE": 3.63e-06,
+    "PEPE": 3.632e-06,
     "BONK": 1.886e-06,
-    "WIF": 0.1125,
+    "WIF": 0.1128,
     "FLOKI": 1.417e-05,
-    "LTC": 38.82,
+    "LTC": 38.86,
     "BCH": 184.93,
-    "LINK": 7.21945,
-    "DOT": 0.536,
+    "LINK": 7.221,
+    "DOT": 0.5361,
     "AVAX": 5.829,
-    "XLM": 0.122799,
-    "TRX": 0.270373,
-    "NEAR": 2.5396,
-    "AAVE": 87.31,
-    "UNI": 3.7939,
-    "TON": 0.773,
-    "SUI": 0.5824
+    "XLM": 0.122848,
+    "TRX": 0.270376,
+    "NEAR": 2.5437,
+    "AAVE": 87.68,
+    "UNI": 3.7933,
+    "TON": 0.774,
+    "SUI": 0.5833
   },
   "last_review": {
     "FLUID_ADVECTION": {
       "action": "HOLD",
-      "symbol": "LINK",
-      "score": 0.10189,
+      "symbol": "LTC",
+      "score": 0.102,
       "reason": "Volume-weighted 5m momentum acceleration (fluid-flow analogy); score=+0.102, gate=0.09; after-cost candidate screen (not a forecast)",
       "sample_ok": true
     },
     "FLUID_VISCOSITY": {
       "action": "HOLD",
       "symbol": "LTC",
-      "score": 0.05818,
-      "reason": "Momentum less empirical log-return diffusion/noise; score=+0.058, gate=0.14; after-cost candidate screen (not a forecast)",
+      "score": 0.06979,
+      "reason": "Momentum less empirical log-return diffusion/noise; score=+0.070, gate=0.14; after-cost candidate screen (not a forecast)",
       "sample_ok": true
     },
     "GEOMETRIC_DIVERSITY": {
       "action": "HOLD",
       "symbol": "LTC",
-      "score": 0.46639,
-      "reason": "Cross-asset decorrelation penalty (sphere-packing analogy); score=+0.466, gate=0.14; after-cost candidate screen (not a forecast)",
+      "score": 0.47632,
+      "reason": "Cross-asset decorrelation penalty (sphere-packing analogy); score=+0.476, gate=0.14; after-cost candidate screen (not a forecast)",
       "sample_ok": true
     },
     "ERROR_CODE_CONSENSUS": {
@@ -5995,8 +5995,8 @@
     "GRAPH_COHERENCE": {
       "action": "HOLD",
       "symbol": "LTC",
-      "score": 0.70637,
-      "reason": "Relative-strength shock in asset co-movement graph; score=+0.706, gate=0.09; after-cost candidate screen (not a forecast)",
+      "score": 0.72,
+      "reason": "Relative-strength shock in asset co-movement graph; score=+0.720, gate=0.09; after-cost candidate screen (not a forecast)",
       "sample_ok": true
     },
     "LATTICE_ANALOG": {
@@ -6009,8 +6009,8 @@
     "FREQTRADE_STYLE": {
       "action": "HOLD",
       "symbol": "LTC",
-      "score": 0.71986,
-      "reason": "Own EMA/momentum trend score inspired by Freqtrade strategy testing; score=+0.720, gate=0.14; after-cost candidate screen (not a forecast)",
+      "score": 0.76229,
+      "reason": "Own EMA/momentum trend score inspired by Freqtrade strategy testing; score=+0.762, gate=0.14; after-cost candidate screen (not a forecast)",
       "sample_ok": true
     },
     "QLIB_STYLE": {
@@ -6029,16 +6029,16 @@
     },
     "LEAN_EVENT": {
       "action": "HOLD",
-      "symbol": "LTC",
-      "score": 0.66814,
-      "reason": "Event-driven completed-candle confirmation (LEAN-inspired); score=+0.668, gate=0.14; after-cost candidate screen (not a forecast)",
+      "symbol": "ADA",
+      "score": 0.25943,
+      "reason": "Event-driven completed-candle confirmation (LEAN-inspired); score=+0.259, gate=0.14; after-cost candidate screen (not a forecast)",
       "sample_ok": true
     },
     "NAUTILUS_REGIME": {
       "action": "HOLD",
       "symbol": "LTC",
-      "score": 0.77731,
-      "reason": "Deterministic volatility regime guard (NautilusTrader-inspired); score=+0.777, gate=0.14; after-cost candidate screen (not a forecast)",
+      "score": 0.79387,
+      "reason": "Deterministic volatility regime guard (NautilusTrader-inspired); score=+0.794, gate=0.14; after-cost candidate screen (not a forecast)",
       "sample_ok": true
     }
   },
