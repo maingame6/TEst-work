@@ -3,10 +3,10 @@
 **Status:** COLLECTING_WITH_GAPS (not an earnings claim)
 **Policy:** COST_GATE_V4_KRAKEN_TAKER / paper only
 **Start:** 2026-10-31T23:24:36.636109+00:00
-**Coverage:** 10382 / 11984 actual closed-candle decisions = 86.632%
+**Coverage:** 10383 / 11985 actual closed-candle decisions = 86.633%
 **Missing five-minute decisions:** 1602
 **Largest observed interval:** 740.0 minutes
-**Evidence duration:** 41.608 days (require 7)
+**Evidence duration:** 41.611 days (require 7)
 **V4 policy-window paper balance delta:** $-14.686145 (legacy holdings may affect it)
 **Review prerequisites:** >=99% coverage and >=30 post-policy exits PER strategy; held-out after-cost superiority still unproven.
 
