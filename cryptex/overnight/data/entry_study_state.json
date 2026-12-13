@@ -1,10 +1,29 @@
 {
   "schema": 2,
   "mode": "PAPER_ONLY",
-  "last_ts": 1797169200,
+  "last_ts": 1797169500,
   "first_ts": 1793488500,
-  "observed_candles": 10668,
-  "signals": [],
+  "observed_candles": 10669,
+  "signals": [
+    {
+      "gate": "LOW_HURDLE_CONTROL",
+      "symbol": "ETH",
+      "signal_ts": 1797169500,
+      "observed_move": 0.00618159
+    },
+    {
+      "gate": "LOW_HURDLE_CONTROL",
+      "symbol": "ADA",
+      "signal_ts": 1797169500,
+      "observed_move": 0.00561262
+    },
+    {
+      "gate": "LOW_HURDLE_CONTROL",
+      "symbol": "BTC",
+      "signal_ts": 1797169500,
+      "observed_move": 0.00525213
+    }
+  ],
   "open": [],
   "trades": [
     {
@@ -20812,36 +20831,36 @@
   "censored_exits": 50,
   "diagnostics": {
     "V4_TAKER_STRICT": {
-      "bars": 10556,
-      "liquid_candidates": 106496,
-      "move_below_gate": 106101,
-      "volume_below_gate": 80886,
+      "bars": 10557,
+      "liquid_candidates": 106502,
+      "move_below_gate": 106107,
+      "volume_below_gate": 80889,
       "qualified": 246,
       "queued": 87
     },
     "COST_AWARE": {
-      "bars": 10556,
-      "liquid_candidates": 106496,
-      "move_below_gate": 106018,
-      "volume_below_gate": 79785,
+      "bars": 10557,
+      "liquid_candidates": 106502,
+      "move_below_gate": 106024,
+      "volume_below_gate": 79788,
       "qualified": 295,
       "queued": 108
     },
     "BALANCED_TEST": {
-      "bars": 10556,
-      "liquid_candidates": 106496,
-      "move_below_gate": 104223,
-      "volume_below_gate": 79785,
+      "bars": 10557,
+      "liquid_candidates": 106502,
+      "move_below_gate": 104229,
+      "volume_below_gate": 79788,
       "qualified": 1132,
       "queued": 490
     },
     "LOW_HURDLE_CONTROL": {
-      "bars": 10556,
-      "liquid_candidates": 106496,
-      "move_below_gate": 95104,
-      "volume_below_gate": 78575,
-      "qualified": 4221,
-      "queued": 1848
+      "bars": 10557,
+      "liquid_candidates": 106502,
+      "move_below_gate": 95107,
+      "volume_below_gate": 78578,
+      "qualified": 4224,
+      "queued": 1851
     }
   },
   "horizon_open": [
