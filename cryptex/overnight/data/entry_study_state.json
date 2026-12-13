@@ -1,10 +1,23 @@
 {
   "schema": 2,
   "mode": "PAPER_ONLY",
-  "last_ts": 1797120600,
+  "last_ts": 1797120900,
   "first_ts": 1793488500,
-  "observed_candles": 10506,
-  "signals": [],
+  "observed_candles": 10507,
+  "signals": [
+    {
+      "gate": "LOW_HURDLE_CONTROL",
+      "symbol": "XRP",
+      "signal_ts": 1797120900,
+      "observed_move": 0.00595905
+    },
+    {
+      "gate": "LOW_HURDLE_CONTROL",
+      "symbol": "SOL",
+      "signal_ts": 1797120900,
+      "observed_move": 0.00595864
+    }
+  ],
   "open": [
     {
       "gate": "LOW_HURDLE_CONTROL",
@@ -20821,36 +20834,36 @@
   "censored_exits": 50,
   "diagnostics": {
     "V4_TAKER_STRICT": {
-      "bars": 10394,
-      "liquid_candidates": 105387,
-      "move_below_gate": 104992,
-      "volume_below_gate": 80024,
+      "bars": 10395,
+      "liquid_candidates": 105392,
+      "move_below_gate": 104997,
+      "volume_below_gate": 80026,
       "qualified": 246,
       "queued": 87
     },
     "COST_AWARE": {
-      "bars": 10394,
-      "liquid_candidates": 105387,
-      "move_below_gate": 104909,
-      "volume_below_gate": 78935,
+      "bars": 10395,
+      "liquid_candidates": 105392,
+      "move_below_gate": 104914,
+      "volume_below_gate": 78937,
       "qualified": 295,
       "queued": 108
     },
     "BALANCED_TEST": {
-      "bars": 10394,
-      "liquid_candidates": 105387,
-      "move_below_gate": 103122,
-      "volume_below_gate": 78935,
+      "bars": 10395,
+      "liquid_candidates": 105392,
+      "move_below_gate": 103127,
+      "volume_below_gate": 78937,
       "qualified": 1129,
       "queued": 488
     },
     "LOW_HURDLE_CONTROL": {
-      "bars": 10394,
-      "liquid_candidates": 105387,
-      "move_below_gate": 94057,
-      "volume_below_gate": 77738,
-      "qualified": 4186,
-      "queued": 1829
+      "bars": 10395,
+      "liquid_candidates": 105392,
+      "move_below_gate": 94059,
+      "volume_below_gate": 77740,
+      "qualified": 4188,
+      "queued": 1831
     }
   },
   "horizon_open": [
