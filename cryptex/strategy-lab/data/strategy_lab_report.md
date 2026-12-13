@@ -2,9 +2,9 @@
 
 **PAPER RESEARCH ONLY. No orders and no changes to the $210 experiment.**
 
-Recorded 7584 symbol-hours, 4236 missing.
+Recorded 7596 symbol-hours, 4236 missing.
 Research-only: 28 signal families x 3 windows = 84 fixed candidates across 12 symbols.
-Closed 10485 hypothetical outcomes; censored 9777.
+Closed 10491 hypothetical outcomes; censored 9777.
 Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 
 | Candidate | Closed | Wins after fees | Mean net % | Stress net % | Holdout |
@@ -24,8 +24,8 @@ Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 | bollinger_rebound_16 | 95 | 21 | -3.5081 | -3.9894 | 95 |
 | bollinger_rebound_32 | 70 | 11 | -4.2943 | -4.7716 | 70 |
 | bollinger_rebound_8 | 31 | 7 | -2.3015 | -2.7888 | 31 |
-| cci_rebound_16 | 178 | 42 | -2.9844 | -3.4683 | 178 |
-| cci_rebound_32 | 144 | 29 | -3.1267 | -3.6099 | 144 |
+| cci_rebound_16 | 179 | 42 | -2.9824 | -3.4663 | 179 |
+| cci_rebound_32 | 145 | 29 | -3.1233 | -3.6065 | 145 |
 | cci_rebound_8 | 184 | 35 | -3.0981 | -3.5814 | 184 |
 | cci_trend_16 | 131 | 17 | -3.1492 | -3.6322 | 131 |
 | cci_trend_32 | 97 | 12 | -2.5519 | -3.0379 | 97 |
@@ -74,13 +74,13 @@ Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 | rsi_trend_8 | 172 | 36 | -2.2197 | -2.7073 | 172 |
 | sma_trend_16 | 122 | 13 | -2.7727 | -3.2576 | 122 |
 | sma_trend_32 | 80 | 7 | -3.3845 | -3.8663 | 80 |
-| sma_trend_8 | 142 | 30 | -3.2023 | -3.6851 | 142 |
+| sma_trend_8 | 143 | 30 | -3.1959 | -3.6787 | 143 |
 | squeeze_breakout_16 | 95 | 9 | -2.7274 | -3.2126 | 95 |
 | squeeze_breakout_32 | 56 | 2 | -4.1381 | -4.6162 | 56 |
 | squeeze_breakout_8 | 123 | 18 | -2.4902 | -2.9765 | 123 |
-| stochastic_rebound_16 | 142 | 32 | -3.4283 | -3.9100 | 142 |
+| stochastic_rebound_16 | 143 | 32 | -3.4164 | -3.8981 | 143 |
 | stochastic_rebound_32 | 130 | 28 | -3.5328 | -4.0139 | 130 |
-| stochastic_rebound_8 | 122 | 27 | -3.5942 | -4.0751 | 122 |
+| stochastic_rebound_8 | 124 | 27 | -3.5690 | -4.0499 | 124 |
 | vol_target_momentum_16 | 137 | 29 | -2.7959 | -3.2807 | 137 |
 | vol_target_momentum_32 | 127 | 22 | -2.2811 | -2.7685 | 127 |
 | vol_target_momentum_8 | 151 | 27 | -2.5049 | -2.9912 | 151 |
