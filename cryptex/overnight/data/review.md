@@ -2,7 +2,7 @@
 
 **SIMULATED TRADING ONLY: no actual orders, earnings or exchange balances.**
 
-Generated: 2026-12-13T01:05:42.189639+00:00
+Generated: 2026-12-13T01:10:52.253539+00:00
 Data status: HEALTHY: paper trading on completed Kraken candles
 Paper equity: USD 84.79; initial USD 100.00; change USD -15.21.
 Closed trades: 137; wins 8; losses/breakevens 129.
@@ -17,14 +17,14 @@ Votes may disagree; all votes are archived at `data/subagent_decisions.csv`. Par
 | --- | --- | --- | ---: | ---: | ---: |
 | GAMBLER | HOLD | BTC | 18 | 7 | 1 |
 | HOUSE | HOLD | BTC | 5 | 20 | 1 |
-| SPY | HOLD | SOL | 20 | 7 | 0 |
-| MEME HUNTER | HOLD | DOGE | 26 | 3 | 1 |
+| SPY | HOLD | SOL | 17 | 10 | 0 |
+| MEME HUNTER | HOLD | DOGE | 24 | 0 | 1 |
 | BREAKOUT | HOLD | BTC | 18 | 7 | 1 |
 | CONTRARIAN | HOLD | BTC | 5 | 20 | 1 |
 | ROTATOR | HOLD | BTC | 18 | 7 | 1 |
 | VORTEX | HOLD | BTC | 18 | 7 | 1 |
 | FRACTAL | HOLD | BTC | 18 | 7 | 1 |
-| SHOCKWAVE | HOLD | DOGE | 26 | 3 | 1 |
+| SHOCKWAVE | HOLD | DOGE | 24 | 0 | 1 |
 
 ## Bot performance
 
