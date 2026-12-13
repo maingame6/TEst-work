@@ -2,9 +2,9 @@
 
 **PAPER RESEARCH ONLY. No orders and no changes to the $210 experiment.**
 
-Recorded 7548 symbol-hours, 4236 missing.
+Recorded 7560 symbol-hours, 4236 missing.
 Research-only: 28 signal families x 3 windows = 84 fixed candidates across 12 symbols.
-Closed 10423 hypothetical outcomes; censored 9777.
+Closed 10440 hypothetical outcomes; censored 9777.
 Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 
 | Candidate | Closed | Wins after fees | Mean net % | Stress net % | Holdout |
@@ -14,7 +14,7 @@ Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 | adx_uptrend_8 | 189 | 38 | -2.4774 | -2.9638 | 189 |
 | aroon_uptrend_16 | 125 | 20 | -3.6872 | -4.1676 | 125 |
 | aroon_uptrend_32 | 85 | 14 | -2.6220 | -3.1076 | 85 |
-| aroon_uptrend_8 | 155 | 27 | -2.5937 | -3.0795 | 155 |
+| aroon_uptrend_8 | 156 | 28 | -2.5710 | -3.0570 | 156 |
 | atr_pullback_16 | 184 | 42 | -3.1693 | -3.6522 | 184 |
 | atr_pullback_32 | 173 | 42 | -3.1717 | -3.6546 | 173 |
 | atr_pullback_8 | 184 | 38 | -3.2585 | -3.7410 | 184 |
@@ -30,37 +30,37 @@ Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 | cci_trend_16 | 131 | 17 | -3.1492 | -3.6322 | 131 |
 | cci_trend_32 | 97 | 12 | -2.5519 | -3.0379 | 97 |
 | cci_trend_8 | 158 | 24 | -2.5169 | -3.0031 | 158 |
-| cmf_accumulation_16 | 107 | 21 | -2.0379 | -2.5265 | 107 |
+| cmf_accumulation_16 | 108 | 21 | -2.0257 | -2.5144 | 108 |
 | cmf_accumulation_32 | 62 | 11 | -3.0229 | -3.5066 | 62 |
 | cmf_accumulation_8 | 149 | 29 | -2.6800 | -3.1654 | 149 |
 | donchian_breakout_16 | 83 | 8 | -2.9269 | -3.4110 | 83 |
 | donchian_breakout_32 | 55 | 5 | -3.7758 | -4.2557 | 55 |
 | donchian_breakout_8 | 108 | 14 | -2.8706 | -3.3551 | 108 |
-| efficiency_trend_16 | 68 | 8 | -3.3076 | -3.7899 | 68 |
+| efficiency_trend_16 | 69 | 8 | -3.2702 | -3.7526 | 69 |
 | efficiency_trend_32 | 21 | 2 | -4.3902 | -4.8671 | 21 |
 | efficiency_trend_8 | 136 | 22 | -2.5274 | -3.0136 | 136 |
 | ema_trend_16 | 109 | 15 | -2.8104 | -3.2952 | 109 |
 | ema_trend_32 | 73 | 6 | -4.0354 | -4.5141 | 73 |
 | ema_trend_8 | 134 | 29 | -2.5017 | -2.9879 | 134 |
-| keltner_breakout_16 | 66 | 4 | -3.9113 | -4.3906 | 66 |
-| keltner_breakout_32 | 63 | 4 | -3.8775 | -4.3569 | 63 |
+| keltner_breakout_16 | 67 | 4 | -3.8637 | -4.3432 | 67 |
+| keltner_breakout_32 | 64 | 4 | -3.8281 | -4.3078 | 64 |
 | keltner_breakout_8 | 18 | 1 | -6.0990 | -6.5674 | 18 |
-| low_vol_trend_16 | 160 | 35 | -2.7646 | -3.2496 | 160 |
+| low_vol_trend_16 | 161 | 35 | -2.7552 | -3.2402 | 161 |
 | low_vol_trend_32 | 137 | 27 | -2.1949 | -2.6827 | 137 |
 | low_vol_trend_8 | 169 | 35 | -2.2972 | -2.7845 | 169 |
-| macd_acceleration_16 | 130 | 21 | -2.9757 | -3.4596 | 130 |
-| macd_acceleration_32 | 130 | 21 | -2.9757 | -3.4596 | 130 |
-| macd_acceleration_8 | 130 | 21 | -2.9757 | -3.4596 | 130 |
-| macd_trend_16 | 130 | 18 | -2.5611 | -3.0471 | 130 |
-| macd_trend_32 | 130 | 18 | -2.5611 | -3.0471 | 130 |
-| macd_trend_8 | 130 | 18 | -2.5611 | -3.0471 | 130 |
+| macd_acceleration_16 | 131 | 21 | -2.9626 | -3.4466 | 131 |
+| macd_acceleration_32 | 131 | 21 | -2.9626 | -3.4466 | 131 |
+| macd_acceleration_8 | 131 | 21 | -2.9626 | -3.4466 | 131 |
+| macd_trend_16 | 132 | 19 | -2.5246 | -3.0108 | 132 |
+| macd_trend_32 | 132 | 19 | -2.5246 | -3.0108 | 132 |
+| macd_trend_8 | 132 | 19 | -2.5246 | -3.0108 | 132 |
 | mfi_recovery_16 | 145 | 37 | -2.8021 | -3.2869 | 145 |
 | mfi_recovery_32 | 108 | 28 | -3.0336 | -3.5173 | 108 |
 | mfi_recovery_8 | 177 | 43 | -2.8905 | -3.3749 | 177 |
 | momentum_16 | 122 | 24 | -3.1532 | -3.6362 | 122 |
 | momentum_32 | 112 | 25 | -1.9831 | -2.4720 | 112 |
 | momentum_8 | 136 | 25 | -2.7752 | -3.2601 | 136 |
-| obv_confirmation_16 | 152 | 30 | -2.7935 | -3.2783 | 152 |
+| obv_confirmation_16 | 153 | 30 | -2.7834 | -3.2683 | 153 |
 | obv_confirmation_32 | 136 | 32 | -2.3726 | -2.8595 | 136 |
 | obv_confirmation_8 | 176 | 32 | -2.5421 | -3.0282 | 176 |
 | roc_acceleration_16 | 143 | 29 | -2.8224 | -3.3071 | 143 |
@@ -69,7 +69,7 @@ Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 | rsi_rebound_16 | 158 | 35 | -3.2670 | -3.7495 | 158 |
 | rsi_rebound_32 | 119 | 25 | -3.4215 | -3.9032 | 119 |
 | rsi_rebound_8 | 174 | 37 | -3.3766 | -3.8585 | 174 |
-| rsi_trend_16 | 158 | 31 | -2.8444 | -3.3289 | 158 |
+| rsi_trend_16 | 159 | 31 | -2.8344 | -3.3190 | 159 |
 | rsi_trend_32 | 127 | 23 | -2.3756 | -2.8625 | 127 |
 | rsi_trend_8 | 172 | 36 | -2.2197 | -2.7073 | 172 |
 | sma_trend_16 | 122 | 13 | -2.7727 | -3.2576 | 122 |
