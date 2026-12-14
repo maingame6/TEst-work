@@ -1,10 +1,29 @@
 {
   "schema": 2,
   "mode": "PAPER_ONLY",
-  "last_ts": 1797207000,
+  "last_ts": 1797207300,
   "first_ts": 1793488500,
-  "observed_candles": 10794,
-  "signals": [],
+  "observed_candles": 10795,
+  "signals": [
+    {
+      "gate": "LOW_HURDLE_CONTROL",
+      "symbol": "ETH",
+      "signal_ts": 1797207300,
+      "observed_move": 0.00653768
+    },
+    {
+      "gate": "LOW_HURDLE_CONTROL",
+      "symbol": "BTC",
+      "signal_ts": 1797207300,
+      "observed_move": 0.00626777
+    },
+    {
+      "gate": "LOW_HURDLE_CONTROL",
+      "symbol": "XRP",
+      "signal_ts": 1797207300,
+      "observed_move": 0.00576512
+    }
+  ],
   "open": [],
   "trades": [
     {
@@ -20812,36 +20831,36 @@
   "censored_exits": 50,
   "diagnostics": {
     "V4_TAKER_STRICT": {
-      "bars": 10682,
-      "liquid_candidates": 107205,
-      "move_below_gate": 106810,
-      "volume_below_gate": 81438,
+      "bars": 10683,
+      "liquid_candidates": 107209,
+      "move_below_gate": 106814,
+      "volume_below_gate": 81439,
       "qualified": 246,
       "queued": 87
     },
     "COST_AWARE": {
-      "bars": 10682,
-      "liquid_candidates": 107205,
-      "move_below_gate": 106727,
-      "volume_below_gate": 80321,
+      "bars": 10683,
+      "liquid_candidates": 107209,
+      "move_below_gate": 106731,
+      "volume_below_gate": 80322,
       "qualified": 295,
       "queued": 108
     },
     "BALANCED_TEST": {
-      "bars": 10682,
-      "liquid_candidates": 107205,
-      "move_below_gate": 104932,
-      "volume_below_gate": 80321,
+      "bars": 10683,
+      "liquid_candidates": 107209,
+      "move_below_gate": 104936,
+      "volume_below_gate": 80322,
       "qualified": 1132,
       "queued": 490
     },
     "LOW_HURDLE_CONTROL": {
-      "bars": 10682,
-      "liquid_candidates": 107205,
-      "move_below_gate": 95800,
+      "bars": 10683,
+      "liquid_candidates": 107209,
+      "move_below_gate": 95801,
       "volume_below_gate": 79107,
-      "qualified": 4228,
-      "queued": 1855
+      "qualified": 4231,
+      "queued": 1858
     }
   },
   "horizon_open": [
