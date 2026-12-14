@@ -2,9 +2,9 @@
 
 **PAPER RESEARCH ONLY. No orders and no changes to the $210 experiment.**
 
-Recorded 7704 symbol-hours, 4236 missing.
+Recorded 7716 symbol-hours, 4236 missing.
 Research-only: 28 signal families x 3 windows = 84 fixed candidates across 12 symbols.
-Closed 10655 hypothetical outcomes; censored 9777.
+Closed 10657 hypothetical outcomes; censored 9777.
 Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 
 | Candidate | Closed | Wins after fees | Mean net % | Stress net % | Holdout |
@@ -19,7 +19,7 @@ Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 | atr_pullback_32 | 176 | 42 | -3.1375 | -3.6206 | 176 |
 | atr_pullback_8 | 190 | 38 | -3.1980 | -3.6808 | 190 |
 | bollinger_breakout_16 | 79 | 8 | -2.9215 | -3.4057 | 79 |
-| bollinger_breakout_32 | 63 | 4 | -4.1339 | -4.6120 | 63 |
+| bollinger_breakout_32 | 64 | 4 | -4.1321 | -4.6102 | 64 |
 | bollinger_breakout_8 | 79 | 6 | -3.1127 | -3.5959 | 79 |
 | bollinger_rebound_16 | 95 | 21 | -3.5081 | -3.9894 | 95 |
 | bollinger_rebound_32 | 71 | 11 | -4.2573 | -4.7349 | 71 |
@@ -74,7 +74,7 @@ Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 | rsi_trend_8 | 173 | 36 | -2.2123 | -2.7001 | 173 |
 | sma_trend_16 | 122 | 13 | -2.7727 | -3.2576 | 122 |
 | sma_trend_32 | 80 | 7 | -3.3845 | -3.8663 | 80 |
-| sma_trend_8 | 144 | 31 | -3.1621 | -3.6451 | 144 |
+| sma_trend_8 | 145 | 31 | -3.1532 | -3.6362 | 145 |
 | squeeze_breakout_16 | 98 | 10 | -2.6759 | -3.1613 | 98 |
 | squeeze_breakout_32 | 59 | 3 | -3.9942 | -4.4730 | 59 |
 | squeeze_breakout_8 | 127 | 18 | -2.4810 | -2.9674 | 127 |
