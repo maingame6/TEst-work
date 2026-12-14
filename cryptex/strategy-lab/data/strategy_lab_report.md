@@ -2,9 +2,9 @@
 
 **PAPER RESEARCH ONLY. No orders and no changes to the $210 experiment.**
 
-Recorded 7824 symbol-hours, 4236 missing.
+Recorded 7836 symbol-hours, 4236 missing.
 Research-only: 28 signal families x 3 windows = 84 fixed candidates across 12 symbols.
-Closed 10884 hypothetical outcomes; censored 9777.
+Closed 10887 hypothetical outcomes; censored 9777.
 Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 
 | Candidate | Closed | Wins after fees | Mean net % | Stress net % | Holdout |
@@ -70,10 +70,10 @@ Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 | rsi_rebound_32 | 121 | 25 | -3.3883 | -3.8702 | 121 |
 | rsi_rebound_8 | 182 | 37 | -3.3178 | -3.8000 | 182 |
 | rsi_trend_16 | 165 | 31 | -2.8540 | -3.3385 | 165 |
-| rsi_trend_32 | 134 | 23 | -2.4546 | -2.9411 | 134 |
+| rsi_trend_32 | 135 | 23 | -2.4714 | -2.9578 | 135 |
 | rsi_trend_8 | 175 | 36 | -2.2322 | -2.7199 | 175 |
 | sma_trend_16 | 126 | 13 | -2.8124 | -3.2971 | 126 |
-| sma_trend_32 | 86 | 7 | -3.3817 | -3.8636 | 86 |
+| sma_trend_32 | 87 | 7 | -3.3971 | -3.8789 | 87 |
 | sma_trend_8 | 147 | 31 | -3.1652 | -3.6482 | 147 |
 | squeeze_breakout_16 | 99 | 10 | -2.7004 | -3.1857 | 99 |
 | squeeze_breakout_32 | 60 | 3 | -4.0126 | -4.4913 | 60 |
@@ -82,7 +82,7 @@ Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 | stochastic_rebound_32 | 132 | 28 | -3.5251 | -4.0063 | 132 |
 | stochastic_rebound_8 | 129 | 27 | -3.5331 | -4.0142 | 129 |
 | vol_target_momentum_16 | 143 | 30 | -2.7847 | -3.2695 | 143 |
-| vol_target_momentum_32 | 131 | 22 | -2.3173 | -2.8045 | 131 |
+| vol_target_momentum_32 | 132 | 22 | -2.3356 | -2.8227 | 132 |
 | vol_target_momentum_8 | 159 | 28 | -2.4773 | -2.9637 | 159 |
 | volume_breakout_16 | 97 | 15 | -2.7612 | -3.2462 | 97 |
 | volume_breakout_32 | 93 | 10 | -3.1695 | -3.6524 | 93 |
