@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T14:41:03.254794+00:00",
+  "generated_at": "2026-12-14T14:45:46.551271+00:00",
   "session": "2026-12-13",
   "session_start": "2026-12-13T21:00:48.362151+00:00",
   "status": "MORNING_RECORDED",
@@ -97,7 +97,7 @@
       "session_net": 0,
       "holding": null,
       "pending": null,
-      "decision": "HOLD UNI"
+      "decision": "HOLD AAVE"
     },
     {
       "name": "GRAPH_COHERENCE",
@@ -162,7 +162,7 @@
       "session_net": 0,
       "holding": null,
       "pending": null,
-      "decision": "HOLD TRX"
+      "decision": "HOLD ETH"
     },
     {
       "name": "LEAN_EVENT",
@@ -175,7 +175,7 @@
       "session_net": 0,
       "holding": null,
       "pending": null,
-      "decision": "HOLD ETH"
+      "decision": "HOLD LINK"
     },
     {
       "name": "FREQTRADE_STYLE",
@@ -201,7 +201,7 @@
       "session_net": 0,
       "holding": null,
       "pending": null,
-      "decision": "HOLD ETH"
+      "decision": "HOLD LTC"
     },
     {
       "name": "MEME HUNTER",
@@ -347,15 +347,8 @@
       "symbol": "TRX",
       "since": "2026-12-13T21:00:48.362151+00:00",
       "start": 0.276344,
-      "latest": 0.27795,
-      "change_pct": 0.5812
-    },
-    {
-      "symbol": "UNI",
-      "since": "2026-12-13T21:00:48.362151+00:00",
-      "start": 3.9954,
-      "latest": 4.0175,
-      "change_pct": 0.5531
+      "latest": 0.278211,
+      "change_pct": 0.6756
     },
     {
       "symbol": "FLOKI",
@@ -365,6 +358,13 @@
       "change_pct": 0.4989
     },
     {
+      "symbol": "UNI",
+      "since": "2026-12-13T21:00:48.362151+00:00",
+      "start": 3.9954,
+      "latest": 4.0036,
+      "change_pct": 0.2052
+    },
+    {
       "symbol": "WIF",
       "since": "2026-12-13T21:00:48.362151+00:00",
       "start": 0.1131,
@@ -372,141 +372,141 @@
       "change_pct": -0.0884
     },
     {
+      "symbol": "BONK",
+      "since": "2026-12-13T21:00:48.362151+00:00",
+      "start": 1.887e-06,
+      "latest": 1.884e-06,
+      "change_pct": -0.159
+    },
+    {
       "symbol": "LINK",
       "since": "2026-12-13T21:00:48.362151+00:00",
       "start": 7.23379,
-      "latest": 7.22592,
-      "change_pct": -0.1088
+      "latest": 7.22198,
+      "change_pct": -0.1633
     },
     {
       "symbol": "SHIB",
       "since": "2026-12-13T21:00:48.362151+00:00",
       "start": 3.276e-06,
-      "latest": 3.261e-06,
-      "change_pct": -0.4579
-    },
-    {
-      "symbol": "BONK",
-      "since": "2026-12-13T21:00:48.362151+00:00",
-      "start": 1.887e-06,
-      "latest": 1.878e-06,
-      "change_pct": -0.4769
-    },
-    {
-      "symbol": "SOL",
-      "since": "2026-12-13T21:00:48.362151+00:00",
-      "start": 57.95,
-      "latest": 57.56,
-      "change_pct": -0.673
+      "latest": 3.265e-06,
+      "change_pct": -0.3358
     },
     {
       "symbol": "ADA",
       "since": "2026-12-13T21:00:48.362151+00:00",
       "start": 0.124417,
-      "latest": 0.123519,
-      "change_pct": -0.7218
-    },
-    {
-      "symbol": "LTC",
-      "since": "2026-12-13T21:00:48.362151+00:00",
-      "start": 40.16,
-      "latest": 39.87,
-      "change_pct": -0.7221
+      "latest": 0.123708,
+      "change_pct": -0.5699
     },
     {
       "symbol": "BNB",
       "since": "2026-12-13T21:00:48.362151+00:00",
       "start": 449.68,
-      "latest": 446.07,
-      "change_pct": -0.8028
+      "latest": 446.65,
+      "change_pct": -0.6738
     },
     {
-      "symbol": "BCH",
+      "symbol": "LTC",
       "since": "2026-12-13T21:00:48.362151+00:00",
-      "start": 187.73,
-      "latest": 185.9,
-      "change_pct": -0.9748
+      "start": 40.16,
+      "latest": 39.81,
+      "change_pct": -0.8715
     },
     {
       "symbol": "SUI",
       "since": "2026-12-13T21:00:48.362151+00:00",
       "start": 0.5833,
-      "latest": 0.5776,
-      "change_pct": -0.9772
-    },
-    {
-      "symbol": "AVAX",
-      "since": "2026-12-13T21:00:48.362151+00:00",
-      "start": 5.796,
-      "latest": 5.727,
-      "change_pct": -1.1905
-    },
-    {
-      "symbol": "DOGE",
-      "since": "2026-12-13T21:00:48.362151+00:00",
-      "start": 0.048126,
-      "latest": 0.0475417,
-      "change_pct": -1.2141
-    },
-    {
-      "symbol": "ETH",
-      "since": "2026-12-13T21:00:48.362151+00:00",
-      "start": 1477.55,
-      "latest": 1457.66,
-      "change_pct": -1.3461
-    },
-    {
-      "symbol": "PEPE",
-      "since": "2026-12-13T21:00:48.362151+00:00",
-      "start": 3.649e-06,
-      "latest": 3.596e-06,
-      "change_pct": -1.4525
+      "latest": 0.5782,
+      "change_pct": -0.8743
     },
     {
       "symbol": "AAVE",
       "since": "2026-12-13T21:00:48.362151+00:00",
       "start": 90.38,
-      "latest": 89.04,
-      "change_pct": -1.4826
+      "latest": 89.46,
+      "change_pct": -1.0179
     },
     {
-      "symbol": "NEAR",
+      "symbol": "SOL",
       "since": "2026-12-13T21:00:48.362151+00:00",
-      "start": 2.5184,
-      "latest": 2.4809,
-      "change_pct": -1.489
+      "start": 57.95,
+      "latest": 57.33,
+      "change_pct": -1.0699
     },
     {
-      "symbol": "XLM",
+      "symbol": "BCH",
       "since": "2026-12-13T21:00:48.362151+00:00",
-      "start": 0.123624,
-      "latest": 0.121589,
-      "change_pct": -1.6461
+      "start": 187.73,
+      "latest": 185.56,
+      "change_pct": -1.1559
+    },
+    {
+      "symbol": "AVAX",
+      "since": "2026-12-13T21:00:48.362151+00:00",
+      "start": 5.796,
+      "latest": 5.723,
+      "change_pct": -1.2595
+    },
+    {
+      "symbol": "DOGE",
+      "since": "2026-12-13T21:00:48.362151+00:00",
+      "start": 0.048126,
+      "latest": 0.0474584,
+      "change_pct": -1.3872
     },
     {
       "symbol": "TON",
       "since": "2026-12-13T21:00:48.362151+00:00",
       "start": 0.782,
-      "latest": 0.768,
-      "change_pct": -1.7903
+      "latest": 0.77,
+      "change_pct": -1.5345
+    },
+    {
+      "symbol": "XLM",
+      "since": "2026-12-13T21:00:48.362151+00:00",
+      "start": 0.123624,
+      "latest": 0.121718,
+      "change_pct": -1.5418
+    },
+    {
+      "symbol": "ETH",
+      "since": "2026-12-13T21:00:48.362151+00:00",
+      "start": 1477.55,
+      "latest": 1452.74,
+      "change_pct": -1.6791
+    },
+    {
+      "symbol": "NEAR",
+      "since": "2026-12-13T21:00:48.362151+00:00",
+      "start": 2.5184,
+      "latest": 2.4746,
+      "change_pct": -1.7392
     },
     {
       "symbol": "XRP",
       "since": "2026-12-13T21:00:48.362151+00:00",
       "start": 0.79055,
-      "latest": 0.7744,
-      "change_pct": -2.0429
+      "latest": 0.77379,
+      "change_pct": -2.12
+    },
+    {
+      "symbol": "PEPE",
+      "since": "2026-12-13T21:00:48.362151+00:00",
+      "start": 3.649e-06,
+      "latest": 3.569e-06,
+      "change_pct": -2.1924
     },
     {
       "symbol": "BTC",
       "since": "2026-12-13T21:00:48.362151+00:00",
       "start": 47914.9,
-      "latest": 46828.9,
-      "change_pct": -2.2665
+      "latest": 46714.6,
+      "change_pct": -2.5051
     }
   ],
   "equity_curve": {
-    "samples": 213,
+    "samples": 214,
     "low": 194.194439,
     "high": 194.194439,
     "observed_drawdown_pct": 0.0,
@@ -518,33 +518,33 @@
       "status": "PAPER_ONLY",
       "started_at": "2026-10-30T22:21:37.361980+00:00",
       "entry_mid": 76586.0,
-      "current_mid": 46828.9,
+      "current_mid": 46714.6,
       "start": 10.0,
-      "equity": 6.026342,
-      "pnl": -3.973658,
-      "return_pct": -39.7366,
+      "equity": 6.011633,
+      "pnl": -3.988367,
+      "return_pct": -39.8837,
       "holding": "buy-and-hold; hypothetical sale costs included"
     },
     "ETH": {
       "status": "PAPER_ONLY",
       "started_at": "2026-10-30T22:21:37.361980+00:00",
       "entry_mid": 2230.44,
-      "current_mid": 1457.66,
+      "current_mid": 1452.74,
       "start": 10.0,
-      "equity": 6.441024,
-      "pnl": -3.558976,
-      "return_pct": -35.5898,
+      "equity": 6.419284,
+      "pnl": -3.580716,
+      "return_pct": -35.8072,
       "holding": "buy-and-hold; hypothetical sale costs included"
     },
     "SOL": {
       "status": "PAPER_ONLY",
       "started_at": "2026-10-30T22:21:37.361980+00:00",
       "entry_mid": 95.3,
-      "current_mid": 57.56,
+      "current_mid": 57.33,
       "start": 10.0,
-      "equity": 5.952743,
-      "pnl": -4.047257,
-      "return_pct": -40.4726,
+      "equity": 5.928957,
+      "pnl": -4.071043,
+      "return_pct": -40.7104,
       "holding": "buy-and-hold; hypothetical sale costs included"
     }
   },
@@ -892,7 +892,7 @@
     "observed": 71,
     "confirmed": 71,
     "polled_at": "2026-12-14T13:50:46.571781+00:00",
-    "age_minutes": 50.28,
+    "age_minutes": 55.0,
     "sectors": {
       "Majors": {
         "requested": 14,
@@ -1340,98 +1340,98 @@
     "newly_tradable_pairs": 0
   },
   "news": {
-    "last_polled": "2026-12-14T13:45:41.555512+00:00",
+    "last_polled": "2026-12-14T14:45:41.671961+00:00",
     "sources_up": 7,
     "total_sources": 8,
-    "new_items": 144,
+    "new_items": 160,
     "weak_sentiment": {
+      "NEUTRAL": 153,
       "NEGATIVE": 5,
-      "NEUTRAL": 137,
       "POSITIVE": 2
     },
     "top_items": [
       {
-        "title": "DeFi protocol collected $2.68 million in fees as a hack wiped out $9.9 million in its deposits",
-        "url": "https://www.coindesk.com/business/2026/12/12/defi-protocol-collected-usd2-68-million-in-fees-as-a-hack-wiped-out-usd9-9-million-in-its-deposits",
+        "title": "Crypto’s tough IPO market could push more firms to sell in 2027, investment bank Houlihan Lokey says",
+        "url": "https://www.coindesk.com/business/2026/12/14/crypto-s-tough-ipo-market-could-push-more-firms-to-sell-in-2027-houlihan-lokey-says",
         "source": "CRYPTODESK",
-        "at": "2026-12-14T13:45:41.555512+00:00",
-        "weak_label": "NEGATIVE"
-      },
-      {
-        "title": "Australian crypto app Bamboo freezes withdrawals, leaving $18.5 million of customer funds in limbo",
-        "url": "https://www.coindesk.com/business/2026/12/12/australian-crypto-app-bamboo-freezes-withdrawals-leaving-usd18-5-million-of-customer-funds-in-limbo",
-        "source": "CRYPTODESK",
-        "at": "2026-12-14T13:45:41.555512+00:00",
+        "at": "2026-12-14T14:45:41.671961+00:00",
         "weak_label": "NEUTRAL"
       },
       {
-        "title": "A 'Darwinian market' is coming, and Fed is the reason",
-        "url": "https://www.coindesk.com/opinion/2026/12/12/a-darwinian-market-is-coming-and-fed-is-the-reason",
+        "title": "Bitcoin staking pioneer Babylon sees deposits plunge 92% in 17 days as Kraken exits",
+        "url": "https://www.coindesk.com/business/2026/12/12/bitcoin-staking-pioneer-babylon-sees-deposits-plunge-92-in-17-days-as-kraken-exits",
         "source": "CRYPTODESK",
-        "at": "2026-12-14T13:45:41.555512+00:00",
+        "at": "2026-12-14T14:45:41.671961+00:00",
         "weak_label": "NEUTRAL"
       },
       {
-        "title": "Strategy buys 500 Bitcoin, raises preferred stock buyback limit to $5B",
-        "url": "https://cointelegraph.com/news/strategy-500-bitcoin-buy-buyback-program-5-billion?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "COINTELEGRAPH",
-        "at": "2026-12-14T13:45:41.555512+00:00",
+        "title": "A bitcoin miner scoops up $1.1 million in misplaced BTC after apparent transfer error",
+        "url": "https://www.coindesk.com/business/2026/12/12/a-bitcoin-miner-scoops-up-usd1-1-million-in-misplaced-btc-after-apparent-transfer-error",
+        "source": "CRYPTODESK",
+        "at": "2026-12-14T14:45:41.671961+00:00",
         "weak_label": "NEUTRAL"
       },
       {
-        "title": "‘Dots don’t panic’: Michael Saylor’s Strategy acquires another 500 bitcoin for $24 million as BTC ends nine-week losing streak",
-        "url": "https://www.theblock.co/news/business/2026-12-14-dots-dont-panic-michael-saylor-strategy-bitcoin-ends-nine-week-losing-streak-455132",
+        "title": "Tom Lee says risk-asset selloff is ‘largely behind us’ as Bitmine buys another 7,578 ETH, repurchases $121M in shares",
+        "url": "https://www.theblock.co/news/business/2026-12-14-tom-lee-says-risk-asset-selloff-largely-behind-us-bitmine-buys-7578-eth-repurchases-121-million-in-shares-455142",
         "source": "THE_BLOCK",
-        "at": "2026-12-14T13:45:41.555512+00:00",
+        "at": "2026-12-14T14:45:41.671961+00:00",
         "weak_label": "NEUTRAL"
       },
       {
-        "title": "‘gg no re’: Hacker nets $5.2 million from Solana protocol Hylo in 12 seconds",
-        "url": "https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033",
+        "title": "Bitcoin ETFs snap six-week outflow streak with $571 million weekly inflow, despite Friday losses",
+        "url": "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042",
         "source": "THE_BLOCK",
-        "at": "2026-12-14T13:45:41.555512+00:00",
+        "at": "2026-12-14T14:45:41.671961+00:00",
         "weak_label": "NEUTRAL"
       },
       {
-        "title": "SEC Proposes Amendments to Modernize Investment Adviser Recordkeeping Rule and Address Off-Channel Communications by Investment Advisers, Broker-Dealers, and Other Registrants",
-        "url": "https://www.sec.gov/newsroom/press-releases/2026-127-sec-proposes-amendments-modernize-investment-adviser-recordkeeping-rule-address-channel",
-        "source": "SEC_REGULATORY",
-        "at": "2026-12-14T13:45:41.555512+00:00",
-        "weak_label": "NEUTRAL"
-      },
-      {
-        "title": "Crypto ‘crisis’ prompts reappraisal of ETF products and strategies among some investors - Pensions & Investments",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOW1KVmtYb0x5ME12MWdQX1Y3RFpnZ0lYczVnUWZDaXNnM3diTW5fRWxNNzJ0SFg0RG1lTjhYVVVIV20wTFNlQV9hWUhBemMzRXpvTm90aHRvTFd3YjdIMzJGaXhuSVRxZEVDUXUwWlBLSlpYVGRSVzlpWkFjLWhrR05VTEZKbXFWMzVuZHJHRUp2R0NUN2ZWUzgxNDdZUWtBYl9oSEt6YVRrUlJjV09fc0h0ZHlSZ0Nt?oc=5",
+        "title": "Bitcoin Isn't Dead, But Pairing It With Income May Appeal - ETF Database",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNY3BDcUt5MVpHbHVwMmM4Z1NjRk5ZSDN2TjJqWFhRNjJaQll3TmJXaWRTU0YtN1VOc0hXNFZkRm1xR2dTLU5jWE45MkI4MjVtWTNaX1ZIRGtEb2tsZms4MXJFaDV1QTR4YXBvVENNbFZFdWNlQWE5aUtybkg0RWRVUGxfeTRaal9kSUc0WDFRYzJHSGx6SmZB?oc=5",
         "source": "SEARCH_RADAR",
-        "at": "2026-12-14T13:45:41.555512+00:00",
+        "at": "2026-12-14T14:45:41.671961+00:00",
         "weak_label": "NEUTRAL"
       },
       {
-        "title": "Current price of Ethereum for December 14, 2026 - Fortune",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBSbUhmdG1LVk84eEJMZ182dHd5VER6Tkkwa2w2YkotMHUwOUJzQnRad2x0d1pkZEE0RXZpRkVtOEJ2VVI4WDhRb3AzZkdGMkxzalRsd3dBd1lOaVVYTks4Z1RYLTZ0YkN2?oc=5",
+        "title": "Strategy Bitcoin Purchase Adds 500 BTC for $24M - Bitcoin Foundation",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWEpZWmt0dkZkNVpQUFlFNFhocWRYRUMyX3JVMi1Kd3RCdzZ1bHAyOVNpdC1QU1VpN2xnVkNiNFdwWGFNQUNZY1BoNGFKMkJwRGF6QWhsWTYzOUhIVEl5T3JkTlJrTnZlaGM3TVRwdGJnV3ZkQkZ5cDdLTkVVZW9WUnp2dHA0Sm16bkd1SjFma0RiWmZvdkktZk1oQkYzYTY0ekZreW1OZzItZXcwMDRPcV9fTQ?oc=5",
         "source": "SEARCH_RADAR",
-        "at": "2026-12-14T13:45:41.555512+00:00",
+        "at": "2026-12-14T14:45:41.671961+00:00",
         "weak_label": "NEUTRAL"
       },
       {
-        "title": "MicroStrategy Buys 500 Bitcoin Under $48,000 Despite a $24 Billion Paper Loss - Yahoo Finance",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZHZJQUplSEx5UUZ1ZWdCc09uWlcySjhtMlVDckRFTUtuNHk0bFo4REZBN25Cb09sZnAxMUVSeGJkdUppNDRzanpja3Q5aWxNVG5NZ0lYUTRCM05TYWM5SXNkVWlndW5qc2tHOEYtczRBRkFDMG9idEluamN0eU15TWxOSGJqemxiUE9FbkxWSEZfbEEwVHQyd1I1WFZ4MERHVVBr?oc=5",
+        "title": "Texas has lost half of controversial $10 million Bitcoin investment - InnovationMap",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA1TzVmTlpFR0lzenZQdHRQMnRLaGZDcWd5bU9pTlBHQWlBRWFxa0NSWldwMXUtMVpqdGVVa1l0OUR4UTR4V0RNWHljU3FnNlJqV0VQR19pdzlXbHpqRExwSXdtWGxmUE10OFFfNTdjTG4?oc=5",
         "source": "SEARCH_RADAR",
-        "at": "2026-12-14T13:45:41.555512+00:00",
+        "at": "2026-12-14T14:45:41.671961+00:00",
         "weak_label": "NEUTRAL"
       },
       {
-        "title": "Why the Gold Price, Bitcoin and U.S. Stocks Are Falling Together - www.stonex.com",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ1Y2M2pyWHV0Q28zR2pISE9BZ0JEOXNpVlYwelNjMXBVRkJDMVpBdm9MNmg3NUNXd0p5a1BQendlb2NhNFJTQkpUR0Z1Ul8wRXlaRXdMSVpRYlk2Uy1idjdWRElFVzRBVEtkZzdBUFNDdG9NX3BHNllCcl9URDdhOTJETTRWR3pseEN4QTFsQ1JQWXhtUDQ5QW5JbExuR1E?oc=5",
+        "title": "Bitcoin (BTC-USD) Today: What’s Driving the Cryptocurrency’s Price and What Investors Should Watch Next - Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUWpXVWdoZkg0X2ZGMXdrT2UyRDdCWExza3FOZVl0M1NYbmFTUHlLZ1VsbzRTcHY4UVUtZ1duX0VnZ2w4dTNDeFJVQWdNOVRPWjlCVGtyLVFoVnYwX3lxcWtMMWtPZGV5NUU4SjcwTk1wYWcxT2JaMFVQWEhPV04wYjJ6QVRCRExMRl9LUEdmZnRQWkttdVo4ZV9R?oc=5",
         "source": "SEARCH_RADAR",
-        "at": "2026-12-14T13:45:41.555512+00:00",
+        "at": "2026-12-14T14:45:41.671961+00:00",
         "weak_label": "NEUTRAL"
       },
       {
-        "title": "'Dots don't panic': Michael Saylor's Strategy acquires another 500 bitcoin for $24 million as BTC ends nine-week losing streak - The Block",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWGJfemVjMWNWS2dMSmxjQmdLemlvb1Q3S01QTUljaHdoU2w5dEdwbk1CSmg3bnlzYTlGaWFqLXFlcHBwZ3Frd1V6OVZRdjJVX0M1c0xPTHpoS3ZaN24zMFZqd3R6YmFHLXNZaFg0S0VJdUtpb19LVl91enBBbXppX1EyR3dMeDEwVGdSczMtVVZ0bWczaGpBZ1pLMkh5WEx1eHZGT0pvM3NkZG84Z3dQOG45Q3NJVG1salBhOW1CY3NJRVl5ajdBRENHOFQ?oc=5",
+        "title": "Strategy (MSTR) Buys 500 Bitcoin at $47,590, Spends $307M on STRC Buybacks - Bitcoin Magazine",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE11dUhUOWhZTWRhM1I0eml1eFIwaDhoUVMtZ1RQMnZKc1dzTTE2NmRRWF9xdUJkcm5SUy1iQXRocWVOekxmOXFKNGpkZk5xQjl5WWxMSWFKMHg3Q21HLS1OTmxXNWlWVnNWdGR6aHlqQ2dOUHRQWnNBMWtRN0E?oc=5",
         "source": "SEARCH_RADAR",
-        "at": "2026-12-14T13:45:41.555512+00:00",
+        "at": "2026-12-14T14:45:41.671961+00:00",
+        "weak_label": "NEUTRAL"
+      },
+      {
+        "title": "Ledger flaw could let attackers spend your bitcoin remotely - Malwarebytes",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcGVEOTdTVk5xbVRjM3BkUTFLenFvdU9DNXc1eGdGUGlOMVdjVjk2NE9hZEdtTy1lekg1UUVRak9fUzlVandGeDdMb0xIWnc3TWJ1ekMtN1lWbTBvZWpObEx1WGxqN3NkNUtnQmxHazJNb0dTTHBQMHR0VnZTbDY2aGx1SnZZN1Z6cFcxdVdlUTVmWFBtX3FKWGRVTnJ6Z3JmU2VKQUdHRDkxQQ?oc=5",
+        "source": "SEARCH_RADAR",
+        "at": "2026-12-14T14:45:41.671961+00:00",
+        "weak_label": "NEUTRAL"
+      },
+      {
+        "title": "Ethereum Hegotá Devnet Begins Post-Quantum Security Tests - Bitcoin Foundation",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTHZXSDdoSFozVXh5SnlRSFJMLWRtenphYUxIalAzU1p5cUtiNHFqOXZoUkViTXVoNFZLU3hXWk83SDNvbEFxOU9ma3paczRUQzJMSkJqWjdWOFlzLXY5NjBDVlFZcmRvNThUcENKQksxU2RXNllrOHBvT2U2YzVPLWVLUEkwOU1TWDA5WHVyZjVOajhMUVNqQ1VRd2VTRGJ6Q21RT0dn?oc=5",
+        "source": "SEARCH_RADAR",
+        "at": "2026-12-14T14:45:41.671961+00:00",
         "weak_label": "NEUTRAL"
       }
     ],
@@ -1443,62 +1443,62 @@
     "rule_based_review_capacity": 640,
     "latest": {
       "GAMBLER": {
-        "support": 8,
-        "opposition": 11,
+        "support": 6,
+        "opposition": 29,
         "vetoes": 0,
         "action": "HOLD"
       },
       "HOUSE": {
-        "support": 15,
-        "opposition": 4,
+        "support": 33,
+        "opposition": 2,
         "vetoes": 0,
         "action": "HOLD"
       },
       "SPY": {
-        "support": 20,
-        "opposition": 6,
+        "support": 13,
+        "opposition": 22,
         "vetoes": 0,
         "action": "HOLD"
       },
       "MEME HUNTER": {
-        "support": 9,
-        "opposition": 8,
+        "support": 8,
+        "opposition": 22,
         "vetoes": 1,
         "action": "HOLD"
       },
       "BREAKOUT": {
-        "support": 8,
-        "opposition": 11,
+        "support": 6,
+        "opposition": 29,
         "vetoes": 0,
         "action": "HOLD"
       },
       "CONTRARIAN": {
-        "support": 15,
-        "opposition": 4,
+        "support": 33,
+        "opposition": 2,
         "vetoes": 0,
         "action": "HOLD"
       },
       "ROTATOR": {
-        "support": 8,
-        "opposition": 11,
+        "support": 6,
+        "opposition": 29,
         "vetoes": 0,
         "action": "HOLD"
       },
       "VORTEX": {
-        "support": 8,
-        "opposition": 11,
+        "support": 6,
+        "opposition": 29,
         "vetoes": 0,
         "action": "HOLD"
       },
       "FRACTAL": {
-        "support": 8,
-        "opposition": 11,
+        "support": 6,
+        "opposition": 29,
         "vetoes": 0,
         "action": "HOLD"
       },
       "SHOCKWAVE": {
-        "support": 9,
-        "opposition": 8,
+        "support": 8,
+        "opposition": 22,
         "vetoes": 1,
         "action": "HOLD"
       }
@@ -1512,13 +1512,13 @@
   "health": {
     "trigger": "workflow_dispatch",
     "cron_verified": true,
-    "run_id": "49311718052",
+    "run_id": "49312768382",
     "data": {
       "main_stale": false,
       "research_stale": false,
       "missing_quotes": false,
       "time_misaligned": false,
-      "main_status": "DEGRADED: insufficient or stale market data",
+      "main_status": "HEALTHY: paper trading on completed Kraken candles",
       "research_status": "OK"
     }
   },
