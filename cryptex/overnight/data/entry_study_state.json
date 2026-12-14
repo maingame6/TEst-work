@@ -1,34 +1,12 @@
 {
   "schema": 2,
   "mode": "PAPER_ONLY",
-  "last_ts": 1797209700,
+  "last_ts": 1797210000,
   "first_ts": 1793488500,
-  "observed_candles": 10803,
+  "observed_candles": 10804,
   "signals": [],
-  "open": [
-    {
-      "gate": "LOW_HURDLE_CONTROL",
-      "symbol": "ADA",
-      "signal_ts": 1797207900,
-      "entry_ts": 1797208200,
-      "entry_mid": 0.124291,
-      "exit_ts": 1797210000
-    }
-  ],
+  "open": [],
   "trades": [
-    {
-      "gate": "BALANCED_TEST",
-      "symbol": "ADA",
-      "signal_ts": 1795109400,
-      "entry_ts": 1795109700,
-      "exit_ts": 1795111500,
-      "gross_return": -0.003825101,
-      "net_return": -0.02452699,
-      "fee_drag": 0.0157334356,
-      "slippage_drag": 0.0049684534,
-      "stress_net_return": -0.0293922527,
-      "paper": true
-    },
     {
       "gate": "BALANCED_TEST",
       "symbol": "ETH",
@@ -20815,40 +20793,53 @@
       "slippage_drag": 0.0049702611,
       "stress_net_return": -0.0290391104,
       "paper": true
+    },
+    {
+      "gate": "LOW_HURDLE_CONTROL",
+      "symbol": "ADA",
+      "signal_ts": 1797207900,
+      "entry_ts": 1797208200,
+      "exit_ts": 1797210000,
+      "gross_return": -0.0027596528,
+      "net_return": -0.0234836832,
+      "fee_drag": 0.0157502632,
+      "slippage_drag": 0.0049737673,
+      "stress_net_return": -0.0283541495,
+      "paper": true
     }
   ],
   "missed_fills": 121,
   "censored_exits": 50,
   "diagnostics": {
     "V4_TAKER_STRICT": {
-      "bars": 10691,
-      "liquid_candidates": 107248,
-      "move_below_gate": 106853,
-      "volume_below_gate": 81469,
+      "bars": 10692,
+      "liquid_candidates": 107253,
+      "move_below_gate": 106858,
+      "volume_below_gate": 81474,
       "qualified": 246,
       "queued": 87
     },
     "COST_AWARE": {
-      "bars": 10691,
-      "liquid_candidates": 107248,
-      "move_below_gate": 106770,
-      "volume_below_gate": 80351,
+      "bars": 10692,
+      "liquid_candidates": 107253,
+      "move_below_gate": 106775,
+      "volume_below_gate": 80356,
       "qualified": 295,
       "queued": 108
     },
     "BALANCED_TEST": {
-      "bars": 10691,
-      "liquid_candidates": 107248,
-      "move_below_gate": 104975,
-      "volume_below_gate": 80351,
+      "bars": 10692,
+      "liquid_candidates": 107253,
+      "move_below_gate": 104980,
+      "volume_below_gate": 80356,
       "qualified": 1132,
       "queued": 490
     },
     "LOW_HURDLE_CONTROL": {
-      "bars": 10691,
-      "liquid_candidates": 107248,
-      "move_below_gate": 95834,
-      "volume_below_gate": 79135,
+      "bars": 10692,
+      "liquid_candidates": 107253,
+      "move_below_gate": 95839,
+      "volume_below_gate": 79140,
       "qualified": 4234,
       "queued": 1859
     }
