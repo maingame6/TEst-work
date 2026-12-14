@@ -2,7 +2,7 @@
 
 **PAPER ONLY; isolated shadow measurement, not the $210 portfolio.**
 
-Last observed closed candle: 1797229500; captured candles: 10869.
+Last observed closed candle: 1797229800; captured candles: 10870.
 Missed fills: 121; censored exits: 50.
 
 Base cost: **0.80% Kraken Tier-1 taker fee + 0.25% estimated slippage per side**; stress: 0.80% fee + 0.50% slippage per side.
@@ -17,10 +17,10 @@ Base cost: **0.80% Kraken Tier-1 taker fee + 0.25% estimated slippage per side**
 ## V4 gate diagnostics (from instrumentation onward; never reconstructed)
 | Gate | Qualified candidates | Below move threshold | Below volume threshold | Queued signals | Heldout closes | Heldout avg net | Max drawdown (unit-stake) |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| V4_TAKER_STRICT | 246 | 107297 | 81803 | 87 | 66 | -1.9397% | 72.809% |
-| COST_AWARE | 295 | 107214 | 80682 | 108 | 78 | -1.8841% | 77.548% |
-| BALANCED_TEST | 1134 | 105416 | 80682 | 492 | 327 | -2.0228% | 99.878% |
-| LOW_HURDLE_CONTROL | 4253 | 96228 | 79459 | 1868 | 1129 | -2.0203% | 100.000% |
+| V4_TAKER_STRICT | 246 | 107303 | 81809 | 87 | 66 | -1.9397% | 72.809% |
+| COST_AWARE | 295 | 107220 | 80688 | 108 | 78 | -1.8841% | 77.548% |
+| BALANCED_TEST | 1134 | 105422 | 80688 | 492 | 327 | -2.0228% | 99.878% |
+| LOW_HURDLE_CONTROL | 4253 | 96234 | 79465 | 1868 | 1129 | -2.0203% | 100.000% |
 
 ## Fixed-duration counterfactual research (30m versus 4h and 24h)
 Only exact same-signal pairs are eligible; heldout begins at the frozen +72h timestamp.
@@ -33,7 +33,7 @@ Gaps censor long holds. Figures below are not independent across correlated symb
 | V4_TAKER_STRICT | 24h | 24 | 7 | -5.805% | -3.609% |
 | COST_AWARE | 4h | 55 | 21 | -1.995% | -0.191% |
 | COST_AWARE | 24h | 29 | 9 | -5.255% | -3.126% |
-| BALANCED_TEST | 4h | 219 | 52 | -1.525% | +0.338% |
+| BALANCED_TEST | 4h | 220 | 52 | -1.525% | +0.338% |
 | BALANCED_TEST | 24h | 87 | 13 | -2.899% | -0.717% |
 | LOW_HURDLE_CONTROL | 4h | 632 | 100 | -2.231% | -0.108% |
 | LOW_HURDLE_CONTROL | 24h | 179 | 15 | -3.493% | -1.090% |
