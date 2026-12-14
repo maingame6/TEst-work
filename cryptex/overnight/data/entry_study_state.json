@@ -1,9 +1,9 @@
 {
   "schema": 2,
   "mode": "PAPER_ONLY",
-  "last_ts": 1797287400,
+  "last_ts": 1797287700,
   "first_ts": 1793488500,
-  "observed_candles": 11061,
+  "observed_candles": 11062,
   "signals": [],
   "open": [],
   "trades": [
@@ -20812,34 +20812,34 @@
   "censored_exits": 50,
   "diagnostics": {
     "V4_TAKER_STRICT": {
-      "bars": 10949,
-      "liquid_candidates": 109266,
-      "move_below_gate": 108871,
-      "volume_below_gate": 82975,
+      "bars": 10950,
+      "liquid_candidates": 109284,
+      "move_below_gate": 108889,
+      "volume_below_gate": 82984,
       "qualified": 246,
       "queued": 87
     },
     "COST_AWARE": {
-      "bars": 10949,
-      "liquid_candidates": 109266,
-      "move_below_gate": 108786,
-      "volume_below_gate": 81845,
+      "bars": 10950,
+      "liquid_candidates": 109284,
+      "move_below_gate": 108804,
+      "volume_below_gate": 81854,
       "qualified": 296,
       "queued": 109
     },
     "BALANCED_TEST": {
-      "bars": 10949,
-      "liquid_candidates": 109266,
-      "move_below_gate": 106988,
-      "volume_below_gate": 81845,
+      "bars": 10950,
+      "liquid_candidates": 109284,
+      "move_below_gate": 107006,
+      "volume_below_gate": 81854,
       "qualified": 1135,
       "queued": 493
     },
     "LOW_HURDLE_CONTROL": {
-      "bars": 10949,
-      "liquid_candidates": 109266,
-      "move_below_gate": 97754,
-      "volume_below_gate": 80609,
+      "bars": 10950,
+      "liquid_candidates": 109284,
+      "move_below_gate": 97772,
+      "volume_below_gate": 80618,
       "qualified": 4270,
       "queued": 1880
     }
@@ -20907,14 +20907,6 @@
       "signal_ts": 1797273000,
       "entry_ts": 1797273300,
       "entry_mid": 40.59,
-      "hold_bars": 48
-    },
-    {
-      "gate": "LOW_HURDLE_CONTROL",
-      "symbol": "LTC",
-      "signal_ts": 1797273000,
-      "entry_ts": 1797273300,
-      "entry_mid": 40.59,
       "hold_bars": 288
     },
     {
@@ -20951,18 +20943,6 @@
     }
   ],
   "horizon_trades": [
-    {
-      "gate": "LOW_HURDLE_CONTROL",
-      "symbol": "AVAX",
-      "signal_ts": 1793757600,
-      "entry_ts": 1793757900,
-      "exit_ts": 1793772300,
-      "hold_bars": 48,
-      "paper": true,
-      "gross_return": 0.0129070456,
-      "net_return": -0.0081425605,
-      "stress_net_return": -0.0130895421
-    },
     {
       "gate": "LOW_HURDLE_CONTROL",
       "symbol": "XLM",
@@ -40150,6 +40130,18 @@
       "gross_return": -0.0167058145,
       "net_return": -0.0371400245,
       "stress_net_return": -0.0419423785
+    },
+    {
+      "gate": "LOW_HURDLE_CONTROL",
+      "symbol": "LTC",
+      "signal_ts": 1797273000,
+      "entry_ts": 1797273300,
+      "exit_ts": 1797287700,
+      "hold_bars": 48,
+      "paper": true,
+      "gross_return": -0.0184774575,
+      "net_return": -0.0388748503,
+      "stress_net_return": -0.0436685517
     }
   ],
   "horizon_censored": 893
