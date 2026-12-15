@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T00:00:45.320111+00:00",
-  "local_time": "2026-12-15T00:00:45.320111+00:00",
+  "generated_at": "2026-12-15T00:05:43.240471+00:00",
+  "local_time": "2026-12-15T00:05:43.240471+00:00",
   "mode": "PAPER_ONLY",
   "real_money": false,
   "initial": 210.0,
@@ -231,7 +231,7 @@
       "wins": 0,
       "position": null,
       "pending": null,
-      "last_decision": "HOLD NEAR",
+      "last_decision": "HOLD LTC",
       "missing_quote": false
     },
     {
@@ -249,7 +249,7 @@
       "wins": 0,
       "position": null,
       "pending": null,
-      "last_decision": "HOLD SUI",
+      "last_decision": "HOLD TRX",
       "missing_quote": false
     },
     {
@@ -285,7 +285,7 @@
       "wins": 1,
       "position": null,
       "pending": null,
-      "last_decision": "HOLD SUI",
+      "last_decision": "HOLD TRX",
       "missing_quote": false
     },
     {
@@ -321,7 +321,7 @@
       "wins": 0,
       "position": null,
       "pending": null,
-      "last_decision": "HOLD XRP",
+      "last_decision": "HOLD UNI",
       "missing_quote": false
     },
     {
@@ -411,7 +411,7 @@
       "wins": 1,
       "position": null,
       "pending": null,
-      "last_decision": "HOLD DOGE",
+      "last_decision": "HOLD AVAX",
       "missing_quote": false
     }
   ],
@@ -423,8 +423,8 @@
     "main_status": "HEALTHY: paper trading on completed Kraken candles",
     "research_status": "OK"
   },
-  "last_candle_main": 1797292500,
-  "last_candle_research": 1797292500,
+  "last_candle_main": 1797292800,
+  "last_candle_research": 1797292800,
   "total_open": 0,
   "total_queued": 0,
   "total_completed": 200,
@@ -464,7 +464,7 @@
   "actual_trigger_event": "workflow_dispatch",
   "schedule_confirmed": true,
   "last_schedule_run": "2026-12-12T10:10:29.385216+00:00",
-  "github_run_id": "49424876022",
+  "github_run_id": "49425691811",
   "valuation_note": "Simulated paper equity at closed-candle prices including hypothetical future sell fee and slippage, NOT an executable quote.",
   "overnight": {
     "date": "2026-12-14",
@@ -475,7 +475,7 @@
       "fills": 400
     },
     "morning": null,
-    "comparison_at": "2026-12-15T00:00:45.320111+00:00",
+    "comparison_at": "2026-12-15T00:05:43.240471+00:00",
     "change": 0.0,
     "fills_since_start": 0
   },
@@ -488,22 +488,22 @@
         "status": "PAPER_ONLY",
         "started_at": "2026-10-30T22:21:37.361980+00:00",
         "entry_mid": 76586.0,
-        "current_mid": 45700.0,
+        "current_mid": 45760.3,
         "start": 10.0,
-        "equity": 5.881066,
-        "pnl": -4.118934,
-        "return_pct": -41.1893,
+        "equity": 5.888826,
+        "pnl": -4.111174,
+        "return_pct": -41.1117,
         "holding": "buy-and-hold; hypothetical sale costs included"
       },
       "ETH": {
         "status": "PAPER_ONLY",
         "started_at": "2026-10-30T22:21:37.361980+00:00",
         "entry_mid": 2230.44,
-        "current_mid": 1383.54,
+        "current_mid": 1384.46,
         "start": 10.0,
-        "equity": 6.113507,
-        "pnl": -3.886493,
-        "return_pct": -38.8649,
+        "equity": 6.117572,
+        "pnl": -3.882428,
+        "return_pct": -38.8243,
         "holding": "buy-and-hold; hypothetical sale costs included"
       },
       "SOL": {
@@ -534,13 +534,13 @@
       "ETH",
       "SOL"
     ],
-    "candle_utc": 1797292500,
-    "at": "2026-12-15T00:00:45.320111+00:00",
-    "balance": 17.770471,
-    "pnl": -12.229529,
+    "candle_utc": 1797292800,
+    "at": "2026-12-15T00:05:43.240471+00:00",
+    "balance": 17.782296,
+    "pnl": -12.217704,
     "coins": {
-      "BTC": 5.881066,
-      "ETH": 6.113507,
+      "BTC": 5.888826,
+      "ETH": 6.117572,
       "SOL": 5.775898
     },
     "entries": {
@@ -548,8 +548,8 @@
       "ETH": "2026-10-30T22:21:37.361980+00:00",
       "SOL": "2026-10-30T22:21:37.361980+00:00"
     },
-    "observations": 10587,
-    "last_move_usd": -0.028328
+    "observations": 10588,
+    "last_move_usd": 0.011825
   },
   "pilot_evidence": {
     "mode": "PAPER_ONLY",
