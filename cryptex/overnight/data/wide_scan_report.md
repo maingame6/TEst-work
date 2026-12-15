@@ -2,28 +2,28 @@
 
 **These are historic, per-venue 5-minute candle evaluations; no real orders and no changes to the original $210 PAPER ledger.**
 
-Last batch: 2026-12-15T05:00:08.451074+00:00; scanning cycles: 204.
-Discovered: 4234 distinct venue/pair listings.
-Selected in scan batches: **4234**.
-Checked against exchange metadata: **4234**.
-Real 5m OHLCV requests attempted: **4234**.
-Validated recent closed-candle histories: **4147**.
-Venue/pairs producing historical strategy samples: **255**.
+Last batch: 2026-12-15T17:00:24.107647+00:00; scanning cycles: 205.
+Discovered: 4235 distinct venue/pair listings.
+Selected in scan batches: **4232**.
+Checked against exchange metadata: **4232**.
+Real 5m OHLCV requests attempted: **4232**.
+Validated recent closed-candle histories: **4149**.
+Venue/pairs producing historical strategy samples: **257**.
 
 | Venue | Discovered | Attempted | Valid OHLCV | Last attempts failed |
 |---|---:|---:|---:|---:|
-| kraken | 1193 | 1193 | 1193 | 0 |
-| coinbase | 850 | 850 | 763 | 87 |
-| bitstamp | 239 | 239 | 239 | 0 |
+| kraken | 1195 | 1193 | 1193 | 0 |
+| coinbase | 850 | 850 | 767 | 83 |
+| bitstamp | 237 | 237 | 237 | 0 |
 | okx | 1077 | 1077 | 1077 | 0 |
-| kucoin | 875 | 875 | 875 | 0 |
+| kucoin | 876 | 875 | 875 | 0 |
 
 | Hypothesis | Historical examples | Net winners | Gross winners turned into losses | Weighted average net % |
 |---|---:|---:|---:|---:|
-| momentum_05 | 442 | 43 | 126 | -2.58262% |
-| cost_aware_momentum | 134 | 31 | 18 | -2.30999% |
-| breakout | 445 | 38 | 138 | -2.29358% |
-| dip_recovery | 163 | 22 | 52 | -2.18832% |
+| momentum_05 | 501 | 43 | 175 | -2.48991% |
+| cost_aware_momentum | 135 | 31 | 19 | -2.29872% |
+| breakout | 475 | 38 | 177 | -2.23407% |
+| dip_recovery | 154 | 22 | 64 | -2.13457% |
 
 **Fees:** each venue's rate and source/status is machine-readable in wide_scan_report.json. All entries and exits subtract fees AND slippage each way.
 **Caveat:** Coinbase and Bitstamp currently use high-cost unverified assumptions. OKX and KuCoin have varying jurisdictions/fee classes. No venue-specific profitability claim until tier/depth confirmed.
