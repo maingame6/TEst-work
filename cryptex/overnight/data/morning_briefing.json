@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T08:30:53.508357+00:00",
+  "generated_at": "2026-12-15T08:35:47.752879+00:00",
   "session": "2026-12-14",
   "session_start": "2026-12-14T21:00:48.047491+00:00",
   "status": "MORNING_RECORDED",
@@ -506,7 +506,7 @@
     }
   ],
   "equity_curve": {
-    "samples": 139,
+    "samples": 140,
     "low": 194.194439,
     "high": 194.194439,
     "observed_drawdown_pct": 0.0,
@@ -892,7 +892,7 @@
     "observed": 71,
     "confirmed": 71,
     "polled_at": "2026-12-15T07:35:48.563876+00:00",
-    "age_minutes": 55.08,
+    "age_minutes": 59.99,
     "sectors": {
       "Majors": {
         "requested": 14,
@@ -1443,62 +1443,62 @@
     "rule_based_review_capacity": 640,
     "latest": {
       "GAMBLER": {
-        "support": 12,
-        "opposition": 14,
+        "support": 10,
+        "opposition": 19,
         "vetoes": 1,
         "action": "HOLD"
       },
       "HOUSE": {
-        "support": 16,
-        "opposition": 10,
+        "support": 23,
+        "opposition": 6,
         "vetoes": 1,
         "action": "HOLD"
       },
       "SPY": {
-        "support": 6,
+        "support": 5,
         "opposition": 15,
         "vetoes": 1,
         "action": "HOLD"
       },
       "MEME HUNTER": {
         "support": 6,
-        "opposition": 14,
+        "opposition": 11,
         "vetoes": 2,
         "action": "HOLD"
       },
       "BREAKOUT": {
-        "support": 12,
-        "opposition": 14,
+        "support": 10,
+        "opposition": 19,
         "vetoes": 1,
         "action": "HOLD"
       },
       "CONTRARIAN": {
-        "support": 16,
-        "opposition": 10,
+        "support": 23,
+        "opposition": 6,
         "vetoes": 1,
         "action": "HOLD"
       },
       "ROTATOR": {
-        "support": 12,
-        "opposition": 14,
+        "support": 10,
+        "opposition": 19,
         "vetoes": 1,
         "action": "HOLD"
       },
       "VORTEX": {
-        "support": 12,
-        "opposition": 14,
+        "support": 10,
+        "opposition": 19,
         "vetoes": 1,
         "action": "HOLD"
       },
       "FRACTAL": {
-        "support": 12,
-        "opposition": 14,
+        "support": 10,
+        "opposition": 19,
         "vetoes": 1,
         "action": "HOLD"
       },
       "SHOCKWAVE": {
         "support": 6,
-        "opposition": 14,
+        "opposition": 11,
         "vetoes": 2,
         "action": "HOLD"
       }
@@ -1512,7 +1512,7 @@
   "health": {
     "trigger": "workflow_dispatch",
     "cron_verified": true,
-    "run_id": "49497972374",
+    "run_id": "49498816147",
     "data": {
       "main_stale": false,
       "research_stale": false,

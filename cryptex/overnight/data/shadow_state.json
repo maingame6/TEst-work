@@ -1,8 +1,8 @@
 {
   "version": 1,
   "mode": "PAPER_ONLY",
-  "last_ts": 1797323100,
-  "cycles": 11228,
+  "last_ts": 1797323400,
+  "cycles": 11229,
   "initial_capital": 110,
   "bots": {
     "FLUID_ADVECTION": {
@@ -2336,6 +2336,105 @@
     }
   ],
   "decisions": [
+    {
+      "ts": 1797323400,
+      "model": "NAUTILUS_REGIME",
+      "action": "HOLD",
+      "symbol": null,
+      "reason": "Insufficient valid/independent crypto candle data",
+      "score": 0.0,
+      "paper": true
+    },
+    {
+      "ts": 1797323400,
+      "model": "LEAN_EVENT",
+      "action": "HOLD",
+      "symbol": null,
+      "reason": "Insufficient valid/independent crypto candle data",
+      "score": 0.0,
+      "paper": true
+    },
+    {
+      "ts": 1797323400,
+      "model": "HUMMINGBOT_FRICTION",
+      "action": "HOLD",
+      "symbol": null,
+      "reason": "Insufficient valid/independent crypto candle data",
+      "score": 0.0,
+      "paper": true
+    },
+    {
+      "ts": 1797323400,
+      "model": "QLIB_STYLE",
+      "action": "HOLD",
+      "symbol": null,
+      "reason": "Insufficient valid/independent crypto candle data",
+      "score": 0.0,
+      "paper": true
+    },
+    {
+      "ts": 1797323400,
+      "model": "FREQTRADE_STYLE",
+      "action": "HOLD",
+      "symbol": null,
+      "reason": "Insufficient valid/independent crypto candle data",
+      "score": 0.0,
+      "paper": true
+    },
+    {
+      "ts": 1797323400,
+      "model": "LATTICE_ANALOG",
+      "action": "HOLD",
+      "symbol": null,
+      "reason": "Insufficient valid/independent crypto candle data",
+      "score": 0.0,
+      "paper": true
+    },
+    {
+      "ts": 1797323400,
+      "model": "GRAPH_COHERENCE",
+      "action": "HOLD",
+      "symbol": null,
+      "reason": "Insufficient valid/independent crypto candle data",
+      "score": 0.0,
+      "paper": true
+    },
+    {
+      "ts": 1797323400,
+      "model": "ERROR_CODE_CONSENSUS",
+      "action": "HOLD",
+      "symbol": null,
+      "reason": "Insufficient valid/independent crypto candle data",
+      "score": 0.0,
+      "paper": true
+    },
+    {
+      "ts": 1797323400,
+      "model": "GEOMETRIC_DIVERSITY",
+      "action": "HOLD",
+      "symbol": null,
+      "reason": "Insufficient valid/independent crypto candle data",
+      "score": 0.0,
+      "paper": true
+    },
+    {
+      "ts": 1797323400,
+      "model": "FLUID_VISCOSITY",
+      "action": "HOLD",
+      "symbol": null,
+      "reason": "Insufficient valid/independent crypto candle data",
+      "score": 0.0,
+      "paper": true
+    },
+    {
+      "ts": 1797323400,
+      "model": "FLUID_ADVECTION",
+      "action": "HOLD",
+      "symbol": null,
+      "reason": "Insufficient valid/independent crypto candle data",
+      "score": 0.0,
+      "paper": true
+    },
     {
       "ts": 1797323100,
       "model": "NAUTILUS_REGIME",
@@ -5830,105 +5929,6 @@
     },
     {
       "ts": 1797312600,
-      "model": "QLIB_STYLE",
-      "action": "HOLD",
-      "symbol": "NEAR",
-      "reason": "Cross-sectional factor rank concept inspired by Microsoft Qlib; score=+0.900, gate=0.09; after-cost candidate screen (not a forecast)",
-      "score": 0.9,
-      "paper": true
-    },
-    {
-      "ts": 1797312600,
-      "model": "FREQTRADE_STYLE",
-      "action": "HOLD",
-      "symbol": "NEAR",
-      "reason": "Own EMA/momentum trend score inspired by Freqtrade strategy testing; score=+0.286, gate=0.14; after-cost candidate screen (not a forecast)",
-      "score": 0.28623,
-      "paper": true
-    },
-    {
-      "ts": 1797312600,
-      "model": "LATTICE_ANALOG",
-      "action": "HOLD",
-      "symbol": "XRP",
-      "reason": "Historical nearest-vector analog, 0/9 after-cost positives in old samples; score=-1.000, gate=0.14; after-cost candidate screen (not a forecast)",
-      "score": -1.0,
-      "paper": true
-    },
-    {
-      "ts": 1797312600,
-      "model": "GRAPH_COHERENCE",
-      "action": "HOLD",
-      "symbol": "NEAR",
-      "reason": "Relative-strength shock in asset co-movement graph; score=+0.260, gate=0.09; after-cost candidate screen (not a forecast)",
-      "score": 0.26013,
-      "paper": true
-    },
-    {
-      "ts": 1797312600,
-      "model": "ERROR_CODE_CONSENSUS",
-      "action": "HOLD",
-      "symbol": "NEAR",
-      "reason": "Agreement across three return horizons (code redundancy analogy); score=+0.286, gate=0.14; after-cost candidate screen (not a forecast)",
-      "score": 0.28571,
-      "paper": true
-    },
-    {
-      "ts": 1797312600,
-      "model": "GEOMETRIC_DIVERSITY",
-      "action": "HOLD",
-      "symbol": "NEAR",
-      "reason": "Cross-asset decorrelation penalty (sphere-packing analogy); score=+0.071, gate=0.14; after-cost candidate screen (not a forecast)",
-      "score": 0.07137,
-      "paper": true
-    },
-    {
-      "ts": 1797312600,
-      "model": "FLUID_VISCOSITY",
-      "action": "HOLD",
-      "symbol": "NEAR",
-      "reason": "Momentum less empirical log-return diffusion/noise; score=-0.221, gate=0.14; after-cost candidate screen (not a forecast)",
-      "score": -0.22054,
-      "paper": true
-    },
-    {
-      "ts": 1797312600,
-      "model": "FLUID_ADVECTION",
-      "action": "HOLD",
-      "symbol": "ADA",
-      "reason": "Volume-weighted 5m momentum acceleration (fluid-flow analogy); score=-0.012, gate=0.09; after-cost candidate screen (not a forecast)",
-      "score": -0.0122,
-      "paper": true
-    },
-    {
-      "ts": 1797312300,
-      "model": "NAUTILUS_REGIME",
-      "action": "HOLD",
-      "symbol": "XRP",
-      "reason": "Deterministic volatility regime guard (NautilusTrader-inspired); score=+0.113, gate=0.14; after-cost candidate screen (not a forecast)",
-      "score": 0.11259,
-      "paper": true
-    },
-    {
-      "ts": 1797312300,
-      "model": "LEAN_EVENT",
-      "action": "HOLD",
-      "symbol": "XRP",
-      "reason": "Event-driven completed-candle confirmation (LEAN-inspired); score=-0.300, gate=0.14; after-cost candidate screen (not a forecast)",
-      "score": -0.3,
-      "paper": true
-    },
-    {
-      "ts": 1797312300,
-      "model": "HUMMINGBOT_FRICTION",
-      "action": "HOLD",
-      "symbol": null,
-      "reason": "No verified L2 order book, bid/ask or queue position: market maker disallowed",
-      "score": 0.0,
-      "paper": true
-    },
-    {
-      "ts": 1797312300,
       "model": "QLIB_STYLE",
       "action": "HOLD",
       "symbol": "NEAR",
