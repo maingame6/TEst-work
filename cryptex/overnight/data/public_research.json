@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-15T09:10:42.128376+00:00",
+  "checked_at": "2026-12-15T10:10:48.617059+00:00",
   "scouts": [
     {
       "source": "CRYPTODESK",
@@ -40,8 +40,9 @@
     {
       "source": "SEARCH_RADAR",
       "purpose": "public indexed crypto headlines",
-      "status": "OK",
-      "items": 18
+      "status": "UNAVAILABLE",
+      "items": 0,
+      "error": "TimeoutError:The read operation timed out"
     },
     {
       "source": "PUBLIC_FORUM",
@@ -52,6 +53,39 @@
     }
   ],
   "articles": [
+    {
+      "id": "57f4011b1bce0c21",
+      "source": "CRYPTODESK",
+      "title": "Kalshi asks SCOTUS not to step in yet: State of Crypto",
+      "url": "https://www.coindesk.com/policy/2026/12/13/kalshi-asks-scotus-not-to-step-in-yet-state-of-crypto",
+      "published_at": "2026-12-13T19:30:00+00:00",
+      "first_observed_at": "2026-12-15T10:10:48.617059+00:00",
+      "sentiment": "NEUTRAL",
+      "score": 0,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
+    {
+      "id": "a7fbdcd458f6ec95",
+      "source": "COINTELEGRAPH",
+      "title": "Crypto hackers shatter theft records with $9.6B haul in 2026: CertiK",
+      "url": "https://cointelegraph.com/news/crypto-hackers-shatter-theft-records-with-96b-haul-in-2026-certik?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published_at": "2026-12-15T09:48:27+00:00",
+      "first_observed_at": "2026-12-15T10:10:48.617059+00:00",
+      "sentiment": "NEUTRAL",
+      "score": 0,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
+    {
+      "id": "68e519c5aa643e2b",
+      "source": "THE_BLOCK",
+      "title": "Saylor hints at another bitcoin buy as Strategy’s STRC buybacks top $2 billion this quarter",
+      "url": "https://www.theblock.co/news/business/2026-12-13-saylor-hints-at-another-bitcoin-buy-as-strategys-strc-buybacks-top-2-billion-this-quarter-455068",
+      "published_at": "2026-12-13T19:49:19+00:00",
+      "first_observed_at": "2026-12-15T10:10:48.617059+00:00",
+      "sentiment": "NEUTRAL",
+      "score": 0,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
     {
       "id": "dfda5911e2bdb50f",
       "source": "CRYPTODESK",
@@ -2768,45 +2802,12 @@
       "sentiment": "NEUTRAL",
       "score": 0,
       "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "686d19d1078467d1",
-      "source": "SEC_REGULATORY",
-      "title": "SEC Publishes Guidance Regarding Proxy Voting Responsibilities for Investment Advisers",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-120-sec-publishes-guidance-regarding-proxy-voting-responsibilities-investment-advisers",
-      "published_at": "2026-12-02T18:15:00+00:00",
-      "first_observed_at": "2026-12-13T21:00:43.334309+00:00",
-      "sentiment": "NEUTRAL",
-      "score": 0,
-      "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "9a180b4c13483578",
-      "source": "SEC_REGULATORY",
-      "title": "SEC: Eight Entities Used Fake Crypto Asset Trading Platforms to Steal More Than $37 Million From U.S. Investors",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-115-sec-eight-entities-used-fake-crypto-asset-trading-platforms-steal-more-37-million-us-investors",
-      "published_at": "2026-11-19T14:39:02+00:00",
-      "first_observed_at": "2026-12-13T21:00:43.334309+00:00",
-      "sentiment": "NEUTRAL",
-      "score": 0,
-      "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "29c314208530fff6",
-      "source": "SEARCH_RADAR",
-      "title": "Could a $50,000 Portfolio of XRP, Solana and Ethereum Fund Your Retirement? - 24/7 Wall St.",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQeVFTOHQyRmNuZ25Xd1VQU04zb2haWG50STdJSDRna295WDVORVdrMG9FN0JmclplaDJDNGxUWFdrMzMxYjBmTXhPaWp1SlFqVkR4Rm1SY05ENUNQcGJNVHMyajNHak9tVkRzUjYwY1dPdS1VNFZ4ZF9jQk82WGRfUjRNUThxM1NOU3ZmVjJaenctUDBZaVVtLVlLZ0x5eklFOUlCdk4tSVFldDlnTXQ0VlA1aHhiMXMxTzFHa2ozRF81VUlNWXhoTlRB?oc=5",
-      "published_at": "2026-12-13T20:29:00+00:00",
-      "first_observed_at": "2026-12-13T21:00:43.334309+00:00",
-      "sentiment": "NEUTRAL",
-      "score": 0,
-      "classifier": "transparent keyword baseline; uncalibrated"
     }
   ],
   "paper_only": true,
   "access": "public sources only; legal disclosures only",
   "policy": "News is research-only; no news-triggered real-money or paper trades",
   "classifier": "transparent untrained keyword baseline, NOT an AI model",
-  "sources_up": 7,
+  "sources_up": 6,
   "sources_total": 8
 }
