@@ -1,11 +1,11 @@
 {
-  "checked_at": "2026-12-15T10:10:48.617059+00:00",
+  "checked_at": "2026-12-15T11:15:42.496852+00:00",
   "scouts": [
     {
       "source": "CRYPTODESK",
       "purpose": "independent crypto reporting",
       "status": "OK",
-      "items": 17
+      "items": 16
     },
     {
       "source": "COINTELEGRAPH",
@@ -17,7 +17,7 @@
       "source": "THE_BLOCK",
       "purpose": "crypto sector reporting",
       "status": "OK",
-      "items": 15
+      "items": 14
     },
     {
       "source": "EXCHANGE_BLOG",
@@ -40,9 +40,8 @@
     {
       "source": "SEARCH_RADAR",
       "purpose": "public indexed crypto headlines",
-      "status": "UNAVAILABLE",
-      "items": 0,
-      "error": "TimeoutError:The read operation timed out"
+      "status": "OK",
+      "items": 18
     },
     {
       "source": "PUBLIC_FORUM",
@@ -53,6 +52,160 @@
     }
   ],
   "articles": [
+    {
+      "id": "8d3f4a32d37a8714",
+      "source": "CRYPTODESK",
+      "title": "Live news: bitcoin rebounds to $45,000 as dollar eyes eighth weekly gain",
+      "url": "https://www.coindesk.com/markets/2026/12/15/live-news-bitcoin-slides-below-usd45-000-as-dollar-eyes-eighth-weekly-gain",
+      "published_at": "2026-12-15T10:46:49+00:00",
+      "first_observed_at": "2026-12-15T11:15:42.496852+00:00",
+      "sentiment": "NEUTRAL",
+      "score": 0,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
+    {
+      "id": "c4e92516ea1e7d34",
+      "source": "COINTELEGRAPH",
+      "title": "EU regulator urges crypto users to avoid unauthorized providers",
+      "url": "https://cointelegraph.com/news/esma-urge-avoid-unauthorized-providers-mica?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published_at": "2026-12-15T10:57:55+00:00",
+      "first_observed_at": "2026-12-15T11:15:42.496852+00:00",
+      "sentiment": "NEUTRAL",
+      "score": 0,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
+    {
+      "id": "60401251473d6424",
+      "source": "THE_BLOCK",
+      "title": "Zama expands beyond Ethereum with confidential tokens on BNB Chain, targets 2027 mainnet launch",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-15-zama-expands-beyond-ethereum-with-confidential-tokens-bnb-chain-targets-2027-mainnet-launch-455300",
+      "published_at": "2026-12-15T11:05:02+00:00",
+      "first_observed_at": "2026-12-15T11:15:42.496852+00:00",
+      "sentiment": "NEUTRAL",
+      "score": 0,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
+    {
+      "id": "686d19d1078467d1",
+      "source": "SEC_REGULATORY",
+      "title": "SEC Publishes Guidance Regarding Proxy Voting Responsibilities for Investment Advisers",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-120-sec-publishes-guidance-regarding-proxy-voting-responsibilities-investment-advisers",
+      "published_at": "2026-12-02T18:15:00+00:00",
+      "first_observed_at": "2026-12-15T11:15:42.496852+00:00",
+      "sentiment": "NEUTRAL",
+      "score": 0,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
+    {
+      "id": "9a180b4c13483578",
+      "source": "SEC_REGULATORY",
+      "title": "SEC: Eight Entities Used Fake Crypto Asset Trading Platforms to Steal More Than $37 Million From U.S. Investors",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-115-sec-eight-entities-used-fake-crypto-asset-trading-platforms-steal-more-37-million-us-investors",
+      "published_at": "2026-11-19T14:39:02+00:00",
+      "first_observed_at": "2026-12-15T11:15:42.496852+00:00",
+      "sentiment": "NEUTRAL",
+      "score": 0,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
+    {
+      "id": "59da84bf5094d496",
+      "source": "SEARCH_RADAR",
+      "title": "Bitcoin Weakens as Macro Headwinds Compound Security Concerns - Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQU8yVFNJUVpkeWRlZmhsWDNMZ2toUm5ITi1takt4SDMtZjQ2X0U5c29FUzNiQ2RPU29lOVJibWhicklGaEp2WHJLT0pUbzY4S1dXR1pjY1NUU1lvR0VqZExQZHk3OTBUbFJMZTF0Z0xTcXlRUTB3UUd4bEpGTUpzcjE5ak1iVnVwSENMNnhTcGtiNFlpVHZCTDNmYW1LeERGeVdSOVBuc3lxSHZaTmo1V053?oc=5",
+      "published_at": "2026-12-15T10:07:53+00:00",
+      "first_observed_at": "2026-12-15T11:15:42.496852+00:00",
+      "sentiment": "NEUTRAL",
+      "score": 0,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
+    {
+      "id": "3ccdddc6c8fb5be5",
+      "source": "SEARCH_RADAR",
+      "title": "Breaking bitcoin: Why the original cryptocurrency lost half its value in a year - CNN",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1qRktZYWdTOUl2eUtSOTFhTGVJOGJqazVnMTNXUkgzZjZ6ZzVuQm9jNjRKcUJfdlhZajVGSm1Na2FoTFd3X05YOE1wQ0pkSGxPNDVZVDlYalV6Tl9UMDZEUnpocm9OalE4SGRmRUFzQkJtQVltMmtGRFlKODA?oc=5",
+      "published_at": "2026-12-15T11:00:21+00:00",
+      "first_observed_at": "2026-12-15T11:15:42.496852+00:00",
+      "sentiment": "NEUTRAL",
+      "score": 0,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
+    {
+      "id": "0bbf57d8d0f3be1d",
+      "source": "SEARCH_RADAR",
+      "title": "Buy Bitcoin After a Fed Rate Hike? History Says Look Beyond the Fed. - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZFhRcGMyVnpVdlI4NTRmTEZJdjUwSGxHX05lVlpBUDE4RzJraDlVcU9EZUlDR2V5YVJmTDhyamQ3ZXlPU3VpUGVMRk95LXVHTWFlXy1DMVNLQjMtMEJPM2ZMeHFEU0ExamFqMzVDZ2I0a25fRmV1eHJoa2NmVE1ZSmhuMmJhaldfN094WW1fOUFtbkpjMnlwT3U5SFd5bjJzSm9tOUxxUkdvSFZyRlE?oc=5",
+      "published_at": "2026-12-15T10:30:02+00:00",
+      "first_observed_at": "2026-12-15T11:15:42.496852+00:00",
+      "sentiment": "NEUTRAL",
+      "score": 0,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
+    {
+      "id": "e2a09208cbdb025a",
+      "source": "SEARCH_RADAR",
+      "title": "Vitalik Buterin Argues All of Ethereum Should Eventually Move to 160-Bit Security - unchainedcrypto.com",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPV3BiNWtEajhaVjdDWkZuSHNNaXVUTGZaQ3QzZllSV1AyUjZvNVJUY2hRT3dSR2J3NnpmT3BLTHNzMlJfNXlqUzVKdnczZUc1dG1oT2VLUWlLYk1GVEdpSEVpdEd3TXNfX3VmRWxETlJhR29XNzByc0ptX1c2WlNyR0F5eVNLT0xBV2F4ZDJMTVBqMUQ1S0daRElKNE9XQXhBanhTeHpMS1JKc3lmUXo4?oc=5",
+      "published_at": "2026-12-15T09:45:00+00:00",
+      "first_observed_at": "2026-12-15T11:15:42.496852+00:00",
+      "sentiment": "NEUTRAL",
+      "score": 0,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
+    {
+      "id": "56fc6acf7a2a8f80",
+      "source": "SEARCH_RADAR",
+      "title": "Crypto Crumbles as U.S. Rate-Rise Bets Hit Sentiment - WSJ",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSzFjTkdvZ2ItUW5mVUhqMk1qM0JRX3VlN3I5bi1MMTF2RjlKLTVUcVBnLXdyR1BnVzY3Yl9rUEtVelRweUNSTWc3eVpqUktsUWwzX0NsWHkxMUl0ZmRWVDh4WFhlMEVhY0VhTEJwdkJKRE1HMmhfVExwQUtZTjBQbEJDelN3ekZ5YVZtb2JmVGl6SVRMZ09lbGdkMHg2TFU4?oc=5",
+      "published_at": "2026-12-15T09:29:00+00:00",
+      "first_observed_at": "2026-12-15T11:15:42.496852+00:00",
+      "sentiment": "NEUTRAL",
+      "score": 0,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
+    {
+      "id": "8a3e4ff5ec6e5acd",
+      "source": "SEARCH_RADAR",
+      "title": "Bitcoin Falls Below $45,000 as Macro Headwinds Add to Pressure - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVkhMSjFXc2ZtYUFlUkdMb1NieUZKcDVNNHdFR3VlMERPMlJTSWdZSWxHNWZMSjlzNWZRVFhubzBjRDlpMXV3NldPRDJnYVVmRGhhN2lHNzgyYTk0bTJwQVFSeFhSeDNkMHN3SUVrSzdjUXY3d25QdTFfcHhOVVpjTHJ0SUdBeC1zSHF1M1ZfSTVwNi1wamc?oc=5",
+      "published_at": "2026-12-15T10:09:46+00:00",
+      "first_observed_at": "2026-12-15T11:15:42.496852+00:00",
+      "sentiment": "NEUTRAL",
+      "score": 0,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
+    {
+      "id": "fb6210a8654b2669",
+      "source": "SEARCH_RADAR",
+      "title": "Buy Bitcoin After a Fed Rate Hike? History Says Look Beyond the Fed. - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSXAxSzJLTy0wXzFISGVCYjhHUm0xMklfeXlXV3Q0TmdsMGtJUzE1MmF6NUhPVFM0czBMd2FGVTlMa0JWandlVmxXYVVuT3d5SFdZdmU0WE44Z2dfN0ktRGxzelhld3o1ck9KTjBhUFNXS0J2TUFiUk5PMHBKQU4zYXNVWWpyaTNsQkxhQUUxQmtFd2pG?oc=5",
+      "published_at": "2026-12-15T10:50:02+00:00",
+      "first_observed_at": "2026-12-15T11:15:42.496852+00:00",
+      "sentiment": "NEUTRAL",
+      "score": 0,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
+    {
+      "id": "81d26df35c577598",
+      "source": "SEARCH_RADAR",
+      "title": "Oracle cloud sales jump; PPI ahead; Bitcoin drops - what’s moving markets - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWWwwVmp2N3pEWjZMRUdXc3Y2YWxGekEwMHMzQWE2NC1OcXhFT2RuVGozT2JpLWI1bnJHcnVMbFR3SjZ0RTdRNGVSeU15Z1RpdlRsOUVIb1kwZG1JZ0gzVTB3ZDYteDBtTWdlanJPRm1uVkQ0SUZLZGxsekdnd3Z4RFJoRENiMGpWRXNzbTJn?oc=5",
+      "published_at": "2026-12-15T09:32:00+00:00",
+      "first_observed_at": "2026-12-15T11:15:42.496852+00:00",
+      "sentiment": "NEUTRAL",
+      "score": 0,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
+    {
+      "id": "a2d1e25f55f137e1",
+      "source": "SEARCH_RADAR",
+      "title": "Why Is Litecoin Holding Up Better Than Bitcoin in December? - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNT2pRTDdFdTMwekZRd3NldWo1bktna1VlcEdQMDZvZTItWGlnOTRIY0RTR3kySlNQRllab3lNVXdxb0ZlVzQ3WTFJR05oLWxTemVoYTl6ZkwyVDVYNEo1VGFJczl1U0pOWEZHOHJXYmNnTnlIaUhYMGxzalpuc28wMEhucTJnZFRYeG45Vy0yVkl5WGxOdUlnNW5LSEN5YU51ZlE?oc=5",
+      "published_at": "2026-12-15T09:57:25+00:00",
+      "first_observed_at": "2026-12-15T11:15:42.496852+00:00",
+      "sentiment": "NEUTRAL",
+      "score": 0,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
     {
       "id": "57f4011b1bce0c21",
       "source": "CRYPTODESK",
@@ -2648,166 +2801,12 @@
       "sentiment": "NEUTRAL",
       "score": 0,
       "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "6fb07a408f14b349",
-      "source": "SEARCH_RADAR",
-      "title": "BSCN Debrief: Bitcoin's record losing streak is on the line - Howl.Link",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9sYlREOE1KSHc5STB4dGxMWWxSajU1dDJCSUVkTWRBR2RuQnhBTXhabUxtT0dLVDFWVFFz?oc=5",
-      "published_at": "2026-12-13T22:43:49+00:00",
-      "first_observed_at": "2026-12-14T00:10:38.718177+00:00",
-      "sentiment": "NEUTRAL",
-      "score": 0,
-      "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "815bc6e8f01a8fbc",
-      "source": "SEARCH_RADAR",
-      "title": "Scaramucci sees Bitcoin sliding into the low $30,000s, but he still won't short it - investingLive",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZ01pM0lNeWRfQW80ZXFWMi11em15NTVjZk5OY1dtclM3WUljMTV6bU91Z1U4MHp5eC03Nmtrb2lud0VLS1RhYUVndkJMaWxIaERvTlkwUk42Z1ZvMDRPT0hVYnVKQ2ktcGtidEczZVJBTU5QbVFoVXVMMmgzYV9zX3BNTWhrLWlHQWR2R2lZd19PbG1NUk51SEQ4QmZjY1d2aXFfM2w5dllLd0EyellRQ2RZRjlUaEtUQ2tJa21pTQ?oc=5",
-      "published_at": "2026-12-13T22:09:22+00:00",
-      "first_observed_at": "2026-12-14T00:10:38.718177+00:00",
-      "sentiment": "NEUTRAL",
-      "score": 0,
-      "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "3e6e460a2d2dcaaf",
-      "source": "SEARCH_RADAR",
-      "title": "What Could Chainlink, Avalanche and Hedera Be Worth if Bitcoin Hits $70,000? - 24/7 Wall St.",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSUhFVktrY1o5dWt4a0pENTQwT2MycTFHR3ZVbUxLSy0xbU9DX2VJRGpqZEV5SlJHS3kyaDNfVEdIMUJiNHhoNTlUMTZfMFhQYlJaNWlVUDNaSWJmZndLb2pOQWZKZlp0S2NqTVJic2ZJX1BLSzNtdGdXTWg1LXc5LWFGY0Q3djltWVQ3NHRSYVVwRWJzcmxaX0llT2RkWDZiU3JYTDdlZzF0eFFHb21iS09seE9tU0dseEllVHVFV3EzNTJrTC1DZUhjOA?oc=5",
-      "published_at": "2026-12-13T23:17:00+00:00",
-      "first_observed_at": "2026-12-14T00:10:38.718177+00:00",
-      "sentiment": "NEUTRAL",
-      "score": 0,
-      "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "c81daf7a7eefd1df",
-      "source": "FED_MACRO",
-      "title": "Minutes of the Federal Open Market Committee, July 28–29, 2026",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260819a.htm",
-      "published_at": "2026-08-19T18:00:00+00:00",
-      "first_observed_at": "2026-12-13T23:05:39.784602+00:00",
-      "sentiment": "NEUTRAL",
-      "score": 0,
-      "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "a1de3cf50e8db135",
-      "source": "FED_MACRO",
-      "title": "Federal Reserve issues FOMC statement",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260729a.htm",
-      "published_at": "2026-07-29T18:00:00+00:00",
-      "first_observed_at": "2026-12-13T23:05:39.784602+00:00",
-      "sentiment": "NEUTRAL",
-      "score": 0,
-      "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "37be864d5551ee5b",
-      "source": "FED_MACRO",
-      "title": "Minutes of the Board's discount rate meetings on June 8 and June 17, 2026",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260714a.htm",
-      "published_at": "2026-07-14T18:00:00+00:00",
-      "first_observed_at": "2026-12-13T23:05:39.784602+00:00",
-      "sentiment": "NEUTRAL",
-      "score": 0,
-      "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "f58bc9eb0333e843",
-      "source": "FED_MACRO",
-      "title": "Federal Reserve announces the leadership and objectives of its task forces to advance the conduct of monetary policy",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260709a.htm",
-      "published_at": "2026-07-09T19:00:00+00:00",
-      "first_observed_at": "2026-12-13T23:05:39.784602+00:00",
-      "sentiment": "NEUTRAL",
-      "score": 0,
-      "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "dfe70a5ff9f4be30",
-      "source": "SEARCH_RADAR",
-      "title": "Crypto Market Today, Dec. 13: Bitcoin Hovers Near $48,000 as Historic 10-Week Losing Streak Looms - The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZTBsXzNlSGJLellVcWhZXzlFMURlalZrcFB2dlRVdk1JbVdESFNZaXBhXzlTM01veGVFWkJrN2t1bldXb0F0aXVPRXQzbmtpT3QxdUNuUFNnSWVoRXg3aWpXMDUtWnZfUjF3V0t5c3ltQVphN2VPN2s4VWp4YjZMNmJUVGU2MlUtV3Z1Umlhdm83a3lLVkF0Q0VCdGVTeXBKT2s5a1F2VFJhYXNjVEdFSThZaXFoUnFOUnVtMHoxRVF6MVlzdzdoWnNzRVRMSDRqVzUteGxDY0pKaTVMV2FqbFE3U0VCMVQzSXR4UWp3?oc=5",
-      "published_at": "2026-12-13T22:04:05+00:00",
-      "first_observed_at": "2026-12-13T23:05:39.784602+00:00",
-      "sentiment": "NEUTRAL",
-      "score": 0,
-      "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "f4d038603d610a67",
-      "source": "SEARCH_RADAR",
-      "title": "Prediction: Could Ethereum Get Back to $3,000 in 2027 if Bitcoin Hits $100K? - 24/7 Wall St.",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNTE9WZ1hYcUNId0VFTTZSMUhCVFpMY1hkWGktZkNPOXVZVUt1aXFBWnpLdUVuYXBKMkthMUtIQm5rMVE4QS1mVzk4a0RuQzA5VXpZQUFoeWtHcXRjYWpZVkc2dDVQM3VxdGUtVklyclJUOEY4LUplOG9JbHV2ejVlSndPTjJ0Sy1LbUIwWDJwU0RCcTh6cFU4ZnlCVnVfYXhmT2o5dVpobFdodVVodmZGUm5NU2ZUUzJXUHYzTHhNMjN3dmRzZ1NZUHVB?oc=5",
-      "published_at": "2026-12-13T22:21:00+00:00",
-      "first_observed_at": "2026-12-13T23:05:39.784602+00:00",
-      "sentiment": "NEUTRAL",
-      "score": 0,
-      "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "771f564611b0db58",
-      "source": "COINTELEGRAPH",
-      "title": "Robinhood event contracts increase 117% as crypto trading volume nearly halves",
-      "url": "https://cointelegraph.com/news/robinhood-event-contracts-rise-117-crypto-trading-halves?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published_at": "2026-12-11T13:15:00+00:00",
-      "first_observed_at": "2026-12-13T22:05:38.798235+00:00",
-      "sentiment": "NEUTRAL",
-      "score": 0,
-      "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "666b4b834a74eb15",
-      "source": "THE_BLOCK",
-      "title": "Ledger confirms flaw in older Bitcoin app versions, urges affected Taproot users to move funds today",
-      "url": "https://www.theblock.co/news/business/2026-12-11-ledger-confirms-flaw-in-older-bitcoin-app-versions-urges-affected-taproot-users-to-move-funds-today-454711",
-      "published_at": "2026-12-11T13:14:57+00:00",
-      "first_observed_at": "2026-12-13T22:05:38.798235+00:00",
-      "sentiment": "NEUTRAL",
-      "score": 0,
-      "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "d8f82074e07cf815",
-      "source": "SEARCH_RADAR",
-      "title": "Bitcoin Cash Price (BCH - USD) price chart - Business Insider",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9hdFFHbFJsbkdndEp6VGxqX3RhWGpRUGhaMVZZYjN5b1NpcFVMTU4yYlFVbFRseDlNNWFSbHRuZGNvWExXZlk2NVozSDAyejhzNnozSjgydGJDZ2hmZUhabnAtZVA?oc=5",
-      "published_at": "2026-12-13T20:50:37+00:00",
-      "first_observed_at": "2026-12-13T22:05:38.798235+00:00",
-      "sentiment": "NEUTRAL",
-      "score": 0,
-      "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "ae8c2da3f7641bc8",
-      "source": "SEARCH_RADAR",
-      "title": "Prediction: What Could $2,000 in Bitcoin Be Worth by 2030? - 24/7 Wall St.",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNYWlMQy1IQl9FMEM4Z2RhZ3ZWVXF5djBTZXZUelo0VkQyQ0NtVm12MV9OWC03S0tlaWFucFBtWk1xb2cxc1dubUJxRlozeXJyd1dUeDlHM2t3Sm9GdjhXWV9lQlVLTGVpUC1CQmlqX1o4TXVOckZNejlSVy1BbURBVWpnS2xIdzlJWFI1cER1bmxHOERyeENadXVPVy11YUpvdzcxd05RX0RtcmtwclNzR0YyMA?oc=5",
-      "published_at": "2026-12-13T21:07:00+00:00",
-      "first_observed_at": "2026-12-13T22:05:38.798235+00:00",
-      "sentiment": "NEUTRAL",
-      "score": 0,
-      "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "d8f0178a821a0d73",
-      "source": "SEARCH_RADAR",
-      "title": "Saylor Signals More Bitcoin Buying Despite Strategy’s $23.55 Billion Unrealized Loss - bloomingbit",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE85RElwamd2ZkhtSThDUXFxRDZuZFBUVmk2b0tZbmF5Wk1lM2ZLd0JQUURncDloMzhGRjI3X0hBY0xaWTYwblNKX1lGVjdrQkxWZ3Babg?oc=5",
-      "published_at": "2026-12-13T21:40:00+00:00",
-      "first_observed_at": "2026-12-13T22:05:38.798235+00:00",
-      "sentiment": "NEUTRAL",
-      "score": 0,
-      "classifier": "transparent keyword baseline; uncalibrated"
     }
   ],
   "paper_only": true,
   "access": "public sources only; legal disclosures only",
   "policy": "News is research-only; no news-triggered real-money or paper trades",
   "classifier": "transparent untrained keyword baseline, NOT an AI model",
-  "sources_up": 6,
+  "sources_up": 7,
   "sources_total": 8
 }
