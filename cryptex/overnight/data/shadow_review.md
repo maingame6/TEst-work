@@ -2,7 +2,7 @@
 
 **PAPER ONLY. 11 separate 10-USD shadow accounts; the main 100-USD portfolio is unchanged.**
 
-Generated: 2026-12-15T11:00:43.545575+00:00
+Generated: 2026-12-15T11:05:40.660386+00:00
 
 Portfolio risk: ACTIVE; 5% daily / 15% peak shadow loss guard
 
@@ -12,15 +12,15 @@ Public research feeds reachable: 6 / 8 (failed feeds are not replaced with guess
 | --- | ---: | ---: | ---: | ---: | --- |
 | FLUID_ADVECTION | 9.9503 | 5 | 0 | -0.0497 | HOLD NEAR |
 | FLUID_VISCOSITY | 9.9312 | 4 | 0 | -0.0688 | HOLD SOL |
-| GEOMETRIC_DIVERSITY | 9.9370 | 6 | 1 | -0.0630 | HOLD DOGE |
+| GEOMETRIC_DIVERSITY | 9.9370 | 6 | 1 | -0.0630 | HOLD NEAR |
 | ERROR_CODE_CONSENSUS | 9.9105 | 9 | 1 | -0.0895 | HOLD XRP |
-| GRAPH_COHERENCE | 9.9467 | 7 | 1 | -0.0533 | HOLD DOGE |
+| GRAPH_COHERENCE | 9.9467 | 7 | 1 | -0.0533 | HOLD NEAR |
 | LATTICE_ANALOG | 10.0000 | 0 | 0 | +0.0000 | HOLD XRP |
-| FREQTRADE_STYLE | 9.9128 | 9 | 1 | -0.0872 | HOLD BTC |
-| QLIB_STYLE | 9.9467 | 7 | 1 | -0.0533 | HOLD DOGE |
+| FREQTRADE_STYLE | 9.9128 | 9 | 1 | -0.0872 | HOLD XRP |
+| QLIB_STYLE | 9.9467 | 7 | 1 | -0.0533 | HOLD NEAR |
 | HUMMINGBOT_FRICTION | 10.0000 | 0 | 0 | +0.0000 | HOLD |
-| LEAN_EVENT | 9.9242 | 8 | 1 | -0.0758 | HOLD DOGE |
-| NAUTILUS_REGIME | 9.9430 | 8 | 1 | -0.0570 | HOLD BTC |
+| LEAN_EVENT | 9.9242 | 8 | 1 | -0.0758 | HOLD NEAR |
+| NAUTILUS_REGIME | 9.9430 | 8 | 1 | -0.0570 | HOLD NEAR |
 
 Full orders: shadow_trades.csv; every decision: shadow_decisions.csv.
 Public RSS headline archive with timestamps: public_research.json.
