@@ -1,10 +1,17 @@
 {
   "schema": 2,
   "mode": "PAPER_ONLY",
-  "last_ts": 1797452700,
+  "last_ts": 1797453000,
   "first_ts": 1793488500,
-  "observed_candles": 11549,
-  "signals": [],
+  "observed_candles": 11550,
+  "signals": [
+    {
+      "gate": "LOW_HURDLE_CONTROL",
+      "symbol": "BTC",
+      "signal_ts": 1797453000,
+      "observed_move": 0.00519414
+    }
+  ],
   "open": [],
   "trades": [
     {
@@ -20812,36 +20819,36 @@
   "censored_exits": 51,
   "diagnostics": {
     "V4_TAKER_STRICT": {
-      "bars": 11437,
-      "liquid_candidates": 113908,
-      "move_below_gate": 113511,
-      "volume_below_gate": 86463,
+      "bars": 11438,
+      "liquid_candidates": 113917,
+      "move_below_gate": 113520,
+      "volume_below_gate": 86469,
       "qualified": 248,
       "queued": 88
     },
     "COST_AWARE": {
-      "bars": 11437,
-      "liquid_candidates": 113908,
-      "move_below_gate": 113425,
-      "volume_below_gate": 85278,
+      "bars": 11438,
+      "liquid_candidates": 113917,
+      "move_below_gate": 113434,
+      "volume_below_gate": 85284,
       "qualified": 298,
       "queued": 110
     },
     "BALANCED_TEST": {
-      "bars": 11437,
-      "liquid_candidates": 113908,
-      "move_below_gate": 111574,
-      "volume_below_gate": 85278,
+      "bars": 11438,
+      "liquid_candidates": 113917,
+      "move_below_gate": 111583,
+      "volume_below_gate": 85284,
       "qualified": 1175,
       "queued": 514
     },
     "LOW_HURDLE_CONTROL": {
-      "bars": 11437,
-      "liquid_candidates": 113908,
-      "move_below_gate": 102001,
-      "volume_below_gate": 83988,
-      "qualified": 4440,
-      "queued": 1962
+      "bars": 11438,
+      "liquid_candidates": 113917,
+      "move_below_gate": 102009,
+      "volume_below_gate": 83994,
+      "qualified": 4441,
+      "queued": 1963
     }
   },
   "horizon_open": [
@@ -20907,23 +20914,7 @@
       "signal_ts": 1797438300,
       "entry_ts": 1797438600,
       "entry_mid": 1.792e-06,
-      "hold_bars": 48
-    },
-    {
-      "gate": "BALANCED_TEST",
-      "symbol": "BONK",
-      "signal_ts": 1797438300,
-      "entry_ts": 1797438600,
-      "entry_mid": 1.792e-06,
       "hold_bars": 288
-    },
-    {
-      "gate": "LOW_HURDLE_CONTROL",
-      "symbol": "BONK",
-      "signal_ts": 1797438300,
-      "entry_ts": 1797438600,
-      "entry_mid": 1.792e-06,
-      "hold_bars": 48
     },
     {
       "gate": "LOW_HURDLE_CONTROL",
@@ -21079,30 +21070,6 @@
     }
   ],
   "horizon_trades": [
-    {
-      "gate": "LOW_HURDLE_CONTROL",
-      "symbol": "UNI",
-      "signal_ts": 1794024000,
-      "entry_ts": 1794024300,
-      "exit_ts": 1794110700,
-      "hold_bars": 288,
-      "paper": true,
-      "gross_return": 0.0191488754,
-      "net_return": -0.0020304446,
-      "stress_net_return": -0.0070079109
-    },
-    {
-      "gate": "LOW_HURDLE_CONTROL",
-      "symbol": "XRP",
-      "signal_ts": 1794029400,
-      "entry_ts": 1794029700,
-      "exit_ts": 1794116100,
-      "hold_bars": 288,
-      "paper": true,
-      "gross_return": 0.0003101684,
-      "net_return": -0.0204776573,
-      "stress_net_return": -0.0253631164
-    },
     {
       "gate": "LOW_HURDLE_CONTROL",
       "symbol": "PEPE",
@@ -40278,6 +40245,30 @@
       "gross_return": 0.0233236152,
       "net_return": 0.0020575384,
       "stress_net_return": -0.0029403172
+    },
+    {
+      "gate": "BALANCED_TEST",
+      "symbol": "BONK",
+      "signal_ts": 1797438300,
+      "entry_ts": 1797438600,
+      "exit_ts": 1797453000,
+      "hold_bars": 48,
+      "paper": true,
+      "gross_return": 0.0106026786,
+      "net_return": -0.0103990396,
+      "stress_net_return": -0.0153347668
+    },
+    {
+      "gate": "LOW_HURDLE_CONTROL",
+      "symbol": "BONK",
+      "signal_ts": 1797438300,
+      "entry_ts": 1797438600,
+      "exit_ts": 1797453000,
+      "hold_bars": 48,
+      "paper": true,
+      "gross_return": 0.0106026786,
+      "net_return": -0.0103990396,
+      "stress_net_return": -0.0153347668
     }
   ],
   "horizon_censored": 911
