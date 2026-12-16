@@ -2,7 +2,7 @@
 
 **PAPER ONLY; isolated shadow measurement, not the $210 portfolio.**
 
-Last observed closed candle: 1797460800; captured candles: 11576.
+Last observed closed candle: 1797461100; captured candles: 11577.
 Missed fills: 121; censored exits: 51.
 
 Base cost: **0.80% Kraken Tier-1 taker fee + 0.25% estimated slippage per side**; stress: 0.80% fee + 0.50% slippage per side.
@@ -17,10 +17,10 @@ Base cost: **0.80% Kraken Tier-1 taker fee + 0.25% estimated slippage per side**
 ## V4 gate diagnostics (from instrumentation onward; never reconstructed)
 | Gate | Qualified candidates | Below move threshold | Below volume threshold | Queued signals | Heldout closes | Heldout avg net | Max drawdown (unit-stake) |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| V4_TAKER_STRICT | 248 | 113747 | 86640 | 88 | 62 | -1.9139% | 70.108% |
-| COST_AWARE | 298 | 113661 | 85450 | 110 | 75 | -1.8628% | 75.836% |
-| BALANCED_TEST | 1175 | 111810 | 85450 | 514 | 331 | -2.0530% | 99.898% |
-| LOW_HURDLE_CONTROL | 4445 | 102221 | 84156 | 1966 | 1132 | -2.0287% | 100.000% |
+| V4_TAKER_STRICT | 248 | 113756 | 86647 | 88 | 62 | -1.9139% | 70.108% |
+| COST_AWARE | 298 | 113670 | 85457 | 110 | 75 | -1.8628% | 75.836% |
+| BALANCED_TEST | 1175 | 111819 | 85457 | 514 | 331 | -2.0530% | 99.898% |
+| LOW_HURDLE_CONTROL | 4445 | 102230 | 84163 | 1966 | 1132 | -2.0287% | 100.000% |
 
 ## Fixed-duration counterfactual research (30m versus 4h and 24h)
 Only exact same-signal pairs are eligible; heldout begins at the frozen +72h timestamp.
@@ -35,7 +35,7 @@ Gaps censor long holds. Figures below are not independent across correlated symb
 | COST_AWARE | 24h | 24 | 9 | -5.317% | -3.262% |
 | BALANCED_TEST | 4h | 219 | 55 | -1.426% | +0.476% |
 | BALANCED_TEST | 24h | 85 | 13 | -2.940% | -0.591% |
-| LOW_HURDLE_CONTROL | 4h | 629 | 103 | -2.117% | -0.028% |
+| LOW_HURDLE_CONTROL | 4h | 631 | 103 | -2.117% | -0.028% |
 | LOW_HURDLE_CONTROL | 24h | 166 | 16 | -3.355% | -1.170% |
 
 A gate only places a *research candidate*, entered on a later observed candle.
