@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T04:40:46.918160+00:00",
-  "local_time": "2026-12-16T04:40:46.918160+00:00",
+  "generated_at": "2026-12-16T04:45:40.806252+00:00",
+  "local_time": "2026-12-16T04:45:40.806252+00:00",
   "mode": "PAPER_ONLY",
   "real_money": false,
   "initial": 210.0,
@@ -231,7 +231,7 @@
       "wins": 0,
       "position": null,
       "pending": null,
-      "last_decision": "HOLD LTC",
+      "last_decision": "HOLD ETH",
       "missing_quote": false
     },
     {
@@ -249,7 +249,7 @@
       "wins": 0,
       "position": null,
       "pending": null,
-      "last_decision": "HOLD BTC",
+      "last_decision": "HOLD LTC",
       "missing_quote": false
     },
     {
@@ -321,7 +321,7 @@
       "wins": 0,
       "position": null,
       "pending": null,
-      "last_decision": "HOLD LTC",
+      "last_decision": "HOLD XRP",
       "missing_quote": false
     },
     {
@@ -423,8 +423,8 @@
     "main_status": "HEALTHY: paper trading on completed Kraken candles",
     "research_status": "OK"
   },
-  "last_candle_main": 1797395700,
-  "last_candle_research": 1797395700,
+  "last_candle_main": 1797396000,
+  "last_candle_research": 1797396000,
   "total_open": 0,
   "total_queued": 0,
   "total_completed": 200,
@@ -464,7 +464,7 @@
   "actual_trigger_event": "workflow_dispatch",
   "schedule_confirmed": true,
   "last_schedule_run": "2026-12-15T16:58:45.801242+00:00",
-  "github_run_id": "49720089214",
+  "github_run_id": "49720760726",
   "valuation_note": "Simulated paper equity at closed-candle prices including hypothetical future sell fee and slippage, NOT an executable quote.",
   "overnight": {
     "date": "2026-12-15",
@@ -475,7 +475,7 @@
       "fills": 400
     },
     "morning": null,
-    "comparison_at": "2026-12-16T04:40:46.918160+00:00",
+    "comparison_at": "2026-12-16T04:45:40.806252+00:00",
     "change": 0.0,
     "fills_since_start": 0
   },
@@ -488,33 +488,33 @@
         "status": "PAPER_ONLY",
         "started_at": "2026-10-30T22:21:37.361980+00:00",
         "entry_mid": 76586.0,
-        "current_mid": 44933.3,
+        "current_mid": 44890.3,
         "start": 10.0,
-        "equity": 5.782401,
-        "pnl": -4.217599,
-        "return_pct": -42.176,
+        "equity": 5.776867,
+        "pnl": -4.223133,
+        "return_pct": -42.2313,
         "holding": "buy-and-hold; hypothetical sale costs included"
       },
       "ETH": {
         "status": "PAPER_ONLY",
         "started_at": "2026-10-30T22:21:37.361980+00:00",
         "entry_mid": 2230.44,
-        "current_mid": 1404.64,
+        "current_mid": 1403.85,
         "start": 10.0,
-        "equity": 6.206743,
-        "pnl": -3.793257,
-        "return_pct": -37.9326,
+        "equity": 6.203252,
+        "pnl": -3.796748,
+        "return_pct": -37.9675,
         "holding": "buy-and-hold; hypothetical sale costs included"
       },
       "SOL": {
         "status": "PAPER_ONLY",
         "started_at": "2026-10-30T22:21:37.361980+00:00",
         "entry_mid": 95.3,
-        "current_mid": 55.87,
+        "current_mid": 55.79,
         "start": 10.0,
-        "equity": 5.777966,
-        "pnl": -4.222034,
-        "return_pct": -42.2203,
+        "equity": 5.769693,
+        "pnl": -4.230307,
+        "return_pct": -42.3031,
         "holding": "buy-and-hold; hypothetical sale costs included"
       }
     },
@@ -534,22 +534,22 @@
       "ETH",
       "SOL"
     ],
-    "candle_utc": 1797395700,
-    "at": "2026-12-16T04:40:46.918160+00:00",
-    "balance": 17.76711,
-    "pnl": -12.23289,
+    "candle_utc": 1797396000,
+    "at": "2026-12-16T04:45:40.806252+00:00",
+    "balance": 17.749812,
+    "pnl": -12.250188,
     "coins": {
-      "BTC": 5.782401,
-      "ETH": 6.206743,
-      "SOL": 5.777966
+      "BTC": 5.776867,
+      "ETH": 6.203252,
+      "SOL": 5.769693
     },
     "entries": {
       "BTC": "2026-10-30T22:21:37.361980+00:00",
       "ETH": "2026-10-30T22:21:37.361980+00:00",
       "SOL": "2026-10-30T22:21:37.361980+00:00"
     },
-    "observations": 10868,
-    "last_move_usd": -0.017519
+    "observations": 10869,
+    "last_move_usd": -0.017298
   },
   "pilot_evidence": {
     "mode": "PAPER_ONLY",
