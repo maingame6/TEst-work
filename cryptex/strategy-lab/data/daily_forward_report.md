@@ -4,15 +4,15 @@
 
 Activated 18 November 2026 UTC; no historical paper trades inserted.
 
-Actual observed days: 28 / 28
+Actual observed days: 29 / 29
 Missed days: 0
-Execution-eligible rebalance days: 0 / 4
+Execution-eligible rebalance days: 0 / 5
 Status: OBSERVED_NO_ACTION
 
 | Measure | Base | Stress | BTC hold |
 |---|---:|---:|---:|
-| Hypothetical NAV | $100.00 | $100.00 | $69.05 |
-| After-cost return | +0.00% | +0.00% | -30.95% |
+| Hypothetical NAV | $100.00 | $100.00 | $66.44 |
+| After-cost return | +0.00% | +0.00% | -33.56% |
 
 Original 21 wallets and $210 portfolio never read or written.
 Do not promote from historical or incomplete prospective returns.
