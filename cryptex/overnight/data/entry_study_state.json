@@ -1,24 +1,28 @@
 {
   "schema": 2,
   "mode": "PAPER_ONLY",
-  "last_ts": 1797386400,
+  "last_ts": 1797386700,
   "first_ts": 1793488500,
-  "observed_candles": 11328,
-  "signals": [
+  "observed_candles": 11329,
+  "signals": [],
+  "open": [
     {
       "gate": "LOW_HURDLE_CONTROL",
       "symbol": "LTC",
       "signal_ts": 1797386400,
-      "observed_move": 0.00948213
+      "entry_ts": 1797386700,
+      "entry_mid": 41.35,
+      "exit_ts": 1797388500
     },
     {
       "gate": "LOW_HURDLE_CONTROL",
       "symbol": "SUI",
       "signal_ts": 1797386400,
-      "observed_move": 0.0076952
+      "entry_ts": 1797386700,
+      "entry_mid": 0.5364,
+      "exit_ts": 1797388500
     }
   ],
-  "open": [],
   "trades": [
     {
       "gate": "BALANCED_TEST",
@@ -20825,34 +20829,34 @@
   "censored_exits": 51,
   "diagnostics": {
     "V4_TAKER_STRICT": {
-      "bars": 11216,
-      "liquid_candidates": 111837,
-      "move_below_gate": 111442,
-      "volume_below_gate": 84944,
+      "bars": 11217,
+      "liquid_candidates": 111844,
+      "move_below_gate": 111449,
+      "volume_below_gate": 84951,
       "qualified": 246,
       "queued": 87
     },
     "COST_AWARE": {
-      "bars": 11216,
-      "liquid_candidates": 111837,
-      "move_below_gate": 111357,
-      "volume_below_gate": 83785,
+      "bars": 11217,
+      "liquid_candidates": 111844,
+      "move_below_gate": 111364,
+      "volume_below_gate": 83792,
       "qualified": 296,
       "queued": 109
     },
     "BALANCED_TEST": {
-      "bars": 11216,
-      "liquid_candidates": 111837,
-      "move_below_gate": 109527,
-      "volume_below_gate": 83785,
+      "bars": 11217,
+      "liquid_candidates": 111844,
+      "move_below_gate": 109534,
+      "volume_below_gate": 83792,
       "qualified": 1158,
       "queued": 504
     },
     "LOW_HURDLE_CONTROL": {
-      "bars": 11216,
-      "liquid_candidates": 111837,
-      "move_below_gate": 100102,
-      "volume_below_gate": 82526,
+      "bars": 11217,
+      "liquid_candidates": 111844,
+      "move_below_gate": 100109,
+      "volume_below_gate": 82533,
       "qualified": 4367,
       "queued": 1926
     }
@@ -21024,6 +21028,14 @@
       "signal_ts": 1797381000,
       "entry_ts": 1797381300,
       "entry_mid": 2.3365,
+      "hold_bars": 48
+    },
+    {
+      "gate": "LOW_HURDLE_CONTROL",
+      "symbol": "SUI",
+      "signal_ts": 1797386400,
+      "entry_ts": 1797386700,
+      "entry_mid": 0.5364,
       "hold_bars": 48
     }
   ],
