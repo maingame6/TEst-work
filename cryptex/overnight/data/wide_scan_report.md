@@ -2,13 +2,13 @@
 
 **These are historic, per-venue 5-minute candle evaluations; no real orders and no changes to the original $210 PAPER ledger.**
 
-Last batch: 2026-12-17T02:20:19.732170+00:00; scanning cycles: 212.
+Last batch: 2026-12-17T06:20:42.484338+00:00; scanning cycles: 213.
 Discovered: 4236 distinct venue/pair listings.
 Selected in scan batches: **4236**.
 Checked against exchange metadata: **4236**.
 Real 5m OHLCV requests attempted: **4236**.
 Validated recent closed-candle histories: **4161**.
-Venue/pairs producing historical strategy samples: **259**.
+Venue/pairs producing historical strategy samples: **258**.
 
 | Venue | Discovered | Attempted | Valid OHLCV | Last attempts failed |
 |---|---:|---:|---:|---:|
@@ -20,10 +20,10 @@ Venue/pairs producing historical strategy samples: **259**.
 
 | Hypothesis | Historical examples | Net winners | Gross winners turned into losses | Weighted average net % |
 |---|---:|---:|---:|---:|
-| momentum_05 | 505 | 51 | 162 | -2.34804% |
+| momentum_05 | 506 | 51 | 160 | -2.35397% |
 | cost_aware_momentum | 148 | 34 | 23 | -1.94367% |
-| breakout | 502 | 43 | 173 | -2.21958% |
-| dip_recovery | 163 | 26 | 50 | -1.84078% |
+| breakout | 522 | 43 | 186 | -2.20479% |
+| dip_recovery | 145 | 26 | 49 | -1.74590% |
 
 **Fees:** each venue's rate and source/status is machine-readable in wide_scan_report.json. All entries and exits subtract fees AND slippage each way.
 **Caveat:** Coinbase and Bitstamp currently use high-cost unverified assumptions. OKX and KuCoin have varying jurisdictions/fee classes. No venue-specific profitability claim until tier/depth confirmed.
