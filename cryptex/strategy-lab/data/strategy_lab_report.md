@@ -2,7 +2,7 @@
 
 **PAPER RESEARCH ONLY. No orders and no changes to the $210 experiment.**
 
-Recorded 8616 symbol-hours, 4284 missing.
+Recorded 8628 symbol-hours, 4284 missing.
 Research-only: 28 signal families x 3 windows = 84 fixed candidates across 12 symbols.
 Closed 11761 hypothetical outcomes; censored 10157.
 Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
