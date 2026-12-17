@@ -2,7 +2,7 @@
 
 **PAPER ONLY. All balances, profits and orders are simulated; no exchange execution.**
 
-Recorded: 2026-12-17T13:15:44.060955+00:00 | Dublin overnight session: 2026-12-16
+Recorded: 2026-12-17T13:20:45.551160+00:00 | Dublin overnight session: 2026-12-16
 Morning checkpoint: **MORNING_RECORDED**. A fresh after-08:00 snapshot has been captured.
 
 ## 1. The money
@@ -66,103 +66,103 @@ Positive gross trades 0 versus after-cost winners 0. Trading frequently is NOT p
 
 | Asset | Actual baseline time | First price | Latest price | Observed change |
 |---|---|---:|---:|---:|
-| LINK | 2026-12-16T21:00:46.831750+00:00 | 6.86994 | 7.47527 | +8.81% |
-| ADA | 2026-12-16T21:00:46.831750+00:00 | 0.119445 | 0.129368 | +8.31% |
-| DOT | 2026-12-16T21:00:46.831750+00:00 | 0.5297 | 0.5702 | +7.65% |
-| AAVE | 2026-12-16T21:00:46.831750+00:00 | 85.3 | 91.82 | +7.64% |
-| AVAX | 2026-12-16T21:00:46.831750+00:00 | 5.59 | 5.957 | +6.57% |
-| ETH | 2026-12-16T21:00:46.831750+00:00 | 1352 | 1440.42 | +6.54% |
-| TON | 2026-12-16T21:00:46.831750+00:00 | 0.717 | 0.762 | +6.28% |
-| SUI | 2026-12-16T21:00:46.831750+00:00 | 0.5268 | 0.5598 | +6.26% |
-| WIF | 2026-12-16T21:00:46.831750+00:00 | 0.1042 | 0.1107 | +6.24% |
-| SOL | 2026-12-16T21:00:46.831750+00:00 | 53.86 | 57.05 | +5.92% |
-| XLM | 2026-12-16T21:00:46.831750+00:00 | 0.112932 | 0.119559 | +5.87% |
-| DOGE | 2026-12-16T21:00:46.831750+00:00 | 0.0435939 | 0.0461304 | +5.82% |
-| PEPE | 2026-12-16T21:00:46.831750+00:00 | 3.628e-06 | 3.829e-06 | +5.54% |
-| UNI | 2026-12-16T21:00:46.831750+00:00 | 3.7864 | 3.9945 | +5.50% |
-| XRP | 2026-12-16T21:00:46.831750+00:00 | 0.72902 | 0.76854 | +5.42% |
-| BCH | 2026-12-16T21:00:46.831750+00:00 | 175.67 | 184.9 | +5.25% |
+| LINK | 2026-12-16T21:00:46.831750+00:00 | 6.86994 | 7.47994 | +8.88% |
+| ADA | 2026-12-16T21:00:46.831750+00:00 | 0.119445 | 0.129381 | +8.32% |
+| AAVE | 2026-12-16T21:00:46.831750+00:00 | 85.3 | 91.85 | +7.68% |
+| DOT | 2026-12-16T21:00:46.831750+00:00 | 0.5297 | 0.5691 | +7.44% |
+| ETH | 2026-12-16T21:00:46.831750+00:00 | 1352 | 1443 | +6.73% |
+| AVAX | 2026-12-16T21:00:46.831750+00:00 | 5.59 | 5.956 | +6.55% |
+| SUI | 2026-12-16T21:00:46.831750+00:00 | 0.5268 | 0.5604 | +6.38% |
+| DOGE | 2026-12-16T21:00:46.831750+00:00 | 0.0435939 | 0.0462742 | +6.15% |
+| WIF | 2026-12-16T21:00:46.831750+00:00 | 0.1042 | 0.1106 | +6.14% |
+| TON | 2026-12-16T21:00:46.831750+00:00 | 0.717 | 0.76 | +6.00% |
+| SOL | 2026-12-16T21:00:46.831750+00:00 | 53.86 | 57.08 | +5.98% |
+| XLM | 2026-12-16T21:00:46.831750+00:00 | 0.112932 | 0.119657 | +5.95% |
+| PEPE | 2026-12-16T21:00:46.831750+00:00 | 3.628e-06 | 3.835e-06 | +5.71% |
+| BCH | 2026-12-16T21:00:46.831750+00:00 | 175.67 | 185.44 | +5.56% |
+| UNI | 2026-12-16T21:00:46.831750+00:00 | 3.7864 | 3.9958 | +5.53% |
+| XRP | 2026-12-16T21:00:46.831750+00:00 | 0.72902 | 0.76888 | +5.47% |
 | BONK | 2026-12-16T21:00:46.831750+00:00 | 1.817e-06 | 1.911e-06 | +5.17% |
-| NEAR | 2026-12-16T21:00:46.831750+00:00 | 2.2157 | 2.3233 | +4.86% |
-| SHIB | 2026-12-16T21:00:46.831750+00:00 | 3.065e-06 | 3.203e-06 | +4.50% |
-| BTC | 2026-12-16T21:00:46.831750+00:00 | 43764.8 | 45552.7 | +4.09% |
-| BNB | 2026-12-16T21:00:46.831750+00:00 | 426.63 | 436.29 | +2.26% |
-| LTC | 2026-12-16T21:00:46.831750+00:00 | 40.56 | 41.35 | +1.95% |
-| TRX | 2026-12-16T21:00:46.831750+00:00 | 0.279349 | 0.279553 | +0.07% |
-| FLOKI | 2026-12-16T21:00:46.831750+00:00 | 1.491e-05 | 1.467e-05 | -1.61% |
+| NEAR | 2026-12-16T21:00:46.831750+00:00 | 2.2157 | 2.3251 | +4.94% |
+| SHIB | 2026-12-16T21:00:46.831750+00:00 | 3.065e-06 | 3.207e-06 | +4.63% |
+| BTC | 2026-12-16T21:00:46.831750+00:00 | 43764.8 | 45547 | +4.07% |
+| LTC | 2026-12-16T21:00:46.831750+00:00 | 40.56 | 41.54 | +2.42% |
+| BNB | 2026-12-16T21:00:46.831750+00:00 | 426.63 | 436.44 | +2.30% |
+| TRX | 2026-12-16T21:00:46.831750+00:00 | 0.279349 | 0.279574 | +0.08% |
+| FLOKI | 2026-12-16T21:00:46.831750+00:00 | 1.491e-05 | 1.47e-05 | -1.41% |
 
-Observed paper equity samples: 196. Observed range $194.194439–$194.194439, sampled maximum drawdown 0.0%, largest recorded gap 5.5 minutes.
+Observed paper equity samples: 197. Observed range $194.194439–$194.194439, sampled maximum drawdown 0.0%, largest recorded gap 5.5 minutes.
 
 Benchmarks are comparison-only and excluded from the $210 bankroll.
-- BTC: $10 fake reference now $5.8621; since 2026-10-30T22:21:37.361980+00:00, including estimated buy and sale costs.
-- ETH: $10 fake reference now $6.3648; since 2026-10-30T22:21:37.361980+00:00, including estimated buy and sale costs.
-- SOL: $10 fake reference now $5.9000; since 2026-10-30T22:21:37.361980+00:00, including estimated buy and sale costs.
+- BTC: $10 fake reference now $5.8614; since 2026-10-30T22:21:37.361980+00:00, including estimated buy and sale costs.
+- ETH: $10 fake reference now $6.3762; since 2026-10-30T22:21:37.361980+00:00, including estimated buy and sale costs.
+- SOL: $10 fake reference now $5.9031; since 2026-10-30T22:21:37.361980+00:00, including estimated buy and sale costs.
 
 ## 5. Broad market radar — monitoring only, NOT new trades
 
 Kraken USD spot market discovery covers majors, L1, DeFi, AI/data, L2/gaming, memes, stablecoin pairs, tokenised-gold proxies and FX references.
-Status FRESH; requested 72, confirmed 71, observed 71; source polled 2026-12-17T12:15:52.147274+00:00; age 59.87 minutes.
+Status FRESH; requested 72, confirmed 71, observed 71; source polled 2026-12-17T13:20:45.551160+00:00; age 0.0 minutes.
 **This does not expand the bounded 24-asset simulated execution universe.**
 Mover percentages compare with Kraken's **UTC opening price**, not a rolling 24-hour change. 24h turnover is an approximation of last price multiplied by 24h base volume.
 
-Crypto breadth: 62 rising, 1 falling; 98.41% positive vs UTC open.
+Crypto breadth: 60 rising, 3 falling; 95.24% positive vs UTC open.
 
 ### Sector coverage and breadth
 
 | Sector | Available/requested | Up | Down | Median vs UTC open |
 |---|---:|---:|---:|---:|
-| Majors | 14/14 | 13 | 1 | +4.71% |
-| Layer1 & infrastructure | 15/15 | 15 | 0 | +5.18% |
-| DeFi & exchanges | 12/13 | 12 | 0 | +4.92% |
-| AI & data | 6/6 | 6 | 0 | +5.80% |
-| Layer2 & gaming | 11/11 | 11 | 0 | +3.48% |
-| Meme & speculative | 5/5 | 5 | 0 | +5.52% |
+| Majors | 14/14 | 13 | 1 | +5.23% |
+| Layer1 & infrastructure | 15/15 | 15 | 0 | +4.77% |
+| DeFi & exchanges | 12/13 | 12 | 0 | +4.77% |
+| AI & data | 6/6 | 6 | 0 | +5.43% |
+| Layer2 & gaming | 11/11 | 10 | 1 | +3.62% |
+| Meme & speculative | 5/5 | 4 | 1 | +5.45% |
 | Stablecoins | 3/3 | 3 | 0 | +0.01% |
-| Tokenised gold proxies | 2/2 | 2 | 0 | +0.54% |
-| Fiat references | 3/3 | 2 | 1 | +0.24% |
+| Tokenised gold proxies | 2/2 | 2 | 0 | +0.72% |
+| Fiat references | 3/3 | 3 | 0 | +0.38% |
 
 ### Biggest risers
 
 | Symbol | Sector | Change since UTC open | Bid/ask spread (bps) | Approx 24h turnover USD |
 |---|---|---:|---:|---:|
-| ENA | DeFi & exchanges | +10.56% | 8.85 | $3,453,040 |
-| PENDLE | DeFi & exchanges | +8.33% | 11.36 | $68,690 |
-| TIA | Layer1 & infrastructure | +8.31% | 4.11 | $401,933 |
-| ADA | Majors | +7.93% | 5.15 | $4,069,577 |
-| WLD | AI & data | +7.55% | 9.71 | $800,709 |
-| FET | AI & data | +7.42% | 34.54 | $569,424 |
-| LINK | Majors | +7.22% | 5.19 | $5,476,769 |
-| SUI | Layer1 & infrastructure | +7.06% | 1.77 | $4,042,521 |
+| WLD | AI & data | +11.15% | 4.69 | $878,651 |
+| ENA | DeFi & exchanges | +9.87% | 17.79 | $3,205,068 |
+| FET | AI & data | +8.90% | 22.78 | $645,422 |
+| LDO | DeFi & exchanges | +8.73% | 14.91 | $65,836 |
+| PENDLE | DeFi & exchanges | +8.58% | 22.62 | $70,948 |
+| STRK | Layer2 & gaming | +7.97% | 21.45 | $1,450,566 |
+| TIA | Layer1 & infrastructure | +7.96% | 8.24 | $409,283 |
+| LINK | Majors | +7.53% | 0.83 | $5,645,190 |
 
 ### Biggest decliners
 
 | Symbol | Sector | Change since UTC open | Bid/ask spread (bps) | Approx 24h turnover USD |
 |---|---|---:|---:|---:|
-| TRX | Majors | -0.52% | 2.26 | $1,501,919 |
-| FLOKI | Meme & speculative | +0.61% | 33.28 | $162,054 |
-| ZRO | Layer2 & gaming | +0.76% | 15.00 | $855,871 |
-| ATOM | Layer1 & infrastructure | +1.25% | 15.99 | $168,836 |
-| BNB | Majors | +1.32% | 1.60 | $715,500 |
-| COMP | DeFi & exchanges | +1.43% | 28.08 | $25,558 |
-| ARB | Layer2 & gaming | +1.68% | 9.69 | $1,314,555 |
-| OP | Layer2 & gaming | +1.70% | 9.24 | $270,653 |
+| FLOKI | Meme & speculative | -1.14% | 20.39 | $167,158 |
+| ZRO | Layer2 & gaming | -0.30% | 15.21 | $837,644 |
+| TRX | Majors | -0.12% | 2.11 | $1,519,361 |
+| ATOM | Layer1 & infrastructure | +0.14% | 15.08 | $168,008 |
+| BNB | Majors | +1.33% | 1.83 | $725,194 |
+| OP | Layer2 & gaming | +1.90% | 6.16 | $277,052 |
+| COMP | DeFi & exchanges | +2.00% | 18.57 | $24,852 |
+| ARB | Layer2 & gaming | +2.07% | 19.34 | $1,329,214 |
 
 ### Highest estimated 24h turnover
 
 | Symbol | Sector | Change since UTC open | Bid/ask spread (bps) | Approx 24h turnover USD |
 |---|---|---:|---:|---:|
-| BTC | Majors | +3.99% | 0.02 | $307,156,750 |
-| ETH | Majors | +5.70% | 0.07 | $78,578,102 |
-| XRP | Majors | +4.63% | 0.13 | $24,081,544 |
-| SOL | Majors | +5.47% | 1.75 | $20,539,277 |
-| NEAR | Layer1 & infrastructure | +3.26% | 3.43 | $8,560,290 |
-| LTC | Majors | +2.14% | 4.86 | $6,021,608 |
-| LINK | Majors | +7.22% | 5.19 | $5,476,769 |
-| ADA | Majors | +7.93% | 5.15 | $4,069,577 |
+| BTC | Majors | +3.54% | 0.02 | $308,095,543 |
+| ETH | Majors | +6.08% | 0.07 | $80,290,059 |
+| XRP | Majors | +4.84% | 0.13 | $25,318,253 |
+| SOL | Majors | +5.36% | 1.75 | $20,864,143 |
+| NEAR | Layer1 & infrastructure | +2.95% | 3.01 | $8,020,089 |
+| LTC | Majors | +3.18% | 4.81 | $6,362,947 |
+| LINK | Majors | +7.53% | 0.83 | $5,645,190 |
+| TAO | AI & data | +5.93% | 4.69 | $4,209,244 |
 
 ### Independent global market backdrop (CoinGecko)
 
-Crypto market cap $1,717,735,472,591; aggregate 24h volume $74,942,210,187; BTC market-cap dominance 53.49424825234416%; global crypto cap 24h move 0.13304034934283357%.
+Crypto market cap $1,713,672,683,179; aggregate 24h volume $75,446,541,125; BTC market-cap dominance 53.37206024920651%; global crypto cap 24h move -0.1336752180180469%.
 
 Quote last-trade age is not provided by the Kraken ticker endpoint: timestamps record when we retrieved the quote, not when the underlying trade happened.
 Public market-data archive: market_radar.json and market_radar_snapshots.csv.
@@ -242,19 +242,19 @@ Unavailable feeds: PUBLIC_FORUM
 The 640 specialists are correlated, transparent rule reviews across the ten parent traders, not separately trained language models.
 | Parent | Action | Support | Opposition | Vetoes |
 |---|---|---:|---:|---:|
-| GAMBLER | HOLD | 7 | 22 | 0 |
-| HOUSE | HOLD | 25 | 4 | 0 |
-| SPY | HOLD | 16 | 7 | 0 |
-| MEME HUNTER | HOLD | 25 | 2 | 1 |
-| BREAKOUT | HOLD | 7 | 22 | 0 |
-| CONTRARIAN | HOLD | 25 | 4 | 0 |
-| ROTATOR | HOLD | 7 | 22 | 0 |
-| VORTEX | HOLD | 7 | 22 | 0 |
-| FRACTAL | HOLD | 7 | 22 | 0 |
-| SHOCKWAVE | HOLD | 25 | 2 | 1 |
+| GAMBLER | HOLD | 5 | 23 | 0 |
+| HOUSE | HOLD | 23 | 5 | 0 |
+| SPY | HOLD | 15 | 6 | 0 |
+| MEME HUNTER | HOLD | 34 | 2 | 1 |
+| BREAKOUT | HOLD | 5 | 23 | 0 |
+| CONTRARIAN | HOLD | 23 | 5 | 0 |
+| ROTATOR | HOLD | 5 | 23 | 0 |
+| VORTEX | HOLD | 5 | 23 | 0 |
+| FRACTAL | HOLD | 5 | 23 | 0 |
+| SHOCKWAVE | HOLD | 34 | 2 | 1 |
 
 Main paper risk limit: HALTED. Shadow risk limit: not triggered.
-Last trigger workflow_dispatch; run 50061491508. Native 5-minute cron independently verified: YES.
+Last trigger workflow_dispatch; run 50062421346. Native 5-minute cron independently verified: YES.
 Market-data flags: {'main_stale': False, 'research_stale': False, 'missing_quotes': False, 'time_misaligned': False, 'main_status': 'HEALTHY: paper trading on completed Kraken candles', 'research_status': 'OK'}. Missing 5-minute candles cannot be manufactured. GitHub jobs can be late or skipped.
 
 ## 8. Research distillation gate — do not deploy a winner yet
