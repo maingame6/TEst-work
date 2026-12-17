@@ -2,9 +2,9 @@
 
 **PAPER RESEARCH ONLY. No orders and no changes to the $210 experiment.**
 
-Recorded 8592 symbol-hours, 4284 missing.
+Recorded 8604 symbol-hours, 4284 missing.
 Research-only: 28 signal families x 3 windows = 84 fixed candidates across 12 symbols.
-Closed 11749 hypothetical outcomes; censored 10157.
+Closed 11750 hypothetical outcomes; censored 10157.
 Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 
 | Candidate | Closed | Wins after fees | Mean net % | Stress net % | Holdout |
@@ -66,7 +66,7 @@ Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 | roc_acceleration_16 | 165 | 29 | -2.9800 | -3.4639 | 165 |
 | roc_acceleration_32 | 143 | 23 | -2.3922 | -2.8790 | 143 |
 | roc_acceleration_8 | 195 | 35 | -2.7515 | -3.2366 | 195 |
-| rsi_rebound_16 | 182 | 40 | -3.2242 | -3.7069 | 182 |
+| rsi_rebound_16 | 183 | 41 | -3.1823 | -3.6652 | 183 |
 | rsi_rebound_32 | 134 | 25 | -3.5706 | -4.0515 | 134 |
 | rsi_rebound_8 | 199 | 39 | -3.3232 | -3.8053 | 199 |
 | rsi_trend_16 | 181 | 31 | -3.0137 | -3.4974 | 181 |
