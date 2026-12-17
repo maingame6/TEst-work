@@ -2,7 +2,7 @@
 
 **PAPER ONLY; isolated shadow measurement, not the $210 portfolio.**
 
-Last observed closed candle: 1797512700; captured candles: 11749.
+Last observed closed candle: 1797513000; captured candles: 11750.
 Missed fills: 121; censored exits: 51.
 
 Base cost: **0.80% Kraken Tier-1 taker fee + 0.25% estimated slippage per side**; stress: 0.80% fee + 0.50% slippage per side.
@@ -11,16 +11,16 @@ Base cost: **0.80% Kraken Tier-1 taker fee + 0.25% estimated slippage per side**
 |---|---:|---:|---:|---:|---:|---:|---:|
 | V4_TAKER_STRICT | 2.322% | 61 | 6 | -1.9177% | -2.4069% | 22 | 0 |
 | COST_AWARE | 2.172% | 74 | 7 | -1.9005% | -2.3898% | 26 | 0 |
-| BALANCED_TEST | 1.200% | 330 | 14 | -2.0647% | -2.5531% | 139 | 0 |
-| LOW_HURDLE_CONTROL | 0.500% | 1135 | 28 | -2.0420% | -2.5306% | 516 | 1 |
+| BALANCED_TEST | 1.200% | 329 | 14 | -2.0636% | -2.5521% | 139 | 0 |
+| LOW_HURDLE_CONTROL | 0.500% | 1136 | 28 | -2.0422% | -2.5308% | 516 | 0 |
 
 ## V4 gate diagnostics (from instrumentation onward; never reconstructed)
 | Gate | Qualified candidates | Below move threshold | Below volume threshold | Queued signals | Heldout closes | Heldout avg net | Max drawdown (unit-stake) |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| V4_TAKER_STRICT | 251 | 115405 | 87900 | 89 | 61 | -1.9177% | 69.596% |
-| COST_AWARE | 302 | 115319 | 86696 | 112 | 74 | -1.9005% | 76.071% |
-| BALANCED_TEST | 1193 | 113449 | 86696 | 527 | 330 | -2.0647% | 99.900% |
-| LOW_HURDLE_CONTROL | 4546 | 103678 | 85391 | 2018 | 1135 | -2.0420% | 100.000% |
+| V4_TAKER_STRICT | 251 | 115415 | 87909 | 89 | 61 | -1.9177% | 69.596% |
+| COST_AWARE | 302 | 115329 | 86705 | 112 | 74 | -1.9005% | 76.071% |
+| BALANCED_TEST | 1193 | 113459 | 86705 | 527 | 329 | -2.0636% | 99.898% |
+| LOW_HURDLE_CONTROL | 4547 | 103687 | 85400 | 2019 | 1136 | -2.0422% | 100.000% |
 
 ## Fixed-duration counterfactual research (30m versus 4h and 24h)
 Only exact same-signal pairs are eligible; heldout begins at the frozen +72h timestamp.
@@ -33,7 +33,7 @@ Gaps censor long holds. Figures below are not independent across correlated symb
 | V4_TAKER_STRICT | 24h | 20 | 7 | -6.698% | -4.546% |
 | COST_AWARE | 4h | 50 | 22 | -2.133% | -0.271% |
 | COST_AWARE | 24h | 24 | 9 | -5.950% | -3.854% |
-| BALANCED_TEST | 4h | 222 | 56 | -1.553% | +0.354% |
+| BALANCED_TEST | 4h | 221 | 56 | -1.557% | +0.349% |
 | BALANCED_TEST | 24h | 82 | 13 | -3.509% | -1.197% |
 | LOW_HURDLE_CONTROL | 4h | 625 | 101 | -2.160% | -0.057% |
 | LOW_HURDLE_CONTROL | 24h | 163 | 15 | -3.612% | -1.400% |
