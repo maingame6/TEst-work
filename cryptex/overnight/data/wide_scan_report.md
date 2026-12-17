@@ -2,12 +2,12 @@
 
 **These are historic, per-venue 5-minute candle evaluations; no real orders and no changes to the original $210 PAPER ledger.**
 
-Last batch: 2026-12-17T13:27:47.015410+00:00; scanning cycles: 215.
+Last batch: 2026-12-17T16:30:47.932502+00:00; scanning cycles: 216.
 Discovered: 4239 distinct venue/pair listings.
-Selected in scan batches: **4236**.
-Checked against exchange metadata: **4236**.
-Real 5m OHLCV requests attempted: **4236**.
-Validated recent closed-candle histories: **4163**.
+Selected in scan batches: **4239**.
+Checked against exchange metadata: **4239**.
+Real 5m OHLCV requests attempted: **4239**.
+Validated recent closed-candle histories: **4166**.
 Venue/pairs producing historical strategy samples: **256**.
 
 | Venue | Discovered | Attempted | Valid OHLCV | Last attempts failed |
@@ -15,7 +15,7 @@ Venue/pairs producing historical strategy samples: **256**.
 | kraken | 1196 | 1196 | 1196 | 0 |
 | coinbase | 850 | 850 | 777 | 73 |
 | bitstamp | 237 | 237 | 237 | 0 |
-| okx | 1080 | 1077 | 1077 | 0 |
+| okx | 1080 | 1080 | 1080 | 0 |
 | kucoin | 876 | 876 | 876 | 0 |
 
 | Hypothesis | Historical examples | Net winners | Gross winners turned into losses | Weighted average net % |
