@@ -2,7 +2,7 @@
 
 **SIMULATED TRADING ONLY: no actual orders, earnings or exchange balances.**
 
-Generated: 2026-12-17T17:36:07.417289+00:00
+Generated: 2026-12-17T17:40:44.763993+00:00
 Data status: HEALTHY: paper trading on completed Kraken candles
 Paper equity: USD 84.79; initial USD 100.00; change USD -15.21.
 Closed trades: 137; wins 8; losses/breakevens 129.
@@ -15,16 +15,16 @@ Votes may disagree; all votes are archived at `data/subagent_decisions.csv`. Par
 
 | Parent | Decision | Symbol | Favourable votes | Cautious votes | Vetoes |
 | --- | --- | --- | ---: | ---: | ---: |
-| GAMBLER | HOLD | BTC | 34 | 4 | 0 |
-| HOUSE | HOLD | BTC | 9 | 29 | 0 |
-| SPY | HOLD | SOL | 32 | 8 | 0 |
-| MEME HUNTER | HOLD | DOGE | 28 | 12 | 0 |
-| BREAKOUT | HOLD | BTC | 34 | 4 | 0 |
-| CONTRARIAN | HOLD | BTC | 9 | 29 | 0 |
-| ROTATOR | HOLD | BTC | 34 | 4 | 0 |
-| VORTEX | HOLD | BTC | 34 | 4 | 0 |
-| FRACTAL | HOLD | BTC | 34 | 4 | 0 |
-| SHOCKWAVE | HOLD | DOGE | 28 | 12 | 0 |
+| GAMBLER | HOLD | BTC | 28 | 11 | 0 |
+| HOUSE | HOLD | BTC | 15 | 24 | 0 |
+| SPY | HOLD | SOL | 29 | 10 | 0 |
+| MEME HUNTER | HOLD | DOGE | 29 | 17 | 1 |
+| BREAKOUT | HOLD | BTC | 28 | 11 | 0 |
+| CONTRARIAN | HOLD | BTC | 15 | 24 | 0 |
+| ROTATOR | HOLD | BTC | 28 | 11 | 0 |
+| VORTEX | HOLD | BTC | 28 | 11 | 0 |
+| FRACTAL | HOLD | BTC | 28 | 11 | 0 |
+| SHOCKWAVE | HOLD | DOGE | 29 | 17 | 1 |
 
 ## Bot performance
 
