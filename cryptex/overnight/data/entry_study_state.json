@@ -1,10 +1,23 @@
 {
   "schema": 2,
   "mode": "PAPER_ONLY",
-  "last_ts": 1797608400,
+  "last_ts": 1797608700,
   "first_ts": 1793488500,
-  "observed_candles": 12068,
-  "signals": [],
+  "observed_candles": 12069,
+  "signals": [
+    {
+      "gate": "LOW_HURDLE_CONTROL",
+      "symbol": "ADA",
+      "signal_ts": 1797608700,
+      "observed_move": 0.00851131
+    },
+    {
+      "gate": "LOW_HURDLE_CONTROL",
+      "symbol": "ETH",
+      "signal_ts": 1797608700,
+      "observed_move": 0.0075032
+    }
+  ],
   "open": [
     {
       "gate": "LOW_HURDLE_CONTROL",
@@ -20829,36 +20842,36 @@
   "censored_exits": 51,
   "diagnostics": {
     "V4_TAKER_STRICT": {
-      "bars": 11956,
-      "liquid_candidates": 118796,
-      "move_below_gate": 118390,
-      "volume_below_gate": 90119,
+      "bars": 11957,
+      "liquid_candidates": 118808,
+      "move_below_gate": 118402,
+      "volume_below_gate": 90129,
       "qualified": 256,
       "queued": 92
     },
     "COST_AWARE": {
-      "bars": 11956,
-      "liquid_candidates": 118796,
-      "move_below_gate": 118303,
-      "volume_below_gate": 88880,
+      "bars": 11957,
+      "liquid_candidates": 118808,
+      "move_below_gate": 118315,
+      "volume_below_gate": 88890,
       "qualified": 308,
       "queued": 116
     },
     "BALANCED_TEST": {
-      "bars": 11956,
-      "liquid_candidates": 118796,
-      "move_below_gate": 116379,
-      "volume_below_gate": 88880,
+      "bars": 11957,
+      "liquid_candidates": 118808,
+      "move_below_gate": 116391,
+      "volume_below_gate": 88890,
       "qualified": 1242,
       "queued": 544
     },
     "LOW_HURDLE_CONTROL": {
-      "bars": 11956,
-      "liquid_candidates": 118796,
-      "move_below_gate": 106396,
-      "volume_below_gate": 87528,
-      "qualified": 4674,
-      "queued": 2065
+      "bars": 11957,
+      "liquid_candidates": 118808,
+      "move_below_gate": 106402,
+      "volume_below_gate": 87538,
+      "qualified": 4676,
+      "queued": 2067
     }
   },
   "horizon_open": [
