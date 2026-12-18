@@ -2,9 +2,9 @@
 
 **PAPER RESEARCH ONLY. No orders and no changes to the $210 experiment.**
 
-Recorded 8928 symbol-hours, 4284 missing.
+Recorded 8940 symbol-hours, 4284 missing.
 Research-only: 28 signal families x 3 windows = 84 fixed candidates across 12 symbols.
-Closed 12536 hypothetical outcomes; censored 10157.
+Closed 12539 hypothetical outcomes; censored 10157.
 Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 
 | Candidate | Closed | Wins after fees | Mean net % | Stress net % | Holdout |
@@ -26,7 +26,7 @@ Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 | bollinger_rebound_8 | 34 | 10 | -1.5245 | -2.0156 | 34 |
 | cci_rebound_16 | 205 | 45 | -2.9520 | -3.4361 | 205 |
 | cci_rebound_32 | 171 | 38 | -2.8276 | -3.3123 | 171 |
-| cci_rebound_8 | 209 | 37 | -3.0738 | -3.5573 | 209 |
+| cci_rebound_8 | 210 | 37 | -3.0854 | -3.5688 | 210 |
 | cci_trend_16 | 160 | 25 | -3.1055 | -3.5888 | 160 |
 | cci_trend_32 | 122 | 17 | -2.5216 | -3.0078 | 122 |
 | cci_trend_8 | 192 | 32 | -2.4980 | -2.9843 | 192 |
@@ -84,8 +84,8 @@ Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 | vol_target_momentum_16 | 168 | 35 | -2.7477 | -3.2327 | 168 |
 | vol_target_momentum_32 | 154 | 29 | -2.3243 | -2.8115 | 154 |
 | vol_target_momentum_8 | 182 | 37 | -2.3224 | -2.8096 | 182 |
-| volume_breakout_16 | 111 | 22 | -2.4360 | -2.9226 | 111 |
-| volume_breakout_32 | 104 | 15 | -2.9934 | -3.4773 | 104 |
+| volume_breakout_16 | 112 | 22 | -2.4638 | -2.9503 | 112 |
+| volume_breakout_32 | 105 | 15 | -3.0179 | -3.5016 | 105 |
 | volume_breakout_8 | 97 | 20 | -2.3342 | -2.8213 | 97 |
 | vwap_reclaim_16 | 190 | 43 | -2.4784 | -2.9648 | 190 |
 | vwap_reclaim_32 | 158 | 33 | -1.7958 | -2.2856 | 158 |
