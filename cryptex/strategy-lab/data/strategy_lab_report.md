@@ -2,9 +2,9 @@
 
 **PAPER RESEARCH ONLY. No orders and no changes to the $210 experiment.**
 
-Recorded 8892 symbol-hours, 4284 missing.
+Recorded 8904 symbol-hours, 4284 missing.
 Research-only: 28 signal families x 3 windows = 84 fixed candidates across 12 symbols.
-Closed 12502 hypothetical outcomes; censored 10157.
+Closed 12510 hypothetical outcomes; censored 10157.
 Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 
 | Candidate | Closed | Wins after fees | Mean net % | Stress net % | Holdout |
@@ -13,7 +13,7 @@ Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 | adx_uptrend_32 | 101 | 22 | -2.1347 | -2.6228 | 101 |
 | adx_uptrend_8 | 226 | 49 | -2.4565 | -2.9430 | 226 |
 | aroon_uptrend_16 | 149 | 26 | -3.4854 | -3.9668 | 149 |
-| aroon_uptrend_32 | 97 | 15 | -2.7205 | -3.2056 | 97 |
+| aroon_uptrend_32 | 101 | 15 | -2.7550 | -3.2400 | 101 |
 | aroon_uptrend_8 | 187 | 35 | -2.4580 | -2.9445 | 187 |
 | atr_pullback_16 | 219 | 50 | -2.9687 | -3.4527 | 219 |
 | atr_pullback_32 | 208 | 53 | -2.8206 | -3.3053 | 208 |
@@ -61,7 +61,7 @@ Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 | momentum_32 | 135 | 30 | -2.0548 | -2.5433 | 135 |
 | momentum_8 | 164 | 34 | -2.5794 | -3.0652 | 164 |
 | obv_confirmation_16 | 189 | 37 | -2.7491 | -3.2341 | 189 |
-| obv_confirmation_32 | 160 | 38 | -2.3958 | -2.8826 | 160 |
+| obv_confirmation_32 | 161 | 38 | -2.4007 | -2.8874 | 161 |
 | obv_confirmation_8 | 210 | 41 | -2.5080 | -2.9943 | 210 |
 | roc_acceleration_16 | 177 | 36 | -2.7824 | -3.2673 | 177 |
 | roc_acceleration_32 | 154 | 27 | -2.2859 | -2.7732 | 154 |
@@ -72,8 +72,8 @@ Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 | rsi_trend_16 | 193 | 38 | -2.8247 | -3.3093 | 193 |
 | rsi_trend_32 | 156 | 29 | -2.3902 | -2.8770 | 156 |
 | rsi_trend_8 | 205 | 45 | -2.2250 | -2.7126 | 205 |
-| sma_trend_16 | 146 | 15 | -2.7614 | -3.2464 | 146 |
-| sma_trend_32 | 92 | 7 | -3.4641 | -3.9456 | 92 |
+| sma_trend_16 | 147 | 15 | -2.7883 | -3.2732 | 147 |
+| sma_trend_32 | 94 | 7 | -3.4490 | -3.9306 | 94 |
 | sma_trend_8 | 176 | 38 | -3.1468 | -3.6299 | 176 |
 | squeeze_breakout_16 | 115 | 17 | -2.5880 | -3.0738 | 115 |
 | squeeze_breakout_32 | 71 | 5 | -3.8064 | -4.2861 | 71 |
