@@ -2,7 +2,7 @@
 
 **PAPER ONLY; isolated shadow measurement, not the $210 portfolio.**
 
-Last observed closed candle: 1797619500; captured candles: 12105.
+Last observed closed candle: 1797619800; captured candles: 12106.
 Missed fills: 121; censored exits: 51.
 
 Base cost: **0.80% Kraken Tier-1 taker fee + 0.25% estimated slippage per side**; stress: 0.80% fee + 0.50% slippage per side.
@@ -17,10 +17,10 @@ Base cost: **0.80% Kraken Tier-1 taker fee + 0.25% estimated slippage per side**
 ## V4 gate diagnostics (from instrumentation onward; never reconstructed)
 | Gate | Qualified candidates | Below move threshold | Below volume threshold | Queued signals | Heldout closes | Heldout avg net | Max drawdown (unit-stake) |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| V4_TAKER_STRICT | 256 | 118820 | 90452 | 92 | 58 | -2.0708% | 70.542% |
-| COST_AWARE | 308 | 118733 | 89212 | 116 | 72 | -2.0230% | 77.255% |
-| BALANCED_TEST | 1244 | 116807 | 89212 | 546 | 334 | -2.1164% | 99.923% |
-| LOW_HURDLE_CONTROL | 4714 | 106727 | 87855 | 2082 | 1136 | -2.0446% | 100.000% |
+| V4_TAKER_STRICT | 256 | 118829 | 90457 | 92 | 58 | -2.0708% | 70.542% |
+| COST_AWARE | 308 | 118742 | 89217 | 116 | 72 | -2.0230% | 77.255% |
+| BALANCED_TEST | 1244 | 116816 | 89217 | 546 | 334 | -2.1164% | 99.923% |
+| LOW_HURDLE_CONTROL | 4714 | 106736 | 87860 | 2082 | 1136 | -2.0446% | 100.000% |
 
 ## Fixed-duration counterfactual research (30m versus 4h and 24h)
 Only exact same-signal pairs are eligible; heldout begins at the frozen +72h timestamp.
@@ -29,9 +29,9 @@ Gaps censor long holds. Figures below are not independent across correlated symb
 
 | Gate | Hold | Matched (all) | Independent heldout | Heldout avg net | Versus paired 30m |
 |---|---:|---:|---:|---:|---:|
-| V4_TAKER_STRICT | 4h | 37 | 15 | -2.065% | -0.429% |
+| V4_TAKER_STRICT | 4h | 39 | 16 | -1.904% | -0.313% |
 | V4_TAKER_STRICT | 24h | 16 | 7 | -6.815% | -4.456% |
-| COST_AWARE | 4h | 46 | 21 | -2.090% | -0.133% |
+| COST_AWARE | 4h | 49 | 22 | -1.972% | -0.062% |
 | COST_AWARE | 24h | 20 | 9 | -5.751% | -3.542% |
 | BALANCED_TEST | 4h | 224 | 56 | -1.467% | +0.455% |
 | BALANCED_TEST | 24h | 84 | 12 | -2.678% | -0.346% |
