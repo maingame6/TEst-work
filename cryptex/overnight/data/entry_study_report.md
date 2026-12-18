@@ -2,25 +2,25 @@
 
 **PAPER ONLY; isolated shadow measurement, not the $210 portfolio.**
 
-Last observed closed candle: 1797606900; captured candles: 12063.
+Last observed closed candle: 1797607200; captured candles: 12064.
 Missed fills: 121; censored exits: 51.
 
 Base cost: **0.80% Kraken Tier-1 taker fee + 0.25% estimated slippage per side**; stress: 0.80% fee + 0.50% slippage per side.
 
 | Gate | Signal threshold | Closed | Net wins | Mean net | Stress mean net | Gross winners that became net losers | Active |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| V4_TAKER_STRICT | 2.322% | 56 | 4 | -2.1007% | -2.5890% | 19 | 2 |
-| COST_AWARE | 2.172% | 69 | 5 | -2.0478% | -2.5363% | 23 | 3 |
+| V4_TAKER_STRICT | 2.322% | 58 | 4 | -2.0708% | -2.5592% | 21 | 0 |
+| COST_AWARE | 2.172% | 72 | 5 | -2.0230% | -2.5117% | 26 | 0 |
 | BALANCED_TEST | 1.200% | 332 | 12 | -2.1198% | -2.6080% | 131 | 0 |
-| LOW_HURDLE_CONTROL | 0.500% | 1143 | 26 | -2.0551% | -2.5436% | 514 | 0 |
+| LOW_HURDLE_CONTROL | 0.500% | 1138 | 26 | -2.0514% | -2.5399% | 514 | 0 |
 
 ## V4 gate diagnostics (from instrumentation onward; never reconstructed)
 | Gate | Qualified candidates | Below move threshold | Below volume threshold | Queued signals | Heldout closes | Heldout avg net | Max drawdown (unit-stake) |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| V4_TAKER_STRICT | 256 | 118330 | 90065 | 92 | 56 | -2.1007% | 69.801% |
-| COST_AWARE | 308 | 118243 | 88826 | 116 | 69 | -2.0478% | 76.233% |
-| BALANCED_TEST | 1242 | 116319 | 88826 | 544 | 332 | -2.1198% | 99.921% |
-| LOW_HURDLE_CONTROL | 4670 | 106346 | 87474 | 2063 | 1143 | -2.0551% | 100.000% |
+| V4_TAKER_STRICT | 256 | 118342 | 90076 | 92 | 58 | -2.0708% | 70.542% |
+| COST_AWARE | 308 | 118255 | 88837 | 116 | 72 | -2.0230% | 77.255% |
+| BALANCED_TEST | 1242 | 116331 | 88837 | 544 | 332 | -2.1198% | 99.921% |
+| LOW_HURDLE_CONTROL | 4671 | 106353 | 87485 | 2064 | 1138 | -2.0514% | 100.000% |
 
 ## Fixed-duration counterfactual research (30m versus 4h and 24h)
 Only exact same-signal pairs are eligible; heldout begins at the frozen +72h timestamp.
@@ -35,8 +35,8 @@ Gaps censor long holds. Figures below are not independent across correlated symb
 | COST_AWARE | 24h | 20 | 9 | -5.751% | -3.542% |
 | BALANCED_TEST | 4h | 219 | 55 | -1.482% | +0.427% |
 | BALANCED_TEST | 24h | 84 | 12 | -2.678% | -0.346% |
-| LOW_HURDLE_CONTROL | 4h | 637 | 102 | -2.171% | -0.030% |
-| LOW_HURDLE_CONTROL | 24h | 167 | 15 | -3.151% | -0.854% |
+| LOW_HURDLE_CONTROL | 4h | 632 | 101 | -2.148% | -0.016% |
+| LOW_HURDLE_CONTROL | 24h | 164 | 15 | -2.932% | -0.674% |
 
 A gate only places a *research candidate*, entered on a later observed candle.
 No trade or price is backfilled. No automatic rollout to real or $210 paper strategies.
