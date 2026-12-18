@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-18T13:47:03.742621+00:00",
+  "generated_at": "2026-12-18T13:48:36.265456+00:00",
   "mode": "PAPER_ONLY",
   "scanner": "CCXT FIVE VENUE CLOSED-CANDLE HISTORY",
   "not_real_orders": true,
   "discovered_listing_total": 4244,
   "catalogue_source_listings": 4244,
-  "unique_tested_venue_pairs": 4239,
-  "unique_exchange_market_metadata_checked": 4239,
-  "unique_ohlcv_requested": 4239,
+  "unique_tested_venue_pairs": 4244,
+  "unique_exchange_market_metadata_checked": 4244,
+  "unique_ohlcv_requested": 4244,
   "unique_ohlcv_validated_pairs": 4168,
   "markets_with_any_historical_signal": 256,
-  "coverage_pct": 99.882,
-  "batches": 221,
+  "coverage_pct": 100.0,
+  "batches": 222,
   "venues": {
     "kraken": {
       "discovered": 1196,
@@ -45,23 +45,23 @@
     },
     "okx": {
       "discovered": 1084,
-      "attempted_distinct": 1080,
-      "metadata_checked_distinct": 1080,
-      "ohlcv_requested_distinct": 1080,
+      "attempted_distinct": 1084,
+      "metadata_checked_distinct": 1084,
+      "ohlcv_requested_distinct": 1084,
       "validated_ohlcv_distinct": 1080,
       "last_attempt_valid": 1080,
-      "latest_failed": 0,
-      "next_cursor": 578
+      "latest_failed": 4,
+      "next_cursor": 582
     },
     "kucoin": {
       "discovered": 877,
-      "attempted_distinct": 876,
-      "metadata_checked_distinct": 876,
-      "ohlcv_requested_distinct": 876,
+      "attempted_distinct": 877,
+      "metadata_checked_distinct": 877,
+      "ohlcv_requested_distinct": 877,
       "validated_ohlcv_distinct": 876,
       "last_attempt_valid": 876,
-      "latest_failed": 0,
-      "next_cursor": 104
+      "latest_failed": 1,
+      "next_cursor": 105
     }
   },
   "strategies": {
@@ -126,11 +126,11 @@
   "fee_limitations": "Per venue fee tiers and per-pair categories vary. Published base/EEA or CONSERVATIVE PLACEHOLDERS as labelled. Not the user's actual tier. Candle-only slippage is assumed, not measured depth.",
   "simulation_limitations": "Signals use historical closed 5m bars, next completed-bar simulated entries, six-bar holds, no missing candles. Overlapping venues/correlated assets and historical-only evaluation do not prove profitability. No funding, FX-conversion, withdrawal, price-impact or exchange outage guarantee. This is not real-time execution.",
   "last_batch": {
-    "attempted": 94,
-    "validated": 23,
-    "unavailable": 71
+    "attempted": 5,
+    "validated": 0,
+    "unavailable": 5
   },
-  "latest_unavailable_pairs": 71,
+  "latest_unavailable_pairs": 76,
   "current_spread_snapshots": 143,
   "spread_usage": "Spread snapshots are contemporary diagnostics only; never retroactively applied to historical candles.",
   "forward_observation_lab": {
