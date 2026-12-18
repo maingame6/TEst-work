@@ -2,13 +2,13 @@
 
 **These are historic, per-venue 5-minute candle evaluations; no real orders and no changes to the original $210 PAPER ledger.**
 
-Last batch: 2026-12-18T00:34:40.672874+00:00; scanning cycles: 219.
-Discovered: 4239 distinct venue/pair listings.
-Selected in scan batches: **4239**.
-Checked against exchange metadata: **4239**.
-Real 5m OHLCV requests attempted: **4239**.
-Validated recent closed-candle histories: **4168**.
-Venue/pairs producing historical strategy samples: **258**.
+Last batch: 2026-12-18T06:31:30.098681+00:00; scanning cycles: 220.
+Discovered: 4237 distinct venue/pair listings.
+Selected in scan batches: **4237**.
+Checked against exchange metadata: **4237**.
+Real 5m OHLCV requests attempted: **4237**.
+Validated recent closed-candle histories: **4166**.
+Venue/pairs producing historical strategy samples: **256**.
 
 | Venue | Discovered | Attempted | Valid OHLCV | Last attempts failed |
 |---|---:|---:|---:|---:|
@@ -16,14 +16,14 @@ Venue/pairs producing historical strategy samples: **258**.
 | coinbase | 850 | 850 | 779 | 71 |
 | bitstamp | 237 | 237 | 237 | 0 |
 | okx | 1080 | 1080 | 1080 | 0 |
-| kucoin | 876 | 876 | 876 | 0 |
+| kucoin | 874 | 874 | 874 | 0 |
 
 | Hypothesis | Historical examples | Net winners | Gross winners turned into losses | Weighted average net % |
 |---|---:|---:|---:|---:|
-| momentum_05 | 491 | 50 | 146 | -2.42267% |
-| cost_aware_momentum | 154 | 34 | 20 | -2.01632% |
-| breakout | 475 | 41 | 145 | -2.31126% |
-| dip_recovery | 156 | 31 | 56 | -1.64941% |
+| momentum_05 | 463 | 48 | 144 | -2.41980% |
+| cost_aware_momentum | 141 | 34 | 18 | -2.00447% |
+| breakout | 440 | 39 | 143 | -2.29917% |
+| dip_recovery | 163 | 31 | 63 | -1.65606% |
 
 **Fees:** each venue's rate and source/status is machine-readable in wide_scan_report.json. All entries and exits subtract fees AND slippage each way.
 **Caveat:** Coinbase and Bitstamp currently use high-cost unverified assumptions. OKX and KuCoin have varying jurisdictions/fee classes. No venue-specific profitability claim until tier/depth confirmed.
