@@ -1,24 +1,28 @@
 {
   "schema": 2,
   "mode": "PAPER_ONLY",
-  "last_ts": 1797551400,
+  "last_ts": 1797551700,
   "first_ts": 1793488500,
-  "observed_candles": 11878,
-  "signals": [
+  "observed_candles": 11879,
+  "signals": [],
+  "open": [
     {
       "gate": "LOW_HURDLE_CONTROL",
       "symbol": "BTC",
       "signal_ts": 1797551400,
-      "observed_move": 0.00581877
+      "entry_ts": 1797551700,
+      "entry_mid": 44774.6,
+      "exit_ts": 1797553500
     },
     {
       "gate": "LOW_HURDLE_CONTROL",
       "symbol": "AVAX",
       "signal_ts": 1797551400,
-      "observed_move": 0.00562372
+      "entry_ts": 1797551700,
+      "entry_mid": 5.9,
+      "exit_ts": 1797553500
     }
   ],
-  "open": [],
   "trades": [
     {
       "gate": "LOW_HURDLE_CONTROL",
@@ -20825,34 +20829,34 @@
   "censored_exits": 51,
   "diagnostics": {
     "V4_TAKER_STRICT": {
-      "bars": 11766,
-      "liquid_candidates": 117260,
-      "move_below_gate": 116856,
-      "volume_below_gate": 88982,
+      "bars": 11767,
+      "liquid_candidates": 117274,
+      "move_below_gate": 116870,
+      "volume_below_gate": 88993,
       "qualified": 254,
       "queued": 90
     },
     "COST_AWARE": {
-      "bars": 11766,
-      "liquid_candidates": 117260,
-      "move_below_gate": 116770,
-      "volume_below_gate": 87762,
+      "bars": 11767,
+      "liquid_candidates": 117274,
+      "move_below_gate": 116784,
+      "volume_below_gate": 87773,
       "qualified": 305,
       "queued": 113
     },
     "BALANCED_TEST": {
-      "bars": 11766,
-      "liquid_candidates": 117260,
-      "move_below_gate": 114870,
-      "volume_below_gate": 87762,
+      "bars": 11767,
+      "liquid_candidates": 117274,
+      "move_below_gate": 114884,
+      "volume_below_gate": 87773,
       "qualified": 1221,
       "queued": 536
     },
     "LOW_HURDLE_CONTROL": {
-      "bars": 11766,
-      "liquid_candidates": 117260,
-      "move_below_gate": 104993,
-      "volume_below_gate": 86432,
+      "bars": 11767,
+      "liquid_candidates": 117274,
+      "move_below_gate": 105007,
+      "volume_below_gate": 86443,
       "qualified": 4612,
       "queued": 2045
     }
@@ -21032,6 +21036,14 @@
       "signal_ts": 1797547200,
       "entry_ts": 1797547500,
       "entry_mid": 0.121977,
+      "hold_bars": 48
+    },
+    {
+      "gate": "LOW_HURDLE_CONTROL",
+      "symbol": "AVAX",
+      "signal_ts": 1797551400,
+      "entry_ts": 1797551700,
+      "entry_mid": 5.9,
       "hold_bars": 48
     }
   ],
