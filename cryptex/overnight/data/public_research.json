@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-18T11:46:03.860556+00:00",
+  "checked_at": "2026-12-18T12:50:42.687620+00:00",
   "scouts": [
     {
       "source": "CRYPTODESK",
@@ -28,8 +28,9 @@
     {
       "source": "FED_MACRO",
       "purpose": "official monetary policy",
-      "status": "OK",
-      "items": 15
+      "status": "UNAVAILABLE",
+      "items": 0,
+      "error": "HTTPError:HTTP Error 406: Not Acceptable"
     },
     {
       "source": "SEC_REGULATORY",
@@ -52,6 +53,94 @@
     }
   ],
   "articles": [
+    {
+      "id": "0bc871688009d0bc",
+      "source": "CRYPTODESK",
+      "title": "Bitcoin’s year in summary: More pain, less gain",
+      "url": "https://www.coindesk.com/daybook-us/2026/12/18/bitcoin-s-year-in-summary-more-pain-less-gain",
+      "published_at": "2026-12-18T12:22:40+00:00",
+      "first_observed_at": "2026-12-18T12:50:42.687620+00:00",
+      "sentiment": "NEUTRAL",
+      "score": 0,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
+    {
+      "id": "3807f9af5a80b9d5",
+      "source": "COINTELEGRAPH",
+      "title": "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum",
+      "url": "https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published_at": "2026-12-18T12:00:07+00:00",
+      "first_observed_at": "2026-12-18T12:50:42.687620+00:00",
+      "sentiment": "NEUTRAL",
+      "score": 0,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
+    {
+      "id": "f5cbaac51c76e98a",
+      "source": "SEC_REGULATORY",
+      "title": "SEC Proposes Amendments to Modernize Investment Adviser Recordkeeping Rule and Address Off-Channel Communications by Investment Advisers, Broker-Dealers, and Other Registrants",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-127-sec-proposes-amendments-modernize-investment-adviser-recordkeeping-rule-address-channel",
+      "published_at": "2026-12-10T14:57:00+00:00",
+      "first_observed_at": "2026-12-18T12:50:42.687620+00:00",
+      "sentiment": "NEUTRAL",
+      "score": 0,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
+    {
+      "id": "3499880af4ee44f2",
+      "source": "SEARCH_RADAR",
+      "title": "Bitcoin likely to remain subdued next year after a painful 2026 - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdmVtd1pVZkR0RlkwNnItcXZZVTdhemJaVF92YUY4Y2FpMFdIVHQ5dTR6WUowQnVMcFBnNHEyUDBsa1ZRdnpBdDRBSUhlWUhCZF9EZlZUQmhpSDBoeWU2VlhPMWo1V2ZpbkxtRDdJTVhScDg3VXdNd3FSQV84QmlvX2p4b2ZqX0R0eTlIbjlfU2RtQmxNNHR5YllFNzlzbHE4a0tCNlZR?oc=5",
+      "published_at": "2026-12-18T11:22:39+00:00",
+      "first_observed_at": "2026-12-18T12:50:42.687620+00:00",
+      "sentiment": "NEUTRAL",
+      "score": 0,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
+    {
+      "id": "f41d2687bf5d2045",
+      "source": "SEARCH_RADAR",
+      "title": "Alex Thorn: “People Will Be Shocked” At Speed Of Bitcoin’s Post-Quantum Upgrade - Bitcoin Magazine",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcXo4ZHRfTTZ1QW5lSU1QeE16d2VYNGhMMmVSV3BpUXdrdjJVOVExOTJUZEFSSGt5Sno1d0VuVEJoVG9PQUJVbEtuR2NEUzBOT0JIZHNUTFZqRGRjTmNhZ3VuZXVRcDBzMFQtT2wzX2tFRmhPYUxxdUw4SjljXy1kVzA5cF9zVzdIcG5fRDdnWFRZaGtiY3ZHSGpuSUxIX3pTWXhudnlfci1zWjVCMUVv?oc=5",
+      "published_at": "2026-12-18T11:17:34+00:00",
+      "first_observed_at": "2026-12-18T12:50:42.687620+00:00",
+      "sentiment": "NEUTRAL",
+      "score": 0,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
+    {
+      "id": "ceee5451b021b5bb",
+      "source": "SEARCH_RADAR",
+      "title": "Current price of Ethereum for Dec. 18, 2026 - Fortune",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5vRkwzRWgzMmlBSFdVc211X09JZ1NBcHhVdk5WNXlhOXFVTmFnRjFwbDlwR05kVjBUN0VSQnpLMGRiUVlWRWVfMlFIZEtkaWc3R2p3c09TUzliZGJYcU5ma3FtR0xEWng0?oc=5",
+      "published_at": "2026-12-18T05:03:06+00:00",
+      "first_observed_at": "2026-12-18T12:50:42.687620+00:00",
+      "sentiment": "NEUTRAL",
+      "score": 0,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
+    {
+      "id": "80d7482b4da014df",
+      "source": "SEARCH_RADAR",
+      "title": "Breakfast News: Time to Freeze Satoshi’s Bitcoin? - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9qZjBUb1RjY2dpY1NtcXM2alZnQTBOUkxjTmExU2FTQTdHMFVKLUp2Q2tfQTU0REJ0dEJtUlRyQmt0czFzTXlMcjBwSmVFd2RyZThxTVZOQWpSQXZVckp3TlJ4ZFE1MS1ZdEpVMzZuUVVjdms2RnFNS3dmR2Q?oc=5",
+      "published_at": "2026-12-18T12:30:01+00:00",
+      "first_observed_at": "2026-12-18T12:50:42.687620+00:00",
+      "sentiment": "NEUTRAL",
+      "score": 0,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
+    {
+      "id": "bde2aab2efbe4c73",
+      "source": "SEARCH_RADAR",
+      "title": "Bitcoin’s year in summary: More pain, less gain - CoinDesk",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNeDhJQzNEVm1jcTBwUWhfTHdVSExBcXJEcGNTaXdqMklhUUtwTUZfSi14YjJRb2s5M2lKcVhqZmRXajFKcWpnVkNBcUNLSmpLRnhpWVFhU3ZDR0RfaTJaS2FsSTNpdVBrdmEydDFRTVl0SFU3RUhPWWZ2V1pfNWttY01WVFFOSWVMTmQzWDFSTXJ2QzdNa3Aw?oc=5",
+      "published_at": "2026-12-18T12:22:40+00:00",
+      "first_observed_at": "2026-12-18T12:50:42.687620+00:00",
+      "sentiment": "NEUTRAL",
+      "score": 0,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
     {
       "id": "f526078e17342c9c",
       "source": "SEARCH_RADAR",
@@ -2713,100 +2802,12 @@
       "sentiment": "NEUTRAL",
       "score": 0,
       "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "298cfba09c9c35ef",
-      "source": "CRYPTODESK",
-      "title": "Live updates: Bitcoin set to re-test lows as stocks and dollar surge",
-      "url": "https://www.coindesk.com/tech/2026/12/16/live-updates-bitcoin-re-testing-lows-as-stocks-and-u-s-dollar-surge",
-      "published_at": "2026-12-16T12:01:03+00:00",
-      "first_observed_at": "2026-12-16T13:45:50.676913+00:00",
-      "sentiment": "POSITIVE",
-      "score": 1,
-      "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "472f4fd63ec248eb",
-      "source": "COINTELEGRAPH",
-      "title": "Ethereum staking holds up despite 1.5M ETH exit queue: Figment",
-      "url": "https://cointelegraph.com/news/ethereum-staking-holds-up-exit-queue-figment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published_at": "2026-12-16T13:15:00+00:00",
-      "first_observed_at": "2026-12-16T13:45:50.676913+00:00",
-      "sentiment": "NEUTRAL",
-      "score": 0,
-      "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "5fabb7e8c1e23f99",
-      "source": "COINTELEGRAPH",
-      "title": "AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
-      "url": "https://cointelegraph.com/news/ai-paper-cryptographic-advance-no-bitcoin-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published_at": "2026-12-16T13:05:34+00:00",
-      "first_observed_at": "2026-12-16T13:45:50.676913+00:00",
-      "sentiment": "NEUTRAL",
-      "score": 0,
-      "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "68107c44aa3e91b2",
-      "source": "SEARCH_RADAR",
-      "title": "Will Bitcoin Price Go Back Up? Experts Identify Three Key Catalysts - Coinpedia",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMmNHNTlBbWdaSW1OZ19BY0o0U04yYVdXRFpoSWFFLVJiSndsTnNMcUJaUkNZTm9uckVBcy1hRDcxdjYzVGxFUElxWlVROXF5MXlqb2d2ZW1CdWZKVXkyMzRCTnpCczFYY3hBei1NY1dIdEFLaFVlMmRhVFBWbC1rZFdaWG1xNGs5Tk52UWRseDNEemVzeEFDTkdR0gGfAUFVX3lxTE80SjFkNTlXellXc3VEZEx5RXBoaGNTV1gyRGtsUmx2VzZTQkhXanhRaEJaYWYwc2VmaWJDeGJrb2laaVA3cVFWSjJxaFN0dTdqMjRHOE81UUN4TWhsSkdOelFQelhBNWVVMnp0eEhqbzNBc2MwVlI4cDhnUWVKeFg2TXgxbDRBNmJEeUsySDRMekdjS",
-      "published_at": "2026-12-16T11:46:50+00:00",
-      "first_observed_at": "2026-12-16T13:45:50.676913+00:00",
-      "sentiment": "NEUTRAL",
-      "score": 0,
-      "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "4327353f21fd98c7",
-      "source": "SEARCH_RADAR",
-      "title": "Money Matters: Inflation, Bitcoin, AMC - kcentv.com",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT2VGYU9TNm1EY1plcHpUekV3eXVJNXM1VnV0ZlFNVUFnbTJMdEtFRk5GMDdZaklwVW94ano3U0NmakRjZ0Q5U1dNZ2tWOFVDc1dmcGEyeUlha3FkaWV0NmZrZnFEUHByV0F0ejZWcVpfbjhDWGJkWTk3M1hTb29vREFwQjYwTEQ5SEk5QzdNVU9lNXdlWUdqQmE4Q1F0OEVtMmlPeEw2T1dSUTN2WFdWVFEzTmROTkVVWkpN?oc=5",
-      "published_at": "2026-12-16T12:31:39+00:00",
-      "first_observed_at": "2026-12-16T13:45:50.676913+00:00",
-      "sentiment": "NEUTRAL",
-      "score": 0,
-      "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "8031c2004e1d8532",
-      "source": "CRYPTODESK",
-      "title": "Ether's slump leaves Tether's USDT as crypto's second-largest token",
-      "url": "https://www.coindesk.com/daybook-us/2026/12/16/ether-s-slump-leaves-tether-s-usdt-as-crypto-s-second-largest-token",
-      "published_at": "2026-12-16T12:21:44+00:00",
-      "first_observed_at": "2026-12-16T12:45:46.070832+00:00",
-      "sentiment": "NEUTRAL",
-      "score": 0,
-      "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "9493604bcb806652",
-      "source": "CRYPTODESK",
-      "title": "Live updates: Bitcoin aims to re-test lows as stocks and dollar surge",
-      "url": "https://www.coindesk.com/tech/2026/12/16/live-updates-bitcoin-re-testing-lows-as-stocks-and-u-s-dollar-surge",
-      "published_at": "2026-12-16T12:01:03+00:00",
-      "first_observed_at": "2026-12-16T12:45:46.070832+00:00",
-      "sentiment": "POSITIVE",
-      "score": 1,
-      "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "64ad49adb9539cc5",
-      "source": "SEARCH_RADAR",
-      "title": "Current price of Ethereum for Dec. 16, 2026 - Fortune",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE53R2hUaHlXSW9fV3Q2Q0U4VnhueEZ3bnRWN295UVdaYlk3X0MwelhmSkF1dmo0TDJpUzJmSUNRMktlaU81R3N2ZXlmb080a01yRXh3X3Fvd05kLU1zd1d2UEV2eGVPajFN?oc=5",
-      "published_at": "2026-12-16T12:41:10+00:00",
-      "first_observed_at": "2026-12-16T12:45:46.070832+00:00",
-      "sentiment": "NEUTRAL",
-      "score": 0,
-      "classifier": "transparent keyword baseline; uncalibrated"
     }
   ],
   "paper_only": true,
   "access": "public sources only; legal disclosures only",
   "policy": "News is research-only; no news-triggered real-money or paper trades",
   "classifier": "transparent untrained keyword baseline, NOT an AI model",
-  "sources_up": 7,
+  "sources_up": 6,
   "sources_total": 8
 }
