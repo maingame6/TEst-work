@@ -1,34 +1,12 @@
 {
   "schema": 2,
   "mode": "PAPER_ONLY",
-  "last_ts": 1797682800,
+  "last_ts": 1797683100,
   "first_ts": 1793488500,
-  "observed_candles": 12286,
+  "observed_candles": 12287,
   "signals": [],
-  "open": [
-    {
-      "gate": "LOW_HURDLE_CONTROL",
-      "symbol": "SOL",
-      "signal_ts": 1797681000,
-      "entry_ts": 1797681300,
-      "entry_mid": 60.47,
-      "exit_ts": 1797683100
-    }
-  ],
+  "open": [],
   "trades": [
-    {
-      "gate": "LOW_HURDLE_CONTROL",
-      "symbol": "NEAR",
-      "signal_ts": 1795745100,
-      "entry_ts": 1795745400,
-      "exit_ts": 1795747200,
-      "gross_return": 0.0105266557,
-      "net_return": -0.0104734826,
-      "fee_drag": 0.0159601051,
-      "slippage_drag": 0.0050400332,
-      "stress_net_return": -0.0154088385,
-      "paper": true
-    },
     {
       "gate": "LOW_HURDLE_CONTROL",
       "symbol": "SOL",
@@ -20815,40 +20793,53 @@
       "slippage_drag": 0.0049884425,
       "stress_net_return": -0.0254872949,
       "paper": true
+    },
+    {
+      "gate": "LOW_HURDLE_CONTROL",
+      "symbol": "SOL",
+      "signal_ts": 1797681000,
+      "entry_ts": 1797681300,
+      "exit_ts": 1797683100,
+      "gross_return": -0.0028113114,
+      "net_return": -0.0235342683,
+      "fee_drag": 0.0157494473,
+      "slippage_drag": 0.0049735097,
+      "stress_net_return": -0.0284044823,
+      "paper": true
     }
   ],
   "missed_fills": 121,
   "censored_exits": 52,
   "diagnostics": {
     "V4_TAKER_STRICT": {
-      "bars": 12174,
-      "liquid_candidates": 121124,
-      "move_below_gate": 120713,
-      "volume_below_gate": 91914,
+      "bars": 12175,
+      "liquid_candidates": 121131,
+      "move_below_gate": 120720,
+      "volume_below_gate": 91919,
       "qualified": 259,
       "queued": 94
     },
     "COST_AWARE": {
-      "bars": 12174,
-      "liquid_candidates": 121124,
-      "move_below_gate": 120625,
-      "volume_below_gate": 90650,
+      "bars": 12175,
+      "liquid_candidates": 121131,
+      "move_below_gate": 120632,
+      "volume_below_gate": 90655,
       "qualified": 312,
       "queued": 119
     },
     "BALANCED_TEST": {
-      "bars": 12174,
-      "liquid_candidates": 121124,
-      "move_below_gate": 118676,
-      "volume_below_gate": 90650,
+      "bars": 12175,
+      "liquid_candidates": 121131,
+      "move_below_gate": 118683,
+      "volume_below_gate": 90655,
       "qualified": 1257,
       "queued": 554
     },
     "LOW_HURDLE_CONTROL": {
-      "bars": 12174,
-      "liquid_candidates": 121124,
-      "move_below_gate": 108432,
-      "volume_below_gate": 89281,
+      "bars": 12175,
+      "liquid_candidates": 121131,
+      "move_below_gate": 108439,
+      "volume_below_gate": 89286,
       "qualified": 4799,
       "queued": 2126
     }
@@ -21072,14 +21063,6 @@
     },
     {
       "gate": "LOW_HURDLE_CONTROL",
-      "symbol": "SUI",
-      "signal_ts": 1797668400,
-      "entry_ts": 1797668700,
-      "entry_mid": 0.6207,
-      "hold_bars": 48
-    },
-    {
-      "gate": "LOW_HURDLE_CONTROL",
       "symbol": "UNI",
       "signal_ts": 1797669000,
       "entry_ts": 1797669300,
@@ -21104,18 +21087,6 @@
     }
   ],
   "horizon_trades": [
-    {
-      "gate": "BALANCED_TEST",
-      "symbol": "NEAR",
-      "signal_ts": 1795044900,
-      "entry_ts": 1795045200,
-      "exit_ts": 1795059600,
-      "hold_bars": 48,
-      "paper": true,
-      "gross_return": 0.0092117502,
-      "net_return": -0.0117610625,
-      "stress_net_return": -0.0166899965
-    },
     {
       "gate": "LOW_HURDLE_CONTROL",
       "symbol": "NEAR",
@@ -40303,6 +40274,18 @@
       "gross_return": -0.0139085337,
       "net_return": -0.0344008751,
       "stress_net_return": -0.0392168909
+    },
+    {
+      "gate": "LOW_HURDLE_CONTROL",
+      "symbol": "SUI",
+      "signal_ts": 1797668400,
+      "entry_ts": 1797668700,
+      "exit_ts": 1797683100,
+      "hold_bars": 48,
+      "paper": true,
+      "gross_return": -0.0133719994,
+      "net_return": -0.0338754906,
+      "stress_net_return": -0.0386941268
     }
   ],
   "horizon_censored": 942
