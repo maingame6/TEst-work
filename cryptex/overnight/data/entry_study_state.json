@@ -1,35 +1,10 @@
 {
   "schema": 2,
   "mode": "PAPER_ONLY",
-  "last_ts": 1797645600,
+  "last_ts": 1797645900,
   "first_ts": 1793488500,
-  "observed_candles": 12162,
-  "signals": [
-    {
-      "gate": "LOW_HURDLE_CONTROL",
-      "symbol": "AAVE",
-      "signal_ts": 1797645600,
-      "observed_move": 0.01165737
-    },
-    {
-      "gate": "LOW_HURDLE_CONTROL",
-      "symbol": "NEAR",
-      "signal_ts": 1797645600,
-      "observed_move": 0.0081193
-    },
-    {
-      "gate": "LOW_HURDLE_CONTROL",
-      "symbol": "SUI",
-      "signal_ts": 1797645600,
-      "observed_move": 0.00659196
-    },
-    {
-      "gate": "LOW_HURDLE_CONTROL",
-      "symbol": "XRP",
-      "signal_ts": 1797645600,
-      "observed_move": 0.00546725
-    }
-  ],
+  "observed_candles": 12163,
+  "signals": [],
   "open": [
     {
       "gate": "BALANCED_TEST",
@@ -38,6 +13,38 @@
       "entry_ts": 1797644400,
       "entry_mid": 47092.3,
       "exit_ts": 1797646200
+    },
+    {
+      "gate": "LOW_HURDLE_CONTROL",
+      "symbol": "AAVE",
+      "signal_ts": 1797645600,
+      "entry_ts": 1797645900,
+      "entry_mid": 99.07,
+      "exit_ts": 1797647700
+    },
+    {
+      "gate": "LOW_HURDLE_CONTROL",
+      "symbol": "NEAR",
+      "signal_ts": 1797645600,
+      "entry_ts": 1797645900,
+      "entry_mid": 2.4373,
+      "exit_ts": 1797647700
+    },
+    {
+      "gate": "LOW_HURDLE_CONTROL",
+      "symbol": "SUI",
+      "signal_ts": 1797645600,
+      "entry_ts": 1797645900,
+      "entry_mid": 0.6106,
+      "exit_ts": 1797647700
+    },
+    {
+      "gate": "LOW_HURDLE_CONTROL",
+      "symbol": "XRP",
+      "signal_ts": 1797645600,
+      "entry_ts": 1797645900,
+      "entry_mid": 0.79103,
+      "exit_ts": 1797647700
     }
   ],
   "trades": [
@@ -20846,34 +20853,34 @@
   "censored_exits": 52,
   "diagnostics": {
     "V4_TAKER_STRICT": {
-      "bars": 12050,
-      "liquid_candidates": 119897,
-      "move_below_gate": 119486,
-      "volume_below_gate": 90965,
+      "bars": 12051,
+      "liquid_candidates": 119911,
+      "move_below_gate": 119500,
+      "volume_below_gate": 90977,
       "qualified": 259,
       "queued": 94
     },
     "COST_AWARE": {
-      "bars": 12050,
-      "liquid_candidates": 119897,
-      "move_below_gate": 119398,
-      "volume_below_gate": 89717,
+      "bars": 12051,
+      "liquid_candidates": 119911,
+      "move_below_gate": 119412,
+      "volume_below_gate": 89729,
       "qualified": 312,
       "queued": 119
     },
     "BALANCED_TEST": {
-      "bars": 12050,
-      "liquid_candidates": 119897,
-      "move_below_gate": 117450,
-      "volume_below_gate": 89717,
+      "bars": 12051,
+      "liquid_candidates": 119911,
+      "move_below_gate": 117464,
+      "volume_below_gate": 89729,
       "qualified": 1256,
       "queued": 553
     },
     "LOW_HURDLE_CONTROL": {
-      "bars": 12050,
-      "liquid_candidates": 119897,
-      "move_below_gate": 107258,
-      "volume_below_gate": 88357,
+      "bars": 12051,
+      "liquid_candidates": 119911,
+      "move_below_gate": 107272,
+      "volume_below_gate": 88369,
       "qualified": 4772,
       "queued": 2102
     }
@@ -21245,6 +21252,38 @@
       "signal_ts": 1797644100,
       "entry_ts": 1797644400,
       "entry_mid": 47092.3,
+      "hold_bars": 288
+    },
+    {
+      "gate": "LOW_HURDLE_CONTROL",
+      "symbol": "NEAR",
+      "signal_ts": 1797645600,
+      "entry_ts": 1797645900,
+      "entry_mid": 2.4373,
+      "hold_bars": 48
+    },
+    {
+      "gate": "LOW_HURDLE_CONTROL",
+      "symbol": "NEAR",
+      "signal_ts": 1797645600,
+      "entry_ts": 1797645900,
+      "entry_mid": 2.4373,
+      "hold_bars": 288
+    },
+    {
+      "gate": "LOW_HURDLE_CONTROL",
+      "symbol": "SUI",
+      "signal_ts": 1797645600,
+      "entry_ts": 1797645900,
+      "entry_mid": 0.6106,
+      "hold_bars": 48
+    },
+    {
+      "gate": "LOW_HURDLE_CONTROL",
+      "symbol": "SUI",
+      "signal_ts": 1797645600,
+      "entry_ts": 1797645900,
+      "entry_mid": 0.6106,
       "hold_bars": 288
     }
   ],
