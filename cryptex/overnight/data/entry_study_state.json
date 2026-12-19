@@ -1,10 +1,23 @@
 {
   "schema": 2,
   "mode": "PAPER_ONLY",
-  "last_ts": 1797668700,
+  "last_ts": 1797669000,
   "first_ts": 1793488500,
-  "observed_candles": 12239,
-  "signals": [],
+  "observed_candles": 12240,
+  "signals": [
+    {
+      "gate": "LOW_HURDLE_CONTROL",
+      "symbol": "LTC",
+      "signal_ts": 1797669000,
+      "observed_move": 0.00693802
+    },
+    {
+      "gate": "LOW_HURDLE_CONTROL",
+      "symbol": "UNI",
+      "signal_ts": 1797669000,
+      "observed_move": 0.00532872
+    }
+  ],
   "open": [
     {
       "gate": "LOW_HURDLE_CONTROL",
@@ -20829,36 +20842,36 @@
   "censored_exits": 52,
   "diagnostics": {
     "V4_TAKER_STRICT": {
-      "bars": 12127,
-      "liquid_candidates": 120714,
-      "move_below_gate": 120303,
-      "volume_below_gate": 91604,
+      "bars": 12128,
+      "liquid_candidates": 120725,
+      "move_below_gate": 120314,
+      "volume_below_gate": 91610,
       "qualified": 259,
       "queued": 94
     },
     "COST_AWARE": {
-      "bars": 12127,
-      "liquid_candidates": 120714,
-      "move_below_gate": 120215,
-      "volume_below_gate": 90347,
+      "bars": 12128,
+      "liquid_candidates": 120725,
+      "move_below_gate": 120226,
+      "volume_below_gate": 90353,
       "qualified": 312,
       "queued": 119
     },
     "BALANCED_TEST": {
-      "bars": 12127,
-      "liquid_candidates": 120714,
-      "move_below_gate": 118266,
-      "volume_below_gate": 90347,
+      "bars": 12128,
+      "liquid_candidates": 120725,
+      "move_below_gate": 118277,
+      "volume_below_gate": 90353,
       "qualified": 1257,
       "queued": 554
     },
     "LOW_HURDLE_CONTROL": {
-      "bars": 12127,
-      "liquid_candidates": 120714,
-      "move_below_gate": 108033,
-      "volume_below_gate": 88983,
-      "qualified": 4793,
-      "queued": 2121
+      "bars": 12128,
+      "liquid_candidates": 120725,
+      "move_below_gate": 108041,
+      "volume_below_gate": 88989,
+      "qualified": 4796,
+      "queued": 2123
     }
   },
   "horizon_open": [
