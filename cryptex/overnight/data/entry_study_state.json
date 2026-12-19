@@ -1,10 +1,23 @@
 {
   "schema": 2,
   "mode": "PAPER_ONLY",
-  "last_ts": 1797647700,
+  "last_ts": 1797648000,
   "first_ts": 1793488500,
-  "observed_candles": 12169,
-  "signals": [],
+  "observed_candles": 12170,
+  "signals": [
+    {
+      "gate": "LOW_HURDLE_CONTROL",
+      "symbol": "XLM",
+      "signal_ts": 1797648000,
+      "observed_move": 0.00663993
+    },
+    {
+      "gate": "LOW_HURDLE_CONTROL",
+      "symbol": "PEPE",
+      "signal_ts": 1797648000,
+      "observed_move": 0.00600528
+    }
+  ],
   "open": [
     {
       "gate": "LOW_HURDLE_CONTROL",
@@ -20821,36 +20834,36 @@
   "censored_exits": 52,
   "diagnostics": {
     "V4_TAKER_STRICT": {
-      "bars": 12057,
-      "liquid_candidates": 119992,
-      "move_below_gate": 119581,
-      "volume_below_gate": 91048,
+      "bars": 12058,
+      "liquid_candidates": 120004,
+      "move_below_gate": 119593,
+      "volume_below_gate": 91055,
       "qualified": 259,
       "queued": 94
     },
     "COST_AWARE": {
-      "bars": 12057,
-      "liquid_candidates": 119992,
-      "move_below_gate": 119493,
-      "volume_below_gate": 89798,
+      "bars": 12058,
+      "liquid_candidates": 120004,
+      "move_below_gate": 119505,
+      "volume_below_gate": 89805,
       "qualified": 312,
       "queued": 119
     },
     "BALANCED_TEST": {
-      "bars": 12057,
-      "liquid_candidates": 119992,
-      "move_below_gate": 117545,
-      "volume_below_gate": 89798,
+      "bars": 12058,
+      "liquid_candidates": 120004,
+      "move_below_gate": 117557,
+      "volume_below_gate": 89805,
       "qualified": 1256,
       "queued": 553
     },
     "LOW_HURDLE_CONTROL": {
-      "bars": 12057,
-      "liquid_candidates": 119992,
-      "move_below_gate": 107352,
-      "volume_below_gate": 88438,
-      "qualified": 4773,
-      "queued": 2103
+      "bars": 12058,
+      "liquid_candidates": 120004,
+      "move_below_gate": 107362,
+      "volume_below_gate": 88444,
+      "qualified": 4775,
+      "queued": 2105
     }
   },
   "horizon_open": [
