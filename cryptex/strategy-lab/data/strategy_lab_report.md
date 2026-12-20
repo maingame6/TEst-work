@@ -2,15 +2,15 @@
 
 **PAPER RESEARCH ONLY. No orders and no changes to the $210 experiment.**
 
-Recorded 9540 symbol-hours, 4308 missing.
+Recorded 9552 symbol-hours, 4308 missing.
 Research-only: 28 signal families x 3 windows = 84 fixed candidates across 12 symbols.
-Closed 13324 hypothetical outcomes; censored 10827.
+Closed 13332 hypothetical outcomes; censored 10827.
 Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 
 | Candidate | Closed | Wins after fees | Mean net % | Stress net % | Holdout |
 |---|---:|---:|---:|---:|---:|
 | adx_uptrend_16 | 189 | 49 | -2.6271 | -3.1128 | 189 |
-| adx_uptrend_32 | 110 | 26 | -1.9792 | -2.4681 | 110 |
+| adx_uptrend_32 | 112 | 26 | -2.0183 | -2.5071 | 112 |
 | adx_uptrend_8 | 238 | 59 | -2.2846 | -2.7719 | 238 |
 | aroon_uptrend_16 | 162 | 29 | -3.3219 | -3.8041 | 162 |
 | aroon_uptrend_32 | 117 | 16 | -2.8107 | -3.2954 | 117 |
@@ -31,13 +31,13 @@ Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 | cci_trend_32 | 135 | 22 | -2.3593 | -2.8463 | 135 |
 | cci_trend_8 | 204 | 39 | -2.3475 | -2.8345 | 204 |
 | cmf_accumulation_16 | 143 | 34 | -1.9105 | -2.3997 | 143 |
-| cmf_accumulation_32 | 78 | 16 | -2.7079 | -3.1932 | 78 |
+| cmf_accumulation_32 | 80 | 16 | -2.7848 | -3.2697 | 80 |
 | cmf_accumulation_8 | 191 | 46 | -2.2453 | -2.7329 | 191 |
 | donchian_breakout_16 | 112 | 20 | -2.5130 | -2.9992 | 112 |
 | donchian_breakout_32 | 79 | 12 | -3.2156 | -3.6983 | 79 |
 | donchian_breakout_8 | 141 | 26 | -2.5261 | -3.0122 | 141 |
 | efficiency_trend_16 | 96 | 13 | -2.9772 | -3.4611 | 96 |
-| efficiency_trend_32 | 30 | 3 | -3.6499 | -4.1305 | 30 |
+| efficiency_trend_32 | 32 | 3 | -3.7395 | -4.2196 | 32 |
 | efficiency_trend_8 | 173 | 40 | -2.0810 | -2.5694 | 173 |
 | ema_trend_16 | 145 | 26 | -2.5765 | -3.0624 | 145 |
 | ema_trend_32 | 100 | 14 | -3.4481 | -3.9296 | 100 |
@@ -54,14 +54,14 @@ Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 | macd_trend_16 | 171 | 32 | -2.3101 | -2.7974 | 171 |
 | macd_trend_32 | 171 | 32 | -2.3101 | -2.7974 | 171 |
 | macd_trend_8 | 171 | 32 | -2.3101 | -2.7974 | 171 |
-| mfi_recovery_16 | 170 | 46 | -2.5767 | -3.0626 | 170 |
+| mfi_recovery_16 | 171 | 46 | -2.5824 | -3.0683 | 171 |
 | mfi_recovery_32 | 129 | 35 | -2.7902 | -3.2750 | 129 |
 | mfi_recovery_8 | 210 | 49 | -2.6808 | -3.1661 | 210 |
 | momentum_16 | 160 | 37 | -2.7851 | -3.2700 | 160 |
 | momentum_32 | 147 | 36 | -1.9140 | -2.4032 | 147 |
 | momentum_8 | 176 | 41 | -2.4095 | -2.8962 | 176 |
 | obv_confirmation_16 | 201 | 45 | -2.5686 | -3.0546 | 201 |
-| obv_confirmation_32 | 175 | 43 | -2.2870 | -2.7744 | 175 |
+| obv_confirmation_32 | 176 | 43 | -2.3114 | -2.7986 | 176 |
 | obv_confirmation_8 | 222 | 51 | -2.3210 | -2.8082 | 222 |
 | roc_acceleration_16 | 189 | 46 | -2.5452 | -3.0313 | 189 |
 | roc_acceleration_32 | 167 | 35 | -2.1142 | -2.6024 | 167 |
