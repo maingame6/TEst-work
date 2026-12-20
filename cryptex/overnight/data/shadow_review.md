@@ -2,7 +2,7 @@
 
 **PAPER ONLY. 11 separate 10-USD shadow accounts; the main 100-USD portfolio is unchanged.**
 
-Generated: 2026-12-20T10:20:45.054960+00:00
+Generated: 2026-12-20T10:25:43.321004+00:00
 
 Portfolio risk: ACTIVE; 5% daily / 15% peak shadow loss guard
 
@@ -10,17 +10,17 @@ Public research feeds reachable: 7 / 8 (failed feeds are not replaced with guess
 
 | Shadow hypothesis | Equity USD | Closed | Wins | Realized USD | Decision |
 | --- | ---: | ---: | ---: | ---: | --- |
-| FLUID_ADVECTION | 9.9503 | 5 | 0 | -0.0497 | HOLD TRX |
+| FLUID_ADVECTION | 9.9503 | 5 | 0 | -0.0497 | HOLD ADA |
 | FLUID_VISCOSITY | 9.9312 | 4 | 0 | -0.0688 | HOLD TRX |
-| GEOMETRIC_DIVERSITY | 9.9370 | 6 | 1 | -0.0630 | HOLD BNB |
+| GEOMETRIC_DIVERSITY | 9.9370 | 6 | 1 | -0.0630 | HOLD ETH |
 | ERROR_CODE_CONSENSUS | 9.9105 | 9 | 1 | -0.0895 | HOLD TRX |
-| GRAPH_COHERENCE | 9.9467 | 7 | 1 | -0.0533 | HOLD BNB |
+| GRAPH_COHERENCE | 9.9467 | 7 | 1 | -0.0533 | HOLD ETH |
 | LATTICE_ANALOG | 10.0000 | 0 | 0 | +0.0000 | HOLD XRP |
-| FREQTRADE_STYLE | 9.9128 | 9 | 1 | -0.0872 | HOLD BNB |
-| QLIB_STYLE | 9.9467 | 7 | 1 | -0.0533 | HOLD BNB |
+| FREQTRADE_STYLE | 9.9128 | 9 | 1 | -0.0872 | HOLD ETH |
+| QLIB_STYLE | 9.9467 | 7 | 1 | -0.0533 | HOLD TRX |
 | HUMMINGBOT_FRICTION | 10.0000 | 0 | 0 | +0.0000 | HOLD |
 | LEAN_EVENT | 9.9242 | 8 | 1 | -0.0758 | HOLD XRP |
-| NAUTILUS_REGIME | 9.9430 | 8 | 1 | -0.0570 | HOLD BNB |
+| NAUTILUS_REGIME | 9.9430 | 8 | 1 | -0.0570 | HOLD XLM |
 
 Full orders: shadow_trades.csv; every decision: shadow_decisions.csv.
 Public RSS headline archive with timestamps: public_research.json.
