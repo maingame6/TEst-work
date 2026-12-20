@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T19:30:52.322571+00:00",
+  "generated_at": "2026-12-20T19:35:53.348366+00:00",
   "session": "2026-12-19",
   "session_start": "2026-12-19T21:00:50.857075+00:00",
   "status": "MORNING_RECORDED",
@@ -97,7 +97,7 @@
       "session_net": 0,
       "holding": null,
       "pending": null,
-      "decision": "HOLD LTC"
+      "decision": "HOLD XLM"
     },
     {
       "name": "GRAPH_COHERENCE",
@@ -110,7 +110,7 @@
       "session_net": 0,
       "holding": null,
       "pending": null,
-      "decision": "HOLD SOL"
+      "decision": "HOLD ETH"
     },
     {
       "name": "QLIB_STYLE",
@@ -123,7 +123,7 @@
       "session_net": 0,
       "holding": null,
       "pending": null,
-      "decision": "HOLD SOL"
+      "decision": "HOLD ETH"
     },
     {
       "name": "NAUTILUS_REGIME",
@@ -149,7 +149,7 @@
       "session_net": 0,
       "holding": null,
       "pending": null,
-      "decision": "HOLD SOL"
+      "decision": "HOLD ETH"
     },
     {
       "name": "FLUID_VISCOSITY",
@@ -162,7 +162,7 @@
       "session_net": 0,
       "holding": null,
       "pending": null,
-      "decision": "HOLD BTC"
+      "decision": "HOLD ETH"
     },
     {
       "name": "LEAN_EVENT",
@@ -175,7 +175,7 @@
       "session_net": 0,
       "holding": null,
       "pending": null,
-      "decision": "HOLD SOL"
+      "decision": "HOLD XRP"
     },
     {
       "name": "FREQTRADE_STYLE",
@@ -188,7 +188,7 @@
       "session_net": 0,
       "holding": null,
       "pending": null,
-      "decision": "HOLD SOL"
+      "decision": "HOLD ETH"
     },
     {
       "name": "ERROR_CODE_CONSENSUS",
@@ -340,8 +340,8 @@
       "symbol": "BCH",
       "since": "2026-12-19T21:00:50.857075+00:00",
       "start": 182.24,
-      "latest": 184.69,
-      "change_pct": 1.3444
+      "latest": 184.4,
+      "change_pct": 1.1853
     },
     {
       "symbol": "LINK",
@@ -354,50 +354,43 @@
       "symbol": "SOL",
       "since": "2026-12-19T21:00:50.857075+00:00",
       "start": 59.86,
-      "latest": 60.31,
-      "change_pct": 0.7518
+      "latest": 60.29,
+      "change_pct": 0.7183
     },
     {
       "symbol": "ADA",
       "since": "2026-12-19T21:00:50.857075+00:00",
       "start": 0.133232,
-      "latest": 0.1339,
-      "change_pct": 0.5014
+      "latest": 0.133799,
+      "change_pct": 0.4256
     },
     {
       "symbol": "LTC",
       "since": "2026-12-19T21:00:50.857075+00:00",
       "start": 43.98,
-      "latest": 44.16,
-      "change_pct": 0.4093
+      "latest": 44.13,
+      "change_pct": 0.3411
     },
     {
       "symbol": "ETH",
       "since": "2026-12-19T21:00:50.857075+00:00",
       "start": 1548.21,
-      "latest": 1551.48,
-      "change_pct": 0.2112
-    },
-    {
-      "symbol": "DOGE",
-      "since": "2026-12-19T21:00:50.857075+00:00",
-      "start": 0.0495816,
-      "latest": 0.0496796,
-      "change_pct": 0.1977
+      "latest": 1550.7,
+      "change_pct": 0.1608
     },
     {
       "symbol": "BNB",
       "since": "2026-12-19T21:00:50.857075+00:00",
       "start": 452.32,
-      "latest": 452.93,
-      "change_pct": 0.1349
+      "latest": 452.79,
+      "change_pct": 0.1039
     },
     {
-      "symbol": "DOT",
+      "symbol": "DOGE",
       "since": "2026-12-19T21:00:50.857075+00:00",
-      "start": 0.5907,
-      "latest": 0.5908,
-      "change_pct": 0.0169
+      "start": 0.0495816,
+      "latest": 0.0496246,
+      "change_pct": 0.0867
     },
     {
       "symbol": "BONK",
@@ -407,25 +400,25 @@
       "change_pct": -0.0987
     },
     {
+      "symbol": "DOT",
+      "since": "2026-12-19T21:00:50.857075+00:00",
+      "start": 0.5907,
+      "latest": 0.5899,
+      "change_pct": -0.1354
+    },
+    {
       "symbol": "AAVE",
       "since": "2026-12-19T21:00:50.857075+00:00",
       "start": 95.65,
-      "latest": 95.49,
-      "change_pct": -0.1673
+      "latest": 95.46,
+      "change_pct": -0.1986
     },
     {
       "symbol": "XRP",
       "since": "2026-12-19T21:00:50.857075+00:00",
       "start": 0.78939,
-      "latest": 0.78778,
-      "change_pct": -0.204
-    },
-    {
-      "symbol": "BTC",
-      "since": "2026-12-19T21:00:50.857075+00:00",
-      "start": 46954.3,
-      "latest": 46851.2,
-      "change_pct": -0.2196
+      "latest": 0.78729,
+      "change_pct": -0.266
     },
     {
       "symbol": "UNI",
@@ -435,6 +428,13 @@
       "change_pct": -0.3034
     },
     {
+      "symbol": "BTC",
+      "since": "2026-12-19T21:00:50.857075+00:00",
+      "start": 46954.3,
+      "latest": 46801.9,
+      "change_pct": -0.3246
+    },
+    {
       "symbol": "TON",
       "since": "2026-12-19T21:00:50.857075+00:00",
       "start": 0.766,
@@ -442,60 +442,53 @@
       "change_pct": -0.3916
     },
     {
-      "symbol": "XLM",
-      "since": "2026-12-19T21:00:50.857075+00:00",
-      "start": 0.118526,
-      "latest": 0.117918,
-      "change_pct": -0.513
-    },
-    {
       "symbol": "TRX",
       "since": "2026-12-19T21:00:50.857075+00:00",
       "start": 0.283162,
-      "latest": 0.281297,
-      "change_pct": -0.6586
+      "latest": 0.281524,
+      "change_pct": -0.5785
+    },
+    {
+      "symbol": "XLM",
+      "since": "2026-12-19T21:00:50.857075+00:00",
+      "start": 0.118526,
+      "latest": 0.117809,
+      "change_pct": -0.6049
     },
     {
       "symbol": "FLOKI",
       "since": "2026-12-19T21:00:50.857075+00:00",
       "start": 1.611e-05,
-      "latest": 1.597e-05,
-      "change_pct": -0.869
+      "latest": 1.592e-05,
+      "change_pct": -1.1794
     },
     {
       "symbol": "PEPE",
       "since": "2026-12-19T21:00:50.857075+00:00",
       "start": 4.123e-06,
-      "latest": 4.081e-06,
-      "change_pct": -1.0187
-    },
-    {
-      "symbol": "SUI",
-      "since": "2026-12-19T21:00:50.857075+00:00",
-      "start": 0.6014,
-      "latest": 0.5943,
-      "change_pct": -1.1806
+      "latest": 4.074e-06,
+      "change_pct": -1.1885
     },
     {
       "symbol": "AVAX",
       "since": "2026-12-19T21:00:50.857075+00:00",
       "start": 6.113,
-      "latest": 6.037,
-      "change_pct": -1.2433
+      "latest": 6.038,
+      "change_pct": -1.2269
+    },
+    {
+      "symbol": "SUI",
+      "since": "2026-12-19T21:00:50.857075+00:00",
+      "start": 0.6014,
+      "latest": 0.594,
+      "change_pct": -1.2305
     },
     {
       "symbol": "SHIB",
       "since": "2026-12-19T21:00:50.857075+00:00",
       "start": 3.271e-06,
-      "latest": 3.225e-06,
-      "change_pct": -1.4063
-    },
-    {
-      "symbol": "NEAR",
-      "since": "2026-12-19T21:00:50.857075+00:00",
-      "start": 2.3845,
-      "latest": 2.3499,
-      "change_pct": -1.451
+      "latest": 3.224e-06,
+      "change_pct": -1.4369
     },
     {
       "symbol": "WIF",
@@ -503,10 +496,17 @@
       "start": 0.1189,
       "latest": 0.1171,
       "change_pct": -1.5139
+    },
+    {
+      "symbol": "NEAR",
+      "since": "2026-12-19T21:00:50.857075+00:00",
+      "start": 2.3845,
+      "latest": 2.347,
+      "change_pct": -1.5727
     }
   ],
   "equity_curve": {
-    "samples": 260,
+    "samples": 261,
     "low": 194.194439,
     "high": 194.194439,
     "observed_drawdown_pct": 0.0,
@@ -518,33 +518,33 @@
       "status": "PAPER_ONLY",
       "started_at": "2026-10-30T22:21:37.361980+00:00",
       "entry_mid": 76586.0,
-      "current_mid": 46851.2,
+      "current_mid": 46801.9,
       "start": 10.0,
-      "equity": 6.029212,
-      "pnl": -3.970788,
-      "return_pct": -39.7079,
+      "equity": 6.022868,
+      "pnl": -3.977132,
+      "return_pct": -39.7713,
       "holding": "buy-and-hold; hypothetical sale costs included"
     },
     "ETH": {
       "status": "PAPER_ONLY",
       "started_at": "2026-10-30T22:21:37.361980+00:00",
       "entry_mid": 2230.44,
-      "current_mid": 1551.48,
+      "current_mid": 1550.7,
       "start": 10.0,
-      "equity": 6.855591,
-      "pnl": -3.144409,
-      "return_pct": -31.4441,
+      "equity": 6.852144,
+      "pnl": -3.147856,
+      "return_pct": -31.4786,
       "holding": "buy-and-hold; hypothetical sale costs included"
     },
     "SOL": {
       "status": "PAPER_ONLY",
       "started_at": "2026-10-30T22:21:37.361980+00:00",
       "entry_mid": 95.3,
-      "current_mid": 60.31,
+      "current_mid": 60.29,
       "start": 10.0,
-      "equity": 6.237143,
-      "pnl": -3.762857,
-      "return_pct": -37.6286,
+      "equity": 6.235074,
+      "pnl": -3.764926,
+      "return_pct": -37.6493,
       "holding": "buy-and-hold; hypothetical sale costs included"
     }
   },
@@ -892,7 +892,7 @@
     "observed": 71,
     "confirmed": 71,
     "polled_at": "2026-12-20T18:45:49.187742+00:00",
-    "age_minutes": 45.05,
+    "age_minutes": 50.07,
     "sectors": {
       "Majors": {
         "requested": 14,
@@ -1340,16 +1340,86 @@
     "newly_tradable_pairs": 0
   },
   "news": {
-    "last_polled": "2026-12-20T18:34:30.540441+00:00",
+    "last_polled": "2026-12-20T19:35:48.004318+00:00",
     "sources_up": 7,
     "total_sources": 8,
-    "new_items": 102,
+    "new_items": 112,
     "weak_sentiment": {
-      "NEUTRAL": 89,
+      "NEUTRAL": 99,
       "POSITIVE": 4,
       "NEGATIVE": 9
     },
     "top_items": [
+      {
+        "title": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
+        "url": "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "COINTELEGRAPH",
+        "at": "2026-12-20T19:35:48.004318+00:00",
+        "weak_label": "NEUTRAL"
+      },
+      {
+        "title": "Bitcoin developers publish revised ‘Waystone’ quantum upgrade proposal following community pushback",
+        "url": "https://www.theblock.co/news/ecosystems/2026-12-17-bitcoin-developers-revise-post-quantum-upgrade-proposal-456053",
+        "source": "THE_BLOCK",
+        "at": "2026-12-20T19:35:48.004318+00:00",
+        "weak_label": "NEUTRAL"
+      },
+      {
+        "title": "‘No longer just a crypto company’: Coinbase CEO Brian Armstrong declares agentic finance as new strategy focus",
+        "url": "https://www.theblock.co/news/business/2026-12-17-coinbase-ceo-brian-armstrong-declares-agentic-finance-456043",
+        "source": "THE_BLOCK",
+        "at": "2026-12-20T19:35:48.004318+00:00",
+        "weak_label": "NEUTRAL"
+      },
+      {
+        "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
+        "source": "FED_MACRO",
+        "at": "2026-12-20T19:35:48.004318+00:00",
+        "weak_label": "NEUTRAL"
+      },
+      {
+        "title": "SEC Proposes Amendments to Reduce Burdens and Streamline Reporting of Securities Loans, Short Positions",
+        "url": "https://www.sec.gov/newsroom/press-releases/2026-131-sec-proposes-amendments-reduce-burdens-streamline-reporting-securities-loans-short-positions",
+        "source": "SEC_REGULATORY",
+        "at": "2026-12-20T19:35:48.004318+00:00",
+        "weak_label": "NEUTRAL"
+      },
+      {
+        "title": "SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets",
+        "url": "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets",
+        "source": "SEC_REGULATORY",
+        "at": "2026-12-20T19:35:48.004318+00:00",
+        "weak_label": "NEUTRAL"
+      },
+      {
+        "title": "Bitcoin’s Weekly Chart Looks Like 2022 Again. What Happened to BTC Afterwards? - 24/7 Wall St.",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPUXBHcDg4Q3J6emtDYTgwZFNqSzZILW9NSlpKbjd3VUQ4SnlEcF9vZGxyekZURmliU0lWN3dhRWIydzRCLTZZQzBaOGVreV80VldxRjhDU1NuaEE4TGpkTG9kdmNmTmxfeEdsbi1QVWtqdkcwTzFpbTYzSHNUYjlzem5Od0RqMXliT2pvcmItVG1WTm4zT2dEQ3VCbS04Q3R5M3JFdVFKTl9TbmhpVnM2UFhRNHZjSG40djlWMUV3V096VGp2UHdPQVo3WDhpeUk?oc=5",
+        "source": "SEARCH_RADAR",
+        "at": "2026-12-20T19:35:48.004318+00:00",
+        "weak_label": "NEUTRAL"
+      },
+      {
+        "title": "Bitcoin at $47,500 in December? Polymarket Odds Jump 17 Points to 79% After $313M Short Squeeze - shattered.io",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE85NVNiQm1kY0tBbUdtUWNjSVR2TEplSGFiNXdtNjVqQWhQbEx2SWFSWTdCYmZ3RUF3THpwQ0oxb1FOYVZDUkxVdVhlZjNpcG9mRHpBMFVCbG5VSmQzZU5XbWlab0oyRllHYWZqc05SZkJ0ZXA3UmYtelVEb3Y3UQ?oc=5",
+        "source": "SEARCH_RADAR",
+        "at": "2026-12-20T19:35:48.004318+00:00",
+        "weak_label": "NEUTRAL"
+      },
+      {
+        "title": "Davos 2027 crypto macro outlook for Bitcoin and Gold - FXStreet",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWExJWmM0ZnY3RlFoQmVFX3lkaXhXUHNsZHJWZDdDSkkxak5NczFlN1ZIajJIMzdvLXJoTklzUEs1Z1BEbHNnYmtaVl90QVFNZkhwdjQxTTNYRFZDUXdMdTJRYWJEck1PMThRR1gwMnlKeDF5dm1sU19XT0x4ZW12Y3doM20tMTFZMFRxWmItVkh2T2x2QkxBUGlUb3JSdjQ3?oc=5",
+        "source": "SEARCH_RADAR",
+        "at": "2026-12-20T19:35:48.004318+00:00",
+        "weak_label": "NEUTRAL"
+      },
+      {
+        "title": "BitGo Beats Coinbase, Keeper of BlackRock's Bitcoin, by 0.8 Points - Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPejNRV0RQdy1BcDZKRERjSHgxdkloR2pmT01QejhqRjJ3RGs1M2pFeGExT1lIeVJSUGFvQTIxZ1pzOFlvdV9xRldvT1ZyUmVXTm1kSDNJWXRJTUpiX0lDQldEZUlIMy1hS3pjYzRMZEphdkI4YTdCZFdFSnRIS3RDVGNSOFFyMjE5V3dKMUFzWVZNUUJnblpyS0lXRDFrWWJOZmZhelhB?oc=5",
+        "source": "SEARCH_RADAR",
+        "at": "2026-12-20T19:35:48.004318+00:00",
+        "weak_label": "NEUTRAL"
+      },
       {
         "title": "Bitcoin developers clash over Hashstone quantum upgrade as Waystone co-author warns of ‘systemic risk’",
         "url": "https://www.theblock.co/news/ecosystems/2026-12-20-bitcoin-developers-clash-over-hashstone-quantum-upgrade-as-waystone-co-author-warns-of-systemic-risk-456236",
@@ -1363,76 +1433,6 @@
         "source": "SEARCH_RADAR",
         "at": "2026-12-20T18:34:30.540441+00:00",
         "weak_label": "NEUTRAL"
-      },
-      {
-        "title": "What Could $10,000 in Ethereum Be Worth by 2030? - Yahoo Finance",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeEw0enV0S2ZRZGRXX0ZEQ0QtVEJYRXJsbHNKbWV5T1RnM2lfZXg5bG5GOVpWZmVkSnVhOWhmcl9TMkt5Z2daZDFEUjFaY0JDX0IwYW9Xd2dONXRBVUk3blh3MUp5cnM2ODhxRVZKMlAzb1BVdEhBS1hYVUdwRnJ3clN3OHBzWkVqdHkwdFBNWEt1T1VrQ2xj?oc=5",
-        "source": "SEARCH_RADAR",
-        "at": "2026-12-20T18:34:30.540441+00:00",
-        "weak_label": "NEUTRAL"
-      },
-      {
-        "title": "Justin Sun: \"trypoly\" on Polymarket (0x176F...d0a132, Ethereum) - Arkham",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQzF1eExxbW9XeC1KRWhrS3VuOEpUVktrN0pBWUhOOHk3cXp5cDlXaGs1UFRNNDVPQmJqdHJTM0syY3dvd2ItcnRNNVVGbHlycXRQTXFGUXV2OE5DS3h6UzZyZ1JSUzExbzgtYnlvaUlKMzZUdF82SEVOQnFHN0MxeHNn?oc=5",
-        "source": "SEARCH_RADAR",
-        "at": "2026-12-20T18:34:30.540441+00:00",
-        "weak_label": "NEUTRAL"
-      },
-      {
-        "title": "When can France’s tax rules block a Bitcoin withdrawal? - CryptoSlate",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPY2RWa1JseTBqLVROV1FXUk1oNW9vQVBDYzZMakRSY05yTEE0ci1MZ1NfdFc3cHAtZnVPSjBDOGpqM01RWllvNkg3NmpJZlVGN0pHeDA0YmhiaEEwdUZ0THY5c21vcExFUzJmUXJfSXExWnNwQlVyNWJBZm9zN3RFVHBvd21fcGxsODgtUFN3?oc=5",
-        "source": "SEARCH_RADAR",
-        "at": "2026-12-20T18:34:30.540441+00:00",
-        "weak_label": "NEUTRAL"
-      },
-      {
-        "title": "Bitcoin developers clash over Hashstone quantum upgrade as Waystone co-author warns of 'systemic risk' - The Block",
-        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOWmdQMkZkU0pnT3pNT1lIOElLTVR2eGVpLW5qVm5wZ18tZ0tkR0J5Y01nSlpJMGJNYkdwb1ZxenF4VHZ0SHNhZmM4UkNrYTF2THFWNG1fQWNrRDZIWGxJWGt1ZE5fNXZjLUNVdmxWMW9kOU5DS0tUTG1FT1FNblBXd3FmcXNTSWJBS1poRFhGTHNlaEx3UFo5VUR5S1hRSzlIZlpsOFVza0ZMbFNzR3pGMF9uUUN3SWMzaG53aDg4QXViYU1PUW1OblVvVngtNm4zZDhqSkVnYWstUURoZ3dsOFdKY3BZS1NJQnlFNXFXSQ?oc=5",
-        "source": "SEARCH_RADAR",
-        "at": "2026-12-20T18:34:30.540441+00:00",
-        "weak_label": "NEUTRAL"
-      },
-      {
-        "title": "Strategy Admits It Sold Too Much Preferred Stock to Buy Bitcoin. Does That Put Its Bitcoin Treasury at Risk? - The Globe and Mail",
-        "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPN1RlYWw0TEhVWkJwcDVnVFdNQ2E4b29saElGdEpYUWF4WGZXdGtnLU1jQ201c2swUDJKT0ZpOE84cktmcE1NWmhHSzRaN09QcE1IWGJxY21ORFJPM2FmZ05CQ3VwaXJtaXVhRmJ6cFFQSmlVdm5hZUxGWkFKTWx2c3FEY0dxNFJvam1URGctMzdtMTluYkVtMjg2V2RiOExFQTZmdVR6VjZIQzY0Qi1PQ1hBbWYwV0dFNU16RUtteTVMZFRUSFV6bHNIYUl4eW1MbUlpazNvbDhjMDJYN04ybEdPODhsZ1liUE5NUk12TWlFcGU1REt6OW81cXFrY2Z1bGdDRE11ME91Q3VvMVZxSWdTTGRZWV96TWUw?oc=5",
-        "source": "SEARCH_RADAR",
-        "at": "2026-12-20T18:34:30.540441+00:00",
-        "weak_label": "NEUTRAL"
-      },
-      {
-        "title": "Bitcoin Faces Two Major Options Expiries Over Christmas. Could Volatility Return? - Yahoo Finance",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQTBmdVBFODF4UExhZ3lJbzR3OFpxUHpheWRLNmxoejFaLWpqYi13ZkMwZkZFZzVyQkRGM3p5WFNYamstRDllUTBOc1BKc1BnUnBJSFVOUzk5OU9LazRPcGV6NmhRVlFyeV9GQ2lsbUhiSmVWOVFhSkxYTTVodzAxMzg2ZG83Y2x6S2lyYTBiNGowSVFuTkhnVGk1Y0Y?oc=5",
-        "source": "SEARCH_RADAR",
-        "at": "2026-12-20T18:34:30.540441+00:00",
-        "weak_label": "NEUTRAL"
-      },
-      {
-        "title": "North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Asia Express",
-        "url": "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "COINTELEGRAPH",
-        "at": "2026-12-20T16:20:21.621836+00:00",
-        "weak_label": "NEUTRAL"
-      },
-      {
-        "title": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
-        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
-        "source": "FED_MACRO",
-        "at": "2026-12-20T16:20:21.621836+00:00",
-        "weak_label": "NEUTRAL"
-      },
-      {
-        "title": "SEC Charges 26 Individuals and 8 Foreign and U.S.-based Entities in Ongoing Cross-Border Effort to Protect American Investors and Markets",
-        "url": "https://www.sec.gov/newsroom/press-releases/2026-125-sec-charges-26-individuals-8-foreign-us-based-entities-ongoing-cross-border-effort-protect-american",
-        "source": "SEC_REGULATORY",
-        "at": "2026-12-20T16:20:21.621836+00:00",
-        "weak_label": "NEUTRAL"
-      },
-      {
-        "title": "SEC Charges Nasdaq for Failure to Comply With Listing Rule in Its Review of Microcap IPO Applications",
-        "url": "https://www.sec.gov/newsroom/press-releases/2026-122-sec-charges-nasdaq-failure-comply-listing-rule-its-review-microcap-ipo-applications",
-        "source": "SEC_REGULATORY",
-        "at": "2026-12-20T16:20:21.621836+00:00",
-        "weak_label": "NEUTRAL"
       }
     ],
     "feed_errors": [
@@ -1443,62 +1443,62 @@
     "rule_based_review_capacity": 640,
     "latest": {
       "GAMBLER": {
-        "support": 19,
-        "opposition": 7,
-        "vetoes": 0,
+        "support": 15,
+        "opposition": 11,
+        "vetoes": 1,
         "action": "HOLD"
       },
       "HOUSE": {
-        "support": 6,
-        "opposition": 20,
-        "vetoes": 0,
+        "support": 9,
+        "opposition": 17,
+        "vetoes": 1,
         "action": "HOLD"
       },
       "SPY": {
-        "support": 21,
-        "opposition": 8,
+        "support": 19,
+        "opposition": 10,
         "vetoes": 0,
         "action": "HOLD"
       },
       "MEME HUNTER": {
-        "support": 22,
-        "opposition": 6,
+        "support": 14,
+        "opposition": 12,
         "vetoes": 1,
         "action": "HOLD"
       },
       "BREAKOUT": {
-        "support": 19,
-        "opposition": 7,
-        "vetoes": 0,
+        "support": 15,
+        "opposition": 11,
+        "vetoes": 1,
         "action": "HOLD"
       },
       "CONTRARIAN": {
-        "support": 6,
-        "opposition": 20,
-        "vetoes": 0,
+        "support": 9,
+        "opposition": 17,
+        "vetoes": 1,
         "action": "HOLD"
       },
       "ROTATOR": {
-        "support": 19,
-        "opposition": 7,
-        "vetoes": 0,
+        "support": 15,
+        "opposition": 11,
+        "vetoes": 1,
         "action": "HOLD"
       },
       "VORTEX": {
-        "support": 19,
-        "opposition": 7,
-        "vetoes": 0,
+        "support": 15,
+        "opposition": 11,
+        "vetoes": 1,
         "action": "HOLD"
       },
       "FRACTAL": {
-        "support": 19,
-        "opposition": 7,
-        "vetoes": 0,
+        "support": 15,
+        "opposition": 11,
+        "vetoes": 1,
         "action": "HOLD"
       },
       "SHOCKWAVE": {
-        "support": 22,
-        "opposition": 6,
+        "support": 14,
+        "opposition": 12,
         "vetoes": 1,
         "action": "HOLD"
       }
@@ -1512,7 +1512,7 @@
   "health": {
     "trigger": "workflow_dispatch",
     "cron_verified": true,
-    "run_id": "50669857956",
+    "run_id": "50670419321",
     "data": {
       "main_stale": false,
       "research_stale": false,
