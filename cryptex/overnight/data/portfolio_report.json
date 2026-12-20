@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20T23:30:51.816813+00:00",
-  "local_time": "2026-12-20T23:30:51.816813+00:00",
+  "generated_at": "2026-12-20T23:35:48.625418+00:00",
+  "local_time": "2026-12-20T23:35:48.625418+00:00",
   "mode": "PAPER_ONLY",
   "real_money": false,
   "initial": 210.0,
@@ -231,7 +231,7 @@
       "wins": 0,
       "position": null,
       "pending": null,
-      "last_decision": "HOLD TRX",
+      "last_decision": "HOLD LTC",
       "missing_quote": false
     },
     {
@@ -285,7 +285,7 @@
       "wins": 1,
       "position": null,
       "pending": null,
-      "last_decision": "HOLD BTC",
+      "last_decision": "HOLD XLM",
       "missing_quote": false
     },
     {
@@ -321,7 +321,7 @@
       "wins": 0,
       "position": null,
       "pending": null,
-      "last_decision": "HOLD XRP",
+      "last_decision": "HOLD XLM",
       "missing_quote": false
     },
     {
@@ -393,7 +393,7 @@
       "wins": 1,
       "position": null,
       "pending": null,
-      "last_decision": "HOLD PEPE",
+      "last_decision": "HOLD LTC",
       "missing_quote": false
     },
     {
@@ -411,7 +411,7 @@
       "wins": 1,
       "position": null,
       "pending": null,
-      "last_decision": "HOLD BTC",
+      "last_decision": "HOLD LTC",
       "missing_quote": false
     }
   ],
@@ -423,8 +423,8 @@
     "main_status": "HEALTHY: paper trading on completed Kraken candles",
     "research_status": "OK"
   },
-  "last_candle_main": 1797809100,
-  "last_candle_research": 1797809100,
+  "last_candle_main": 1797809400,
+  "last_candle_research": 1797809400,
   "total_open": 0,
   "total_queued": 0,
   "total_completed": 200,
@@ -464,7 +464,7 @@
   "actual_trigger_event": "workflow_dispatch",
   "schedule_confirmed": true,
   "last_schedule_run": "2026-12-20T20:39:49.819793+00:00",
-  "github_run_id": "50694988326",
+  "github_run_id": "50695510476",
   "valuation_note": "Simulated paper equity at closed-candle prices including hypothetical future sell fee and slippage, NOT an executable quote.",
   "overnight": {
     "date": "2026-12-20",
@@ -475,7 +475,7 @@
       "fills": 400
     },
     "morning": null,
-    "comparison_at": "2026-12-20T23:30:51.816813+00:00",
+    "comparison_at": "2026-12-20T23:35:48.625418+00:00",
     "change": 0.0,
     "fills_since_start": 0
   },
@@ -488,22 +488,22 @@
         "status": "PAPER_ONLY",
         "started_at": "2026-10-30T22:21:37.361980+00:00",
         "entry_mid": 76586.0,
-        "current_mid": 46301.9,
+        "current_mid": 46267.4,
         "start": 10.0,
-        "equity": 5.958524,
-        "pnl": -4.041476,
-        "return_pct": -40.4148,
+        "equity": 5.954084,
+        "pnl": -4.045916,
+        "return_pct": -40.4592,
         "holding": "buy-and-hold; hypothetical sale costs included"
       },
       "ETH": {
         "status": "PAPER_ONLY",
         "started_at": "2026-10-30T22:21:37.361980+00:00",
         "entry_mid": 2230.44,
-        "current_mid": 1536.5,
+        "current_mid": 1535.18,
         "start": 10.0,
-        "equity": 6.789398,
-        "pnl": -3.210602,
-        "return_pct": -32.106,
+        "equity": 6.783565,
+        "pnl": -3.216435,
+        "return_pct": -32.1643,
         "holding": "buy-and-hold; hypothetical sale costs included"
       },
       "SOL": {
@@ -534,13 +534,13 @@
       "ETH",
       "SOL"
     ],
-    "candle_utc": 1797809100,
-    "at": "2026-12-20T23:30:51.816813+00:00",
-    "balance": 18.875441,
-    "pnl": -11.124559,
+    "candle_utc": 1797809400,
+    "at": "2026-12-20T23:35:48.625418+00:00",
+    "balance": 18.865168,
+    "pnl": -11.134832,
     "coins": {
-      "BTC": 5.958524,
-      "ETH": 6.789398,
+      "BTC": 5.954084,
+      "ETH": 6.783565,
       "SOL": 6.127519
     },
     "entries": {
@@ -548,8 +548,8 @@
       "ETH": "2026-10-30T22:21:37.361980+00:00",
       "SOL": "2026-10-30T22:21:37.361980+00:00"
     },
-    "observations": 12193,
-    "last_move_usd": -0.01726
+    "observations": 12194,
+    "last_move_usd": -0.010273
   },
   "pilot_evidence": {
     "mode": "PAPER_ONLY",
