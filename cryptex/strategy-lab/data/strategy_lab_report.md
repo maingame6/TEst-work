@@ -2,9 +2,9 @@
 
 **PAPER RESEARCH ONLY. No orders and no changes to the $210 experiment.**
 
-Recorded 9348 symbol-hours, 4308 missing.
+Recorded 9360 symbol-hours, 4308 missing.
 Research-only: 28 signal families x 3 windows = 84 fixed candidates across 12 symbols.
-Closed 13160 hypothetical outcomes; censored 10827.
+Closed 13163 hypothetical outcomes; censored 10827.
 Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 
 | Candidate | Closed | Wins after fees | Mean net % | Stress net % | Holdout |
@@ -30,13 +30,13 @@ Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 | cci_trend_16 | 172 | 35 | -2.8247 | -3.3094 | 172 |
 | cci_trend_32 | 135 | 22 | -2.3593 | -2.8463 | 135 |
 | cci_trend_8 | 204 | 39 | -2.3475 | -2.8345 | 204 |
-| cmf_accumulation_16 | 141 | 34 | -1.8805 | -2.3699 | 141 |
-| cmf_accumulation_32 | 73 | 16 | -2.6502 | -3.1357 | 73 |
+| cmf_accumulation_16 | 142 | 34 | -1.9001 | -2.3894 | 142 |
+| cmf_accumulation_32 | 74 | 16 | -2.6530 | -3.1386 | 74 |
 | cmf_accumulation_8 | 191 | 46 | -2.2453 | -2.7329 | 191 |
 | donchian_breakout_16 | 112 | 20 | -2.5130 | -2.9992 | 112 |
 | donchian_breakout_32 | 79 | 12 | -3.2156 | -3.6983 | 79 |
 | donchian_breakout_8 | 141 | 26 | -2.5261 | -3.0122 | 141 |
-| efficiency_trend_16 | 95 | 13 | -2.9714 | -3.4553 | 95 |
+| efficiency_trend_16 | 96 | 13 | -2.9772 | -3.4611 | 96 |
 | efficiency_trend_32 | 26 | 3 | -3.7714 | -4.2513 | 26 |
 | efficiency_trend_8 | 173 | 40 | -2.0810 | -2.5694 | 173 |
 | ema_trend_16 | 145 | 26 | -2.5765 | -3.0624 | 145 |
