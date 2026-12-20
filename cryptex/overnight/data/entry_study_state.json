@@ -1,18 +1,20 @@
 {
   "schema": 2,
   "mode": "PAPER_ONLY",
-  "last_ts": 1797774000,
+  "last_ts": 1797774300,
   "first_ts": 1793488500,
-  "observed_candles": 12590,
-  "signals": [
+  "observed_candles": 12591,
+  "signals": [],
+  "open": [
     {
       "gate": "LOW_HURDLE_CONTROL",
       "symbol": "UNI",
       "signal_ts": 1797774000,
-      "observed_move": 0.00806487
+      "entry_ts": 1797774300,
+      "entry_mid": 4.6084,
+      "exit_ts": 1797776100
     }
   ],
-  "open": [],
   "trades": [
     {
       "gate": "LOW_HURDLE_CONTROL",
@@ -20819,34 +20821,34 @@
   "censored_exits": 52,
   "diagnostics": {
     "V4_TAKER_STRICT": {
-      "bars": 12478,
-      "liquid_candidates": 123452,
-      "move_below_gate": 123041,
-      "volume_below_gate": 93645,
+      "bars": 12479,
+      "liquid_candidates": 123466,
+      "move_below_gate": 123055,
+      "volume_below_gate": 93657,
       "qualified": 259,
       "queued": 94
     },
     "COST_AWARE": {
-      "bars": 12478,
-      "liquid_candidates": 123452,
-      "move_below_gate": 122953,
-      "volume_below_gate": 92359,
+      "bars": 12479,
+      "liquid_candidates": 123466,
+      "move_below_gate": 122967,
+      "volume_below_gate": 92371,
       "qualified": 312,
       "queued": 119
     },
     "BALANCED_TEST": {
-      "bars": 12478,
-      "liquid_candidates": 123452,
-      "move_below_gate": 120985,
-      "volume_below_gate": 92359,
+      "bars": 12479,
+      "liquid_candidates": 123466,
+      "move_below_gate": 120999,
+      "volume_below_gate": 92371,
       "qualified": 1271,
       "queued": 559
     },
     "LOW_HURDLE_CONTROL": {
-      "bars": 12478,
-      "liquid_candidates": 123452,
-      "move_below_gate": 110679,
-      "volume_below_gate": 90975,
+      "bars": 12479,
+      "liquid_candidates": 123466,
+      "move_below_gate": 110691,
+      "volume_below_gate": 90987,
       "qualified": 4843,
       "queued": 2148
     }
@@ -21026,6 +21028,22 @@
       "signal_ts": 1797771900,
       "entry_ts": 1797772200,
       "entry_mid": 1566.85,
+      "hold_bars": 288
+    },
+    {
+      "gate": "LOW_HURDLE_CONTROL",
+      "symbol": "UNI",
+      "signal_ts": 1797774000,
+      "entry_ts": 1797774300,
+      "entry_mid": 4.6084,
+      "hold_bars": 48
+    },
+    {
+      "gate": "LOW_HURDLE_CONTROL",
+      "symbol": "UNI",
+      "signal_ts": 1797774000,
+      "entry_ts": 1797774300,
+      "entry_mid": 4.6084,
       "hold_bars": 288
     }
   ],
