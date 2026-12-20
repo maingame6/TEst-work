@@ -2,13 +2,13 @@
 
 **These are historic, per-venue 5-minute candle evaluations; no real orders and no changes to the original $210 PAPER ledger.**
 
-Last batch: 2026-12-20T20:46:06.949773+00:00; scanning cycles: 237.
+Last batch: 2026-12-20T22:20:03.047289+00:00; scanning cycles: 238.
 Discovered: 4244 distinct venue/pair listings.
 Selected in scan batches: **4244**.
 Checked against exchange metadata: **4244**.
 Real 5m OHLCV requests attempted: **4244**.
 Validated recent closed-candle histories: **4173**.
-Venue/pairs producing historical strategy samples: **256**.
+Venue/pairs producing historical strategy samples: **255**.
 
 | Venue | Discovered | Attempted | Valid OHLCV | Last attempts failed |
 |---|---:|---:|---:|---:|
@@ -22,7 +22,7 @@ Venue/pairs producing historical strategy samples: **256**.
 |---|---:|---:|---:|---:|
 | momentum_05 | 472 | 47 | 140 | -2.40735% |
 | cost_aware_momentum | 147 | 34 | 22 | -1.95954% |
-| breakout | 474 | 41 | 155 | -2.26030% |
+| breakout | 468 | 41 | 155 | -2.26555% |
 | dip_recovery | 144 | 26 | 49 | -1.74196% |
 
 **Fees:** each venue's rate and source/status is machine-readable in wide_scan_report.json. All entries and exits subtract fees AND slippage each way.
