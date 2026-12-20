@@ -2,9 +2,9 @@
 
 **PAPER RESEARCH ONLY. No orders and no changes to the $210 experiment.**
 
-Recorded 9264 symbol-hours, 4308 missing.
+Recorded 9276 symbol-hours, 4308 missing.
 Research-only: 28 signal families x 3 windows = 84 fixed candidates across 12 symbols.
-Closed 13001 hypothetical outcomes; censored 10827.
+Closed 13009 hypothetical outcomes; censored 10827.
 Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 
 | Candidate | Closed | Wins after fees | Mean net % | Stress net % | Holdout |
@@ -13,7 +13,7 @@ Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 | adx_uptrend_32 | 107 | 26 | -1.9890 | -2.4778 | 107 |
 | adx_uptrend_8 | 238 | 59 | -2.2846 | -2.7719 | 238 |
 | aroon_uptrend_16 | 151 | 27 | -3.4568 | -3.9383 | 151 |
-| aroon_uptrend_32 | 106 | 15 | -2.7742 | -3.2591 | 106 |
+| aroon_uptrend_32 | 107 | 16 | -2.7383 | -3.2234 | 107 |
 | aroon_uptrend_8 | 199 | 45 | -2.2523 | -2.7399 | 199 |
 | atr_pullback_16 | 219 | 50 | -2.9687 | -3.4527 | 219 |
 | atr_pullback_32 | 208 | 53 | -2.8206 | -3.3053 | 208 |
@@ -27,10 +27,10 @@ Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 | cci_rebound_16 | 205 | 45 | -2.9520 | -3.4361 | 205 |
 | cci_rebound_32 | 171 | 38 | -2.8276 | -3.3123 | 171 |
 | cci_rebound_8 | 210 | 37 | -3.0854 | -3.5688 | 210 |
-| cci_trend_16 | 171 | 34 | -2.8420 | -3.3266 | 171 |
+| cci_trend_16 | 172 | 35 | -2.8247 | -3.3094 | 172 |
 | cci_trend_32 | 130 | 22 | -2.3417 | -2.8287 | 130 |
-| cci_trend_8 | 200 | 38 | -2.3643 | -2.8513 | 200 |
-| cmf_accumulation_16 | 138 | 34 | -1.8779 | -2.3673 | 138 |
+| cci_trend_8 | 201 | 39 | -2.3519 | -2.8389 | 201 |
+| cmf_accumulation_16 | 139 | 34 | -1.8697 | -2.3591 | 139 |
 | cmf_accumulation_32 | 72 | 16 | -2.6402 | -3.1258 | 72 |
 | cmf_accumulation_8 | 190 | 46 | -2.2366 | -2.7242 | 190 |
 | donchian_breakout_16 | 109 | 20 | -2.4779 | -2.9643 | 109 |
@@ -71,7 +71,7 @@ Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 | rsi_rebound_8 | 202 | 41 | -3.2448 | -3.7274 | 202 |
 | rsi_trend_16 | 202 | 45 | -2.6611 | -3.1466 | 202 |
 | rsi_trend_32 | 165 | 36 | -2.2062 | -2.6939 | 165 |
-| rsi_trend_8 | 206 | 45 | -2.2232 | -2.7109 | 206 |
+| rsi_trend_8 | 210 | 47 | -2.1823 | -2.6702 | 210 |
 | sma_trend_16 | 155 | 21 | -2.6009 | -3.0867 | 155 |
 | sma_trend_32 | 105 | 15 | -3.0175 | -3.5012 | 105 |
 | sma_trend_8 | 187 | 47 | -2.9034 | -3.3877 | 187 |
