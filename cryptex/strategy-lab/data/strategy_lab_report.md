@@ -2,9 +2,9 @@
 
 **PAPER RESEARCH ONLY. No orders and no changes to the $210 experiment.**
 
-Recorded 9336 symbol-hours, 4308 missing.
+Recorded 9348 symbol-hours, 4308 missing.
 Research-only: 28 signal families x 3 windows = 84 fixed candidates across 12 symbols.
-Closed 13157 hypothetical outcomes; censored 10827.
+Closed 13160 hypothetical outcomes; censored 10827.
 Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 
 | Candidate | Closed | Wins after fees | Mean net % | Stress net % | Holdout |
@@ -34,9 +34,9 @@ Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 | cmf_accumulation_32 | 73 | 16 | -2.6502 | -3.1357 | 73 |
 | cmf_accumulation_8 | 191 | 46 | -2.2453 | -2.7329 | 191 |
 | donchian_breakout_16 | 112 | 20 | -2.5130 | -2.9992 | 112 |
-| donchian_breakout_32 | 78 | 12 | -3.2285 | -3.7111 | 78 |
+| donchian_breakout_32 | 79 | 12 | -3.2156 | -3.6983 | 79 |
 | donchian_breakout_8 | 141 | 26 | -2.5261 | -3.0122 | 141 |
-| efficiency_trend_16 | 94 | 13 | -2.9519 | -3.4360 | 94 |
+| efficiency_trend_16 | 95 | 13 | -2.9714 | -3.4553 | 95 |
 | efficiency_trend_32 | 26 | 3 | -3.7714 | -4.2513 | 26 |
 | efficiency_trend_8 | 173 | 40 | -2.0810 | -2.5694 | 173 |
 | ema_trend_16 | 145 | 26 | -2.5765 | -3.0624 | 145 |
@@ -71,7 +71,7 @@ Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 | rsi_rebound_8 | 202 | 41 | -3.2448 | -3.7274 | 202 |
 | rsi_trend_16 | 203 | 45 | -2.6649 | -3.1503 | 203 |
 | rsi_trend_32 | 166 | 36 | -2.2067 | -2.6944 | 166 |
-| rsi_trend_8 | 217 | 48 | -2.1466 | -2.6347 | 217 |
+| rsi_trend_8 | 218 | 48 | -2.1475 | -2.6356 | 218 |
 | sma_trend_16 | 157 | 21 | -2.5836 | -3.0694 | 157 |
 | sma_trend_32 | 106 | 15 | -3.0322 | -3.5159 | 106 |
 | sma_trend_8 | 188 | 47 | -2.8930 | -3.3773 | 188 |
