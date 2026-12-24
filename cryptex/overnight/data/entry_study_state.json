@@ -1,23 +1,10 @@
 {
   "schema": 2,
   "mode": "PAPER_ONLY",
-  "last_ts": 1798091400,
+  "last_ts": 1798111200,
   "first_ts": 1793488500,
-  "observed_candles": 12705,
-  "signals": [
-    {
-      "gate": "LOW_HURDLE_CONTROL",
-      "symbol": "BTC",
-      "signal_ts": 1798091400,
-      "observed_move": 0.00930405
-    },
-    {
-      "gate": "LOW_HURDLE_CONTROL",
-      "symbol": "ETH",
-      "signal_ts": 1798091400,
-      "observed_move": 0.00575551
-    }
-  ],
+  "observed_candles": 12706,
+  "signals": [],
   "open": [],
   "trades": [
     {
@@ -20821,38 +20808,38 @@
       "paper": true
     }
   ],
-  "missed_fills": 126,
+  "missed_fills": 128,
   "censored_exits": 53,
   "diagnostics": {
     "V4_TAKER_STRICT": {
-      "bars": 12593,
-      "liquid_candidates": 124535,
-      "move_below_gate": 124124,
-      "volume_below_gate": 94515,
+      "bars": 12594,
+      "liquid_candidates": 124539,
+      "move_below_gate": 124128,
+      "volume_below_gate": 94518,
       "qualified": 259,
       "queued": 94
     },
     "COST_AWARE": {
-      "bars": 12593,
-      "liquid_candidates": 124535,
-      "move_below_gate": 124036,
-      "volume_below_gate": 93215,
+      "bars": 12594,
+      "liquid_candidates": 124539,
+      "move_below_gate": 124040,
+      "volume_below_gate": 93218,
       "qualified": 312,
       "queued": 119
     },
     "BALANCED_TEST": {
-      "bars": 12593,
-      "liquid_candidates": 124535,
-      "move_below_gate": 122068,
-      "volume_below_gate": 93215,
+      "bars": 12594,
+      "liquid_candidates": 124539,
+      "move_below_gate": 122072,
+      "volume_below_gate": 93218,
       "qualified": 1271,
       "queued": 559
     },
     "LOW_HURDLE_CONTROL": {
-      "bars": 12593,
-      "liquid_candidates": 124535,
-      "move_below_gate": 111705,
-      "volume_below_gate": 91821,
+      "bars": 12594,
+      "liquid_candidates": 124539,
+      "move_below_gate": 111709,
+      "volume_below_gate": 91824,
       "qualified": 4858,
       "queued": 2163
     }
