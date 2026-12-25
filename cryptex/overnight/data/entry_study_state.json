@@ -1,35 +1,10 @@
 {
   "schema": 2,
   "mode": "PAPER_ONLY",
-  "last_ts": 1798234200,
+  "last_ts": 1798235700,
   "first_ts": 1793488500,
-  "observed_candles": 12718,
-  "signals": [
-    {
-      "gate": "LOW_HURDLE_CONTROL",
-      "symbol": "NEAR",
-      "signal_ts": 1798234200,
-      "observed_move": 0.00842304
-    },
-    {
-      "gate": "LOW_HURDLE_CONTROL",
-      "symbol": "ETH",
-      "signal_ts": 1798234200,
-      "observed_move": 0.00662109
-    },
-    {
-      "gate": "LOW_HURDLE_CONTROL",
-      "symbol": "BTC",
-      "signal_ts": 1798234200,
-      "observed_move": 0.00646448
-    },
-    {
-      "gate": "LOW_HURDLE_CONTROL",
-      "symbol": "XRP",
-      "signal_ts": 1798234200,
-      "observed_move": 0.00620751
-    }
-  ],
+  "observed_candles": 12719,
+  "signals": [],
   "open": [],
   "trades": [
     {
@@ -20833,38 +20808,38 @@
       "paper": true
     }
   ],
-  "missed_fills": 128,
+  "missed_fills": 132,
   "censored_exits": 53,
   "diagnostics": {
     "V4_TAKER_STRICT": {
-      "bars": 12606,
-      "liquid_candidates": 124635,
-      "move_below_gate": 124224,
-      "volume_below_gate": 94592,
+      "bars": 12607,
+      "liquid_candidates": 124642,
+      "move_below_gate": 124231,
+      "volume_below_gate": 94598,
       "qualified": 259,
       "queued": 94
     },
     "COST_AWARE": {
-      "bars": 12606,
-      "liquid_candidates": 124635,
-      "move_below_gate": 124136,
-      "volume_below_gate": 93291,
+      "bars": 12607,
+      "liquid_candidates": 124642,
+      "move_below_gate": 124143,
+      "volume_below_gate": 93297,
       "qualified": 312,
       "queued": 119
     },
     "BALANCED_TEST": {
-      "bars": 12606,
-      "liquid_candidates": 124635,
-      "move_below_gate": 122168,
-      "volume_below_gate": 93291,
+      "bars": 12607,
+      "liquid_candidates": 124642,
+      "move_below_gate": 122175,
+      "volume_below_gate": 93297,
       "qualified": 1271,
       "queued": 559
     },
     "LOW_HURDLE_CONTROL": {
-      "bars": 12606,
-      "liquid_candidates": 124635,
-      "move_below_gate": 111796,
-      "volume_below_gate": 91896,
+      "bars": 12607,
+      "liquid_candidates": 124642,
+      "move_below_gate": 111803,
+      "volume_below_gate": 91902,
       "qualified": 4862,
       "queued": 2167
     }
