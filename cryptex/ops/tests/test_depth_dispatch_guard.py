@@ -1,6 +1,7 @@
 import datetime as dt,pathlib,sys,unittest
 sys.path.insert(0,str(pathlib.Path(__file__).resolve().parents[1]))
 from depth_dispatch_guard import decide
+from research_window import PILOT_END
 UTC=dt.timezone.utc
 NOW=dt.datetime(2026,11,2,10,10,tzinfo=UTC)
 def authority():
@@ -46,14 +47,19 @@ class DepthDispatchGuardTests(unittest.TestCase):
   rep=report(-10)
   self.assertFalse(decide(authority(),rep,[],NOW)[0])
  def test_after_pilot_deadline_refuses(self):
-  after=dt.datetime(2026,12,21,0,tzinfo=UTC)
+  after=PILOT_END
   self.assertFalse(decide(authority(),report(10000),[],after)[0])
  def test_resumed_paper_depth_pilot_within_bound(self):
   current=dt.datetime(2026,11,17,20,20,tzinfo=UTC)
   rep=report();rep["generated_at"]=(current-dt.timedelta(minutes=18)).isoformat()
   self.assertTrue(decide(authority(),rep,[],current)[0])
   self.assertTrue(decide(authority(),rep,[],dt.datetime(2026,11,25,tzinfo=UTC))[0])
-  self.assertFalse(decide(authority(),rep,[],dt.datetime(2026,12,21,tzinfo=UTC))[0])
+  self.assertFalse(decide(authority(),rep,[],PILOT_END)[0])
+ def test_owner_requested_resume_restarts_stale_public_depth(self):
+  current=dt.datetime(2026,12,27,tzinfo=UTC)
+  rep=report();rep["generated_at"]=dt.datetime(2026,12,20,tzinfo=UTC).isoformat()
+  self.assertTrue(decide(authority(),rep,[],current)[0])
+  self.assertFalse(decide(authority(),rep,[],PILOT_END)[0])
  def test_recent_collector_status_cannot_be_success_claim(self):
   # A failed collector remains an actual failure, but a very recent attempt
   # must not immediately be spammed by every 5-minute core run.

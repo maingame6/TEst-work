@@ -4,6 +4,7 @@ from pathlib import Path
 import sys
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from monitor import examine, wide_recovery_due, paper_recovery_authorized, depth_recovery_due
+from research_window import PILOT_END
 
 UTC=dt.timezone.utc
 NOW=dt.datetime(2026,11,1,8,45,tzinfo=UTC)
@@ -58,8 +59,14 @@ class WideRecoveryTests(unittest.TestCase):
             wide_recovery_due({"mode":"LIVE","not_real_orders":False,
                                "generated_at":NOW.isoformat()},NOW,[])
 
+    def test_owner_requested_resume_restarts_stale_public_scan(self):
+        now=dt.datetime(2026,12,27,tzinfo=UTC)
+        old={"mode":"PAPER_ONLY","not_real_orders":True,
+             "generated_at":dt.datetime(2026,12,20,tzinfo=UTC).isoformat()}
+        self.assertTrue(wide_recovery_due(old,now,[]))
+
     def test_pilot_deadline_blocks(self):
-        late=dt.datetime(2026,12,21,tzinfo=UTC)
+        late=PILOT_END
         old={"mode":"PAPER_ONLY","not_real_orders":True,
              "generated_at":(late-dt.timedelta(hours=3)).isoformat()}
         self.assertFalse(wide_recovery_due(old,late,[]))
@@ -85,7 +92,7 @@ class DepthRecoveryTests(unittest.TestCase):
         bad=self.report(100);bad["real_orders"]=True
         with self.assertRaises(ValueError):depth_recovery_due(bad,NOW,[])
     def test_pilot_deadline(self):
-        now=dt.datetime(2026,12,21,tzinfo=UTC)
+        now=PILOT_END
         old=self.report(90)
         self.assertFalse(depth_recovery_due(old,now,[]))
         self.assertTrue(depth_recovery_due(old,now-dt.timedelta(minutes=1),[]))
