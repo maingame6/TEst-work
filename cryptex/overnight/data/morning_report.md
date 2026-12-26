@@ -2,9 +2,9 @@
 
 **Paper accounts only. No real balance, profit or exchange execution.**
 
-Checked: 2026-12-26T22:38:36.860049+00:00 (Europe/Dublin)
+Checked: 2026-12-26T22:53:26.683856+00:00 (Europe/Dublin)
 
-GitHub trigger: schedule; independently scheduled trading CONFIRMED
+GitHub trigger: workflow_dispatch; independently scheduled trading CONFIRMED
 Last genuine scheduled execution: 2026-12-26T22:38:36.860082+00:00
 
 **Starting paper money $210.00 · Current estimated liquidation $194.1944 · P&L $-15.8056 (-7.53%)**
@@ -20,7 +20,7 @@ Read **[the detailed morning debrief](morning_briefing.md)** for all 21 traders,
 The extended [machine-readable briefing](morning_briefing.json) has the same independently auditable data; it is updated by each successful run but a missing briefing must never stop paper trading.
 
 First observed overnight starting balance $194.1944 at 2026-12-26T22:38:36.860049+00:00 (NOT backdated to 21:00).
-Overnight P&L $+0.0000 as of 2026-12-26T22:38:36.860049+00:00.
+Overnight P&L $+0.0000 as of 2026-12-26T22:53:26.683856+00:00.
 New paper fills since session started: 0.
 
 ## Price prediction versus trading costs
@@ -49,9 +49,9 @@ Three additional $10 paper references start at their FIRST verified mid-price an
 
 | Asset | First observed UTC | Paper benchmark value | Benchmark after-cost P&L |
 |---|---|---:|---:|
-| BTC | 2026-10-30T22:21:37.361980+00:00 | $6.3109 | $-3.6891 |
-| ETH | 2026-10-30T22:21:37.361980+00:00 | $6.9321 | $-3.0679 |
-| SOL | 2026-10-30T22:21:37.361980+00:00 | $6.1761 | $-3.8239 |
+| BTC | 2026-10-30T22:21:37.361980+00:00 | $6.3326 | $-3.6674 |
+| ETH | 2026-10-30T22:21:37.361980+00:00 | $6.9585 | $-3.0415 |
+| SOL | 2026-10-30T22:21:37.361980+00:00 | $6.1947 | $-3.8053 |
 
 ## 21-agent leaderboard
 
@@ -81,7 +81,7 @@ Three additional $10 paper references start at their FIRST verified mid-price an
 
 ## Reliability
 
-Latest main/shadow candle timestamps: 1798324200 / 1798324200
+Latest main/shadow candle timestamps: 1798325100 / 1798325100
 Warnings: none
 CURRENT COST MODEL: 0.80% taker fee and 0.25% assumed slippage EACH WAY; includes estimated liquidation on positions. Historical earlier fills retain V3 assumptions; overall P&L is MIXED-COST, not a V4-only backtest.
 Source of truth: portfolio_report.json, combined_equity.csv, overnight_sessions.json, trades.csv, shadow_trades.csv.
