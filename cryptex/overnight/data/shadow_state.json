@@ -1,8 +1,8 @@
 {
   "version": 1,
   "mode": "PAPER_ONLY",
-  "last_ts": 1798347900,
-  "cycles": 12847,
+  "last_ts": 1798348200,
+  "cycles": 12848,
   "initial_capital": 110,
   "bots": {
     "FLUID_ADVECTION": {
@@ -19,7 +19,7 @@
         -0.0099383857190255,
         -0.019176540104710482
       ],
-      "last_decision": "HOLD BTC",
+      "last_decision": "HOLD",
       "qualified_v4_closed": 1
     },
     "FLUID_VISCOSITY": {
@@ -35,7 +35,7 @@
         -0.007913761261534424,
         -0.02160065705041969
       ],
-      "last_decision": "HOLD ETH",
+      "last_decision": "HOLD",
       "qualified_v4_closed": 3
     },
     "GEOMETRIC_DIVERSITY": {
@@ -53,7 +53,7 @@
         0.005846537421825504,
         -0.025040087770807795
       ],
-      "last_decision": "HOLD ETH",
+      "last_decision": "HOLD",
       "qualified_v4_closed": 4
     },
     "ERROR_CODE_CONSENSUS": {
@@ -74,7 +74,7 @@
         0.0058309611110306525,
         -0.024973376115462798
       ],
-      "last_decision": "HOLD SOL",
+      "last_decision": "HOLD",
       "qualified_v4_closed": 5
     },
     "GRAPH_COHERENCE": {
@@ -93,7 +93,7 @@
         -0.021627026151693984,
         0.00342202798055935
       ],
-      "last_decision": "HOLD ETH",
+      "last_decision": "HOLD",
       "qualified_v4_closed": 3
     },
     "LATTICE_ANALOG": {
@@ -104,7 +104,7 @@
       "wins": 0,
       "realized": 0.0,
       "recent_outcomes": [],
-      "last_decision": "HOLD XRP"
+      "last_decision": "HOLD"
     },
     "FREQTRADE_STYLE": {
       "cash": 9.912768309008312,
@@ -124,7 +124,7 @@
         0.0058322820765907,
         -0.02497903366816101
       ],
-      "last_decision": "HOLD SOL",
+      "last_decision": "HOLD",
       "qualified_v4_closed": 5
     },
     "QLIB_STYLE": {
@@ -143,7 +143,7 @@
         -0.021627026151693984,
         0.00342202798055935
       ],
-      "last_decision": "HOLD ETH",
+      "last_decision": "HOLD",
       "qualified_v4_closed": 3
     },
     "HUMMINGBOT_FRICTION": {
@@ -173,7 +173,7 @@
         0.0058390076542618186,
         -0.02500783859029576
       ],
-      "last_decision": "HOLD ETH",
+      "last_decision": "HOLD",
       "qualified_v4_closed": 5
     },
     "NAUTILUS_REGIME": {
@@ -193,7 +193,7 @@
         -0.017695511682787046,
         0.005835349404852419
       ],
-      "last_decision": "HOLD ETH",
+      "last_decision": "HOLD",
       "qualified_v4_closed": 4
     }
   },
@@ -2336,6 +2336,105 @@
     }
   ],
   "decisions": [
+    {
+      "ts": 1798348200,
+      "model": "NAUTILUS_REGIME",
+      "action": "HOLD",
+      "symbol": null,
+      "reason": "Insufficient valid/independent crypto candle data",
+      "score": 0.0,
+      "paper": true
+    },
+    {
+      "ts": 1798348200,
+      "model": "LEAN_EVENT",
+      "action": "HOLD",
+      "symbol": null,
+      "reason": "Insufficient valid/independent crypto candle data",
+      "score": 0.0,
+      "paper": true
+    },
+    {
+      "ts": 1798348200,
+      "model": "HUMMINGBOT_FRICTION",
+      "action": "HOLD",
+      "symbol": null,
+      "reason": "Insufficient valid/independent crypto candle data",
+      "score": 0.0,
+      "paper": true
+    },
+    {
+      "ts": 1798348200,
+      "model": "QLIB_STYLE",
+      "action": "HOLD",
+      "symbol": null,
+      "reason": "Insufficient valid/independent crypto candle data",
+      "score": 0.0,
+      "paper": true
+    },
+    {
+      "ts": 1798348200,
+      "model": "FREQTRADE_STYLE",
+      "action": "HOLD",
+      "symbol": null,
+      "reason": "Insufficient valid/independent crypto candle data",
+      "score": 0.0,
+      "paper": true
+    },
+    {
+      "ts": 1798348200,
+      "model": "LATTICE_ANALOG",
+      "action": "HOLD",
+      "symbol": null,
+      "reason": "Insufficient valid/independent crypto candle data",
+      "score": 0.0,
+      "paper": true
+    },
+    {
+      "ts": 1798348200,
+      "model": "GRAPH_COHERENCE",
+      "action": "HOLD",
+      "symbol": null,
+      "reason": "Insufficient valid/independent crypto candle data",
+      "score": 0.0,
+      "paper": true
+    },
+    {
+      "ts": 1798348200,
+      "model": "ERROR_CODE_CONSENSUS",
+      "action": "HOLD",
+      "symbol": null,
+      "reason": "Insufficient valid/independent crypto candle data",
+      "score": 0.0,
+      "paper": true
+    },
+    {
+      "ts": 1798348200,
+      "model": "GEOMETRIC_DIVERSITY",
+      "action": "HOLD",
+      "symbol": null,
+      "reason": "Insufficient valid/independent crypto candle data",
+      "score": 0.0,
+      "paper": true
+    },
+    {
+      "ts": 1798348200,
+      "model": "FLUID_VISCOSITY",
+      "action": "HOLD",
+      "symbol": null,
+      "reason": "Insufficient valid/independent crypto candle data",
+      "score": 0.0,
+      "paper": true
+    },
+    {
+      "ts": 1798348200,
+      "model": "FLUID_ADVECTION",
+      "action": "HOLD",
+      "symbol": null,
+      "reason": "Insufficient valid/independent crypto candle data",
+      "score": 0.0,
+      "paper": true
+    },
     {
       "ts": 1798347900,
       "model": "NAUTILUS_REGIME",
@@ -5836,210 +5935,111 @@
       "reason": "Cross-sectional factor rank concept inspired by Microsoft Qlib; score=+0.900, gate=0.09; after-cost candidate screen (not a forecast)",
       "score": 0.9,
       "paper": true
-    },
-    {
-      "ts": 1798337400,
-      "model": "FREQTRADE_STYLE",
-      "action": "HOLD",
-      "symbol": "ETH",
-      "reason": "Own EMA/momentum trend score inspired by Freqtrade strategy testing; score=-0.043, gate=0.14; after-cost candidate screen (not a forecast)",
-      "score": -0.04254,
-      "paper": true
-    },
-    {
-      "ts": 1798337400,
-      "model": "LATTICE_ANALOG",
-      "action": "HOLD",
-      "symbol": "XLM",
-      "reason": "Historical nearest-vector analog, 0/9 after-cost positives in old samples; score=-1.000, gate=0.14; after-cost candidate screen (not a forecast)",
-      "score": -1.0,
-      "paper": true
-    },
-    {
-      "ts": 1798337400,
-      "model": "GRAPH_COHERENCE",
-      "action": "HOLD",
-      "symbol": "ETH",
-      "reason": "Relative-strength shock in asset co-movement graph; score=+0.186, gate=0.09; after-cost candidate screen (not a forecast)",
-      "score": 0.18613,
-      "paper": true
-    },
-    {
-      "ts": 1798337400,
-      "model": "ERROR_CODE_CONSENSUS",
-      "action": "HOLD",
-      "symbol": "ETH",
-      "reason": "Agreement across three return horizons (code redundancy analogy); score=+0.000, gate=0.14; after-cost candidate screen (not a forecast)",
-      "score": 0.0,
-      "paper": true
-    },
-    {
-      "ts": 1798337400,
-      "model": "GEOMETRIC_DIVERSITY",
-      "action": "HOLD",
-      "symbol": "ETH",
-      "reason": "Cross-asset decorrelation penalty (sphere-packing analogy); score=-0.030, gate=0.14; after-cost candidate screen (not a forecast)",
-      "score": -0.03041,
-      "paper": true
-    },
-    {
-      "ts": 1798337400,
-      "model": "FLUID_VISCOSITY",
-      "action": "HOLD",
-      "symbol": "ETH",
-      "reason": "Momentum less empirical log-return diffusion/noise; score=-0.118, gate=0.14; after-cost candidate screen (not a forecast)",
-      "score": -0.11799,
-      "paper": true
-    },
-    {
-      "ts": 1798337400,
-      "model": "FLUID_ADVECTION",
-      "action": "HOLD",
-      "symbol": "BTC",
-      "reason": "Volume-weighted 5m momentum acceleration (fluid-flow analogy); score=+0.133, gate=0.09; after-cost candidate screen (not a forecast)",
-      "score": 0.13345,
-      "paper": true
-    },
-    {
-      "ts": 1798337100,
-      "model": "NAUTILUS_REGIME",
-      "action": "HOLD",
-      "symbol": "XLM",
-      "reason": "Deterministic volatility regime guard (NautilusTrader-inspired); score=+0.098, gate=0.14; after-cost candidate screen (not a forecast)",
-      "score": 0.09836,
-      "paper": true
-    },
-    {
-      "ts": 1798337100,
-      "model": "LEAN_EVENT",
-      "action": "HOLD",
-      "symbol": "XRP",
-      "reason": "Event-driven completed-candle confirmation (LEAN-inspired); score=-0.300, gate=0.14; after-cost candidate screen (not a forecast)",
-      "score": -0.3,
-      "paper": true
-    },
-    {
-      "ts": 1798337100,
-      "model": "HUMMINGBOT_FRICTION",
-      "action": "HOLD",
-      "symbol": null,
-      "reason": "No verified L2 order book, bid/ask or queue position: market maker disallowed",
-      "score": 0.0,
-      "paper": true
-    },
-    {
-      "ts": 1798337100,
-      "model": "QLIB_STYLE",
-      "action": "HOLD",
-      "symbol": "XLM",
-      "reason": "Cross-sectional factor rank concept inspired by Microsoft Qlib; score=+0.900, gate=0.09; after-cost candidate screen (not a forecast)",
-      "score": 0.9,
-      "paper": true
     }
   ],
   "last_prices": {
-    "BTC": 49172.9,
-    "ETH": 1576.66,
-    "SOL": 59.83,
-    "BNB": 467.31,
-    "XRP": 0.8012,
-    "ADA": 0.126108,
-    "DOGE": 0.0483959,
+    "BTC": 49174.1,
+    "ETH": 1576.31,
+    "SOL": 59.86,
+    "BNB": 467.22,
+    "XRP": 0.80124,
+    "ADA": 0.126228,
+    "DOGE": 0.0484172,
     "SHIB": 3.143e-06,
-    "PEPE": 3.76e-06,
+    "PEPE": 3.762e-06,
     "BONK": 1.932e-06,
-    "WIF": 0.1108,
+    "WIF": 0.1113,
     "FLOKI": 1.523e-05,
-    "LTC": 41.76,
-    "BCH": 185.52,
-    "LINK": 7.77197,
-    "DOT": 0.5364,
-    "AVAX": 5.705,
-    "XLM": 0.114664,
-    "TRX": 0.286297,
-    "NEAR": 2.2252,
+    "LTC": 41.8,
+    "BCH": 185.43,
+    "LINK": 7.76918,
+    "DOT": 0.5368,
+    "AVAX": 5.715,
+    "XLM": 0.11469,
+    "TRX": 0.286307,
+    "NEAR": 2.2235,
     "AAVE": 94.19,
-    "UNI": 4.4952,
-    "TON": 0.718,
-    "SUI": 0.5648
+    "UNI": 4.5002,
+    "TON": 0.719,
+    "SUI": 0.5652
   },
   "last_review": {
     "FLUID_ADVECTION": {
       "action": "HOLD",
-      "symbol": "BTC",
-      "score": -0.00056,
-      "reason": "Volume-weighted 5m momentum acceleration (fluid-flow analogy); score=-0.001, gate=0.09; after-cost candidate screen (not a forecast)",
-      "sample_ok": true
+      "symbol": null,
+      "score": 0.0,
+      "reason": "Insufficient valid/independent crypto candle data",
+      "sample_ok": false
     },
     "FLUID_VISCOSITY": {
       "action": "HOLD",
-      "symbol": "ETH",
-      "score": -0.06818,
-      "reason": "Momentum less empirical log-return diffusion/noise; score=-0.068, gate=0.14; after-cost candidate screen (not a forecast)",
-      "sample_ok": true
+      "symbol": null,
+      "score": 0.0,
+      "reason": "Insufficient valid/independent crypto candle data",
+      "sample_ok": false
     },
     "GEOMETRIC_DIVERSITY": {
       "action": "HOLD",
-      "symbol": "ETH",
-      "score": 0.017,
-      "reason": "Cross-asset decorrelation penalty (sphere-packing analogy); score=+0.017, gate=0.14; after-cost candidate screen (not a forecast)",
-      "sample_ok": true
+      "symbol": null,
+      "score": 0.0,
+      "reason": "Insufficient valid/independent crypto candle data",
+      "sample_ok": false
     },
     "ERROR_CODE_CONSENSUS": {
       "action": "HOLD",
-      "symbol": "SOL",
+      "symbol": null,
       "score": 0.0,
-      "reason": "Agreement across three return horizons (code redundancy analogy); score=+0.000, gate=0.14; after-cost candidate screen (not a forecast)",
-      "sample_ok": true
+      "reason": "Insufficient valid/independent crypto candle data",
+      "sample_ok": false
     },
     "GRAPH_COHERENCE": {
       "action": "HOLD",
-      "symbol": "ETH",
-      "score": -0.05696,
-      "reason": "Relative-strength shock in asset co-movement graph; score=-0.057, gate=0.09; after-cost candidate screen (not a forecast)",
-      "sample_ok": true
+      "symbol": null,
+      "score": 0.0,
+      "reason": "Insufficient valid/independent crypto candle data",
+      "sample_ok": false
     },
     "LATTICE_ANALOG": {
       "action": "HOLD",
-      "symbol": "XRP",
-      "score": -1.0,
-      "reason": "Historical nearest-vector analog, 0/9 after-cost positives in old samples; score=-1.000, gate=0.14; after-cost candidate screen (not a forecast)",
-      "sample_ok": true
+      "symbol": null,
+      "score": 0.0,
+      "reason": "Insufficient valid/independent crypto candle data",
+      "sample_ok": false
     },
     "FREQTRADE_STYLE": {
       "action": "HOLD",
-      "symbol": "SOL",
-      "score": 0.00166,
-      "reason": "Own EMA/momentum trend score inspired by Freqtrade strategy testing; score=+0.002, gate=0.14; after-cost candidate screen (not a forecast)",
-      "sample_ok": true
+      "symbol": null,
+      "score": 0.0,
+      "reason": "Insufficient valid/independent crypto candle data",
+      "sample_ok": false
     },
     "QLIB_STYLE": {
       "action": "HOLD",
-      "symbol": "ETH",
-      "score": 0.9,
-      "reason": "Cross-sectional factor rank concept inspired by Microsoft Qlib; score=+0.900, gate=0.09; after-cost candidate screen (not a forecast)",
-      "sample_ok": true
+      "symbol": null,
+      "score": 0.0,
+      "reason": "Insufficient valid/independent crypto candle data",
+      "sample_ok": false
     },
     "HUMMINGBOT_FRICTION": {
       "action": "HOLD",
       "symbol": null,
       "score": 0.0,
-      "reason": "No verified L2 order book, bid/ask or queue position: market maker disallowed",
+      "reason": "Insufficient valid/independent crypto candle data",
       "sample_ok": false
     },
     "LEAN_EVENT": {
       "action": "HOLD",
-      "symbol": "ETH",
-      "score": 0.03542,
-      "reason": "Event-driven completed-candle confirmation (LEAN-inspired); score=+0.035, gate=0.14; after-cost candidate screen (not a forecast)",
-      "sample_ok": true
+      "symbol": null,
+      "score": 0.0,
+      "reason": "Insufficient valid/independent crypto candle data",
+      "sample_ok": false
     },
     "NAUTILUS_REGIME": {
       "action": "HOLD",
-      "symbol": "ETH",
-      "score": 0.02834,
-      "reason": "Deterministic volatility regime guard (NautilusTrader-inspired); score=+0.028, gate=0.14; after-cost candidate screen (not a forecast)",
-      "sample_ok": true
+      "symbol": null,
+      "score": 0.0,
+      "reason": "Insufficient valid/independent crypto candle data",
+      "sample_ok": false
     }
   },
   "peak": 109.94871797381398,
