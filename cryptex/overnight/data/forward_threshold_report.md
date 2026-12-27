@@ -14,7 +14,7 @@ Frozen at 2026-11-01T19:30:00+00:00
 Censored entries: 37
 Censored exits: 132
 Gaps: 613
-Consecutive observed market-pair intervals: 61397 of 62010 observed transitions. These are NOT missing five-minute Kraken candles.
+Consecutive observed market-pair intervals: 61412 of 62025 observed transitions. These are NOT missing five-minute Kraken candles.
 
 Cash benchmark: zero assumed. Matched buy/hold and statistically robust comparison NOT YET verified.
 Fees are published-spot-tier or labeled assumptions; actual fills unverified.
