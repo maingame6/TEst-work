@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-27T18:25:51.749315+00:00",
+  "checked_at": "2026-12-27T19:30:59.053271+00:00",
   "scouts": [
     {
       "source": "CRYPTODESK",
@@ -40,8 +40,9 @@
     {
       "source": "SEARCH_RADAR",
       "purpose": "public indexed crypto headlines",
-      "status": "OK",
-      "items": 18
+      "status": "UNAVAILABLE",
+      "items": 0,
+      "error": "HTTPError:HTTP Error 429: Too Many Requests"
     },
     {
       "source": "PUBLIC_FORUM",
@@ -52,6 +53,50 @@
     }
   ],
   "articles": [
+    {
+      "id": "28499c3f6a79385b",
+      "source": "CRYPTODESK",
+      "title": "How to talk to journalists: State of Crypto",
+      "url": "https://www.coindesk.com/policy/2026/12/27/how-to-talk-to-journalists-state-of-crypto",
+      "published_at": "2026-12-27T19:30:00+00:00",
+      "first_observed_at": "2026-12-27T19:30:59.053271+00:00",
+      "sentiment": "NEUTRAL",
+      "score": 0,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
+    {
+      "id": "cc660d0ff243c016",
+      "source": "COINTELEGRAPH",
+      "title": "Russia’s largest bank Sberbank rolls out crypto trading",
+      "url": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published_at": "2026-12-24T12:24:16+00:00",
+      "first_observed_at": "2026-12-27T19:30:59.053271+00:00",
+      "sentiment": "NEUTRAL",
+      "score": 0,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
+    {
+      "id": "334584ce8bfb5964",
+      "source": "THE_BLOCK",
+      "title": "Bitcoin ETFs see $282 million Christmas Eve rebound while Zcash’s fund takes the crown",
+      "url": "https://www.theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874",
+      "published_at": "2026-12-27T18:59:19+00:00",
+      "first_observed_at": "2026-12-27T19:30:59.053271+00:00",
+      "sentiment": "NEUTRAL",
+      "score": 0,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
+    {
+      "id": "f5cbaac51c76e98a",
+      "source": "SEC_REGULATORY",
+      "title": "SEC Proposes Amendments to Modernize Investment Adviser Recordkeeping Rule and Address Off-Channel Communications by Investment Advisers, Broker-Dealers, and Other Registrants",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-127-sec-proposes-amendments-modernize-investment-adviser-recordkeeping-rule-address-channel",
+      "published_at": "2026-12-10T14:57:00+00:00",
+      "first_observed_at": "2026-12-27T19:30:59.053271+00:00",
+      "sentiment": "NEUTRAL",
+      "score": 0,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
     {
       "id": "5760a5383080384e",
       "source": "COINTELEGRAPH",
@@ -2757,56 +2802,12 @@
       "sentiment": "NEUTRAL",
       "score": 0,
       "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "d97705b9b69d9b4f",
-      "source": "SEARCH_RADAR",
-      "title": "Robert Kiyosaki predicted $250,000 for Bitcoin in 2026 but sold 25 BTC. Why Did He Sell Despite His Bullish Prediction? - 24/7 Wall St.",
-      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOekNONk4zTWxoNEFhb0Vhc3NHa1N4MnBUWUg3QkYtMEUzOUlVaHk4WTFqZm4wS1ZDcFB2bVRSUWxoZUVXU3gyRlJHYk5YMHVlWWRyZkRoUl8zSDJxbXFIQnVOSEpSampLMHlWbGtIQm9Eazc0MGZYYkFaVWRyRzZVZmNra1pVTGZJNnFqMHFGejhWU0dKWnFFdTFHc0NqWk9taHlFWXNKNmZiUDREd2hjNEo1bXU2anVqWjRLZ0Q5YmFpRjJldC15UnV2bEp2NjlfTTF4ZU8tSGFYUlpuZ1IteENSX29HaERCQllHYnNORmFSeFloNFpJNTVsQmtIWS11YVBHQw?oc=5",
-      "published_at": "2026-12-24T16:41:00+00:00",
-      "first_observed_at": "2026-12-24T17:53:26.828308+00:00",
-      "sentiment": "POSITIVE",
-      "score": 1,
-      "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "3ffdfc2fece21d52",
-      "source": "SEARCH_RADAR",
-      "title": "Bitcoin rebounds to near $50K amid broader market rise, easing quantum worries (BTC-USD) - Seeking Alpha",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVmpyaVMtNTU1ZmNEdnhQNVJ4ajJhbWxGUVhiVW00WlVuSFBXejVLQ1l2V2ZZbVI3NWlCNWpFTGFnV29rZWtwaU5hMXhJUm5YTnJScS0zRjUtYU50VkhwNnNucnZDTGJGd0haSnp6Vjc3MlVUOFZLVmtkMjlKV1lDaHpCdkUza0R3U3BqR1RsVWN0WTBrdmZWVGxrWHJUZjNnMmRtR3NqaEh3OEVGU1VNc0FJZGE?oc=5",
-      "published_at": "2026-12-24T17:00:53+00:00",
-      "first_observed_at": "2026-12-24T17:53:26.828308+00:00",
-      "sentiment": "NEUTRAL",
-      "score": 0,
-      "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "37cf4e0c4c5ef5ee",
-      "source": "SEARCH_RADAR",
-      "title": "Coinbase's 2027 Outlook: Expect Weak Bitcoin Returns in the Next 90 Days - Benzinga",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQN2ZnclZWVkFZWlFXcXE0UEV0ejdDMDdxODkzMG80WEdkVlpiNjUxSkZKRnhGX1NTWHdTNDVzeU9xdDdYSllNOGRTYW1VbzA1dkRpX2djZ1NNLTA1TG5sYmVJNTJMeUNLQmZucXVBRDNnOHpJSDZwZ3NEQjVPX0Y1NzNuNjZ6VEo4RkoyeEQzUUJtRS05aE9lcE5iSmV5RDJwRENSY3gwNG5kZE84ZmZtdGFuXzVnRzl0dWNFVlAzazY3cGJvdGxCcm5zaE8?oc=5",
-      "published_at": "2026-12-24T17:00:08+00:00",
-      "first_observed_at": "2026-12-24T17:53:26.828308+00:00",
-      "sentiment": "NEUTRAL",
-      "score": 0,
-      "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "f4a44add2a627f69",
-      "source": "SEARCH_RADAR",
-      "title": "Current price of Ethereum for December 24, 2026 - Fortune",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1IWWVMVTJSZGhoU2tJUkdBdUhObExqeFdBU1RZb09ubFJTN3RfeTRiX3Q4U0tKZVpLMmZKZHEyRXpCc3hHWkdGZ1NZYW5uZGw0WlNleFdZY2Vod1Z1VkZOU0hUX2VMZzB1?oc=5",
-      "published_at": "2026-12-24T12:00:00+00:00",
-      "first_observed_at": "2026-12-24T17:53:26.828308+00:00",
-      "sentiment": "NEUTRAL",
-      "score": 0,
-      "classifier": "transparent keyword baseline; uncalibrated"
     }
   ],
   "paper_only": true,
   "access": "public sources only; legal disclosures only",
   "policy": "News is research-only; no news-triggered real-money or paper trades",
   "classifier": "transparent untrained keyword baseline, NOT an AI model",
-  "sources_up": 7,
+  "sources_up": 6,
   "sources_total": 8
 }
