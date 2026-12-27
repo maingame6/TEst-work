@@ -2,7 +2,7 @@
 
 **PAPER ONLY. 11 separate 10-USD shadow accounts; the main 100-USD portfolio is unchanged.**
 
-Generated: 2026-12-27T04:50:46.270183+00:00
+Generated: 2026-12-27T04:55:48.509290+00:00
 
 Portfolio risk: ACTIVE; 5% daily / 15% peak shadow loss guard
 
