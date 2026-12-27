@@ -1,10 +1,35 @@
 {
   "schema": 2,
   "mode": "PAPER_ONLY",
-  "last_ts": 1798393800,
+  "last_ts": 1798394100,
   "first_ts": 1793488500,
-  "observed_candles": 12952,
-  "signals": [],
+  "observed_candles": 12953,
+  "signals": [
+    {
+      "gate": "LOW_HURDLE_CONTROL",
+      "symbol": "UNI",
+      "signal_ts": 1798394100,
+      "observed_move": 0.00768794
+    },
+    {
+      "gate": "LOW_HURDLE_CONTROL",
+      "symbol": "ETH",
+      "signal_ts": 1798394100,
+      "observed_move": 0.00701074
+    },
+    {
+      "gate": "LOW_HURDLE_CONTROL",
+      "symbol": "SOL",
+      "signal_ts": 1798394100,
+      "observed_move": 0.00660284
+    },
+    {
+      "gate": "LOW_HURDLE_CONTROL",
+      "symbol": "XRP",
+      "signal_ts": 1798394100,
+      "observed_move": 0.00634025
+    }
+  ],
   "open": [],
   "trades": [
     {
@@ -20812,36 +20837,36 @@
   "censored_exits": 53,
   "diagnostics": {
     "V4_TAKER_STRICT": {
-      "bars": 12840,
-      "liquid_candidates": 125901,
-      "move_below_gate": 125490,
+      "bars": 12841,
+      "liquid_candidates": 125906,
+      "move_below_gate": 125495,
       "volume_below_gate": 95566,
       "qualified": 259,
       "queued": 94
     },
     "COST_AWARE": {
-      "bars": 12840,
-      "liquid_candidates": 125901,
-      "move_below_gate": 125402,
+      "bars": 12841,
+      "liquid_candidates": 125906,
+      "move_below_gate": 125407,
       "volume_below_gate": 94258,
       "qualified": 312,
       "queued": 119
     },
     "BALANCED_TEST": {
-      "bars": 12840,
-      "liquid_candidates": 125901,
-      "move_below_gate": 123433,
+      "bars": 12841,
+      "liquid_candidates": 125906,
+      "move_below_gate": 123438,
       "volume_below_gate": 94258,
       "qualified": 1272,
       "queued": 560
     },
     "LOW_HURDLE_CONTROL": {
-      "bars": 12840,
-      "liquid_candidates": 125901,
-      "move_below_gate": 113041,
+      "bars": 12841,
+      "liquid_candidates": 125906,
+      "move_below_gate": 113042,
       "volume_below_gate": 92856,
-      "qualified": 4870,
-      "queued": 2175
+      "qualified": 4874,
+      "queued": 2179
     }
   },
   "horizon_open": [
