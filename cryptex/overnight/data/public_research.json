@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-28T16:35:50.314043+00:00",
+  "checked_at": "2026-12-28T17:36:02.851002+00:00",
   "scouts": [
     {
       "source": "CRYPTODESK",
@@ -40,8 +40,9 @@
     {
       "source": "SEARCH_RADAR",
       "purpose": "public indexed crypto headlines",
-      "status": "OK",
-      "items": 18
+      "status": "UNAVAILABLE",
+      "items": 0,
+      "error": "HTTPError:HTTP Error 429: Too Many Requests"
     },
     {
       "source": "PUBLIC_FORUM",
@@ -52,6 +53,61 @@
     }
   ],
   "articles": [
+    {
+      "id": "361776520aa04cb8",
+      "source": "CRYPTODESK",
+      "title": "Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds",
+      "url": "https://www.coindesk.com/markets/2026/12/26/bitcoin-s-santa-rally-reputation-is-mostly-a-myth-an-11-year-review-finds",
+      "published_at": "2026-12-26T17:30:00+00:00",
+      "first_observed_at": "2026-12-28T17:36:02.851002+00:00",
+      "sentiment": "POSITIVE",
+      "score": 1,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
+    {
+      "id": "dcd370c353bbfb08",
+      "source": "COINTELEGRAPH",
+      "title": "Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks",
+      "url": "https://cointelegraph.com/markets/bitcoin-holds-48k-us-strikes-cuba-weigh-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published_at": "2026-12-28T16:43:29+00:00",
+      "first_observed_at": "2026-12-28T17:36:02.851002+00:00",
+      "sentiment": "NEUTRAL",
+      "score": 0,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
+    {
+      "id": "39620501708c6fd9",
+      "source": "COINTELEGRAPH",
+      "title": "US crypto regulation: The year in review and what’s at stake in 2027",
+      "url": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published_at": "2026-12-26T18:00:00+00:00",
+      "first_observed_at": "2026-12-28T17:36:02.851002+00:00",
+      "sentiment": "NEUTRAL",
+      "score": 0,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
+    {
+      "id": "37be864d5551ee5b",
+      "source": "FED_MACRO",
+      "title": "Minutes of the Board's discount rate meetings on June 8 and June 17, 2026",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260714a.htm",
+      "published_at": "2026-07-14T18:00:00+00:00",
+      "first_observed_at": "2026-12-28T17:36:02.851002+00:00",
+      "sentiment": "NEUTRAL",
+      "score": 0,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
+    {
+      "id": "f58bc9eb0333e843",
+      "source": "FED_MACRO",
+      "title": "Federal Reserve announces the leadership and objectives of its task forces to advance the conduct of monetary policy",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260709a.htm",
+      "published_at": "2026-07-09T19:00:00+00:00",
+      "first_observed_at": "2026-12-28T17:36:02.851002+00:00",
+      "sentiment": "NEUTRAL",
+      "score": 0,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
     {
       "id": "5c634634a2eda72d",
       "source": "THE_BLOCK",
@@ -2746,67 +2802,12 @@
       "sentiment": "NEUTRAL",
       "score": 0,
       "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "a432b050c597e3ed",
-      "source": "SEC_REGULATORY",
-      "title": "SEC Publishes Staff Report on Capital-Raising Dynamics",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-128-sec-publishes-staff-report-capital-raising-dynamics",
-      "published_at": "2026-12-11T15:20:46+00:00",
-      "first_observed_at": "2026-12-26T22:38:30.553080+00:00",
-      "sentiment": "NEUTRAL",
-      "score": 0,
-      "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "86559abaabe626d2",
-      "source": "SEARCH_RADAR",
-      "title": "Crypto Market Today, Dec. 26: Crypto Markets Show Signs of Life as Bitcoin Holds Near $50,000 Heading Into 2027 - The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQbk5IN2NHQVVBeHBPYndzWVl5YWtHa2pVX1lXSmZWVXFHWkZEMWIxNmdhRk1Wd1pwa1BLVnJzQ2M2Q2FwQmFEYlI5eXVuMGpBeVpMblVOY0Nfb0NGZVVCZlpzbEZneGJ6ZFdoaE5tU3FwODM5c0RZcWxNVENmWk5xN1NmTnZBQ0w2Zk9ZQmxxRHkwVnAzekt1VVI3LUE2TEw2WEpWS2JSSjhPS1d0TVhMckpOb1dqSXdSV2hsSS1oWGJ0cFlpYk5MV0RTbjdYTWxfMlhEYnU0aGo1YldDYzZfUW8wWEQxTzc5NEplOFBiMHhSR3VTVG04UjlrSXljMEl6?oc=5",
-      "published_at": "2026-12-26T21:56:03+00:00",
-      "first_observed_at": "2026-12-26T22:38:30.553080+00:00",
-      "sentiment": "NEUTRAL",
-      "score": 0,
-      "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "0dc8dba9918aed1f",
-      "source": "SEARCH_RADAR",
-      "title": "How Reliable Is Bitcoin Options Max Pain for Predicting BTC’s Price? - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdnNZSHdGMnV5TEx3M2xhSDNEYXcxSkRMZXNyZ21Eai04UGdBSWpwRThnWVBRdTJhWkNfT3h2c0NiODN3aDM4NHJVLXJRd3h4UXVvUURlak41Nl9NWC1hQWx0eG9HYmNOTWNodmptTEM2Mld0cGRjSGNBbHlNemFWZVE2ZlBvczdaNk1zLWloVUZZaXNWT19RRWJsUGMxMG9C?oc=5",
-      "published_at": "2026-12-26T16:03:43+00:00",
-      "first_observed_at": "2026-12-26T22:38:30.553080+00:00",
-      "sentiment": "NEUTRAL",
-      "score": 0,
-      "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "ab4d44537613f1f9",
-      "source": "SEARCH_RADAR",
-      "title": "HOOD, COIN, MSTR Vs. Bitcoin, ETH, XRP: Which Bets Paid in 2026? - Benzinga",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeW1EcVFlUTRrdVVEV2hFaTcybWpvWVo2MjhROTh5d3hONjRyLVd6MjFaekZlbk9lYndvTVNzTDUwd01PeVFrbFI5LXRCTGh2RFJ1dm9FQWNwVVJzLXRwQ3B6blFkYk1fcExBa1Y4SXNyb3ZfSlZYdnJyeWcwYWNZc245MzNBem83Y2k5VERDSjB1TUx2aGtLWEQtS0IzeXRraFFxeVM0YUFTOHVkN05PZVZ1MnpSNkkxNy1F?oc=5",
-      "published_at": "2026-12-26T21:00:05+00:00",
-      "first_observed_at": "2026-12-26T22:38:30.553080+00:00",
-      "sentiment": "NEUTRAL",
-      "score": 0,
-      "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "5a4b73f8461d5904",
-      "source": "SEARCH_RADAR",
-      "title": "Has Litecoin Ever Kept Up With Bitcoin Over an Entire Market Cycle? - The Globe and Mail",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPeEl1TlR0WEVWSFMzWThGOEJrbl9OUE1ZcEsta252bzJLeUxiOFdCckJOMFRLaGxwMktRTmFsQVZpdkI3ZHliUl9oQ0w1TUZ3anhtd0tlN0VFb2tHRG9mbC14eFVjMHZhcmFiTl9JSVN4RVZ4WUpOdmZ1N2JaeDM1M29mSzNxWmd1aldST2FvdnhBY2VuSkZGVnFoT1ZPWUVZbzFWTGt0VUNvMjNuMnp1V2xnb29zSER4cU5ZY3dwNGtRazV4dVFBNlNkWDY1LVQ4cEFuVVY0ZWFYcWtoSUJ5QlU4NDZ5Zw?oc=5",
-      "published_at": "2026-12-26T21:53:26+00:00",
-      "first_observed_at": "2026-12-26T22:38:30.553080+00:00",
-      "sentiment": "NEUTRAL",
-      "score": 0,
-      "classifier": "transparent keyword baseline; uncalibrated"
     }
   ],
   "paper_only": true,
   "access": "public sources only; legal disclosures only",
   "policy": "News is research-only; no news-triggered real-money or paper trades",
   "classifier": "transparent untrained keyword baseline, NOT an AI model",
-  "sources_up": 7,
+  "sources_up": 6,
   "sources_total": 8
 }
