@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-28T06:00:48.525658+00:00",
-  "local_time": "2026-12-28T06:00:48.525658+00:00",
+  "generated_at": "2026-12-28T06:05:49.851271+00:00",
+  "local_time": "2026-12-28T06:05:49.851271+00:00",
   "mode": "PAPER_ONLY",
   "real_money": false,
   "initial": 210.0,
@@ -231,7 +231,7 @@
       "wins": 0,
       "position": null,
       "pending": null,
-      "last_decision": "HOLD ETH",
+      "last_decision": "HOLD NEAR",
       "missing_quote": false
     },
     {
@@ -285,7 +285,7 @@
       "wins": 1,
       "position": null,
       "pending": null,
-      "last_decision": "HOLD XLM",
+      "last_decision": "HOLD BTC",
       "missing_quote": false
     },
     {
@@ -339,7 +339,7 @@
       "wins": 1,
       "position": null,
       "pending": null,
-      "last_decision": "HOLD XLM",
+      "last_decision": "HOLD BTC",
       "missing_quote": false
     },
     {
@@ -393,7 +393,7 @@
       "wins": 1,
       "position": null,
       "pending": null,
-      "last_decision": "HOLD XRP",
+      "last_decision": "HOLD BTC",
       "missing_quote": false
     },
     {
@@ -411,7 +411,7 @@
       "wins": 1,
       "position": null,
       "pending": null,
-      "last_decision": "HOLD LTC",
+      "last_decision": "HOLD BTC",
       "missing_quote": false
     }
   ],
@@ -423,8 +423,8 @@
     "main_status": "HEALTHY: paper trading on completed Kraken candles",
     "research_status": "OK"
   },
-  "last_candle_main": 1798437300,
-  "last_candle_research": 1798437300,
+  "last_candle_main": 1798437600,
+  "last_candle_research": 1798437600,
   "total_open": 0,
   "total_queued": 0,
   "total_completed": 200,
@@ -464,7 +464,7 @@
   "actual_trigger_event": "workflow_dispatch",
   "schedule_confirmed": true,
   "last_schedule_run": "2026-12-26T22:38:36.860082+00:00",
-  "github_run_id": "52235879768",
+  "github_run_id": "52236549909",
   "valuation_note": "Simulated paper equity at closed-candle prices including hypothetical future sell fee and slippage, NOT an executable quote.",
   "overnight": {
     "date": "2026-12-27",
@@ -475,7 +475,7 @@
       "fills": 400
     },
     "morning": null,
-    "comparison_at": "2026-12-28T06:00:48.525658+00:00",
+    "comparison_at": "2026-12-28T06:05:49.851271+00:00",
     "change": 0.0,
     "fills_since_start": 0
   },
@@ -488,22 +488,22 @@
         "status": "PAPER_ONLY",
         "started_at": "2026-10-30T22:21:37.361980+00:00",
         "entry_mid": 76586.0,
-        "current_mid": 48366.8,
+        "current_mid": 48383.6,
         "start": 10.0,
-        "equity": 6.224253,
-        "pnl": -3.775747,
-        "return_pct": -37.7575,
+        "equity": 6.226415,
+        "pnl": -3.773585,
+        "return_pct": -37.7359,
         "holding": "buy-and-hold; hypothetical sale costs included"
       },
       "ETH": {
         "status": "PAPER_ONLY",
         "started_at": "2026-10-30T22:21:37.361980+00:00",
         "entry_mid": 2230.44,
-        "current_mid": 1555.74,
+        "current_mid": 1556.46,
         "start": 10.0,
-        "equity": 6.874414,
-        "pnl": -3.125586,
-        "return_pct": -31.2559,
+        "equity": 6.877596,
+        "pnl": -3.122404,
+        "return_pct": -31.224,
         "holding": "buy-and-hold; hypothetical sale costs included"
       },
       "SOL": {
@@ -534,13 +534,13 @@
       "ETH",
       "SOL"
     ],
-    "candle_utc": 1798437300,
-    "at": "2026-12-28T06:00:48.525658+00:00",
-    "balance": 19.20964,
-    "pnl": -10.79036,
+    "candle_utc": 1798437600,
+    "at": "2026-12-28T06:05:49.851271+00:00",
+    "balance": 19.214984,
+    "pnl": -10.785016,
     "coins": {
-      "BTC": 6.224253,
-      "ETH": 6.874414,
+      "BTC": 6.226415,
+      "ETH": 6.877596,
       "SOL": 6.110973
     },
     "entries": {
@@ -548,8 +548,8 @@
       "ETH": "2026-10-30T22:21:37.361980+00:00",
       "SOL": "2026-10-30T22:21:37.361980+00:00"
     },
-    "observations": 12606,
-    "last_move_usd": 0.009859
+    "observations": 12607,
+    "last_move_usd": 0.005344
   },
   "pilot_evidence": {
     "mode": "PAPER_ONLY",
