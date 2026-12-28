@@ -2,15 +2,15 @@
 
 **PAPER RESEARCH ONLY. No orders and no changes to the $210 experiment.**
 
-Recorded 10368 symbol-hours, 5760 missing.
+Recorded 10380 symbol-hours, 5760 missing.
 Research-only: 28 signal families x 3 windows = 84 fixed candidates across 12 symbols.
-Closed 13994 hypothetical outcomes; censored 15369.
+Closed 13997 hypothetical outcomes; censored 15369.
 Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 
 | Candidate | Closed | Wins after fees | Mean net % | Stress net % | Holdout |
 |---|---:|---:|---:|---:|---:|
 | adx_uptrend_16 | 197 | 49 | -2.7535 | -3.2386 | 197 |
-| adx_uptrend_32 | 116 | 26 | -2.1446 | -2.6327 | 116 |
+| adx_uptrend_32 | 117 | 26 | -2.1770 | -2.6650 | 117 |
 | adx_uptrend_8 | 250 | 59 | -2.4205 | -2.9072 | 250 |
 | aroon_uptrend_16 | 170 | 29 | -3.4040 | -3.8858 | 170 |
 | aroon_uptrend_32 | 124 | 16 | -3.0016 | -3.4854 | 124 |
@@ -19,7 +19,7 @@ Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 | atr_pullback_32 | 221 | 53 | -2.8371 | -3.3217 | 221 |
 | atr_pullback_8 | 240 | 44 | -3.0990 | -3.5823 | 240 |
 | bollinger_breakout_16 | 102 | 12 | -2.8465 | -3.3310 | 102 |
-| bollinger_breakout_32 | 91 | 9 | -3.8060 | -4.2858 | 91 |
+| bollinger_breakout_32 | 92 | 9 | -3.8233 | -4.3030 | 92 |
 | bollinger_breakout_8 | 100 | 6 | -3.2297 | -3.7124 | 100 |
 | bollinger_rebound_16 | 115 | 26 | -2.8187 | -3.3034 | 115 |
 | bollinger_rebound_32 | 83 | 20 | -3.0297 | -3.5133 | 83 |
@@ -73,7 +73,7 @@ Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 | rsi_trend_32 | 176 | 36 | -2.4121 | -2.8988 | 176 |
 | rsi_trend_8 | 230 | 48 | -2.3053 | -2.7925 | 230 |
 | sma_trend_16 | 165 | 21 | -2.7307 | -3.2159 | 165 |
-| sma_trend_32 | 111 | 15 | -3.1001 | -3.5834 | 111 |
+| sma_trend_32 | 112 | 15 | -3.1448 | -3.6279 | 112 |
 | sma_trend_8 | 200 | 47 | -3.0546 | -3.5381 | 200 |
 | squeeze_breakout_16 | 136 | 25 | -2.6175 | -3.1032 | 136 |
 | squeeze_breakout_32 | 86 | 8 | -3.7393 | -4.2194 | 86 |
