@@ -2,9 +2,9 @@
 
 **PAPER RESEARCH ONLY. No orders and no changes to the $210 experiment.**
 
-Recorded 10308 symbol-hours, 5760 missing.
+Recorded 10320 symbol-hours, 5760 missing.
 Research-only: 28 signal families x 3 windows = 84 fixed candidates across 12 symbols.
-Closed 13920 hypothetical outcomes; censored 15369.
+Closed 13924 hypothetical outcomes; censored 15369.
 Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 
 | Candidate | Closed | Wins after fees | Mean net % | Stress net % | Holdout |
@@ -57,14 +57,14 @@ Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 | mfi_recovery_16 | 178 | 46 | -2.6557 | -3.1413 | 178 |
 | mfi_recovery_32 | 135 | 35 | -2.8696 | -3.3540 | 135 |
 | mfi_recovery_8 | 218 | 49 | -2.6915 | -3.1768 | 218 |
-| momentum_16 | 160 | 37 | -2.7851 | -3.2700 | 160 |
+| momentum_16 | 161 | 37 | -2.8171 | -3.3018 | 161 |
 | momentum_32 | 150 | 36 | -1.9976 | -2.4865 | 150 |
 | momentum_8 | 178 | 41 | -2.4666 | -2.9530 | 178 |
 | obv_confirmation_16 | 212 | 45 | -2.6672 | -3.1527 | 212 |
 | obv_confirmation_32 | 182 | 43 | -2.4179 | -2.9046 | 182 |
 | obv_confirmation_8 | 234 | 51 | -2.4863 | -2.9726 | 234 |
 | roc_acceleration_16 | 200 | 46 | -2.7138 | -3.1990 | 200 |
-| roc_acceleration_32 | 172 | 35 | -2.1871 | -2.6749 | 172 |
+| roc_acceleration_32 | 174 | 35 | -2.2191 | -2.7067 | 174 |
 | roc_acceleration_8 | 230 | 46 | -2.5905 | -3.0764 | 230 |
 | rsi_rebound_16 | 205 | 46 | -2.9873 | -3.4711 | 205 |
 | rsi_rebound_32 | 152 | 32 | -3.1517 | -3.6347 | 152 |
@@ -88,7 +88,7 @@ Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 | volume_breakout_32 | 112 | 16 | -2.9652 | -3.4492 | 112 |
 | volume_breakout_8 | 105 | 21 | -2.3559 | -2.8429 | 105 |
 | vwap_reclaim_16 | 213 | 53 | -2.3615 | -2.8485 | 213 |
-| vwap_reclaim_32 | 177 | 41 | -1.7930 | -2.2828 | 177 |
+| vwap_reclaim_32 | 178 | 41 | -1.8167 | -2.3064 | 178 |
 | vwap_reclaim_8 | 243 | 59 | -2.3579 | -2.8449 | 243 |
 | williams_rebound_16 | 247 | 45 | -3.0306 | -3.5142 | 247 |
 | williams_rebound_32 | 218 | 42 | -3.0034 | -3.4871 | 218 |
