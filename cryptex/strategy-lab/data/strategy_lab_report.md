@@ -2,19 +2,19 @@
 
 **PAPER RESEARCH ONLY. No orders and no changes to the $210 experiment.**
 
-Recorded 10236 symbol-hours, 5760 missing.
+Recorded 10248 symbol-hours, 5760 missing.
 Research-only: 28 signal families x 3 windows = 84 fixed candidates across 12 symbols.
-Closed 13702 hypothetical outcomes; censored 15369.
+Closed 13802 hypothetical outcomes; censored 15369.
 Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 
 | Candidate | Closed | Wins after fees | Mean net % | Stress net % | Holdout |
 |---|---:|---:|---:|---:|---:|
-| adx_uptrend_16 | 193 | 49 | -2.6822 | -3.1676 | 193 |
+| adx_uptrend_16 | 195 | 49 | -2.7278 | -3.2130 | 195 |
 | adx_uptrend_32 | 112 | 26 | -2.0183 | -2.5071 | 112 |
-| adx_uptrend_8 | 248 | 59 | -2.3936 | -2.8804 | 248 |
-| aroon_uptrend_16 | 163 | 29 | -3.3195 | -3.8017 | 163 |
+| adx_uptrend_8 | 250 | 59 | -2.4205 | -2.9072 | 250 |
+| aroon_uptrend_16 | 166 | 29 | -3.3645 | -3.8465 | 166 |
 | aroon_uptrend_32 | 118 | 16 | -2.8384 | -3.3230 | 118 |
-| aroon_uptrend_8 | 206 | 45 | -2.3885 | -2.8753 | 206 |
+| aroon_uptrend_8 | 210 | 45 | -2.4572 | -2.9437 | 210 |
 | atr_pullback_16 | 242 | 50 | -2.9412 | -3.4253 | 242 |
 | atr_pullback_32 | 221 | 53 | -2.8371 | -3.3217 | 221 |
 | atr_pullback_8 | 240 | 44 | -3.0990 | -3.5823 | 240 |
@@ -27,69 +27,69 @@ Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 | cci_rebound_16 | 225 | 45 | -2.9551 | -3.4391 | 225 |
 | cci_rebound_32 | 182 | 38 | -2.8556 | -3.3402 | 182 |
 | cci_rebound_8 | 234 | 37 | -3.0650 | -3.5484 | 234 |
-| cci_trend_16 | 179 | 35 | -2.9285 | -3.4127 | 179 |
+| cci_trend_16 | 183 | 35 | -3.0100 | -3.4937 | 183 |
 | cci_trend_32 | 136 | 22 | -2.3867 | -2.8735 | 136 |
-| cci_trend_8 | 214 | 39 | -2.5335 | -3.0197 | 214 |
-| cmf_accumulation_16 | 147 | 34 | -1.9685 | -2.4575 | 147 |
+| cci_trend_8 | 216 | 39 | -2.5634 | -3.0493 | 216 |
+| cmf_accumulation_16 | 151 | 34 | -2.0901 | -2.5785 | 151 |
 | cmf_accumulation_32 | 80 | 16 | -2.7848 | -3.2697 | 80 |
-| cmf_accumulation_8 | 198 | 46 | -2.3258 | -2.8129 | 198 |
-| donchian_breakout_16 | 113 | 20 | -2.5446 | -3.0307 | 113 |
+| cmf_accumulation_8 | 201 | 46 | -2.3724 | -2.8593 | 201 |
+| donchian_breakout_16 | 114 | 20 | -2.5632 | -3.0491 | 114 |
 | donchian_breakout_32 | 79 | 12 | -3.2156 | -3.6983 | 79 |
-| donchian_breakout_8 | 145 | 26 | -2.6404 | -3.1260 | 145 |
+| donchian_breakout_8 | 146 | 26 | -2.6542 | -3.1397 | 146 |
 | efficiency_trend_16 | 96 | 13 | -2.9772 | -3.4611 | 96 |
 | efficiency_trend_32 | 32 | 3 | -3.7395 | -4.2196 | 32 |
-| efficiency_trend_8 | 173 | 40 | -2.0810 | -2.5694 | 173 |
+| efficiency_trend_8 | 180 | 40 | -2.2223 | -2.7100 | 180 |
 | ema_trend_16 | 148 | 26 | -2.5983 | -3.0840 | 148 |
 | ema_trend_32 | 101 | 14 | -3.4349 | -3.9165 | 101 |
-| ema_trend_8 | 182 | 43 | -2.3411 | -2.8281 | 182 |
-| keltner_breakout_16 | 94 | 9 | -3.3706 | -3.8525 | 94 |
-| keltner_breakout_32 | 94 | 13 | -3.1463 | -3.6294 | 94 |
+| ema_trend_8 | 183 | 43 | -2.3670 | -2.8540 | 183 |
+| keltner_breakout_16 | 95 | 9 | -3.3939 | -3.8757 | 95 |
+| keltner_breakout_32 | 95 | 13 | -3.1720 | -3.6549 | 95 |
 | keltner_breakout_8 | 24 | 2 | -4.9880 | -5.4619 | 24 |
-| low_vol_trend_16 | 211 | 51 | -2.5935 | -3.0793 | 211 |
+| low_vol_trend_16 | 217 | 51 | -2.6837 | -3.1691 | 217 |
 | low_vol_trend_32 | 180 | 41 | -2.0733 | -2.5617 | 180 |
-| low_vol_trend_8 | 221 | 55 | -2.2024 | -2.6902 | 221 |
-| macd_acceleration_16 | 164 | 28 | -2.8054 | -3.2902 | 164 |
-| macd_acceleration_32 | 164 | 28 | -2.8054 | -3.2902 | 164 |
-| macd_acceleration_8 | 164 | 28 | -2.8054 | -3.2902 | 164 |
-| macd_trend_16 | 174 | 32 | -2.3353 | -2.8224 | 174 |
-| macd_trend_32 | 174 | 32 | -2.3353 | -2.8224 | 174 |
-| macd_trend_8 | 174 | 32 | -2.3353 | -2.8224 | 174 |
+| low_vol_trend_8 | 227 | 55 | -2.3141 | -2.8013 | 227 |
+| macd_acceleration_16 | 165 | 28 | -2.8247 | -3.3093 | 165 |
+| macd_acceleration_32 | 165 | 28 | -2.8247 | -3.3093 | 165 |
+| macd_acceleration_8 | 165 | 28 | -2.8247 | -3.3093 | 165 |
+| macd_trend_16 | 175 | 32 | -2.3491 | -2.8361 | 175 |
+| macd_trend_32 | 175 | 32 | -2.3491 | -2.8361 | 175 |
+| macd_trend_8 | 175 | 32 | -2.3491 | -2.8361 | 175 |
 | mfi_recovery_16 | 178 | 46 | -2.6557 | -3.1413 | 178 |
 | mfi_recovery_32 | 135 | 35 | -2.8696 | -3.3540 | 135 |
 | mfi_recovery_8 | 218 | 49 | -2.6915 | -3.1768 | 218 |
 | momentum_16 | 160 | 37 | -2.7851 | -3.2700 | 160 |
 | momentum_32 | 147 | 36 | -1.9140 | -2.4032 | 147 |
-| momentum_8 | 176 | 41 | -2.4095 | -2.8962 | 176 |
-| obv_confirmation_16 | 207 | 45 | -2.5794 | -3.0653 | 207 |
+| momentum_8 | 177 | 41 | -2.4372 | -2.9238 | 177 |
+| obv_confirmation_16 | 212 | 45 | -2.6672 | -3.1527 | 212 |
 | obv_confirmation_32 | 177 | 43 | -2.3162 | -2.8034 | 177 |
-| obv_confirmation_8 | 227 | 51 | -2.3690 | -2.8559 | 227 |
-| roc_acceleration_16 | 195 | 46 | -2.6113 | -3.0971 | 195 |
+| obv_confirmation_8 | 233 | 51 | -2.4735 | -2.9599 | 233 |
+| roc_acceleration_16 | 200 | 46 | -2.7138 | -3.1990 | 200 |
 | roc_acceleration_32 | 169 | 35 | -2.1198 | -2.6080 | 169 |
-| roc_acceleration_8 | 228 | 46 | -2.5628 | -3.0488 | 228 |
+| roc_acceleration_8 | 230 | 46 | -2.5905 | -3.0764 | 230 |
 | rsi_rebound_16 | 205 | 46 | -2.9873 | -3.4711 | 205 |
 | rsi_rebound_32 | 152 | 32 | -3.1517 | -3.6347 | 152 |
 | rsi_rebound_8 | 223 | 41 | -3.2483 | -3.7309 | 223 |
-| rsi_trend_16 | 211 | 45 | -2.7024 | -3.1877 | 211 |
-| rsi_trend_32 | 168 | 36 | -2.2382 | -2.7258 | 168 |
-| rsi_trend_8 | 228 | 48 | -2.2708 | -2.7583 | 228 |
-| sma_trend_16 | 159 | 21 | -2.6116 | -3.0973 | 159 |
+| rsi_trend_16 | 215 | 45 | -2.7718 | -3.2567 | 215 |
+| rsi_trend_32 | 169 | 36 | -2.2580 | -2.7455 | 169 |
+| rsi_trend_8 | 229 | 48 | -2.2851 | -2.7725 | 229 |
+| sma_trend_16 | 160 | 21 | -2.6302 | -3.1158 | 160 |
 | sma_trend_32 | 108 | 15 | -3.0185 | -3.5022 | 108 |
-| sma_trend_8 | 191 | 47 | -2.9043 | -3.3885 | 191 |
-| squeeze_breakout_16 | 128 | 25 | -2.3922 | -2.8790 | 128 |
-| squeeze_breakout_32 | 80 | 8 | -3.5490 | -4.0301 | 80 |
-| squeeze_breakout_8 | 170 | 36 | -2.3577 | -2.8447 | 170 |
+| sma_trend_8 | 193 | 47 | -2.9287 | -3.4128 | 193 |
+| squeeze_breakout_16 | 134 | 25 | -2.5578 | -3.0438 | 134 |
+| squeeze_breakout_32 | 81 | 8 | -3.5741 | -4.0550 | 81 |
+| squeeze_breakout_8 | 171 | 36 | -2.3867 | -2.8735 | 171 |
 | stochastic_rebound_16 | 172 | 35 | -3.1958 | -3.6786 | 172 |
 | stochastic_rebound_32 | 161 | 37 | -3.0934 | -3.5767 | 161 |
 | stochastic_rebound_8 | 151 | 29 | -3.3661 | -3.8481 | 151 |
-| vol_target_momentum_16 | 182 | 43 | -2.5507 | -3.0368 | 182 |
+| vol_target_momentum_16 | 184 | 43 | -2.5930 | -3.0788 | 184 |
 | vol_target_momentum_32 | 166 | 36 | -2.1752 | -2.6631 | 166 |
-| vol_target_momentum_8 | 194 | 47 | -2.1199 | -2.6080 | 194 |
+| vol_target_momentum_8 | 200 | 47 | -2.2325 | -2.7202 | 200 |
 | volume_breakout_16 | 119 | 25 | -2.3909 | -2.8777 | 119 |
 | volume_breakout_32 | 112 | 16 | -2.9652 | -3.4492 | 112 |
 | volume_breakout_8 | 105 | 21 | -2.3559 | -2.8429 | 105 |
-| vwap_reclaim_16 | 212 | 53 | -2.3399 | -2.8269 | 212 |
+| vwap_reclaim_16 | 213 | 53 | -2.3615 | -2.8485 | 213 |
 | vwap_reclaim_32 | 172 | 41 | -1.6721 | -2.1625 | 172 |
-| vwap_reclaim_8 | 242 | 59 | -2.3447 | -2.8318 | 242 |
+| vwap_reclaim_8 | 243 | 59 | -2.3579 | -2.8449 | 243 |
 | williams_rebound_16 | 247 | 45 | -3.0306 | -3.5142 | 247 |
 | williams_rebound_32 | 218 | 42 | -3.0034 | -3.4871 | 218 |
 | williams_rebound_8 | 245 | 40 | -3.1062 | -3.5895 | 245 |
