@@ -1,18 +1,20 @@
 {
   "schema": 2,
   "mode": "PAPER_ONLY",
-  "last_ts": 1798443000,
+  "last_ts": 1798443300,
   "first_ts": 1793488500,
-  "observed_candles": 13116,
-  "signals": [
+  "observed_candles": 13117,
+  "signals": [],
+  "open": [
     {
       "gate": "LOW_HURDLE_CONTROL",
       "symbol": "DOT",
       "signal_ts": 1798443000,
-      "observed_move": 0.00723787
+      "entry_ts": 1798443300,
+      "entry_mid": 0.5131,
+      "exit_ts": 1798445100
     }
   ],
-  "open": [],
   "trades": [
     {
       "gate": "LOW_HURDLE_CONTROL",
@@ -20819,34 +20821,34 @@
   "censored_exits": 53,
   "diagnostics": {
     "V4_TAKER_STRICT": {
-      "bars": 13004,
-      "liquid_candidates": 127245,
-      "move_below_gate": 126834,
-      "volume_below_gate": 96573,
+      "bars": 13005,
+      "liquid_candidates": 127258,
+      "move_below_gate": 126847,
+      "volume_below_gate": 96585,
       "qualified": 259,
       "queued": 94
     },
     "COST_AWARE": {
-      "bars": 13004,
-      "liquid_candidates": 127245,
-      "move_below_gate": 126746,
-      "volume_below_gate": 95250,
+      "bars": 13005,
+      "liquid_candidates": 127258,
+      "move_below_gate": 126759,
+      "volume_below_gate": 95262,
       "qualified": 312,
       "queued": 119
     },
     "BALANCED_TEST": {
-      "bars": 13004,
-      "liquid_candidates": 127245,
-      "move_below_gate": 124776,
-      "volume_below_gate": 95250,
+      "bars": 13005,
+      "liquid_candidates": 127258,
+      "move_below_gate": 124789,
+      "volume_below_gate": 95262,
       "qualified": 1273,
       "queued": 561
     },
     "LOW_HURDLE_CONTROL": {
-      "bars": 13004,
-      "liquid_candidates": 127245,
-      "move_below_gate": 114323,
-      "volume_below_gate": 93832,
+      "bars": 13005,
+      "liquid_candidates": 127258,
+      "move_below_gate": 114336,
+      "volume_below_gate": 93844,
       "qualified": 4887,
       "queued": 2189
     }
@@ -20946,6 +20948,22 @@
       "signal_ts": 1798415100,
       "entry_ts": 1798415400,
       "entry_mid": 0.113338,
+      "hold_bars": 288
+    },
+    {
+      "gate": "LOW_HURDLE_CONTROL",
+      "symbol": "DOT",
+      "signal_ts": 1798443000,
+      "entry_ts": 1798443300,
+      "entry_mid": 0.5131,
+      "hold_bars": 48
+    },
+    {
+      "gate": "LOW_HURDLE_CONTROL",
+      "symbol": "DOT",
+      "signal_ts": 1798443000,
+      "entry_ts": 1798443300,
+      "entry_mid": 0.5131,
       "hold_bars": 288
     }
   ],
