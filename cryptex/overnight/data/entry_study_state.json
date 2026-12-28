@@ -1,9 +1,9 @@
 {
   "schema": 2,
   "mode": "PAPER_ONLY",
-  "last_ts": 1798458900,
+  "last_ts": 1798459200,
   "first_ts": 1793488500,
-  "observed_candles": 13169,
+  "observed_candles": 13170,
   "signals": [],
   "open": [],
   "trades": [
@@ -20812,34 +20812,34 @@
   "censored_exits": 53,
   "diagnostics": {
     "V4_TAKER_STRICT": {
-      "bars": 13057,
-      "liquid_candidates": 127661,
-      "move_below_gate": 127250,
-      "volume_below_gate": 96913,
+      "bars": 13058,
+      "liquid_candidates": 127669,
+      "move_below_gate": 127258,
+      "volume_below_gate": 96917,
       "qualified": 259,
       "queued": 94
     },
     "COST_AWARE": {
-      "bars": 13057,
-      "liquid_candidates": 127661,
-      "move_below_gate": 127162,
-      "volume_below_gate": 95586,
+      "bars": 13058,
+      "liquid_candidates": 127669,
+      "move_below_gate": 127170,
+      "volume_below_gate": 95590,
       "qualified": 312,
       "queued": 119
     },
     "BALANCED_TEST": {
-      "bars": 13057,
-      "liquid_candidates": 127661,
-      "move_below_gate": 125191,
-      "volume_below_gate": 95586,
+      "bars": 13058,
+      "liquid_candidates": 127669,
+      "move_below_gate": 125199,
+      "volume_below_gate": 95590,
       "qualified": 1273,
       "queued": 561
     },
     "LOW_HURDLE_CONTROL": {
-      "bars": 13057,
-      "liquid_candidates": 127661,
-      "move_below_gate": 114717,
-      "volume_below_gate": 94166,
+      "bars": 13058,
+      "liquid_candidates": 127669,
+      "move_below_gate": 114725,
+      "volume_below_gate": 94170,
       "qualified": 4894,
       "queued": 2194
     }
@@ -20919,14 +20919,6 @@
     },
     {
       "gate": "LOW_HURDLE_CONTROL",
-      "symbol": "SOL",
-      "signal_ts": 1798444500,
-      "entry_ts": 1798444800,
-      "entry_mid": 58.39,
-      "hold_bars": 48
-    },
-    {
-      "gate": "LOW_HURDLE_CONTROL",
       "symbol": "BTC",
       "signal_ts": 1798447500,
       "entry_ts": 1798447800,
@@ -20951,18 +20943,6 @@
     }
   ],
   "horizon_trades": [
-    {
-      "gate": "LOW_HURDLE_CONTROL",
-      "symbol": "NEAR",
-      "signal_ts": 1795153500,
-      "entry_ts": 1795153800,
-      "exit_ts": 1795168200,
-      "hold_bars": 48,
-      "paper": true,
-      "gross_return": -0.0170744472,
-      "net_return": -0.0375009965,
-      "stress_net_return": -0.0423015502
-    },
     {
       "gate": "LOW_HURDLE_CONTROL",
       "symbol": "XLM",
@@ -40150,6 +40130,18 @@
       "gross_return": -0.0375015256,
       "net_return": -0.0575035721,
       "stress_net_return": -0.062204361
+    },
+    {
+      "gate": "LOW_HURDLE_CONTROL",
+      "symbol": "SOL",
+      "signal_ts": 1798444500,
+      "entry_ts": 1798444800,
+      "exit_ts": 1798459200,
+      "hold_bars": 48,
+      "paper": true,
+      "gross_return": 0.0020551464,
+      "net_return": -0.0187689422,
+      "stress_net_return": -0.0236629237
     }
   ],
   "horizon_censored": 982
