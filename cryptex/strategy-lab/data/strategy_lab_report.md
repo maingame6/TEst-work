@@ -2,9 +2,9 @@
 
 **PAPER RESEARCH ONLY. No orders and no changes to the $210 experiment.**
 
-Recorded 10188 symbol-hours, 5760 missing.
+Recorded 10200 symbol-hours, 5760 missing.
 Research-only: 28 signal families x 3 windows = 84 fixed candidates across 12 symbols.
-Closed 13546 hypothetical outcomes; censored 15369.
+Closed 13552 hypothetical outcomes; censored 15369.
 Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 
 | Candidate | Closed | Wins after fees | Mean net % | Stress net % | Holdout |
@@ -48,9 +48,9 @@ Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 | low_vol_trend_16 | 210 | 51 | -2.5764 | -3.0623 | 210 |
 | low_vol_trend_32 | 180 | 41 | -2.0733 | -2.5617 | 180 |
 | low_vol_trend_8 | 217 | 55 | -2.1389 | -2.6270 | 217 |
-| macd_acceleration_16 | 157 | 28 | -2.6940 | -3.1794 | 157 |
-| macd_acceleration_32 | 157 | 28 | -2.6940 | -3.1794 | 157 |
-| macd_acceleration_8 | 157 | 28 | -2.6940 | -3.1794 | 157 |
+| macd_acceleration_16 | 159 | 28 | -2.7056 | -3.1909 | 159 |
+| macd_acceleration_32 | 159 | 28 | -2.7056 | -3.1909 | 159 |
+| macd_acceleration_8 | 159 | 28 | -2.7056 | -3.1909 | 159 |
 | macd_trend_16 | 173 | 32 | -2.3124 | -2.7997 | 173 |
 | macd_trend_32 | 173 | 32 | -2.3124 | -2.7997 | 173 |
 | macd_trend_8 | 173 | 32 | -2.3124 | -2.7997 | 173 |
