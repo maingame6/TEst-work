@@ -1,9 +1,9 @@
 {
   "schema": 2,
   "mode": "PAPER_ONLY",
-  "last_ts": 1798429500,
+  "last_ts": 1798429800,
   "first_ts": 1793488500,
-  "observed_candles": 13071,
+  "observed_candles": 13072,
   "signals": [],
   "open": [],
   "trades": [
@@ -20812,34 +20812,34 @@
   "censored_exits": 53,
   "diagnostics": {
     "V4_TAKER_STRICT": {
-      "bars": 12959,
-      "liquid_candidates": 126904,
-      "move_below_gate": 126493,
-      "volume_below_gate": 96322,
+      "bars": 12960,
+      "liquid_candidates": 126911,
+      "move_below_gate": 126500,
+      "volume_below_gate": 96328,
       "qualified": 259,
       "queued": 94
     },
     "COST_AWARE": {
-      "bars": 12959,
-      "liquid_candidates": 126904,
-      "move_below_gate": 126405,
-      "volume_below_gate": 95005,
+      "bars": 12960,
+      "liquid_candidates": 126911,
+      "move_below_gate": 126412,
+      "volume_below_gate": 95011,
       "qualified": 312,
       "queued": 119
     },
     "BALANCED_TEST": {
-      "bars": 12959,
-      "liquid_candidates": 126904,
-      "move_below_gate": 124435,
-      "volume_below_gate": 95005,
+      "bars": 12960,
+      "liquid_candidates": 126911,
+      "move_below_gate": 124442,
+      "volume_below_gate": 95011,
       "qualified": 1273,
       "queued": 561
     },
     "LOW_HURDLE_CONTROL": {
-      "bars": 12959,
-      "liquid_candidates": 126904,
-      "move_below_gate": 113995,
-      "volume_below_gate": 93590,
+      "bars": 12960,
+      "liquid_candidates": 126911,
+      "move_below_gate": 114002,
+      "volume_below_gate": 93596,
       "qualified": 4885,
       "queued": 2187
     }
@@ -20943,30 +20943,6 @@
     },
     {
       "gate": "LOW_HURDLE_CONTROL",
-      "symbol": "LTC",
-      "signal_ts": 1798415100,
-      "entry_ts": 1798415400,
-      "entry_mid": 41.84,
-      "hold_bars": 48
-    },
-    {
-      "gate": "LOW_HURDLE_CONTROL",
-      "symbol": "SUI",
-      "signal_ts": 1798415100,
-      "entry_ts": 1798415400,
-      "entry_mid": 0.5651,
-      "hold_bars": 48
-    },
-    {
-      "gate": "LOW_HURDLE_CONTROL",
-      "symbol": "XLM",
-      "signal_ts": 1798415100,
-      "entry_ts": 1798415400,
-      "entry_mid": 0.113338,
-      "hold_bars": 48
-    },
-    {
-      "gate": "LOW_HURDLE_CONTROL",
       "symbol": "XLM",
       "signal_ts": 1798415100,
       "entry_ts": 1798415400,
@@ -20999,42 +20975,6 @@
     }
   ],
   "horizon_trades": [
-    {
-      "gate": "LOW_HURDLE_CONTROL",
-      "symbol": "NEAR",
-      "signal_ts": 1795127100,
-      "entry_ts": 1795127400,
-      "exit_ts": 1795141800,
-      "hold_bars": 48,
-      "paper": true,
-      "gross_return": -0.0507774614,
-      "net_return": -0.0705036156,
-      "stress_net_return": -0.0751395656
-    },
-    {
-      "gate": "LOW_HURDLE_CONTROL",
-      "symbol": "UNI",
-      "signal_ts": 1795132800,
-      "entry_ts": 1795133100,
-      "exit_ts": 1795147500,
-      "hold_bars": 48,
-      "paper": true,
-      "gross_return": -0.0337558723,
-      "net_return": -0.0538357586,
-      "stress_net_return": -0.0585548411
-    },
-    {
-      "gate": "LOW_HURDLE_CONTROL",
-      "symbol": "SOL",
-      "signal_ts": 1795136700,
-      "entry_ts": 1795137000,
-      "exit_ts": 1795151400,
-      "hold_bars": 48,
-      "paper": true,
-      "gross_return": -0.0140960723,
-      "net_return": -0.0345845163,
-      "stress_net_return": -0.0393996162
-    },
     {
       "gate": "LOW_HURDLE_CONTROL",
       "symbol": "BTC",
@@ -40198,6 +40138,42 @@
       "gross_return": -0.0218053927,
       "net_return": -0.0421336265,
       "stress_net_return": -0.0469110744
+    },
+    {
+      "gate": "LOW_HURDLE_CONTROL",
+      "symbol": "LTC",
+      "signal_ts": 1798415100,
+      "entry_ts": 1798415400,
+      "exit_ts": 1798429800,
+      "hold_bars": 48,
+      "paper": true,
+      "gross_return": -0.004541109,
+      "net_return": -0.0252281184,
+      "stress_net_return": -0.0300898841
+    },
+    {
+      "gate": "LOW_HURDLE_CONTROL",
+      "symbol": "SUI",
+      "signal_ts": 1798415100,
+      "entry_ts": 1798415400,
+      "exit_ts": 1798429800,
+      "hold_bars": 48,
+      "paper": true,
+      "gross_return": -0.0081401522,
+      "net_return": -0.0287523685,
+      "stress_net_return": -0.0335965567
+    },
+    {
+      "gate": "LOW_HURDLE_CONTROL",
+      "symbol": "XLM",
+      "signal_ts": 1798415100,
+      "entry_ts": 1798415400,
+      "exit_ts": 1798429800,
+      "hold_bars": 48,
+      "paper": true,
+      "gross_return": -0.0154670102,
+      "net_return": -0.0359269643,
+      "stress_net_return": -0.0407353685
     }
   ],
   "horizon_censored": 982
