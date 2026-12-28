@@ -1,12 +1,12 @@
 {
-  "at": "2026-12-28T08:46:59.431719+00:00",
+  "at": "2026-12-28T09:01:47.035826+00:00",
   "frozen_at": "2026-11-01T19:30:00+00:00",
   "schema": 1,
   "mode": "PAPER_ONLY",
   "real_orders": false,
   "portfolio_ledger_changes": false,
   "independent_research": true,
-  "holdout_window_days": 56.5535,
+  "holdout_window_days": 56.5637,
   "signal_method": "15m snapshot-to-snapshot book mid momentum; NOT the original three-5m-candle V4 signal",
   "execution_method": "entry at next observed 15m book estimated ask VWAP; exit four consecutive snapshots later at estimated bid VWAP; estimated costs, NOT verified fills",
   "fee_assumptions_per_side": {
@@ -39,11 +39,11 @@
   "state": {
     "freeze": "2026-11-01T19:30:00+00:00",
     "counters": {
-      "snapshots": 62670,
+      "snapshots": 62685,
       "stale_or_bad": 475,
       "entry_censored": 37,
       "exit_censored": 132,
-      "signal_candidates": 61172,
+      "signal_candidates": 61187,
       "gaps": 613,
       "gap_too_short": 0,
       "gap_too_long": 463
@@ -51,20 +51,20 @@
   },
   "book_interval_quality": {
     "distinct_spot_pairs_seen": 15,
-    "observations_saved_since_freeze": 62670,
-    "adjacent_observed_transitions": 62655,
-    "continuous_adjacent_transitions": 62042,
+    "observations_saved_since_freeze": 62685,
+    "adjacent_observed_transitions": 62670,
+    "continuous_adjacent_transitions": 62057,
     "broken_adjacent_transitions": 613,
     "too_soon_transitions_since_classification": 0,
     "too_late_transitions_since_classification": 463,
     "older_unclassified_transitions": 150,
     "continuous_fraction_of_observed_transitions": 0.99022,
-    "qualified_momentum_comparisons": 61172,
+    "qualified_momentum_comparisons": 61187,
     "invalid_books_seen": 475,
     "meaning": "Pair-by-pair 15-minute experiment feed continuity, NOT how many historical 5m candles were available or genuine execution opportunity. Missing times cannot be backfilled."
   },
-  "pending_entries": 7,
-  "open_hypotheses": 3,
+  "pending_entries": 0,
+  "open_hypotheses": 10,
   "recorded_censored_cohorts": 169,
   "completed_research_hypotheses": 3124,
   "gates": {
@@ -123,7 +123,7 @@
   },
   "paired_holdout_comparison": {
     "holdout_starts": "2026-11-04T19:30:00+00:00",
-    "heldout_days_since_start": 53.5535,
+    "heldout_days_since_start": 53.5637,
     "control_eligible_cohorts": 2474,
     "comparable_completed_cohorts": 2474,
     "groups": {
