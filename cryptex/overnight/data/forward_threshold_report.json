@@ -1,12 +1,12 @@
 {
-  "at": "2026-12-29T07:31:59.546900+00:00",
+  "at": "2026-12-29T08:08:57.293159+00:00",
   "frozen_at": "2026-11-01T19:30:00+00:00",
   "schema": 1,
   "mode": "PAPER_ONLY",
   "real_orders": false,
   "portfolio_ledger_changes": false,
   "independent_research": true,
-  "holdout_window_days": 57.5014,
+  "holdout_window_days": 57.5271,
   "signal_method": "15m snapshot-to-snapshot book mid momentum; NOT the original three-5m-candle V4 signal",
   "execution_method": "entry at next observed 15m book estimated ask VWAP; exit four consecutive snapshots later at estimated bid VWAP; estimated costs, NOT verified fills",
   "fee_assumptions_per_side": {
@@ -39,28 +39,28 @@
   "state": {
     "freeze": "2026-11-01T19:30:00+00:00",
     "counters": {
-      "snapshots": 63825,
-      "stale_or_bad": 485,
+      "snapshots": 63840,
+      "stale_or_bad": 486,
       "entry_censored": 37,
       "exit_censored": 133,
       "signal_candidates": 62234,
-      "gaps": 688,
+      "gaps": 703,
       "gap_too_short": 0,
-      "gap_too_long": 538
+      "gap_too_long": 553
     }
   },
   "book_interval_quality": {
     "distinct_spot_pairs_seen": 15,
-    "observations_saved_since_freeze": 63825,
-    "adjacent_observed_transitions": 63810,
+    "observations_saved_since_freeze": 63840,
+    "adjacent_observed_transitions": 63825,
     "continuous_adjacent_transitions": 63122,
-    "broken_adjacent_transitions": 688,
+    "broken_adjacent_transitions": 703,
     "too_soon_transitions_since_classification": 0,
-    "too_late_transitions_since_classification": 538,
+    "too_late_transitions_since_classification": 553,
     "older_unclassified_transitions": 150,
-    "continuous_fraction_of_observed_transitions": 0.98922,
+    "continuous_fraction_of_observed_transitions": 0.98899,
     "qualified_momentum_comparisons": 62234,
-    "invalid_books_seen": 485,
+    "invalid_books_seen": 486,
     "meaning": "Pair-by-pair 15-minute experiment feed continuity, NOT how many historical 5m candles were available or genuine execution opportunity. Missing times cannot be backfilled."
   },
   "pending_entries": 0,
@@ -123,7 +123,7 @@
   },
   "paired_holdout_comparison": {
     "holdout_starts": "2026-11-04T19:30:00+00:00",
-    "heldout_days_since_start": 54.5014,
+    "heldout_days_since_start": 54.5271,
     "control_eligible_cohorts": 2496,
     "comparable_completed_cohorts": 2496,
     "groups": {
