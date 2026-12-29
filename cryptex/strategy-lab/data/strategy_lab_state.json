@@ -7,3421 +7,535 @@
   "started_at": "2026-11-02T21:35:48.297127+00:00",
   "symbols": {
     "BTC": {
-      "last_ts": 1798516800,
-      "observed": 873,
-      "missing": 480,
-      "positions": {
-        "cci_rebound_16": {
-          "signal_ts": 1798434000,
-          "entry_ts": 1798437600,
-          "entry": 48351.0,
-          "last_ts": 1798516800,
-          "held": 22
+      "last_ts": 1798524000,
+      "observed": 874,
+      "missing": 481,
+      "positions": {},
+      "pending": {
+        "rsi_trend_16": {
+          "signal_ts": 1798524000
         },
-        "mfi_recovery_16": {
-          "signal_ts": 1798434000,
-          "entry_ts": 1798437600,
-          "entry": 48351.0,
-          "last_ts": 1798516800,
-          "held": 22
+        "macd_trend_8": {
+          "signal_ts": 1798524000
         },
-        "rsi_rebound_32": {
-          "signal_ts": 1798444800,
-          "entry_ts": 1798448400,
-          "entry": 48284.7,
-          "last_ts": 1798516800,
-          "held": 19
+        "macd_trend_16": {
+          "signal_ts": 1798524000
         },
-        "williams_rebound_8": {
-          "signal_ts": 1798444800,
-          "entry_ts": 1798448400,
-          "entry": 48284.7,
-          "last_ts": 1798516800,
-          "held": 19
-        },
-        "williams_rebound_16": {
-          "signal_ts": 1798444800,
-          "entry_ts": 1798448400,
-          "entry": 48284.7,
-          "last_ts": 1798516800,
-          "held": 19
-        },
-        "williams_rebound_32": {
-          "signal_ts": 1798444800,
-          "entry_ts": 1798448400,
-          "entry": 48284.7,
-          "last_ts": 1798516800,
-          "held": 19
-        },
-        "mfi_recovery_32": {
-          "signal_ts": 1798444800,
-          "entry_ts": 1798448400,
-          "entry": 48284.7,
-          "last_ts": 1798516800,
-          "held": 19
-        },
-        "rsi_rebound_8": {
-          "signal_ts": 1798448400,
-          "entry_ts": 1798452000,
-          "entry": 48155.6,
-          "last_ts": 1798516800,
-          "held": 18
-        },
-        "cci_rebound_32": {
-          "signal_ts": 1798448400,
-          "entry_ts": 1798452000,
-          "entry": 48155.6,
-          "last_ts": 1798516800,
-          "held": 18
-        },
-        "rsi_rebound_16": {
-          "signal_ts": 1798462800,
-          "entry_ts": 1798466400,
-          "entry": 48482.2,
-          "last_ts": 1798516800,
-          "held": 14
-        },
-        "rsi_trend_8": {
-          "signal_ts": 1798462800,
-          "entry_ts": 1798466400,
-          "entry": 48482.2,
-          "last_ts": 1798516800,
-          "held": 14
-        },
-        "bollinger_breakout_8": {
-          "signal_ts": 1798462800,
-          "entry_ts": 1798466400,
-          "entry": 48482.2,
-          "last_ts": 1798516800,
-          "held": 14
-        },
-        "donchian_breakout_8": {
-          "signal_ts": 1798462800,
-          "entry_ts": 1798466400,
-          "entry": 48482.2,
-          "last_ts": 1798516800,
-          "held": 14
-        },
-        "cci_trend_8": {
-          "signal_ts": 1798462800,
-          "entry_ts": 1798466400,
-          "entry": 48482.2,
-          "last_ts": 1798516800,
-          "held": 14
+        "macd_trend_32": {
+          "signal_ts": 1798524000
         },
         "obv_confirmation_8": {
-          "signal_ts": 1798462800,
-          "entry_ts": 1798466400,
-          "entry": 48482.2,
-          "last_ts": 1798516800,
-          "held": 14
-        },
-        "vwap_reclaim_8": {
-          "signal_ts": 1798462800,
-          "entry_ts": 1798466400,
-          "entry": 48482.2,
-          "last_ts": 1798516800,
-          "held": 14
-        },
-        "adx_uptrend_8": {
-          "signal_ts": 1798462800,
-          "entry_ts": 1798466400,
-          "entry": 48482.2,
-          "last_ts": 1798516800,
-          "held": 14
-        },
-        "squeeze_breakout_8": {
-          "signal_ts": 1798462800,
-          "entry_ts": 1798466400,
-          "entry": 48482.2,
-          "last_ts": 1798516800,
-          "held": 14
-        },
-        "aroon_uptrend_8": {
-          "signal_ts": 1798462800,
-          "entry_ts": 1798466400,
-          "entry": 48482.2,
-          "last_ts": 1798516800,
-          "held": 14
-        },
-        "roc_acceleration_8": {
-          "signal_ts": 1798462800,
-          "entry_ts": 1798466400,
-          "entry": 48482.2,
-          "last_ts": 1798516800,
-          "held": 14
-        },
-        "macd_acceleration_8": {
-          "signal_ts": 1798466400,
-          "entry_ts": 1798470000,
-          "entry": 48498.3,
-          "last_ts": 1798516800,
-          "held": 13
-        },
-        "macd_acceleration_16": {
-          "signal_ts": 1798466400,
-          "entry_ts": 1798470000,
-          "entry": 48498.3,
-          "last_ts": 1798516800,
-          "held": 13
-        },
-        "macd_acceleration_32": {
-          "signal_ts": 1798466400,
-          "entry_ts": 1798470000,
-          "entry": 48498.3,
-          "last_ts": 1798516800,
-          "held": 13
-        },
-        "efficiency_trend_8": {
-          "signal_ts": 1798470000,
-          "entry_ts": 1798473600,
-          "entry": 48590.6,
-          "last_ts": 1798516800,
-          "held": 12
-        },
-        "low_vol_trend_8": {
-          "signal_ts": 1798470000,
-          "entry_ts": 1798473600,
-          "entry": 48590.6,
-          "last_ts": 1798516800,
-          "held": 12
-        },
-        "cmf_accumulation_8": {
-          "signal_ts": 1798484400,
-          "entry_ts": 1798488000,
-          "entry": 48623.2,
-          "last_ts": 1798516800,
-          "held": 8
-        },
-        "rsi_trend_16": {
-          "signal_ts": 1798488000,
-          "entry_ts": 1798491600,
-          "entry": 48596.8,
-          "last_ts": 1798516800,
-          "held": 7
-        },
-        "cci_trend_16": {
-          "signal_ts": 1798488000,
-          "entry_ts": 1798491600,
-          "entry": 48596.8,
-          "last_ts": 1798516800,
-          "held": 7
+          "signal_ts": 1798524000
         },
         "obv_confirmation_16": {
-          "signal_ts": 1798488000,
-          "entry_ts": 1798491600,
-          "entry": 48596.8,
-          "last_ts": 1798516800,
-          "held": 7
-        },
-        "vwap_reclaim_16": {
-          "signal_ts": 1798488000,
-          "entry_ts": 1798491600,
-          "entry": 48596.8,
-          "last_ts": 1798516800,
-          "held": 7
+          "signal_ts": 1798524000
         },
         "adx_uptrend_16": {
-          "signal_ts": 1798488000,
-          "entry_ts": 1798491600,
-          "entry": 48596.8,
-          "last_ts": 1798516800,
-          "held": 7
+          "signal_ts": 1798524000
+        },
+        "aroon_uptrend_16": {
+          "signal_ts": 1798524000
         },
         "cmf_accumulation_16": {
-          "signal_ts": 1798488000,
-          "entry_ts": 1798491600,
-          "entry": 48596.8,
-          "last_ts": 1798516800,
-          "held": 7
-        },
-        "roc_acceleration_16": {
-          "signal_ts": 1798488000,
-          "entry_ts": 1798491600,
-          "entry": 48596.8,
-          "last_ts": 1798516800,
-          "held": 7
+          "signal_ts": 1798524000
         },
         "low_vol_trend_16": {
-          "signal_ts": 1798488000,
-          "entry_ts": 1798491600,
-          "entry": 48596.8,
-          "last_ts": 1798516800,
-          "held": 7
-        },
-        "sma_trend_8": {
-          "signal_ts": 1798491600,
-          "entry_ts": 1798495200,
-          "entry": 48667.9,
-          "last_ts": 1798516800,
-          "held": 6
-        },
-        "momentum_16": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 48888.1,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "vol_target_momentum_16": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 48888.1,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "bollinger_breakout_16": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 48888.1,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "donchian_breakout_16": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 48888.1,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "squeeze_breakout_16": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 48888.1,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "efficiency_trend_16": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 48888.1,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "aroon_uptrend_16": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 48888.1,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "ema_trend_8": {
-          "signal_ts": 1798502400,
-          "entry_ts": 1798506000,
-          "entry": 48913.5,
-          "last_ts": 1798516800,
-          "held": 3
-        },
-        "macd_trend_8": {
-          "signal_ts": 1798513200,
-          "entry_ts": 1798516800,
-          "entry": 49138.7,
-          "last_ts": 1798516800,
-          "held": 0
-        },
-        "macd_trend_16": {
-          "signal_ts": 1798513200,
-          "entry_ts": 1798516800,
-          "entry": 49138.7,
-          "last_ts": 1798516800,
-          "held": 0
-        },
-        "macd_trend_32": {
-          "signal_ts": 1798513200,
-          "entry_ts": 1798516800,
-          "entry": 49138.7,
-          "last_ts": 1798516800,
-          "held": 0
+          "signal_ts": 1798524000
         }
-      },
-      "pending": {}
+      }
     },
     "ETH": {
-      "last_ts": 1798516800,
-      "observed": 873,
-      "missing": 480,
-      "positions": {
-        "rsi_rebound_32": {
-          "signal_ts": 1798444800,
-          "entry_ts": 1798448400,
-          "entry": 1535.37,
-          "last_ts": 1798516800,
-          "held": 19
-        },
-        "williams_rebound_16": {
-          "signal_ts": 1798448400,
-          "entry_ts": 1798452000,
-          "entry": 1533.45,
-          "last_ts": 1798516800,
-          "held": 18
-        },
-        "williams_rebound_32": {
-          "signal_ts": 1798448400,
-          "entry_ts": 1798452000,
-          "entry": 1533.45,
-          "last_ts": 1798516800,
-          "held": 18
-        },
-        "rsi_trend_8": {
-          "signal_ts": 1798470000,
-          "entry_ts": 1798473600,
-          "entry": 1546.08,
-          "last_ts": 1798516800,
-          "held": 12
-        },
-        "cci_trend_8": {
-          "signal_ts": 1798470000,
-          "entry_ts": 1798473600,
-          "entry": 1546.08,
-          "last_ts": 1798516800,
-          "held": 12
-        },
-        "obv_confirmation_8": {
-          "signal_ts": 1798470000,
-          "entry_ts": 1798473600,
-          "entry": 1546.08,
-          "last_ts": 1798516800,
-          "held": 12
-        },
-        "vwap_reclaim_8": {
-          "signal_ts": 1798470000,
-          "entry_ts": 1798473600,
-          "entry": 1546.08,
-          "last_ts": 1798516800,
-          "held": 12
-        },
-        "adx_uptrend_8": {
-          "signal_ts": 1798470000,
-          "entry_ts": 1798473600,
-          "entry": 1546.08,
-          "last_ts": 1798516800,
-          "held": 12
-        },
-        "roc_acceleration_8": {
-          "signal_ts": 1798470000,
-          "entry_ts": 1798473600,
-          "entry": 1546.08,
-          "last_ts": 1798516800,
-          "held": 12
-        },
-        "low_vol_trend_8": {
-          "signal_ts": 1798470000,
-          "entry_ts": 1798473600,
-          "entry": 1546.08,
-          "last_ts": 1798516800,
-          "held": 12
-        },
-        "macd_acceleration_8": {
-          "signal_ts": 1798473600,
-          "entry_ts": 1798477200,
-          "entry": 1542.34,
-          "last_ts": 1798516800,
-          "held": 11
-        },
-        "macd_acceleration_16": {
-          "signal_ts": 1798473600,
-          "entry_ts": 1798477200,
-          "entry": 1542.34,
-          "last_ts": 1798516800,
-          "held": 11
-        },
-        "macd_acceleration_32": {
-          "signal_ts": 1798473600,
-          "entry_ts": 1798477200,
-          "entry": 1542.34,
-          "last_ts": 1798516800,
-          "held": 11
-        },
-        "vol_target_momentum_8": {
-          "signal_ts": 1798484400,
-          "entry_ts": 1798488000,
-          "entry": 1553.66,
-          "last_ts": 1798516800,
-          "held": 8
-        },
-        "efficiency_trend_8": {
-          "signal_ts": 1798484400,
-          "entry_ts": 1798488000,
-          "entry": 1553.66,
-          "last_ts": 1798516800,
-          "held": 8
-        },
-        "squeeze_breakout_8": {
-          "signal_ts": 1798488000,
-          "entry_ts": 1798491600,
-          "entry": 1553.79,
-          "last_ts": 1798516800,
-          "held": 7
-        },
-        "aroon_uptrend_8": {
-          "signal_ts": 1798491600,
-          "entry_ts": 1798495200,
-          "entry": 1558.23,
-          "last_ts": 1798516800,
-          "held": 6
-        },
-        "rsi_trend_16": {
-          "signal_ts": 1798495200,
-          "entry_ts": 1798498800,
-          "entry": 1573.05,
-          "last_ts": 1798516800,
-          "held": 5
-        },
-        "cci_trend_16": {
-          "signal_ts": 1798495200,
-          "entry_ts": 1798498800,
-          "entry": 1573.05,
-          "last_ts": 1798516800,
-          "held": 5
-        },
-        "obv_confirmation_16": {
-          "signal_ts": 1798495200,
-          "entry_ts": 1798498800,
-          "entry": 1573.05,
-          "last_ts": 1798516800,
-          "held": 5
-        },
-        "vwap_reclaim_16": {
-          "signal_ts": 1798495200,
-          "entry_ts": 1798498800,
-          "entry": 1573.05,
-          "last_ts": 1798516800,
-          "held": 5
-        },
-        "adx_uptrend_16": {
-          "signal_ts": 1798495200,
-          "entry_ts": 1798498800,
-          "entry": 1573.05,
-          "last_ts": 1798516800,
-          "held": 5
-        },
-        "aroon_uptrend_16": {
-          "signal_ts": 1798495200,
-          "entry_ts": 1798498800,
-          "entry": 1573.05,
-          "last_ts": 1798516800,
-          "held": 5
-        },
-        "roc_acceleration_16": {
-          "signal_ts": 1798495200,
-          "entry_ts": 1798498800,
-          "entry": 1573.05,
-          "last_ts": 1798516800,
-          "held": 5
-        },
-        "low_vol_trend_16": {
-          "signal_ts": 1798495200,
-          "entry_ts": 1798498800,
-          "entry": 1573.05,
-          "last_ts": 1798516800,
-          "held": 5
-        },
-        "sma_trend_8": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 1567.71,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "ema_trend_8": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 1567.71,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "momentum_8": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 1567.71,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "momentum_16": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 1567.71,
-          "last_ts": 1798516800,
-          "held": 4
+      "last_ts": 1798524000,
+      "observed": 874,
+      "missing": 481,
+      "positions": {},
+      "pending": {
+        "ema_trend_16": {
+          "signal_ts": 1798524000
         },
         "vol_target_momentum_16": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 1567.71,
-          "last_ts": 1798516800,
-          "held": 4
+          "signal_ts": 1798524000
         },
-        "bollinger_breakout_8": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 1567.71,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "donchian_breakout_8": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 1567.71,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "donchian_breakout_16": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 1567.71,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "squeeze_breakout_16": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 1567.71,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "efficiency_trend_16": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 1567.71,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "cmf_accumulation_8": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 1567.71,
-          "last_ts": 1798516800,
-          "held": 4
+        "rsi_trend_16": {
+          "signal_ts": 1798524000
         },
         "macd_trend_8": {
-          "signal_ts": 1798506000,
-          "entry_ts": 1798509600,
-          "entry": 1572.61,
-          "last_ts": 1798516800,
-          "held": 2
+          "signal_ts": 1798524000
         },
         "macd_trend_16": {
-          "signal_ts": 1798506000,
-          "entry_ts": 1798509600,
-          "entry": 1572.61,
-          "last_ts": 1798516800,
-          "held": 2
+          "signal_ts": 1798524000
         },
         "macd_trend_32": {
-          "signal_ts": 1798506000,
-          "entry_ts": 1798509600,
-          "entry": 1572.61,
-          "last_ts": 1798516800,
-          "held": 2
+          "signal_ts": 1798524000
+        },
+        "obv_confirmation_8": {
+          "signal_ts": 1798524000
+        },
+        "obv_confirmation_16": {
+          "signal_ts": 1798524000
+        },
+        "adx_uptrend_16": {
+          "signal_ts": 1798524000
+        },
+        "aroon_uptrend_16": {
+          "signal_ts": 1798524000
+        },
+        "low_vol_trend_16": {
+          "signal_ts": 1798524000
         }
-      },
-      "pending": {}
+      }
     },
     "SOL": {
-      "last_ts": 1798516800,
-      "observed": 873,
-      "missing": 480,
-      "positions": {
-        "stochastic_rebound_32": {
-          "signal_ts": 1798444800,
-          "entry_ts": 1798448400,
-          "entry": 58.68,
-          "last_ts": 1798516800,
-          "held": 19
-        },
-        "rsi_rebound_8": {
-          "signal_ts": 1798448400,
-          "entry_ts": 1798452000,
-          "entry": 58.57,
-          "last_ts": 1798516800,
-          "held": 18
-        },
-        "cci_rebound_32": {
-          "signal_ts": 1798448400,
-          "entry_ts": 1798452000,
-          "entry": 58.57,
-          "last_ts": 1798516800,
-          "held": 18
-        },
-        "rsi_rebound_16": {
-          "signal_ts": 1798462800,
-          "entry_ts": 1798466400,
-          "entry": 58.94,
-          "last_ts": 1798516800,
-          "held": 14
-        },
-        "cci_trend_8": {
-          "signal_ts": 1798466400,
-          "entry_ts": 1798470000,
-          "entry": 58.82,
-          "last_ts": 1798516800,
-          "held": 13
-        },
-        "adx_uptrend_8": {
-          "signal_ts": 1798466400,
-          "entry_ts": 1798470000,
-          "entry": 58.82,
-          "last_ts": 1798516800,
-          "held": 13
-        },
-        "aroon_uptrend_8": {
-          "signal_ts": 1798466400,
-          "entry_ts": 1798470000,
-          "entry": 58.82,
-          "last_ts": 1798516800,
-          "held": 13
-        },
-        "roc_acceleration_8": {
-          "signal_ts": 1798466400,
-          "entry_ts": 1798470000,
-          "entry": 58.82,
-          "last_ts": 1798516800,
-          "held": 13
-        },
-        "macd_acceleration_8": {
-          "signal_ts": 1798470000,
-          "entry_ts": 1798473600,
-          "entry": 59.04,
-          "last_ts": 1798516800,
-          "held": 12
-        },
-        "macd_acceleration_16": {
-          "signal_ts": 1798470000,
-          "entry_ts": 1798473600,
-          "entry": 59.04,
-          "last_ts": 1798516800,
-          "held": 12
-        },
-        "macd_acceleration_32": {
-          "signal_ts": 1798470000,
-          "entry_ts": 1798473600,
-          "entry": 59.04,
-          "last_ts": 1798516800,
-          "held": 12
-        },
-        "obv_confirmation_8": {
-          "signal_ts": 1798470000,
-          "entry_ts": 1798473600,
-          "entry": 59.04,
-          "last_ts": 1798516800,
-          "held": 12
-        },
-        "rsi_trend_8": {
-          "signal_ts": 1798473600,
-          "entry_ts": 1798477200,
-          "entry": 59.11,
-          "last_ts": 1798516800,
-          "held": 11
-        },
-        "vwap_reclaim_8": {
-          "signal_ts": 1798473600,
-          "entry_ts": 1798477200,
-          "entry": 59.11,
-          "last_ts": 1798516800,
-          "held": 11
-        },
-        "mfi_recovery_32": {
-          "signal_ts": 1798473600,
-          "entry_ts": 1798477200,
-          "entry": 59.11,
-          "last_ts": 1798516800,
-          "held": 11
-        },
-        "low_vol_trend_8": {
-          "signal_ts": 1798473600,
-          "entry_ts": 1798477200,
-          "entry": 59.11,
-          "last_ts": 1798516800,
-          "held": 11
-        },
-        "efficiency_trend_8": {
-          "signal_ts": 1798484400,
-          "entry_ts": 1798488000,
-          "entry": 59.2,
-          "last_ts": 1798516800,
-          "held": 8
-        },
-        "cmf_accumulation_8": {
-          "signal_ts": 1798484400,
-          "entry_ts": 1798488000,
-          "entry": 59.2,
-          "last_ts": 1798516800,
-          "held": 8
-        },
-        "cci_trend_16": {
-          "signal_ts": 1798488000,
-          "entry_ts": 1798491600,
-          "entry": 59.17,
-          "last_ts": 1798516800,
-          "held": 7
-        },
-        "vwap_reclaim_16": {
-          "signal_ts": 1798488000,
-          "entry_ts": 1798491600,
-          "entry": 59.17,
-          "last_ts": 1798516800,
-          "held": 7
-        },
-        "adx_uptrend_16": {
-          "signal_ts": 1798488000,
-          "entry_ts": 1798491600,
-          "entry": 59.17,
-          "last_ts": 1798516800,
-          "held": 7
-        },
-        "aroon_uptrend_16": {
-          "signal_ts": 1798488000,
-          "entry_ts": 1798491600,
-          "entry": 59.17,
-          "last_ts": 1798516800,
-          "held": 7
-        },
-        "roc_acceleration_16": {
-          "signal_ts": 1798488000,
-          "entry_ts": 1798491600,
-          "entry": 59.17,
-          "last_ts": 1798516800,
-          "held": 7
-        },
+      "last_ts": 1798524000,
+      "observed": 874,
+      "missing": 481,
+      "positions": {},
+      "pending": {
         "sma_trend_8": {
-          "signal_ts": 1798495200,
-          "entry_ts": 1798498800,
-          "entry": 60.05,
-          "last_ts": 1798516800,
-          "held": 5
-        },
-        "rsi_trend_16": {
-          "signal_ts": 1798495200,
-          "entry_ts": 1798498800,
-          "entry": 60.05,
-          "last_ts": 1798516800,
-          "held": 5
-        },
-        "obv_confirmation_16": {
-          "signal_ts": 1798495200,
-          "entry_ts": 1798498800,
-          "entry": 60.05,
-          "last_ts": 1798516800,
-          "held": 5
-        },
-        "low_vol_trend_16": {
-          "signal_ts": 1798495200,
-          "entry_ts": 1798498800,
-          "entry": 60.05,
-          "last_ts": 1798516800,
-          "held": 5
+          "signal_ts": 1798524000
         },
         "ema_trend_8": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 59.68,
-          "last_ts": 1798516800,
-          "held": 4
+          "signal_ts": 1798524000
         },
-        "momentum_8": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 59.68,
-          "last_ts": 1798516800,
-          "held": 4
+        "ema_trend_16": {
+          "signal_ts": 1798524000
         },
         "momentum_16": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 59.68,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "vol_target_momentum_8": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 59.68,
-          "last_ts": 1798516800,
-          "held": 4
+          "signal_ts": 1798524000
         },
         "vol_target_momentum_16": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 59.68,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "squeeze_breakout_8": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 59.68,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "squeeze_breakout_16": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 59.68,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "efficiency_trend_16": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 59.68,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "macd_trend_8": {
-          "signal_ts": 1798506000,
-          "entry_ts": 1798509600,
-          "entry": 59.97,
-          "last_ts": 1798516800,
-          "held": 2
-        },
-        "macd_trend_16": {
-          "signal_ts": 1798506000,
-          "entry_ts": 1798509600,
-          "entry": 59.97,
-          "last_ts": 1798516800,
-          "held": 2
-        },
-        "macd_trend_32": {
-          "signal_ts": 1798506000,
-          "entry_ts": 1798509600,
-          "entry": 59.97,
-          "last_ts": 1798516800,
-          "held": 2
-        }
-      },
-      "pending": {}
-    },
-    "XRP": {
-      "last_ts": 1798516800,
-      "observed": 873,
-      "missing": 480,
-      "positions": {
-        "bollinger_rebound_8": {
-          "signal_ts": 1798444800,
-          "entry_ts": 1798448400,
-          "entry": 0.76929,
-          "last_ts": 1798516800,
-          "held": 19
-        },
-        "mfi_recovery_16": {
-          "signal_ts": 1798444800,
-          "entry_ts": 1798448400,
-          "entry": 0.76929,
-          "last_ts": 1798516800,
-          "held": 19
-        },
-        "cci_rebound_32": {
-          "signal_ts": 1798459200,
-          "entry_ts": 1798462800,
-          "entry": 0.76584,
-          "last_ts": 1798516800,
-          "held": 15
-        },
-        "rsi_rebound_8": {
-          "signal_ts": 1798484400,
-          "entry_ts": 1798488000,
-          "entry": 0.76311,
-          "last_ts": 1798516800,
-          "held": 8
-        },
-        "macd_acceleration_8": {
-          "signal_ts": 1798484400,
-          "entry_ts": 1798488000,
-          "entry": 0.76311,
-          "last_ts": 1798516800,
-          "held": 8
-        },
-        "macd_acceleration_16": {
-          "signal_ts": 1798484400,
-          "entry_ts": 1798488000,
-          "entry": 0.76311,
-          "last_ts": 1798516800,
-          "held": 8
-        },
-        "macd_acceleration_32": {
-          "signal_ts": 1798484400,
-          "entry_ts": 1798488000,
-          "entry": 0.76311,
-          "last_ts": 1798516800,
-          "held": 8
-        },
-        "rsi_rebound_16": {
-          "signal_ts": 1798495200,
-          "entry_ts": 1798498800,
-          "entry": 0.77201,
-          "last_ts": 1798516800,
-          "held": 5
+          "signal_ts": 1798524000
         },
         "rsi_trend_8": {
-          "signal_ts": 1798495200,
-          "entry_ts": 1798498800,
-          "entry": 0.77201,
-          "last_ts": 1798516800,
-          "held": 5
-        },
-        "cci_trend_8": {
-          "signal_ts": 1798495200,
-          "entry_ts": 1798498800,
-          "entry": 0.77201,
-          "last_ts": 1798516800,
-          "held": 5
-        },
-        "obv_confirmation_8": {
-          "signal_ts": 1798495200,
-          "entry_ts": 1798498800,
-          "entry": 0.77201,
-          "last_ts": 1798516800,
-          "held": 5
-        },
-        "vwap_reclaim_8": {
-          "signal_ts": 1798495200,
-          "entry_ts": 1798498800,
-          "entry": 0.77201,
-          "last_ts": 1798516800,
-          "held": 5
-        },
-        "adx_uptrend_8": {
-          "signal_ts": 1798495200,
-          "entry_ts": 1798498800,
-          "entry": 0.77201,
-          "last_ts": 1798516800,
-          "held": 5
-        },
-        "aroon_uptrend_8": {
-          "signal_ts": 1798495200,
-          "entry_ts": 1798498800,
-          "entry": 0.77201,
-          "last_ts": 1798516800,
-          "held": 5
-        },
-        "roc_acceleration_8": {
-          "signal_ts": 1798495200,
-          "entry_ts": 1798498800,
-          "entry": 0.77201,
-          "last_ts": 1798516800,
-          "held": 5
-        },
-        "low_vol_trend_8": {
-          "signal_ts": 1798495200,
-          "entry_ts": 1798498800,
-          "entry": 0.77201,
-          "last_ts": 1798516800,
-          "held": 5
-        },
-        "momentum_8": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 0.76714,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "vol_target_momentum_8": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 0.76714,
-          "last_ts": 1798516800,
-          "held": 4
+          "signal_ts": 1798524000
         },
         "rsi_trend_16": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 0.76714,
-          "last_ts": 1798516800,
-          "held": 4
+          "signal_ts": 1798524000
         },
-        "bollinger_breakout_8": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 0.76714,
-          "last_ts": 1798516800,
-          "held": 4
+        "macd_trend_8": {
+          "signal_ts": 1798524000
         },
-        "donchian_breakout_8": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 0.76714,
-          "last_ts": 1798516800,
-          "held": 4
+        "macd_trend_16": {
+          "signal_ts": 1798524000
         },
-        "cci_trend_16": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 0.76714,
-          "last_ts": 1798516800,
-          "held": 4
+        "macd_trend_32": {
+          "signal_ts": 1798524000
         },
         "obv_confirmation_16": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 0.76714,
-          "last_ts": 1798516800,
-          "held": 4
+          "signal_ts": 1798524000
         },
-        "vwap_reclaim_16": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 0.76714,
-          "last_ts": 1798516800,
-          "held": 4
+        "adx_uptrend_8": {
+          "signal_ts": 1798524000
         },
         "adx_uptrend_16": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 0.76714,
-          "last_ts": 1798516800,
-          "held": 4
+          "signal_ts": 1798524000
         },
-        "squeeze_breakout_8": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 0.76714,
-          "last_ts": 1798516800,
-          "held": 4
+        "aroon_uptrend_16": {
+          "signal_ts": 1798524000
         },
-        "efficiency_trend_8": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 0.76714,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "cmf_accumulation_8": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 0.76714,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "roc_acceleration_16": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 0.76714,
-          "last_ts": 1798516800,
-          "held": 4
+        "low_vol_trend_8": {
+          "signal_ts": 1798524000
         },
         "low_vol_trend_16": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 0.76714,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "williams_rebound_32": {
-          "signal_ts": 1798506000,
-          "entry_ts": 1798509600,
-          "entry": 0.76688,
-          "last_ts": 1798516800,
-          "held": 2
-        },
-        "atr_pullback_32": {
-          "signal_ts": 1798506000,
-          "entry_ts": 1798509600,
-          "entry": 0.76688,
-          "last_ts": 1798516800,
-          "held": 2
-        },
-        "mfi_recovery_32": {
-          "signal_ts": 1798506000,
-          "entry_ts": 1798509600,
-          "entry": 0.76688,
-          "last_ts": 1798516800,
-          "held": 2
-        },
-        "sma_trend_8": {
-          "signal_ts": 1798513200,
-          "entry_ts": 1798516800,
-          "entry": 0.77054,
-          "last_ts": 1798516800,
-          "held": 0
-        },
-        "rsi_rebound_32": {
-          "signal_ts": 1798513200,
-          "entry_ts": 1798516800,
-          "entry": 0.77054,
-          "last_ts": 1798516800,
-          "held": 0
+          "signal_ts": 1798524000
         }
-      },
+      }
+    },
+    "XRP": {
+      "last_ts": 1798524000,
+      "observed": 874,
+      "missing": 481,
+      "positions": {},
       "pending": {}
     },
     "ADA": {
-      "last_ts": 1798516800,
-      "observed": 873,
-      "missing": 480,
-      "positions": {
-        "rsi_rebound_8": {
-          "signal_ts": 1798434000,
-          "entry_ts": 1798437600,
-          "entry": 0.123267,
-          "last_ts": 1798516800,
-          "held": 22
-        },
-        "cci_rebound_32": {
-          "signal_ts": 1798434000,
-          "entry_ts": 1798437600,
-          "entry": 0.123267,
-          "last_ts": 1798516800,
-          "held": 22
-        },
-        "bollinger_rebound_8": {
-          "signal_ts": 1798444800,
-          "entry_ts": 1798448400,
-          "entry": 0.122874,
-          "last_ts": 1798516800,
-          "held": 19
-        },
-        "macd_acceleration_8": {
-          "signal_ts": 1798459200,
-          "entry_ts": 1798462800,
-          "entry": 0.122905,
-          "last_ts": 1798516800,
-          "held": 15
-        },
-        "macd_acceleration_16": {
-          "signal_ts": 1798459200,
-          "entry_ts": 1798462800,
-          "entry": 0.122905,
-          "last_ts": 1798516800,
-          "held": 15
-        },
-        "macd_acceleration_32": {
-          "signal_ts": 1798459200,
-          "entry_ts": 1798462800,
-          "entry": 0.122905,
-          "last_ts": 1798516800,
-          "held": 15
-        },
-        "mfi_recovery_8": {
-          "signal_ts": 1798491600,
-          "entry_ts": 1798495200,
-          "entry": 0.122743,
-          "last_ts": 1798516800,
-          "held": 6
-        },
-        "cci_trend_8": {
-          "signal_ts": 1798495200,
-          "entry_ts": 1798498800,
-          "entry": 0.123364,
-          "last_ts": 1798516800,
-          "held": 5
-        },
-        "vwap_reclaim_8": {
-          "signal_ts": 1798495200,
-          "entry_ts": 1798498800,
-          "entry": 0.123364,
-          "last_ts": 1798516800,
-          "held": 5
-        },
-        "mfi_recovery_16": {
-          "signal_ts": 1798495200,
-          "entry_ts": 1798498800,
-          "entry": 0.123364,
-          "last_ts": 1798516800,
-          "held": 5
-        },
-        "mfi_recovery_32": {
-          "signal_ts": 1798495200,
-          "entry_ts": 1798498800,
-          "entry": 0.123364,
-          "last_ts": 1798516800,
-          "held": 5
-        },
-        "roc_acceleration_8": {
-          "signal_ts": 1798495200,
-          "entry_ts": 1798498800,
-          "entry": 0.123364,
-          "last_ts": 1798516800,
-          "held": 5
-        },
-        "rsi_trend_16": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 0.122784,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "cci_trend_16": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 0.122784,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "obv_confirmation_8": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 0.122784,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "obv_confirmation_16": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 0.122784,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "vwap_reclaim_16": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 0.122784,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "adx_uptrend_16": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 0.122784,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "efficiency_trend_8": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 0.122784,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "aroon_uptrend_8": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 0.122784,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "roc_acceleration_16": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 0.122784,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "low_vol_trend_8": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 0.122784,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "low_vol_trend_16": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 0.122784,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "rsi_trend_8": {
-          "signal_ts": 1798502400,
-          "entry_ts": 1798506000,
-          "entry": 0.123659,
-          "last_ts": 1798516800,
-          "held": 3
-        },
-        "adx_uptrend_8": {
-          "signal_ts": 1798502400,
-          "entry_ts": 1798506000,
-          "entry": 0.123659,
-          "last_ts": 1798516800,
-          "held": 3
-        },
-        "rsi_rebound_32": {
-          "signal_ts": 1798506000,
-          "entry_ts": 1798509600,
-          "entry": 0.123986,
-          "last_ts": 1798516800,
-          "held": 2
-        },
-        "bollinger_breakout_16": {
-          "signal_ts": 1798506000,
-          "entry_ts": 1798509600,
-          "entry": 0.123986,
-          "last_ts": 1798516800,
-          "held": 2
-        },
-        "williams_rebound_32": {
-          "signal_ts": 1798506000,
-          "entry_ts": 1798509600,
-          "entry": 0.123986,
-          "last_ts": 1798516800,
-          "held": 2
-        },
+      "last_ts": 1798524000,
+      "observed": 874,
+      "missing": 481,
+      "positions": {},
+      "pending": {
         "sma_trend_8": {
-          "signal_ts": 1798509600,
-          "entry_ts": 1798513200,
-          "entry": 0.125128,
-          "last_ts": 1798516800,
-          "held": 1
-        },
-        "vol_target_momentum_8": {
-          "signal_ts": 1798509600,
-          "entry_ts": 1798513200,
-          "entry": 0.125128,
-          "last_ts": 1798516800,
-          "held": 1
-        },
-        "donchian_breakout_8": {
-          "signal_ts": 1798509600,
-          "entry_ts": 1798513200,
-          "entry": 0.125128,
-          "last_ts": 1798516800,
-          "held": 1
-        },
-        "donchian_breakout_16": {
-          "signal_ts": 1798509600,
-          "entry_ts": 1798513200,
-          "entry": 0.125128,
-          "last_ts": 1798516800,
-          "held": 1
-        },
-        "squeeze_breakout_8": {
-          "signal_ts": 1798509600,
-          "entry_ts": 1798513200,
-          "entry": 0.125128,
-          "last_ts": 1798516800,
-          "held": 1
-        },
-        "squeeze_breakout_16": {
-          "signal_ts": 1798509600,
-          "entry_ts": 1798513200,
-          "entry": 0.125128,
-          "last_ts": 1798516800,
-          "held": 1
-        },
-        "aroon_uptrend_16": {
-          "signal_ts": 1798509600,
-          "entry_ts": 1798513200,
-          "entry": 0.125128,
-          "last_ts": 1798516800,
-          "held": 1
+          "signal_ts": 1798524000
         },
         "ema_trend_8": {
-          "signal_ts": 1798513200,
-          "entry_ts": 1798516800,
-          "entry": 0.124948,
-          "last_ts": 1798516800,
-          "held": 0
+          "signal_ts": 1798524000
         },
-        "momentum_8": {
-          "signal_ts": 1798513200,
-          "entry_ts": 1798516800,
-          "entry": 0.124948,
-          "last_ts": 1798516800,
-          "held": 0
+        "rsi_trend_8": {
+          "signal_ts": 1798524000
         },
-        "momentum_16": {
-          "signal_ts": 1798513200,
-          "entry_ts": 1798516800,
-          "entry": 0.124948,
-          "last_ts": 1798516800,
-          "held": 0
+        "rsi_trend_16": {
+          "signal_ts": 1798524000
         },
-        "vol_target_momentum_16": {
-          "signal_ts": 1798513200,
-          "entry_ts": 1798516800,
-          "entry": 0.124948,
-          "last_ts": 1798516800,
-          "held": 0
-        },
-        "bollinger_breakout_32": {
-          "signal_ts": 1798513200,
-          "entry_ts": 1798516800,
-          "entry": 0.124948,
-          "last_ts": 1798516800,
-          "held": 0
-        },
-        "volume_breakout_8": {
-          "signal_ts": 1798513200,
-          "entry_ts": 1798516800,
-          "entry": 0.124948,
-          "last_ts": 1798516800,
-          "held": 0
-        },
-        "volume_breakout_16": {
-          "signal_ts": 1798513200,
-          "entry_ts": 1798516800,
-          "entry": 0.124948,
-          "last_ts": 1798516800,
-          "held": 0
-        },
-        "volume_breakout_32": {
-          "signal_ts": 1798513200,
-          "entry_ts": 1798516800,
-          "entry": 0.124948,
-          "last_ts": 1798516800,
-          "held": 0
-        }
-      },
-      "pending": {
         "macd_trend_8": {
-          "signal_ts": 1798516800
+          "signal_ts": 1798524000
         },
         "macd_trend_16": {
-          "signal_ts": 1798516800
+          "signal_ts": 1798524000
         },
         "macd_trend_32": {
-          "signal_ts": 1798516800
+          "signal_ts": 1798524000
         },
-        "cci_trend_32": {
-          "signal_ts": 1798516800
+        "obv_confirmation_8": {
+          "signal_ts": 1798524000
         },
-        "adx_uptrend_32": {
-          "signal_ts": 1798516800
+        "obv_confirmation_16": {
+          "signal_ts": 1798524000
         },
-        "roc_acceleration_32": {
-          "signal_ts": 1798516800
+        "adx_uptrend_8": {
+          "signal_ts": 1798524000
+        },
+        "adx_uptrend_16": {
+          "signal_ts": 1798524000
+        },
+        "aroon_uptrend_16": {
+          "signal_ts": 1798524000
+        },
+        "roc_acceleration_16": {
+          "signal_ts": 1798524000
+        },
+        "low_vol_trend_8": {
+          "signal_ts": 1798524000
+        },
+        "low_vol_trend_16": {
+          "signal_ts": 1798524000
         }
       }
     },
     "DOGE": {
-      "last_ts": 1798516800,
-      "observed": 873,
-      "missing": 480,
-      "positions": {
-        "bollinger_rebound_32": {
-          "signal_ts": 1798434000,
-          "entry_ts": 1798437600,
-          "entry": 0.0476253,
-          "last_ts": 1798516800,
-          "held": 22
-        },
-        "stochastic_rebound_8": {
-          "signal_ts": 1798434000,
-          "entry_ts": 1798437600,
-          "entry": 0.0476253,
-          "last_ts": 1798516800,
-          "held": 22
-        },
-        "cci_rebound_16": {
-          "signal_ts": 1798434000,
-          "entry_ts": 1798437600,
-          "entry": 0.0476253,
-          "last_ts": 1798516800,
-          "held": 22
-        },
-        "mfi_recovery_8": {
-          "signal_ts": 1798448400,
-          "entry_ts": 1798452000,
-          "entry": 0.0469928,
-          "last_ts": 1798516800,
-          "held": 18
-        },
-        "cci_rebound_32": {
-          "signal_ts": 1798459200,
-          "entry_ts": 1798462800,
-          "entry": 0.0471205,
-          "last_ts": 1798516800,
-          "held": 15
-        },
-        "rsi_trend_8": {
-          "signal_ts": 1798473600,
-          "entry_ts": 1798477200,
-          "entry": 0.0470757,
-          "last_ts": 1798516800,
-          "held": 11
-        },
-        "macd_acceleration_8": {
-          "signal_ts": 1798473600,
-          "entry_ts": 1798477200,
-          "entry": 0.0470757,
-          "last_ts": 1798516800,
-          "held": 11
-        },
-        "macd_acceleration_16": {
-          "signal_ts": 1798473600,
-          "entry_ts": 1798477200,
-          "entry": 0.0470757,
-          "last_ts": 1798516800,
-          "held": 11
-        },
-        "macd_acceleration_32": {
-          "signal_ts": 1798473600,
-          "entry_ts": 1798477200,
-          "entry": 0.0470757,
-          "last_ts": 1798516800,
-          "held": 11
+      "last_ts": 1798524000,
+      "observed": 874,
+      "missing": 481,
+      "positions": {},
+      "pending": {
+        "rsi_trend_16": {
+          "signal_ts": 1798524000
         },
         "obv_confirmation_8": {
-          "signal_ts": 1798473600,
-          "entry_ts": 1798477200,
-          "entry": 0.0470757,
-          "last_ts": 1798516800,
-          "held": 11
-        },
-        "vwap_reclaim_8": {
-          "signal_ts": 1798473600,
-          "entry_ts": 1798477200,
-          "entry": 0.0470757,
-          "last_ts": 1798516800,
-          "held": 11
-        },
-        "adx_uptrend_8": {
-          "signal_ts": 1798473600,
-          "entry_ts": 1798477200,
-          "entry": 0.0470757,
-          "last_ts": 1798516800,
-          "held": 11
-        },
-        "mfi_recovery_16": {
-          "signal_ts": 1798473600,
-          "entry_ts": 1798477200,
-          "entry": 0.0470757,
-          "last_ts": 1798516800,
-          "held": 11
-        },
-        "low_vol_trend_8": {
-          "signal_ts": 1798473600,
-          "entry_ts": 1798477200,
-          "entry": 0.0470757,
-          "last_ts": 1798516800,
-          "held": 11
-        },
-        "rsi_trend_16": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 0.0471736,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "bollinger_breakout_8": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 0.0471736,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "donchian_breakout_8": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 0.0471736,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "cci_trend_8": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 0.0471736,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "cci_trend_16": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 0.0471736,
-          "last_ts": 1798516800,
-          "held": 4
+          "signal_ts": 1798524000
         },
         "obv_confirmation_16": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 0.0471736,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "vwap_reclaim_16": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 0.0471736,
-          "last_ts": 1798516800,
-          "held": 4
+          "signal_ts": 1798524000
         },
         "adx_uptrend_16": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 0.0471736,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "squeeze_breakout_8": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 0.0471736,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "efficiency_trend_8": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 0.0471736,
-          "last_ts": 1798516800,
-          "held": 4
+          "signal_ts": 1798524000
         },
         "aroon_uptrend_16": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 0.0471736,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "roc_acceleration_8": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 0.0471736,
-          "last_ts": 1798516800,
-          "held": 4
+          "signal_ts": 1798524000
         },
         "roc_acceleration_16": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 0.0471736,
-          "last_ts": 1798516800,
-          "held": 4
+          "signal_ts": 1798524000
         },
         "low_vol_trend_16": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 0.0471736,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "rsi_rebound_32": {
-          "signal_ts": 1798506000,
-          "entry_ts": 1798509600,
-          "entry": 0.047337,
-          "last_ts": 1798516800,
-          "held": 2
-        },
-        "stochastic_rebound_32": {
-          "signal_ts": 1798506000,
-          "entry_ts": 1798509600,
-          "entry": 0.047337,
-          "last_ts": 1798516800,
-          "held": 2
-        },
-        "williams_rebound_32": {
-          "signal_ts": 1798506000,
-          "entry_ts": 1798509600,
-          "entry": 0.047337,
-          "last_ts": 1798516800,
-          "held": 2
-        },
-        "atr_pullback_32": {
-          "signal_ts": 1798506000,
-          "entry_ts": 1798509600,
-          "entry": 0.047337,
-          "last_ts": 1798516800,
-          "held": 2
-        },
-        "sma_trend_8": {
-          "signal_ts": 1798513200,
-          "entry_ts": 1798516800,
-          "entry": 0.0476317,
-          "last_ts": 1798516800,
-          "held": 0
-        },
-        "momentum_8": {
-          "signal_ts": 1798513200,
-          "entry_ts": 1798516800,
-          "entry": 0.0476317,
-          "last_ts": 1798516800,
-          "held": 0
-        },
-        "momentum_16": {
-          "signal_ts": 1798513200,
-          "entry_ts": 1798516800,
-          "entry": 0.0476317,
-          "last_ts": 1798516800,
-          "held": 0
-        },
-        "vol_target_momentum_8": {
-          "signal_ts": 1798513200,
-          "entry_ts": 1798516800,
-          "entry": 0.0476317,
-          "last_ts": 1798516800,
-          "held": 0
-        },
-        "vol_target_momentum_16": {
-          "signal_ts": 1798513200,
-          "entry_ts": 1798516800,
-          "entry": 0.0476317,
-          "last_ts": 1798516800,
-          "held": 0
-        },
-        "squeeze_breakout_16": {
-          "signal_ts": 1798513200,
-          "entry_ts": 1798516800,
-          "entry": 0.0476317,
-          "last_ts": 1798516800,
-          "held": 0
-        },
-        "aroon_uptrend_8": {
-          "signal_ts": 1798513200,
-          "entry_ts": 1798516800,
-          "entry": 0.0476317,
-          "last_ts": 1798516800,
-          "held": 0
-        }
-      },
-      "pending": {
-        "ema_trend_8": {
-          "signal_ts": 1798516800
+          "signal_ts": 1798524000
         }
       }
     },
     "LTC": {
-      "last_ts": 1798516800,
-      "observed": 873,
-      "missing": 480,
-      "positions": {
-        "rsi_rebound_32": {
-          "signal_ts": 1798448400,
-          "entry_ts": 1798452000,
-          "entry": 40.26,
-          "last_ts": 1798516800,
-          "held": 18
-        },
-        "bollinger_rebound_32": {
-          "signal_ts": 1798448400,
-          "entry_ts": 1798452000,
-          "entry": 40.26,
-          "last_ts": 1798516800,
-          "held": 18
-        },
-        "stochastic_rebound_16": {
-          "signal_ts": 1798448400,
-          "entry_ts": 1798452000,
-          "entry": 40.26,
-          "last_ts": 1798516800,
-          "held": 18
-        },
-        "williams_rebound_8": {
-          "signal_ts": 1798448400,
-          "entry_ts": 1798452000,
-          "entry": 40.26,
-          "last_ts": 1798516800,
-          "held": 18
-        },
-        "williams_rebound_16": {
-          "signal_ts": 1798448400,
-          "entry_ts": 1798452000,
-          "entry": 40.26,
-          "last_ts": 1798516800,
-          "held": 18
-        },
-        "williams_rebound_32": {
-          "signal_ts": 1798448400,
-          "entry_ts": 1798452000,
-          "entry": 40.26,
-          "last_ts": 1798516800,
-          "held": 18
-        },
-        "cci_rebound_8": {
-          "signal_ts": 1798448400,
-          "entry_ts": 1798452000,
-          "entry": 40.26,
-          "last_ts": 1798516800,
-          "held": 18
-        },
-        "cci_rebound_16": {
-          "signal_ts": 1798448400,
-          "entry_ts": 1798452000,
-          "entry": 40.26,
-          "last_ts": 1798516800,
-          "held": 18
-        },
-        "atr_pullback_8": {
-          "signal_ts": 1798448400,
-          "entry_ts": 1798452000,
-          "entry": 40.26,
-          "last_ts": 1798516800,
-          "held": 18
-        },
-        "atr_pullback_16": {
-          "signal_ts": 1798448400,
-          "entry_ts": 1798452000,
-          "entry": 40.26,
-          "last_ts": 1798516800,
-          "held": 18
-        },
-        "atr_pullback_32": {
-          "signal_ts": 1798448400,
-          "entry_ts": 1798452000,
-          "entry": 40.26,
-          "last_ts": 1798516800,
-          "held": 18
-        },
-        "mfi_recovery_32": {
-          "signal_ts": 1798448400,
-          "entry_ts": 1798452000,
-          "entry": 40.26,
-          "last_ts": 1798516800,
-          "held": 18
-        },
-        "cci_rebound_32": {
-          "signal_ts": 1798462800,
-          "entry_ts": 1798466400,
-          "entry": 40.33,
-          "last_ts": 1798516800,
-          "held": 14
-        },
-        "bollinger_rebound_8": {
-          "signal_ts": 1798477200,
-          "entry_ts": 1798480800,
-          "entry": 39.54,
-          "last_ts": 1798516800,
-          "held": 10
-        },
-        "rsi_rebound_8": {
-          "signal_ts": 1798488000,
-          "entry_ts": 1798491600,
-          "entry": 39.59,
-          "last_ts": 1798516800,
-          "held": 7
-        },
+      "last_ts": 1798524000,
+      "observed": 874,
+      "missing": 481,
+      "positions": {},
+      "pending": {
         "rsi_rebound_16": {
-          "signal_ts": 1798495200,
-          "entry_ts": 1798498800,
-          "entry": 39.82,
-          "last_ts": 1798516800,
-          "held": 5
+          "signal_ts": 1798524000
         },
-        "macd_acceleration_8": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 39.67,
-          "last_ts": 1798516800,
-          "held": 4
+        "rsi_rebound_32": {
+          "signal_ts": 1798524000
         },
-        "macd_acceleration_16": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 39.67,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "macd_acceleration_32": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 39.67,
-          "last_ts": 1798516800,
-          "held": 4
+        "rsi_trend_8": {
+          "signal_ts": 1798524000
         },
         "stochastic_rebound_32": {
-          "signal_ts": 1798506000,
-          "entry_ts": 1798509600,
-          "entry": 39.85,
-          "last_ts": 1798516800,
-          "held": 2
-        },
-        "cci_trend_8": {
-          "signal_ts": 1798506000,
-          "entry_ts": 1798509600,
-          "entry": 39.85,
-          "last_ts": 1798516800,
-          "held": 2
-        },
-        "vwap_reclaim_8": {
-          "signal_ts": 1798506000,
-          "entry_ts": 1798509600,
-          "entry": 39.85,
-          "last_ts": 1798516800,
-          "held": 2
-        },
-        "adx_uptrend_8": {
-          "signal_ts": 1798506000,
-          "entry_ts": 1798509600,
-          "entry": 39.85,
-          "last_ts": 1798516800,
-          "held": 2
-        },
-        "mfi_recovery_16": {
-          "signal_ts": 1798506000,
-          "entry_ts": 1798509600,
-          "entry": 39.85,
-          "last_ts": 1798516800,
-          "held": 2
-        },
-        "roc_acceleration_8": {
-          "signal_ts": 1798506000,
-          "entry_ts": 1798509600,
-          "entry": 39.85,
-          "last_ts": 1798516800,
-          "held": 2
-        },
-        "rsi_trend_8": {
-          "signal_ts": 1798509600,
-          "entry_ts": 1798513200,
-          "entry": 39.96,
-          "last_ts": 1798516800,
-          "held": 1
-        },
-        "obv_confirmation_8": {
-          "signal_ts": 1798509600,
-          "entry_ts": 1798513200,
-          "entry": 39.96,
-          "last_ts": 1798516800,
-          "held": 1
-        },
-        "cmf_accumulation_8": {
-          "signal_ts": 1798509600,
-          "entry_ts": 1798513200,
-          "entry": 39.96,
-          "last_ts": 1798516800,
-          "held": 1
-        },
-        "low_vol_trend_8": {
-          "signal_ts": 1798509600,
-          "entry_ts": 1798513200,
-          "entry": 39.96,
-          "last_ts": 1798516800,
-          "held": 1
-        },
-        "vol_target_momentum_8": {
-          "signal_ts": 1798513200,
-          "entry_ts": 1798516800,
-          "entry": 39.72,
-          "last_ts": 1798516800,
-          "held": 0
-        },
-        "efficiency_trend_8": {
-          "signal_ts": 1798513200,
-          "entry_ts": 1798516800,
-          "entry": 39.72,
-          "last_ts": 1798516800,
-          "held": 0
-        },
-        "aroon_uptrend_8": {
-          "signal_ts": 1798513200,
-          "entry_ts": 1798516800,
-          "entry": 39.72,
-          "last_ts": 1798516800,
-          "held": 0
-        }
-      },
-      "pending": {}
-    },
-    "LINK": {
-      "last_ts": 1798516800,
-      "observed": 873,
-      "missing": 480,
-      "positions": {
-        "stochastic_rebound_8": {
-          "signal_ts": 1798434000,
-          "entry_ts": 1798437600,
-          "entry": 7.55261,
-          "last_ts": 1798516800,
-          "held": 22
-        },
-        "mfi_recovery_32": {
-          "signal_ts": 1798434000,
-          "entry_ts": 1798437600,
-          "entry": 7.55261,
-          "last_ts": 1798516800,
-          "held": 22
-        },
-        "rsi_rebound_32": {
-          "signal_ts": 1798444800,
-          "entry_ts": 1798448400,
-          "entry": 7.46951,
-          "last_ts": 1798516800,
-          "held": 19
-        },
-        "bollinger_rebound_8": {
-          "signal_ts": 1798444800,
-          "entry_ts": 1798448400,
-          "entry": 7.46951,
-          "last_ts": 1798516800,
-          "held": 19
-        },
-        "bollinger_rebound_16": {
-          "signal_ts": 1798444800,
-          "entry_ts": 1798448400,
-          "entry": 7.46951,
-          "last_ts": 1798516800,
-          "held": 19
-        },
-        "stochastic_rebound_16": {
-          "signal_ts": 1798444800,
-          "entry_ts": 1798448400,
-          "entry": 7.46951,
-          "last_ts": 1798516800,
-          "held": 19
+          "signal_ts": 1798524000
         },
         "williams_rebound_8": {
-          "signal_ts": 1798444800,
-          "entry_ts": 1798448400,
-          "entry": 7.46951,
-          "last_ts": 1798516800,
-          "held": 19
-        },
-        "cci_rebound_32": {
-          "signal_ts": 1798455600,
-          "entry_ts": 1798459200,
-          "entry": 7.45043,
-          "last_ts": 1798516800,
-          "held": 16
+          "signal_ts": 1798524000
         },
         "williams_rebound_16": {
-          "signal_ts": 1798462800,
-          "entry_ts": 1798466400,
-          "entry": 7.46312,
-          "last_ts": 1798516800,
-          "held": 14
-        },
-        "vwap_reclaim_8": {
-          "signal_ts": 1798473600,
-          "entry_ts": 1798477200,
-          "entry": 7.43512,
-          "last_ts": 1798516800,
-          "held": 11
-        },
-        "roc_acceleration_8": {
-          "signal_ts": 1798473600,
-          "entry_ts": 1798477200,
-          "entry": 7.43512,
-          "last_ts": 1798516800,
-          "held": 11
-        },
-        "rsi_rebound_8": {
-          "signal_ts": 1798484400,
-          "entry_ts": 1798488000,
-          "entry": 7.44904,
-          "last_ts": 1798516800,
-          "held": 8
-        },
-        "macd_acceleration_8": {
-          "signal_ts": 1798484400,
-          "entry_ts": 1798488000,
-          "entry": 7.44904,
-          "last_ts": 1798516800,
-          "held": 8
-        },
-        "macd_acceleration_16": {
-          "signal_ts": 1798484400,
-          "entry_ts": 1798488000,
-          "entry": 7.44904,
-          "last_ts": 1798516800,
-          "held": 8
-        },
-        "macd_acceleration_32": {
-          "signal_ts": 1798484400,
-          "entry_ts": 1798488000,
-          "entry": 7.44904,
-          "last_ts": 1798516800,
-          "held": 8
-        },
-        "rsi_rebound_16": {
-          "signal_ts": 1798495200,
-          "entry_ts": 1798498800,
-          "entry": 7.58072,
-          "last_ts": 1798516800,
-          "held": 5
-        },
-        "rsi_trend_8": {
-          "signal_ts": 1798495200,
-          "entry_ts": 1798498800,
-          "entry": 7.58072,
-          "last_ts": 1798516800,
-          "held": 5
-        },
-        "adx_uptrend_8": {
-          "signal_ts": 1798495200,
-          "entry_ts": 1798498800,
-          "entry": 7.58072,
-          "last_ts": 1798516800,
-          "held": 5
-        },
-        "momentum_8": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 7.50661,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "momentum_16": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 7.50661,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "vol_target_momentum_8": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 7.50661,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "vol_target_momentum_16": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 7.50661,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "rsi_trend_16": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 7.50661,
-          "last_ts": 1798516800,
-          "held": 4
+          "signal_ts": 1798524000
         },
         "williams_rebound_32": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 7.50661,
-          "last_ts": 1798516800,
-          "held": 4
+          "signal_ts": 1798524000
         },
-        "cci_trend_8": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 7.50661,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "cci_trend_16": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 7.50661,
-          "last_ts": 1798516800,
-          "held": 4
+        "cci_rebound_32": {
+          "signal_ts": 1798524000
         },
         "obv_confirmation_8": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 7.50661,
-          "last_ts": 1798516800,
-          "held": 4
+          "signal_ts": 1798524000
         },
-        "obv_confirmation_16": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 7.50661,
-          "last_ts": 1798516800,
-          "held": 4
+        "vwap_reclaim_8": {
+          "signal_ts": 1798524000
         },
-        "vwap_reclaim_16": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 7.50661,
-          "last_ts": 1798516800,
-          "held": 4
+        "adx_uptrend_8": {
+          "signal_ts": 1798524000
         },
-        "adx_uptrend_16": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 7.50661,
-          "last_ts": 1798516800,
-          "held": 4
+        "atr_pullback_16": {
+          "signal_ts": 1798524000
         },
-        "squeeze_breakout_8": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 7.50661,
-          "last_ts": 1798516800,
-          "held": 4
+        "atr_pullback_32": {
+          "signal_ts": 1798524000
         },
-        "squeeze_breakout_16": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 7.50661,
-          "last_ts": 1798516800,
-          "held": 4
+        "mfi_recovery_16": {
+          "signal_ts": 1798524000
         },
-        "efficiency_trend_8": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 7.50661,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "roc_acceleration_16": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 7.50661,
-          "last_ts": 1798516800,
-          "held": 4
+        "mfi_recovery_32": {
+          "signal_ts": 1798524000
         },
         "low_vol_trend_8": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 7.50661,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "low_vol_trend_16": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 7.50661,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "aroon_uptrend_8": {
-          "signal_ts": 1798502400,
-          "entry_ts": 1798506000,
-          "entry": 7.56528,
-          "last_ts": 1798516800,
-          "held": 3
-        },
-        "bollinger_breakout_16": {
-          "signal_ts": 1798506000,
-          "entry_ts": 1798509600,
-          "entry": 7.55956,
-          "last_ts": 1798516800,
-          "held": 2
-        },
+          "signal_ts": 1798524000
+        }
+      }
+    },
+    "LINK": {
+      "last_ts": 1798524000,
+      "observed": 874,
+      "missing": 481,
+      "positions": {},
+      "pending": {
         "sma_trend_8": {
-          "signal_ts": 1798509600,
-          "entry_ts": 1798513200,
-          "entry": 7.72238,
-          "last_ts": 1798516800,
-          "held": 1
-        },
-        "cmf_accumulation_8": {
-          "signal_ts": 1798509600,
-          "entry_ts": 1798513200,
-          "entry": 7.72238,
-          "last_ts": 1798516800,
-          "held": 1
+          "signal_ts": 1798524000
         },
         "ema_trend_8": {
-          "signal_ts": 1798513200,
-          "entry_ts": 1798516800,
-          "entry": 7.70034,
-          "last_ts": 1798516800,
-          "held": 0
+          "signal_ts": 1798524000
         },
-        "keltner_breakout_16": {
-          "signal_ts": 1798513200,
-          "entry_ts": 1798516800,
-          "entry": 7.70034,
-          "last_ts": 1798516800,
-          "held": 0
-        }
-      },
-      "pending": {
+        "momentum_16": {
+          "signal_ts": 1798524000
+        },
+        "vol_target_momentum_8": {
+          "signal_ts": 1798524000
+        },
+        "vol_target_momentum_16": {
+          "signal_ts": 1798524000
+        },
+        "rsi_trend_8": {
+          "signal_ts": 1798524000
+        },
+        "rsi_trend_16": {
+          "signal_ts": 1798524000
+        },
         "macd_trend_8": {
-          "signal_ts": 1798516800
+          "signal_ts": 1798524000
         },
         "macd_trend_16": {
-          "signal_ts": 1798516800
+          "signal_ts": 1798524000
         },
         "macd_trend_32": {
-          "signal_ts": 1798516800
+          "signal_ts": 1798524000
+        },
+        "cci_trend_16": {
+          "signal_ts": 1798524000
+        },
+        "adx_uptrend_8": {
+          "signal_ts": 1798524000
+        },
+        "adx_uptrend_16": {
+          "signal_ts": 1798524000
+        },
+        "aroon_uptrend_16": {
+          "signal_ts": 1798524000
+        },
+        "roc_acceleration_16": {
+          "signal_ts": 1798524000
+        },
+        "low_vol_trend_8": {
+          "signal_ts": 1798524000
+        },
+        "low_vol_trend_16": {
+          "signal_ts": 1798524000
         }
       }
     },
     "BCH": {
-      "last_ts": 1798516800,
-      "observed": 873,
-      "missing": 480,
-      "positions": {
-        "williams_rebound_8": {
-          "signal_ts": 1798444800,
-          "entry_ts": 1798448400,
-          "entry": 180.86,
-          "last_ts": 1798516800,
-          "held": 19
-        },
-        "williams_rebound_16": {
-          "signal_ts": 1798444800,
-          "entry_ts": 1798448400,
-          "entry": 180.86,
-          "last_ts": 1798516800,
-          "held": 19
-        },
-        "williams_rebound_32": {
-          "signal_ts": 1798444800,
-          "entry_ts": 1798448400,
-          "entry": 180.86,
-          "last_ts": 1798516800,
-          "held": 19
-        },
-        "volume_breakout_32": {
-          "signal_ts": 1798444800,
-          "entry_ts": 1798448400,
-          "entry": 180.86,
-          "last_ts": 1798516800,
-          "held": 19
-        },
-        "mfi_recovery_16": {
-          "signal_ts": 1798444800,
-          "entry_ts": 1798448400,
-          "entry": 180.86,
-          "last_ts": 1798516800,
-          "held": 19
-        },
-        "rsi_rebound_8": {
-          "signal_ts": 1798452000,
-          "entry_ts": 1798455600,
-          "entry": 180.69,
-          "last_ts": 1798516800,
-          "held": 17
-        },
-        "vol_target_momentum_8": {
-          "signal_ts": 1798470000,
-          "entry_ts": 1798473600,
-          "entry": 180.66,
-          "last_ts": 1798516800,
-          "held": 12
-        },
-        "obv_confirmation_8": {
-          "signal_ts": 1798470000,
-          "entry_ts": 1798473600,
-          "entry": 180.66,
-          "last_ts": 1798516800,
-          "held": 12
-        },
-        "efficiency_trend_8": {
-          "signal_ts": 1798470000,
-          "entry_ts": 1798473600,
-          "entry": 180.66,
-          "last_ts": 1798516800,
-          "held": 12
-        },
-        "macd_acceleration_8": {
-          "signal_ts": 1798477200,
-          "entry_ts": 1798480800,
-          "entry": 181.81,
-          "last_ts": 1798516800,
-          "held": 10
-        },
-        "macd_acceleration_16": {
-          "signal_ts": 1798477200,
-          "entry_ts": 1798480800,
-          "entry": 181.81,
-          "last_ts": 1798516800,
-          "held": 10
-        },
-        "macd_acceleration_32": {
-          "signal_ts": 1798477200,
-          "entry_ts": 1798480800,
-          "entry": 181.81,
-          "last_ts": 1798516800,
-          "held": 10
-        },
-        "rsi_trend_8": {
-          "signal_ts": 1798480800,
-          "entry_ts": 1798484400,
-          "entry": 180.73,
-          "last_ts": 1798516800,
-          "held": 9
-        },
-        "vwap_reclaim_8": {
-          "signal_ts": 1798480800,
-          "entry_ts": 1798484400,
-          "entry": 180.73,
-          "last_ts": 1798516800,
-          "held": 9
-        },
-        "adx_uptrend_8": {
-          "signal_ts": 1798480800,
-          "entry_ts": 1798484400,
-          "entry": 180.73,
-          "last_ts": 1798516800,
-          "held": 9
-        },
-        "mfi_recovery_32": {
-          "signal_ts": 1798488000,
-          "entry_ts": 1798491600,
-          "entry": 181.16,
-          "last_ts": 1798516800,
-          "held": 7
-        },
-        "vol_target_momentum_16": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 184.68,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "rsi_trend_16": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 184.68,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "cci_trend_8": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 184.68,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "cci_trend_16": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 184.68,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "vwap_reclaim_16": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 184.68,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "adx_uptrend_16": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 184.68,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "squeeze_breakout_8": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 184.68,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "squeeze_breakout_16": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 184.68,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "efficiency_trend_16": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 184.68,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "aroon_uptrend_8": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 184.68,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "aroon_uptrend_16": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 184.68,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "roc_acceleration_8": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 184.68,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "low_vol_trend_8": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 184.68,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "low_vol_trend_16": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 184.68,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "sma_trend_8": {
-          "signal_ts": 1798502400,
-          "entry_ts": 1798506000,
-          "entry": 186.34,
-          "last_ts": 1798516800,
-          "held": 3
-        },
-        "roc_acceleration_16": {
-          "signal_ts": 1798502400,
-          "entry_ts": 1798506000,
-          "entry": 186.34,
-          "last_ts": 1798516800,
-          "held": 3
-        },
+      "last_ts": 1798524000,
+      "observed": 874,
+      "missing": 481,
+      "positions": {},
+      "pending": {
         "ema_trend_8": {
-          "signal_ts": 1798506000,
-          "entry_ts": 1798509600,
-          "entry": 186.54,
-          "last_ts": 1798516800,
-          "held": 2
+          "signal_ts": 1798524000
+        },
+        "ema_trend_16": {
+          "signal_ts": 1798524000
         },
         "momentum_8": {
-          "signal_ts": 1798506000,
-          "entry_ts": 1798509600,
-          "entry": 186.54,
-          "last_ts": 1798516800,
-          "held": 2
+          "signal_ts": 1798524000
         },
         "momentum_16": {
-          "signal_ts": 1798506000,
-          "entry_ts": 1798509600,
-          "entry": 186.54,
-          "last_ts": 1798516800,
-          "held": 2
+          "signal_ts": 1798524000
         },
-        "bollinger_breakout_16": {
-          "signal_ts": 1798506000,
-          "entry_ts": 1798509600,
-          "entry": 186.54,
-          "last_ts": 1798516800,
-          "held": 2
+        "vol_target_momentum_8": {
+          "signal_ts": 1798524000
         },
-        "donchian_breakout_16": {
-          "signal_ts": 1798506000,
-          "entry_ts": 1798509600,
-          "entry": 186.54,
-          "last_ts": 1798516800,
-          "held": 2
+        "vol_target_momentum_16": {
+          "signal_ts": 1798524000
         },
-        "keltner_breakout_16": {
-          "signal_ts": 1798506000,
-          "entry_ts": 1798509600,
-          "entry": 186.54,
-          "last_ts": 1798516800,
-          "held": 2
+        "rsi_trend_16": {
+          "signal_ts": 1798524000
         },
         "macd_trend_8": {
-          "signal_ts": 1798509600,
-          "entry_ts": 1798513200,
-          "entry": 186.54,
-          "last_ts": 1798516800,
-          "held": 1
+          "signal_ts": 1798524000
         },
         "macd_trend_16": {
-          "signal_ts": 1798509600,
-          "entry_ts": 1798513200,
-          "entry": 186.54,
-          "last_ts": 1798516800,
-          "held": 1
+          "signal_ts": 1798524000
         },
         "macd_trend_32": {
-          "signal_ts": 1798509600,
-          "entry_ts": 1798513200,
-          "entry": 186.54,
-          "last_ts": 1798516800,
-          "held": 1
-        },
-        "cmf_accumulation_8": {
-          "signal_ts": 1798513200,
-          "entry_ts": 1798516800,
-          "entry": 186.21,
-          "last_ts": 1798516800,
-          "held": 0
-        }
-      },
-      "pending": {}
-    },
-    "DOT": {
-      "last_ts": 1798516800,
-      "observed": 873,
-      "missing": 480,
-      "positions": {
-        "stochastic_rebound_16": {
-          "signal_ts": 1798448400,
-          "entry_ts": 1798452000,
-          "entry": 0.5132,
-          "last_ts": 1798516800,
-          "held": 18
-        },
-        "cci_rebound_32": {
-          "signal_ts": 1798455600,
-          "entry_ts": 1798459200,
-          "entry": 0.5153,
-          "last_ts": 1798516800,
-          "held": 16
-        },
-        "rsi_rebound_8": {
-          "signal_ts": 1798466400,
-          "entry_ts": 1798470000,
-          "entry": 0.5148,
-          "last_ts": 1798516800,
-          "held": 13
-        },
-        "macd_acceleration_8": {
-          "signal_ts": 1798473600,
-          "entry_ts": 1798477200,
-          "entry": 0.5159,
-          "last_ts": 1798516800,
-          "held": 11
-        },
-        "macd_acceleration_16": {
-          "signal_ts": 1798473600,
-          "entry_ts": 1798477200,
-          "entry": 0.5159,
-          "last_ts": 1798516800,
-          "held": 11
-        },
-        "macd_acceleration_32": {
-          "signal_ts": 1798473600,
-          "entry_ts": 1798477200,
-          "entry": 0.5159,
-          "last_ts": 1798516800,
-          "held": 11
+          "signal_ts": 1798524000
         },
         "obv_confirmation_8": {
-          "signal_ts": 1798473600,
-          "entry_ts": 1798477200,
-          "entry": 0.5159,
-          "last_ts": 1798516800,
-          "held": 11
+          "signal_ts": 1798524000
         },
         "vwap_reclaim_8": {
-          "signal_ts": 1798473600,
-          "entry_ts": 1798477200,
-          "entry": 0.5159,
-          "last_ts": 1798516800,
-          "held": 11
+          "signal_ts": 1798524000
         },
-        "aroon_uptrend_8": {
-          "signal_ts": 1798473600,
-          "entry_ts": 1798477200,
-          "entry": 0.5159,
-          "last_ts": 1798516800,
-          "held": 11
+        "vwap_reclaim_16": {
+          "signal_ts": 1798524000
+        },
+        "adx_uptrend_8": {
+          "signal_ts": 1798524000
+        },
+        "adx_uptrend_16": {
+          "signal_ts": 1798524000
+        },
+        "efficiency_trend_8": {
+          "signal_ts": 1798524000
+        },
+        "cmf_accumulation_8": {
+          "signal_ts": 1798524000
         },
         "mfi_recovery_8": {
-          "signal_ts": 1798473600,
-          "entry_ts": 1798477200,
-          "entry": 0.5159,
-          "last_ts": 1798516800,
-          "held": 11
-        },
-        "momentum_8": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 0.5147,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "momentum_16": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 0.5147,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "vol_target_momentum_8": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 0.5147,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "vol_target_momentum_16": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 0.5147,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "rsi_trend_8": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 0.5147,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "rsi_trend_16": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 0.5147,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "bollinger_breakout_8": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 0.5147,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "bollinger_breakout_16": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 0.5147,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "donchian_breakout_8": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 0.5147,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "cci_trend_8": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 0.5147,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "cci_trend_16": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 0.5147,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "obv_confirmation_16": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 0.5147,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "volume_breakout_8": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 0.5147,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "volume_breakout_32": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 0.5147,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "vwap_reclaim_16": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 0.5147,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "adx_uptrend_8": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 0.5147,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "adx_uptrend_16": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 0.5147,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "squeeze_breakout_8": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 0.5147,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "aroon_uptrend_16": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 0.5147,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "roc_acceleration_8": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 0.5147,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "roc_acceleration_16": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 0.5147,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "low_vol_trend_8": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 0.5147,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "low_vol_trend_16": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 0.5147,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "rsi_rebound_32": {
-          "signal_ts": 1798506000,
-          "entry_ts": 1798509600,
-          "entry": 0.5171,
-          "last_ts": 1798516800,
-          "held": 2
-        },
-        "williams_rebound_32": {
-          "signal_ts": 1798506000,
-          "entry_ts": 1798509600,
-          "entry": 0.5171,
-          "last_ts": 1798516800,
-          "held": 2
-        },
-        "atr_pullback_32": {
-          "signal_ts": 1798506000,
-          "entry_ts": 1798509600,
-          "entry": 0.5171,
-          "last_ts": 1798516800,
-          "held": 2
+          "signal_ts": 1798524000
         },
         "mfi_recovery_16": {
-          "signal_ts": 1798506000,
-          "entry_ts": 1798509600,
-          "entry": 0.5171,
-          "last_ts": 1798516800,
-          "held": 2
+          "signal_ts": 1798524000
         },
         "mfi_recovery_32": {
-          "signal_ts": 1798506000,
-          "entry_ts": 1798509600,
-          "entry": 0.5171,
-          "last_ts": 1798516800,
-          "held": 2
-        },
-        "sma_trend_8": {
-          "signal_ts": 1798513200,
-          "entry_ts": 1798516800,
-          "entry": 0.5208,
-          "last_ts": 1798516800,
-          "held": 0
-        }
-      },
-      "pending": {}
-    },
-    "AVAX": {
-      "last_ts": 1798516800,
-      "observed": 873,
-      "missing": 480,
-      "positions": {
-        "williams_rebound_8": {
-          "signal_ts": 1798444800,
-          "entry_ts": 1798448400,
-          "entry": 5.554,
-          "last_ts": 1798516800,
-          "held": 19
-        },
-        "cci_rebound_16": {
-          "signal_ts": 1798444800,
-          "entry_ts": 1798448400,
-          "entry": 5.554,
-          "last_ts": 1798516800,
-          "held": 19
-        },
-        "mfi_recovery_16": {
-          "signal_ts": 1798444800,
-          "entry_ts": 1798448400,
-          "entry": 5.554,
-          "last_ts": 1798516800,
-          "held": 19
-        },
-        "mfi_recovery_32": {
-          "signal_ts": 1798444800,
-          "entry_ts": 1798448400,
-          "entry": 5.554,
-          "last_ts": 1798516800,
-          "held": 19
-        },
-        "aroon_uptrend_8": {
-          "signal_ts": 1798470000,
-          "entry_ts": 1798473600,
-          "entry": 5.558,
-          "last_ts": 1798516800,
-          "held": 12
-        },
-        "macd_acceleration_8": {
-          "signal_ts": 1798473600,
-          "entry_ts": 1798477200,
-          "entry": 5.547,
-          "last_ts": 1798516800,
-          "held": 11
-        },
-        "macd_acceleration_16": {
-          "signal_ts": 1798473600,
-          "entry_ts": 1798477200,
-          "entry": 5.547,
-          "last_ts": 1798516800,
-          "held": 11
-        },
-        "macd_acceleration_32": {
-          "signal_ts": 1798473600,
-          "entry_ts": 1798477200,
-          "entry": 5.547,
-          "last_ts": 1798516800,
-          "held": 11
-        },
-        "rsi_trend_8": {
-          "signal_ts": 1798495200,
-          "entry_ts": 1798498800,
-          "entry": 5.633,
-          "last_ts": 1798516800,
-          "held": 5
-        },
-        "bollinger_breakout_8": {
-          "signal_ts": 1798495200,
-          "entry_ts": 1798498800,
-          "entry": 5.633,
-          "last_ts": 1798516800,
-          "held": 5
-        },
-        "bollinger_breakout_16": {
-          "signal_ts": 1798495200,
-          "entry_ts": 1798498800,
-          "entry": 5.633,
-          "last_ts": 1798516800,
-          "held": 5
-        },
-        "vwap_reclaim_8": {
-          "signal_ts": 1798495200,
-          "entry_ts": 1798498800,
-          "entry": 5.633,
-          "last_ts": 1798516800,
-          "held": 5
-        },
-        "roc_acceleration_8": {
-          "signal_ts": 1798495200,
-          "entry_ts": 1798498800,
-          "entry": 5.633,
-          "last_ts": 1798516800,
-          "held": 5
-        },
-        "momentum_8": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 5.59,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "momentum_16": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 5.59,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "vol_target_momentum_8": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 5.59,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "vol_target_momentum_16": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 5.59,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "rsi_trend_16": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 5.59,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "cci_trend_8": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 5.59,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "cci_trend_16": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 5.59,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "obv_confirmation_8": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 5.59,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "obv_confirmation_16": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 5.59,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "vwap_reclaim_16": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 5.59,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "adx_uptrend_16": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 5.59,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "squeeze_breakout_8": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 5.59,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "squeeze_breakout_16": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 5.59,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "efficiency_trend_8": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 5.59,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "aroon_uptrend_16": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 5.59,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "cmf_accumulation_8": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 5.59,
-          "last_ts": 1798516800,
-          "held": 4
+          "signal_ts": 1798524000
         },
         "roc_acceleration_16": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 5.59,
-          "last_ts": 1798516800,
-          "held": 4
+          "signal_ts": 1798524000
         },
         "low_vol_trend_8": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 5.59,
-          "last_ts": 1798516800,
-          "held": 4
+          "signal_ts": 1798524000
         },
         "low_vol_trend_16": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 5.59,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "adx_uptrend_8": {
-          "signal_ts": 1798502400,
-          "entry_ts": 1798506000,
-          "entry": 5.623,
-          "last_ts": 1798516800,
-          "held": 3
-        },
-        "sma_trend_8": {
-          "signal_ts": 1798506000,
-          "entry_ts": 1798509600,
-          "entry": 5.614,
-          "last_ts": 1798516800,
-          "held": 2
-        },
-        "williams_rebound_32": {
-          "signal_ts": 1798506000,
-          "entry_ts": 1798509600,
-          "entry": 5.614,
-          "last_ts": 1798516800,
-          "held": 2
-        },
-        "ema_trend_8": {
-          "signal_ts": 1798513200,
-          "entry_ts": 1798516800,
-          "entry": 5.651,
-          "last_ts": 1798516800,
-          "held": 0
-        },
-        "donchian_breakout_8": {
-          "signal_ts": 1798513200,
-          "entry_ts": 1798516800,
-          "entry": 5.651,
-          "last_ts": 1798516800,
-          "held": 0
-        },
-        "donchian_breakout_16": {
-          "signal_ts": 1798513200,
-          "entry_ts": 1798516800,
-          "entry": 5.651,
-          "last_ts": 1798516800,
-          "held": 0
+          "signal_ts": 1798524000
         }
-      },
-      "pending": {}
+      }
     },
-    "XLM": {
-      "last_ts": 1798516800,
-      "observed": 873,
-      "missing": 480,
-      "positions": {
-        "cci_rebound_16": {
-          "signal_ts": 1798434000,
-          "entry_ts": 1798437600,
-          "entry": 0.11179,
-          "last_ts": 1798516800,
-          "held": 22
-        },
-        "stochastic_rebound_16": {
-          "signal_ts": 1798437600,
-          "entry_ts": 1798441200,
-          "entry": 0.110838,
-          "last_ts": 1798516800,
-          "held": 21
-        },
-        "williams_rebound_8": {
-          "signal_ts": 1798437600,
-          "entry_ts": 1798441200,
-          "entry": 0.110838,
-          "last_ts": 1798516800,
-          "held": 21
-        },
-        "cci_rebound_32": {
-          "signal_ts": 1798437600,
-          "entry_ts": 1798441200,
-          "entry": 0.110838,
-          "last_ts": 1798516800,
-          "held": 21
-        },
-        "mfi_recovery_16": {
-          "signal_ts": 1798437600,
-          "entry_ts": 1798441200,
-          "entry": 0.110838,
-          "last_ts": 1798516800,
-          "held": 21
-        },
-        "rsi_rebound_8": {
-          "signal_ts": 1798459200,
-          "entry_ts": 1798462800,
-          "entry": 0.109789,
-          "last_ts": 1798516800,
-          "held": 15
-        },
-        "williams_rebound_16": {
-          "signal_ts": 1798459200,
-          "entry_ts": 1798462800,
-          "entry": 0.109789,
-          "last_ts": 1798516800,
-          "held": 15
-        },
-        "rsi_rebound_16": {
-          "signal_ts": 1798480800,
-          "entry_ts": 1798484400,
-          "entry": 0.109854,
-          "last_ts": 1798516800,
-          "held": 9
-        },
-        "macd_acceleration_8": {
-          "signal_ts": 1798480800,
-          "entry_ts": 1798484400,
-          "entry": 0.109854,
-          "last_ts": 1798516800,
-          "held": 9
-        },
-        "macd_acceleration_16": {
-          "signal_ts": 1798480800,
-          "entry_ts": 1798484400,
-          "entry": 0.109854,
-          "last_ts": 1798516800,
-          "held": 9
-        },
-        "macd_acceleration_32": {
-          "signal_ts": 1798480800,
-          "entry_ts": 1798484400,
-          "entry": 0.109854,
-          "last_ts": 1798516800,
-          "held": 9
-        },
-        "adx_uptrend_8": {
-          "signal_ts": 1798484400,
-          "entry_ts": 1798488000,
-          "entry": 0.110263,
-          "last_ts": 1798516800,
-          "held": 8
-        },
-        "roc_acceleration_8": {
-          "signal_ts": 1798484400,
-          "entry_ts": 1798488000,
-          "entry": 0.110263,
-          "last_ts": 1798516800,
-          "held": 8
-        },
-        "williams_rebound_32": {
-          "signal_ts": 1798488000,
-          "entry_ts": 1798491600,
-          "entry": 0.11018,
-          "last_ts": 1798516800,
-          "held": 7
-        },
-        "cci_trend_8": {
-          "signal_ts": 1798488000,
-          "entry_ts": 1798491600,
-          "entry": 0.11018,
-          "last_ts": 1798516800,
-          "held": 7
-        },
-        "vwap_reclaim_8": {
-          "signal_ts": 1798488000,
-          "entry_ts": 1798491600,
-          "entry": 0.11018,
-          "last_ts": 1798516800,
-          "held": 7
-        },
-        "rsi_trend_8": {
-          "signal_ts": 1798491600,
-          "entry_ts": 1798495200,
-          "entry": 0.110674,
-          "last_ts": 1798516800,
-          "held": 6
-        },
-        "aroon_uptrend_8": {
-          "signal_ts": 1798491600,
-          "entry_ts": 1798495200,
-          "entry": 0.110674,
-          "last_ts": 1798516800,
-          "held": 6
-        },
-        "obv_confirmation_8": {
-          "signal_ts": 1798495200,
-          "entry_ts": 1798498800,
-          "entry": 0.111589,
-          "last_ts": 1798516800,
-          "held": 5
-        },
-        "low_vol_trend_8": {
-          "signal_ts": 1798495200,
-          "entry_ts": 1798498800,
-          "entry": 0.111589,
-          "last_ts": 1798516800,
-          "held": 5
-        },
-        "momentum_8": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 0.110959,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "vol_target_momentum_8": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 0.110959,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "rsi_trend_16": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 0.110959,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "cci_trend_16": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 0.110959,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "obv_confirmation_16": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 0.110959,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "vwap_reclaim_16": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 0.110959,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "adx_uptrend_16": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 0.110959,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "squeeze_breakout_8": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 0.110959,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "efficiency_trend_8": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 0.110959,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "cmf_accumulation_8": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 0.110959,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "roc_acceleration_16": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 0.110959,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "low_vol_trend_16": {
-          "signal_ts": 1798498800,
-          "entry_ts": 1798502400,
-          "entry": 0.110959,
-          "last_ts": 1798516800,
-          "held": 4
-        },
-        "sma_trend_8": {
-          "signal_ts": 1798506000,
-          "entry_ts": 1798509600,
-          "entry": 0.111528,
-          "last_ts": 1798516800,
-          "held": 2
-        },
-        "vol_target_momentum_16": {
-          "signal_ts": 1798509600,
-          "entry_ts": 1798513200,
-          "entry": 0.11177,
-          "last_ts": 1798516800,
-          "held": 1
-        },
-        "aroon_uptrend_16": {
-          "signal_ts": 1798509600,
-          "entry_ts": 1798513200,
-          "entry": 0.11177,
-          "last_ts": 1798516800,
-          "held": 1
-        },
-        "ema_trend_8": {
-          "signal_ts": 1798513200,
-          "entry_ts": 1798516800,
-          "entry": 0.111937,
-          "last_ts": 1798516800,
-          "held": 0
-        }
-      },
+    "DOT": {
+      "last_ts": 1798524000,
+      "observed": 874,
+      "missing": 481,
+      "positions": {},
       "pending": {
         "rsi_rebound_32": {
-          "signal_ts": 1798516800
+          "signal_ts": 1798524000
+        },
+        "rsi_trend_8": {
+          "signal_ts": 1798524000
+        },
+        "williams_rebound_8": {
+          "signal_ts": 1798524000
+        },
+        "williams_rebound_32": {
+          "signal_ts": 1798524000
+        },
+        "vwap_reclaim_8": {
+          "signal_ts": 1798524000
+        },
+        "vwap_reclaim_16": {
+          "signal_ts": 1798524000
+        },
+        "adx_uptrend_8": {
+          "signal_ts": 1798524000
+        },
+        "adx_uptrend_16": {
+          "signal_ts": 1798524000
+        },
+        "atr_pullback_32": {
+          "signal_ts": 1798524000
+        },
+        "aroon_uptrend_16": {
+          "signal_ts": 1798524000
+        },
+        "mfi_recovery_8": {
+          "signal_ts": 1798524000
+        },
+        "mfi_recovery_16": {
+          "signal_ts": 1798524000
         },
         "mfi_recovery_32": {
-          "signal_ts": 1798516800
+          "signal_ts": 1798524000
+        },
+        "roc_acceleration_16": {
+          "signal_ts": 1798524000
+        },
+        "low_vol_trend_8": {
+          "signal_ts": 1798524000
+        }
+      }
+    },
+    "AVAX": {
+      "last_ts": 1798524000,
+      "observed": 874,
+      "missing": 481,
+      "positions": {},
+      "pending": {
+        "rsi_trend_16": {
+          "signal_ts": 1798524000
+        },
+        "obv_confirmation_8": {
+          "signal_ts": 1798524000
+        },
+        "obv_confirmation_16": {
+          "signal_ts": 1798524000
+        },
+        "adx_uptrend_16": {
+          "signal_ts": 1798524000
+        },
+        "aroon_uptrend_16": {
+          "signal_ts": 1798524000
+        },
+        "low_vol_trend_16": {
+          "signal_ts": 1798524000
+        }
+      }
+    },
+    "XLM": {
+      "last_ts": 1798524000,
+      "observed": 874,
+      "missing": 481,
+      "positions": {},
+      "pending": {
+        "ema_trend_8": {
+          "signal_ts": 1798524000
+        },
+        "vol_target_momentum_16": {
+          "signal_ts": 1798524000
+        },
+        "rsi_trend_8": {
+          "signal_ts": 1798524000
+        },
+        "rsi_trend_16": {
+          "signal_ts": 1798524000
+        },
+        "obv_confirmation_16": {
+          "signal_ts": 1798524000
+        },
+        "adx_uptrend_8": {
+          "signal_ts": 1798524000
+        },
+        "adx_uptrend_16": {
+          "signal_ts": 1798524000
+        },
+        "aroon_uptrend_16": {
+          "signal_ts": 1798524000
+        },
+        "low_vol_trend_8": {
+          "signal_ts": 1798524000
+        },
+        "low_vol_trend_16": {
+          "signal_ts": 1798524000
         }
       }
     }
@@ -309181,9 +306295,3376 @@
       "reason": "MISSED_NEXT_HOUR_ENTRY",
       "at": 1798322400,
       "signal_ts": 1798311600
+    },
+    {
+      "symbol": "BTC",
+      "candidate": "cci_rebound_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798437600
+    },
+    {
+      "symbol": "BTC",
+      "candidate": "mfi_recovery_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798437600
+    },
+    {
+      "symbol": "BTC",
+      "candidate": "rsi_rebound_32",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798448400
+    },
+    {
+      "symbol": "BTC",
+      "candidate": "williams_rebound_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798448400
+    },
+    {
+      "symbol": "BTC",
+      "candidate": "williams_rebound_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798448400
+    },
+    {
+      "symbol": "BTC",
+      "candidate": "williams_rebound_32",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798448400
+    },
+    {
+      "symbol": "BTC",
+      "candidate": "mfi_recovery_32",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798448400
+    },
+    {
+      "symbol": "BTC",
+      "candidate": "rsi_rebound_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798452000
+    },
+    {
+      "symbol": "BTC",
+      "candidate": "cci_rebound_32",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798452000
+    },
+    {
+      "symbol": "BTC",
+      "candidate": "rsi_rebound_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798466400
+    },
+    {
+      "symbol": "BTC",
+      "candidate": "rsi_trend_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798466400
+    },
+    {
+      "symbol": "BTC",
+      "candidate": "bollinger_breakout_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798466400
+    },
+    {
+      "symbol": "BTC",
+      "candidate": "donchian_breakout_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798466400
+    },
+    {
+      "symbol": "BTC",
+      "candidate": "cci_trend_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798466400
+    },
+    {
+      "symbol": "BTC",
+      "candidate": "obv_confirmation_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798466400
+    },
+    {
+      "symbol": "BTC",
+      "candidate": "vwap_reclaim_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798466400
+    },
+    {
+      "symbol": "BTC",
+      "candidate": "adx_uptrend_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798466400
+    },
+    {
+      "symbol": "BTC",
+      "candidate": "squeeze_breakout_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798466400
+    },
+    {
+      "symbol": "BTC",
+      "candidate": "aroon_uptrend_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798466400
+    },
+    {
+      "symbol": "BTC",
+      "candidate": "roc_acceleration_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798466400
+    },
+    {
+      "symbol": "BTC",
+      "candidate": "macd_acceleration_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798470000
+    },
+    {
+      "symbol": "BTC",
+      "candidate": "macd_acceleration_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798470000
+    },
+    {
+      "symbol": "BTC",
+      "candidate": "macd_acceleration_32",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798470000
+    },
+    {
+      "symbol": "BTC",
+      "candidate": "efficiency_trend_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798473600
+    },
+    {
+      "symbol": "BTC",
+      "candidate": "low_vol_trend_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798473600
+    },
+    {
+      "symbol": "BTC",
+      "candidate": "cmf_accumulation_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798488000
+    },
+    {
+      "symbol": "BTC",
+      "candidate": "rsi_trend_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798491600
+    },
+    {
+      "symbol": "BTC",
+      "candidate": "cci_trend_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798491600
+    },
+    {
+      "symbol": "BTC",
+      "candidate": "obv_confirmation_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798491600
+    },
+    {
+      "symbol": "BTC",
+      "candidate": "vwap_reclaim_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798491600
+    },
+    {
+      "symbol": "BTC",
+      "candidate": "adx_uptrend_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798491600
+    },
+    {
+      "symbol": "BTC",
+      "candidate": "cmf_accumulation_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798491600
+    },
+    {
+      "symbol": "BTC",
+      "candidate": "roc_acceleration_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798491600
+    },
+    {
+      "symbol": "BTC",
+      "candidate": "low_vol_trend_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798491600
+    },
+    {
+      "symbol": "BTC",
+      "candidate": "sma_trend_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798495200
+    },
+    {
+      "symbol": "BTC",
+      "candidate": "momentum_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "BTC",
+      "candidate": "vol_target_momentum_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "BTC",
+      "candidate": "bollinger_breakout_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "BTC",
+      "candidate": "donchian_breakout_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "BTC",
+      "candidate": "squeeze_breakout_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "BTC",
+      "candidate": "efficiency_trend_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "BTC",
+      "candidate": "aroon_uptrend_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "BTC",
+      "candidate": "ema_trend_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798506000
+    },
+    {
+      "symbol": "BTC",
+      "candidate": "macd_trend_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798516800
+    },
+    {
+      "symbol": "BTC",
+      "candidate": "macd_trend_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798516800
+    },
+    {
+      "symbol": "BTC",
+      "candidate": "macd_trend_32",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798516800
+    },
+    {
+      "symbol": "ETH",
+      "candidate": "rsi_rebound_32",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798448400
+    },
+    {
+      "symbol": "ETH",
+      "candidate": "williams_rebound_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798452000
+    },
+    {
+      "symbol": "ETH",
+      "candidate": "williams_rebound_32",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798452000
+    },
+    {
+      "symbol": "ETH",
+      "candidate": "rsi_trend_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798473600
+    },
+    {
+      "symbol": "ETH",
+      "candidate": "cci_trend_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798473600
+    },
+    {
+      "symbol": "ETH",
+      "candidate": "obv_confirmation_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798473600
+    },
+    {
+      "symbol": "ETH",
+      "candidate": "vwap_reclaim_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798473600
+    },
+    {
+      "symbol": "ETH",
+      "candidate": "adx_uptrend_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798473600
+    },
+    {
+      "symbol": "ETH",
+      "candidate": "roc_acceleration_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798473600
+    },
+    {
+      "symbol": "ETH",
+      "candidate": "low_vol_trend_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798473600
+    },
+    {
+      "symbol": "ETH",
+      "candidate": "macd_acceleration_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798477200
+    },
+    {
+      "symbol": "ETH",
+      "candidate": "macd_acceleration_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798477200
+    },
+    {
+      "symbol": "ETH",
+      "candidate": "macd_acceleration_32",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798477200
+    },
+    {
+      "symbol": "ETH",
+      "candidate": "vol_target_momentum_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798488000
+    },
+    {
+      "symbol": "ETH",
+      "candidate": "efficiency_trend_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798488000
+    },
+    {
+      "symbol": "ETH",
+      "candidate": "squeeze_breakout_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798491600
+    },
+    {
+      "symbol": "ETH",
+      "candidate": "aroon_uptrend_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798495200
+    },
+    {
+      "symbol": "ETH",
+      "candidate": "rsi_trend_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798498800
+    },
+    {
+      "symbol": "ETH",
+      "candidate": "cci_trend_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798498800
+    },
+    {
+      "symbol": "ETH",
+      "candidate": "obv_confirmation_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798498800
+    },
+    {
+      "symbol": "ETH",
+      "candidate": "vwap_reclaim_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798498800
+    },
+    {
+      "symbol": "ETH",
+      "candidate": "adx_uptrend_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798498800
+    },
+    {
+      "symbol": "ETH",
+      "candidate": "aroon_uptrend_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798498800
+    },
+    {
+      "symbol": "ETH",
+      "candidate": "roc_acceleration_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798498800
+    },
+    {
+      "symbol": "ETH",
+      "candidate": "low_vol_trend_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798498800
+    },
+    {
+      "symbol": "ETH",
+      "candidate": "sma_trend_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "ETH",
+      "candidate": "ema_trend_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "ETH",
+      "candidate": "momentum_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "ETH",
+      "candidate": "momentum_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "ETH",
+      "candidate": "vol_target_momentum_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "ETH",
+      "candidate": "bollinger_breakout_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "ETH",
+      "candidate": "donchian_breakout_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "ETH",
+      "candidate": "donchian_breakout_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "ETH",
+      "candidate": "squeeze_breakout_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "ETH",
+      "candidate": "efficiency_trend_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "ETH",
+      "candidate": "cmf_accumulation_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "ETH",
+      "candidate": "macd_trend_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798509600
+    },
+    {
+      "symbol": "ETH",
+      "candidate": "macd_trend_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798509600
+    },
+    {
+      "symbol": "ETH",
+      "candidate": "macd_trend_32",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798509600
+    },
+    {
+      "symbol": "SOL",
+      "candidate": "stochastic_rebound_32",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798448400
+    },
+    {
+      "symbol": "SOL",
+      "candidate": "rsi_rebound_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798452000
+    },
+    {
+      "symbol": "SOL",
+      "candidate": "cci_rebound_32",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798452000
+    },
+    {
+      "symbol": "SOL",
+      "candidate": "rsi_rebound_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798466400
+    },
+    {
+      "symbol": "SOL",
+      "candidate": "cci_trend_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798470000
+    },
+    {
+      "symbol": "SOL",
+      "candidate": "adx_uptrend_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798470000
+    },
+    {
+      "symbol": "SOL",
+      "candidate": "aroon_uptrend_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798470000
+    },
+    {
+      "symbol": "SOL",
+      "candidate": "roc_acceleration_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798470000
+    },
+    {
+      "symbol": "SOL",
+      "candidate": "macd_acceleration_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798473600
+    },
+    {
+      "symbol": "SOL",
+      "candidate": "macd_acceleration_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798473600
+    },
+    {
+      "symbol": "SOL",
+      "candidate": "macd_acceleration_32",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798473600
+    },
+    {
+      "symbol": "SOL",
+      "candidate": "obv_confirmation_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798473600
+    },
+    {
+      "symbol": "SOL",
+      "candidate": "rsi_trend_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798477200
+    },
+    {
+      "symbol": "SOL",
+      "candidate": "vwap_reclaim_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798477200
+    },
+    {
+      "symbol": "SOL",
+      "candidate": "mfi_recovery_32",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798477200
+    },
+    {
+      "symbol": "SOL",
+      "candidate": "low_vol_trend_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798477200
+    },
+    {
+      "symbol": "SOL",
+      "candidate": "efficiency_trend_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798488000
+    },
+    {
+      "symbol": "SOL",
+      "candidate": "cmf_accumulation_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798488000
+    },
+    {
+      "symbol": "SOL",
+      "candidate": "cci_trend_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798491600
+    },
+    {
+      "symbol": "SOL",
+      "candidate": "vwap_reclaim_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798491600
+    },
+    {
+      "symbol": "SOL",
+      "candidate": "adx_uptrend_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798491600
+    },
+    {
+      "symbol": "SOL",
+      "candidate": "aroon_uptrend_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798491600
+    },
+    {
+      "symbol": "SOL",
+      "candidate": "roc_acceleration_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798491600
+    },
+    {
+      "symbol": "SOL",
+      "candidate": "sma_trend_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798498800
+    },
+    {
+      "symbol": "SOL",
+      "candidate": "rsi_trend_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798498800
+    },
+    {
+      "symbol": "SOL",
+      "candidate": "obv_confirmation_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798498800
+    },
+    {
+      "symbol": "SOL",
+      "candidate": "low_vol_trend_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798498800
+    },
+    {
+      "symbol": "SOL",
+      "candidate": "ema_trend_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "SOL",
+      "candidate": "momentum_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "SOL",
+      "candidate": "momentum_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "SOL",
+      "candidate": "vol_target_momentum_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "SOL",
+      "candidate": "vol_target_momentum_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "SOL",
+      "candidate": "squeeze_breakout_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "SOL",
+      "candidate": "squeeze_breakout_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "SOL",
+      "candidate": "efficiency_trend_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "SOL",
+      "candidate": "macd_trend_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798509600
+    },
+    {
+      "symbol": "SOL",
+      "candidate": "macd_trend_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798509600
+    },
+    {
+      "symbol": "SOL",
+      "candidate": "macd_trend_32",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798509600
+    },
+    {
+      "symbol": "XRP",
+      "candidate": "bollinger_rebound_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798448400
+    },
+    {
+      "symbol": "XRP",
+      "candidate": "mfi_recovery_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798448400
+    },
+    {
+      "symbol": "XRP",
+      "candidate": "cci_rebound_32",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798462800
+    },
+    {
+      "symbol": "XRP",
+      "candidate": "rsi_rebound_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798488000
+    },
+    {
+      "symbol": "XRP",
+      "candidate": "macd_acceleration_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798488000
+    },
+    {
+      "symbol": "XRP",
+      "candidate": "macd_acceleration_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798488000
+    },
+    {
+      "symbol": "XRP",
+      "candidate": "macd_acceleration_32",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798488000
+    },
+    {
+      "symbol": "XRP",
+      "candidate": "rsi_rebound_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798498800
+    },
+    {
+      "symbol": "XRP",
+      "candidate": "rsi_trend_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798498800
+    },
+    {
+      "symbol": "XRP",
+      "candidate": "cci_trend_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798498800
+    },
+    {
+      "symbol": "XRP",
+      "candidate": "obv_confirmation_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798498800
+    },
+    {
+      "symbol": "XRP",
+      "candidate": "vwap_reclaim_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798498800
+    },
+    {
+      "symbol": "XRP",
+      "candidate": "adx_uptrend_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798498800
+    },
+    {
+      "symbol": "XRP",
+      "candidate": "aroon_uptrend_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798498800
+    },
+    {
+      "symbol": "XRP",
+      "candidate": "roc_acceleration_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798498800
+    },
+    {
+      "symbol": "XRP",
+      "candidate": "low_vol_trend_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798498800
+    },
+    {
+      "symbol": "XRP",
+      "candidate": "momentum_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "XRP",
+      "candidate": "vol_target_momentum_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "XRP",
+      "candidate": "rsi_trend_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "XRP",
+      "candidate": "bollinger_breakout_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "XRP",
+      "candidate": "donchian_breakout_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "XRP",
+      "candidate": "cci_trend_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "XRP",
+      "candidate": "obv_confirmation_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "XRP",
+      "candidate": "vwap_reclaim_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "XRP",
+      "candidate": "adx_uptrend_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "XRP",
+      "candidate": "squeeze_breakout_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "XRP",
+      "candidate": "efficiency_trend_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "XRP",
+      "candidate": "cmf_accumulation_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "XRP",
+      "candidate": "roc_acceleration_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "XRP",
+      "candidate": "low_vol_trend_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "XRP",
+      "candidate": "williams_rebound_32",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798509600
+    },
+    {
+      "symbol": "XRP",
+      "candidate": "atr_pullback_32",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798509600
+    },
+    {
+      "symbol": "XRP",
+      "candidate": "mfi_recovery_32",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798509600
+    },
+    {
+      "symbol": "XRP",
+      "candidate": "sma_trend_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798516800
+    },
+    {
+      "symbol": "XRP",
+      "candidate": "rsi_rebound_32",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798516800
+    },
+    {
+      "symbol": "ADA",
+      "candidate": "rsi_rebound_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798437600
+    },
+    {
+      "symbol": "ADA",
+      "candidate": "cci_rebound_32",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798437600
+    },
+    {
+      "symbol": "ADA",
+      "candidate": "bollinger_rebound_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798448400
+    },
+    {
+      "symbol": "ADA",
+      "candidate": "macd_acceleration_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798462800
+    },
+    {
+      "symbol": "ADA",
+      "candidate": "macd_acceleration_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798462800
+    },
+    {
+      "symbol": "ADA",
+      "candidate": "macd_acceleration_32",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798462800
+    },
+    {
+      "symbol": "ADA",
+      "candidate": "mfi_recovery_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798495200
+    },
+    {
+      "symbol": "ADA",
+      "candidate": "cci_trend_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798498800
+    },
+    {
+      "symbol": "ADA",
+      "candidate": "vwap_reclaim_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798498800
+    },
+    {
+      "symbol": "ADA",
+      "candidate": "mfi_recovery_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798498800
+    },
+    {
+      "symbol": "ADA",
+      "candidate": "mfi_recovery_32",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798498800
+    },
+    {
+      "symbol": "ADA",
+      "candidate": "roc_acceleration_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798498800
+    },
+    {
+      "symbol": "ADA",
+      "candidate": "rsi_trend_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "ADA",
+      "candidate": "cci_trend_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "ADA",
+      "candidate": "obv_confirmation_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "ADA",
+      "candidate": "obv_confirmation_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "ADA",
+      "candidate": "vwap_reclaim_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "ADA",
+      "candidate": "adx_uptrend_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "ADA",
+      "candidate": "efficiency_trend_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "ADA",
+      "candidate": "aroon_uptrend_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "ADA",
+      "candidate": "roc_acceleration_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "ADA",
+      "candidate": "low_vol_trend_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "ADA",
+      "candidate": "low_vol_trend_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "ADA",
+      "candidate": "rsi_trend_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798506000
+    },
+    {
+      "symbol": "ADA",
+      "candidate": "adx_uptrend_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798506000
+    },
+    {
+      "symbol": "ADA",
+      "candidate": "rsi_rebound_32",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798509600
+    },
+    {
+      "symbol": "ADA",
+      "candidate": "bollinger_breakout_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798509600
+    },
+    {
+      "symbol": "ADA",
+      "candidate": "williams_rebound_32",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798509600
+    },
+    {
+      "symbol": "ADA",
+      "candidate": "sma_trend_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798513200
+    },
+    {
+      "symbol": "ADA",
+      "candidate": "vol_target_momentum_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798513200
+    },
+    {
+      "symbol": "ADA",
+      "candidate": "donchian_breakout_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798513200
+    },
+    {
+      "symbol": "ADA",
+      "candidate": "donchian_breakout_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798513200
+    },
+    {
+      "symbol": "ADA",
+      "candidate": "squeeze_breakout_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798513200
+    },
+    {
+      "symbol": "ADA",
+      "candidate": "squeeze_breakout_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798513200
+    },
+    {
+      "symbol": "ADA",
+      "candidate": "aroon_uptrend_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798513200
+    },
+    {
+      "symbol": "ADA",
+      "candidate": "ema_trend_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798516800
+    },
+    {
+      "symbol": "ADA",
+      "candidate": "momentum_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798516800
+    },
+    {
+      "symbol": "ADA",
+      "candidate": "momentum_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798516800
+    },
+    {
+      "symbol": "ADA",
+      "candidate": "vol_target_momentum_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798516800
+    },
+    {
+      "symbol": "ADA",
+      "candidate": "bollinger_breakout_32",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798516800
+    },
+    {
+      "symbol": "ADA",
+      "candidate": "volume_breakout_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798516800
+    },
+    {
+      "symbol": "ADA",
+      "candidate": "volume_breakout_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798516800
+    },
+    {
+      "symbol": "ADA",
+      "candidate": "volume_breakout_32",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798516800
+    },
+    {
+      "symbol": "ADA",
+      "candidate": "macd_trend_8",
+      "reason": "MISSED_NEXT_HOUR_ENTRY",
+      "at": 1798524000,
+      "signal_ts": 1798516800
+    },
+    {
+      "symbol": "ADA",
+      "candidate": "macd_trend_16",
+      "reason": "MISSED_NEXT_HOUR_ENTRY",
+      "at": 1798524000,
+      "signal_ts": 1798516800
+    },
+    {
+      "symbol": "ADA",
+      "candidate": "macd_trend_32",
+      "reason": "MISSED_NEXT_HOUR_ENTRY",
+      "at": 1798524000,
+      "signal_ts": 1798516800
+    },
+    {
+      "symbol": "ADA",
+      "candidate": "cci_trend_32",
+      "reason": "MISSED_NEXT_HOUR_ENTRY",
+      "at": 1798524000,
+      "signal_ts": 1798516800
+    },
+    {
+      "symbol": "ADA",
+      "candidate": "adx_uptrend_32",
+      "reason": "MISSED_NEXT_HOUR_ENTRY",
+      "at": 1798524000,
+      "signal_ts": 1798516800
+    },
+    {
+      "symbol": "ADA",
+      "candidate": "roc_acceleration_32",
+      "reason": "MISSED_NEXT_HOUR_ENTRY",
+      "at": 1798524000,
+      "signal_ts": 1798516800
+    },
+    {
+      "symbol": "DOGE",
+      "candidate": "bollinger_rebound_32",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798437600
+    },
+    {
+      "symbol": "DOGE",
+      "candidate": "stochastic_rebound_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798437600
+    },
+    {
+      "symbol": "DOGE",
+      "candidate": "cci_rebound_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798437600
+    },
+    {
+      "symbol": "DOGE",
+      "candidate": "mfi_recovery_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798452000
+    },
+    {
+      "symbol": "DOGE",
+      "candidate": "cci_rebound_32",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798462800
+    },
+    {
+      "symbol": "DOGE",
+      "candidate": "rsi_trend_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798477200
+    },
+    {
+      "symbol": "DOGE",
+      "candidate": "macd_acceleration_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798477200
+    },
+    {
+      "symbol": "DOGE",
+      "candidate": "macd_acceleration_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798477200
+    },
+    {
+      "symbol": "DOGE",
+      "candidate": "macd_acceleration_32",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798477200
+    },
+    {
+      "symbol": "DOGE",
+      "candidate": "obv_confirmation_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798477200
+    },
+    {
+      "symbol": "DOGE",
+      "candidate": "vwap_reclaim_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798477200
+    },
+    {
+      "symbol": "DOGE",
+      "candidate": "adx_uptrend_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798477200
+    },
+    {
+      "symbol": "DOGE",
+      "candidate": "mfi_recovery_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798477200
+    },
+    {
+      "symbol": "DOGE",
+      "candidate": "low_vol_trend_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798477200
+    },
+    {
+      "symbol": "DOGE",
+      "candidate": "rsi_trend_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "DOGE",
+      "candidate": "bollinger_breakout_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "DOGE",
+      "candidate": "donchian_breakout_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "DOGE",
+      "candidate": "cci_trend_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "DOGE",
+      "candidate": "cci_trend_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "DOGE",
+      "candidate": "obv_confirmation_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "DOGE",
+      "candidate": "vwap_reclaim_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "DOGE",
+      "candidate": "adx_uptrend_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "DOGE",
+      "candidate": "squeeze_breakout_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "DOGE",
+      "candidate": "efficiency_trend_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "DOGE",
+      "candidate": "aroon_uptrend_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "DOGE",
+      "candidate": "roc_acceleration_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "DOGE",
+      "candidate": "roc_acceleration_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "DOGE",
+      "candidate": "low_vol_trend_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "DOGE",
+      "candidate": "rsi_rebound_32",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798509600
+    },
+    {
+      "symbol": "DOGE",
+      "candidate": "stochastic_rebound_32",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798509600
+    },
+    {
+      "symbol": "DOGE",
+      "candidate": "williams_rebound_32",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798509600
+    },
+    {
+      "symbol": "DOGE",
+      "candidate": "atr_pullback_32",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798509600
+    },
+    {
+      "symbol": "DOGE",
+      "candidate": "sma_trend_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798516800
+    },
+    {
+      "symbol": "DOGE",
+      "candidate": "momentum_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798516800
+    },
+    {
+      "symbol": "DOGE",
+      "candidate": "momentum_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798516800
+    },
+    {
+      "symbol": "DOGE",
+      "candidate": "vol_target_momentum_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798516800
+    },
+    {
+      "symbol": "DOGE",
+      "candidate": "vol_target_momentum_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798516800
+    },
+    {
+      "symbol": "DOGE",
+      "candidate": "squeeze_breakout_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798516800
+    },
+    {
+      "symbol": "DOGE",
+      "candidate": "aroon_uptrend_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798516800
+    },
+    {
+      "symbol": "DOGE",
+      "candidate": "ema_trend_8",
+      "reason": "MISSED_NEXT_HOUR_ENTRY",
+      "at": 1798524000,
+      "signal_ts": 1798516800
+    },
+    {
+      "symbol": "LTC",
+      "candidate": "rsi_rebound_32",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798452000
+    },
+    {
+      "symbol": "LTC",
+      "candidate": "bollinger_rebound_32",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798452000
+    },
+    {
+      "symbol": "LTC",
+      "candidate": "stochastic_rebound_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798452000
+    },
+    {
+      "symbol": "LTC",
+      "candidate": "williams_rebound_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798452000
+    },
+    {
+      "symbol": "LTC",
+      "candidate": "williams_rebound_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798452000
+    },
+    {
+      "symbol": "LTC",
+      "candidate": "williams_rebound_32",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798452000
+    },
+    {
+      "symbol": "LTC",
+      "candidate": "cci_rebound_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798452000
+    },
+    {
+      "symbol": "LTC",
+      "candidate": "cci_rebound_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798452000
+    },
+    {
+      "symbol": "LTC",
+      "candidate": "atr_pullback_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798452000
+    },
+    {
+      "symbol": "LTC",
+      "candidate": "atr_pullback_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798452000
+    },
+    {
+      "symbol": "LTC",
+      "candidate": "atr_pullback_32",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798452000
+    },
+    {
+      "symbol": "LTC",
+      "candidate": "mfi_recovery_32",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798452000
+    },
+    {
+      "symbol": "LTC",
+      "candidate": "cci_rebound_32",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798466400
+    },
+    {
+      "symbol": "LTC",
+      "candidate": "bollinger_rebound_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798480800
+    },
+    {
+      "symbol": "LTC",
+      "candidate": "rsi_rebound_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798491600
+    },
+    {
+      "symbol": "LTC",
+      "candidate": "rsi_rebound_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798498800
+    },
+    {
+      "symbol": "LTC",
+      "candidate": "macd_acceleration_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "LTC",
+      "candidate": "macd_acceleration_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "LTC",
+      "candidate": "macd_acceleration_32",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "LTC",
+      "candidate": "stochastic_rebound_32",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798509600
+    },
+    {
+      "symbol": "LTC",
+      "candidate": "cci_trend_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798509600
+    },
+    {
+      "symbol": "LTC",
+      "candidate": "vwap_reclaim_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798509600
+    },
+    {
+      "symbol": "LTC",
+      "candidate": "adx_uptrend_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798509600
+    },
+    {
+      "symbol": "LTC",
+      "candidate": "mfi_recovery_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798509600
+    },
+    {
+      "symbol": "LTC",
+      "candidate": "roc_acceleration_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798509600
+    },
+    {
+      "symbol": "LTC",
+      "candidate": "rsi_trend_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798513200
+    },
+    {
+      "symbol": "LTC",
+      "candidate": "obv_confirmation_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798513200
+    },
+    {
+      "symbol": "LTC",
+      "candidate": "cmf_accumulation_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798513200
+    },
+    {
+      "symbol": "LTC",
+      "candidate": "low_vol_trend_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798513200
+    },
+    {
+      "symbol": "LTC",
+      "candidate": "vol_target_momentum_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798516800
+    },
+    {
+      "symbol": "LTC",
+      "candidate": "efficiency_trend_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798516800
+    },
+    {
+      "symbol": "LTC",
+      "candidate": "aroon_uptrend_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798516800
+    },
+    {
+      "symbol": "LINK",
+      "candidate": "stochastic_rebound_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798437600
+    },
+    {
+      "symbol": "LINK",
+      "candidate": "mfi_recovery_32",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798437600
+    },
+    {
+      "symbol": "LINK",
+      "candidate": "rsi_rebound_32",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798448400
+    },
+    {
+      "symbol": "LINK",
+      "candidate": "bollinger_rebound_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798448400
+    },
+    {
+      "symbol": "LINK",
+      "candidate": "bollinger_rebound_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798448400
+    },
+    {
+      "symbol": "LINK",
+      "candidate": "stochastic_rebound_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798448400
+    },
+    {
+      "symbol": "LINK",
+      "candidate": "williams_rebound_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798448400
+    },
+    {
+      "symbol": "LINK",
+      "candidate": "cci_rebound_32",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798459200
+    },
+    {
+      "symbol": "LINK",
+      "candidate": "williams_rebound_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798466400
+    },
+    {
+      "symbol": "LINK",
+      "candidate": "vwap_reclaim_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798477200
+    },
+    {
+      "symbol": "LINK",
+      "candidate": "roc_acceleration_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798477200
+    },
+    {
+      "symbol": "LINK",
+      "candidate": "rsi_rebound_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798488000
+    },
+    {
+      "symbol": "LINK",
+      "candidate": "macd_acceleration_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798488000
+    },
+    {
+      "symbol": "LINK",
+      "candidate": "macd_acceleration_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798488000
+    },
+    {
+      "symbol": "LINK",
+      "candidate": "macd_acceleration_32",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798488000
+    },
+    {
+      "symbol": "LINK",
+      "candidate": "rsi_rebound_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798498800
+    },
+    {
+      "symbol": "LINK",
+      "candidate": "rsi_trend_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798498800
+    },
+    {
+      "symbol": "LINK",
+      "candidate": "adx_uptrend_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798498800
+    },
+    {
+      "symbol": "LINK",
+      "candidate": "momentum_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "LINK",
+      "candidate": "momentum_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "LINK",
+      "candidate": "vol_target_momentum_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "LINK",
+      "candidate": "vol_target_momentum_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "LINK",
+      "candidate": "rsi_trend_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "LINK",
+      "candidate": "williams_rebound_32",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "LINK",
+      "candidate": "cci_trend_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "LINK",
+      "candidate": "cci_trend_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "LINK",
+      "candidate": "obv_confirmation_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "LINK",
+      "candidate": "obv_confirmation_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "LINK",
+      "candidate": "vwap_reclaim_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "LINK",
+      "candidate": "adx_uptrend_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "LINK",
+      "candidate": "squeeze_breakout_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "LINK",
+      "candidate": "squeeze_breakout_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "LINK",
+      "candidate": "efficiency_trend_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "LINK",
+      "candidate": "roc_acceleration_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "LINK",
+      "candidate": "low_vol_trend_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "LINK",
+      "candidate": "low_vol_trend_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "LINK",
+      "candidate": "aroon_uptrend_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798506000
+    },
+    {
+      "symbol": "LINK",
+      "candidate": "bollinger_breakout_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798509600
+    },
+    {
+      "symbol": "LINK",
+      "candidate": "sma_trend_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798513200
+    },
+    {
+      "symbol": "LINK",
+      "candidate": "cmf_accumulation_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798513200
+    },
+    {
+      "symbol": "LINK",
+      "candidate": "ema_trend_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798516800
+    },
+    {
+      "symbol": "LINK",
+      "candidate": "keltner_breakout_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798516800
+    },
+    {
+      "symbol": "LINK",
+      "candidate": "macd_trend_8",
+      "reason": "MISSED_NEXT_HOUR_ENTRY",
+      "at": 1798524000,
+      "signal_ts": 1798516800
+    },
+    {
+      "symbol": "LINK",
+      "candidate": "macd_trend_16",
+      "reason": "MISSED_NEXT_HOUR_ENTRY",
+      "at": 1798524000,
+      "signal_ts": 1798516800
+    },
+    {
+      "symbol": "LINK",
+      "candidate": "macd_trend_32",
+      "reason": "MISSED_NEXT_HOUR_ENTRY",
+      "at": 1798524000,
+      "signal_ts": 1798516800
+    },
+    {
+      "symbol": "BCH",
+      "candidate": "williams_rebound_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798448400
+    },
+    {
+      "symbol": "BCH",
+      "candidate": "williams_rebound_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798448400
+    },
+    {
+      "symbol": "BCH",
+      "candidate": "williams_rebound_32",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798448400
+    },
+    {
+      "symbol": "BCH",
+      "candidate": "volume_breakout_32",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798448400
+    },
+    {
+      "symbol": "BCH",
+      "candidate": "mfi_recovery_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798448400
+    },
+    {
+      "symbol": "BCH",
+      "candidate": "rsi_rebound_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798455600
+    },
+    {
+      "symbol": "BCH",
+      "candidate": "vol_target_momentum_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798473600
+    },
+    {
+      "symbol": "BCH",
+      "candidate": "obv_confirmation_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798473600
+    },
+    {
+      "symbol": "BCH",
+      "candidate": "efficiency_trend_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798473600
+    },
+    {
+      "symbol": "BCH",
+      "candidate": "macd_acceleration_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798480800
+    },
+    {
+      "symbol": "BCH",
+      "candidate": "macd_acceleration_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798480800
+    },
+    {
+      "symbol": "BCH",
+      "candidate": "macd_acceleration_32",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798480800
+    },
+    {
+      "symbol": "BCH",
+      "candidate": "rsi_trend_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798484400
+    },
+    {
+      "symbol": "BCH",
+      "candidate": "vwap_reclaim_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798484400
+    },
+    {
+      "symbol": "BCH",
+      "candidate": "adx_uptrend_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798484400
+    },
+    {
+      "symbol": "BCH",
+      "candidate": "mfi_recovery_32",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798491600
+    },
+    {
+      "symbol": "BCH",
+      "candidate": "vol_target_momentum_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "BCH",
+      "candidate": "rsi_trend_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "BCH",
+      "candidate": "cci_trend_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "BCH",
+      "candidate": "cci_trend_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "BCH",
+      "candidate": "vwap_reclaim_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "BCH",
+      "candidate": "adx_uptrend_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "BCH",
+      "candidate": "squeeze_breakout_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "BCH",
+      "candidate": "squeeze_breakout_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "BCH",
+      "candidate": "efficiency_trend_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "BCH",
+      "candidate": "aroon_uptrend_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "BCH",
+      "candidate": "aroon_uptrend_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "BCH",
+      "candidate": "roc_acceleration_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "BCH",
+      "candidate": "low_vol_trend_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "BCH",
+      "candidate": "low_vol_trend_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "BCH",
+      "candidate": "sma_trend_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798506000
+    },
+    {
+      "symbol": "BCH",
+      "candidate": "roc_acceleration_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798506000
+    },
+    {
+      "symbol": "BCH",
+      "candidate": "ema_trend_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798509600
+    },
+    {
+      "symbol": "BCH",
+      "candidate": "momentum_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798509600
+    },
+    {
+      "symbol": "BCH",
+      "candidate": "momentum_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798509600
+    },
+    {
+      "symbol": "BCH",
+      "candidate": "bollinger_breakout_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798509600
+    },
+    {
+      "symbol": "BCH",
+      "candidate": "donchian_breakout_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798509600
+    },
+    {
+      "symbol": "BCH",
+      "candidate": "keltner_breakout_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798509600
+    },
+    {
+      "symbol": "BCH",
+      "candidate": "macd_trend_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798513200
+    },
+    {
+      "symbol": "BCH",
+      "candidate": "macd_trend_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798513200
+    },
+    {
+      "symbol": "BCH",
+      "candidate": "macd_trend_32",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798513200
+    },
+    {
+      "symbol": "BCH",
+      "candidate": "cmf_accumulation_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798516800
+    },
+    {
+      "symbol": "DOT",
+      "candidate": "stochastic_rebound_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798452000
+    },
+    {
+      "symbol": "DOT",
+      "candidate": "cci_rebound_32",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798459200
+    },
+    {
+      "symbol": "DOT",
+      "candidate": "rsi_rebound_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798470000
+    },
+    {
+      "symbol": "DOT",
+      "candidate": "macd_acceleration_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798477200
+    },
+    {
+      "symbol": "DOT",
+      "candidate": "macd_acceleration_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798477200
+    },
+    {
+      "symbol": "DOT",
+      "candidate": "macd_acceleration_32",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798477200
+    },
+    {
+      "symbol": "DOT",
+      "candidate": "obv_confirmation_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798477200
+    },
+    {
+      "symbol": "DOT",
+      "candidate": "vwap_reclaim_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798477200
+    },
+    {
+      "symbol": "DOT",
+      "candidate": "aroon_uptrend_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798477200
+    },
+    {
+      "symbol": "DOT",
+      "candidate": "mfi_recovery_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798477200
+    },
+    {
+      "symbol": "DOT",
+      "candidate": "momentum_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "DOT",
+      "candidate": "momentum_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "DOT",
+      "candidate": "vol_target_momentum_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "DOT",
+      "candidate": "vol_target_momentum_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "DOT",
+      "candidate": "rsi_trend_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "DOT",
+      "candidate": "rsi_trend_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "DOT",
+      "candidate": "bollinger_breakout_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "DOT",
+      "candidate": "bollinger_breakout_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "DOT",
+      "candidate": "donchian_breakout_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "DOT",
+      "candidate": "cci_trend_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "DOT",
+      "candidate": "cci_trend_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "DOT",
+      "candidate": "obv_confirmation_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "DOT",
+      "candidate": "volume_breakout_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "DOT",
+      "candidate": "volume_breakout_32",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "DOT",
+      "candidate": "vwap_reclaim_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "DOT",
+      "candidate": "adx_uptrend_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "DOT",
+      "candidate": "adx_uptrend_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "DOT",
+      "candidate": "squeeze_breakout_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "DOT",
+      "candidate": "aroon_uptrend_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "DOT",
+      "candidate": "roc_acceleration_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "DOT",
+      "candidate": "roc_acceleration_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "DOT",
+      "candidate": "low_vol_trend_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "DOT",
+      "candidate": "low_vol_trend_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "DOT",
+      "candidate": "rsi_rebound_32",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798509600
+    },
+    {
+      "symbol": "DOT",
+      "candidate": "williams_rebound_32",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798509600
+    },
+    {
+      "symbol": "DOT",
+      "candidate": "atr_pullback_32",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798509600
+    },
+    {
+      "symbol": "DOT",
+      "candidate": "mfi_recovery_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798509600
+    },
+    {
+      "symbol": "DOT",
+      "candidate": "mfi_recovery_32",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798509600
+    },
+    {
+      "symbol": "DOT",
+      "candidate": "sma_trend_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798516800
+    },
+    {
+      "symbol": "AVAX",
+      "candidate": "williams_rebound_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798448400
+    },
+    {
+      "symbol": "AVAX",
+      "candidate": "cci_rebound_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798448400
+    },
+    {
+      "symbol": "AVAX",
+      "candidate": "mfi_recovery_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798448400
+    },
+    {
+      "symbol": "AVAX",
+      "candidate": "mfi_recovery_32",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798448400
+    },
+    {
+      "symbol": "AVAX",
+      "candidate": "aroon_uptrend_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798473600
+    },
+    {
+      "symbol": "AVAX",
+      "candidate": "macd_acceleration_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798477200
+    },
+    {
+      "symbol": "AVAX",
+      "candidate": "macd_acceleration_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798477200
+    },
+    {
+      "symbol": "AVAX",
+      "candidate": "macd_acceleration_32",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798477200
+    },
+    {
+      "symbol": "AVAX",
+      "candidate": "rsi_trend_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798498800
+    },
+    {
+      "symbol": "AVAX",
+      "candidate": "bollinger_breakout_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798498800
+    },
+    {
+      "symbol": "AVAX",
+      "candidate": "bollinger_breakout_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798498800
+    },
+    {
+      "symbol": "AVAX",
+      "candidate": "vwap_reclaim_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798498800
+    },
+    {
+      "symbol": "AVAX",
+      "candidate": "roc_acceleration_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798498800
+    },
+    {
+      "symbol": "AVAX",
+      "candidate": "momentum_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "AVAX",
+      "candidate": "momentum_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "AVAX",
+      "candidate": "vol_target_momentum_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "AVAX",
+      "candidate": "vol_target_momentum_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "AVAX",
+      "candidate": "rsi_trend_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "AVAX",
+      "candidate": "cci_trend_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "AVAX",
+      "candidate": "cci_trend_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "AVAX",
+      "candidate": "obv_confirmation_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "AVAX",
+      "candidate": "obv_confirmation_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "AVAX",
+      "candidate": "vwap_reclaim_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "AVAX",
+      "candidate": "adx_uptrend_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "AVAX",
+      "candidate": "squeeze_breakout_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "AVAX",
+      "candidate": "squeeze_breakout_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "AVAX",
+      "candidate": "efficiency_trend_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "AVAX",
+      "candidate": "aroon_uptrend_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "AVAX",
+      "candidate": "cmf_accumulation_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "AVAX",
+      "candidate": "roc_acceleration_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "AVAX",
+      "candidate": "low_vol_trend_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "AVAX",
+      "candidate": "low_vol_trend_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "AVAX",
+      "candidate": "adx_uptrend_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798506000
+    },
+    {
+      "symbol": "AVAX",
+      "candidate": "sma_trend_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798509600
+    },
+    {
+      "symbol": "AVAX",
+      "candidate": "williams_rebound_32",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798509600
+    },
+    {
+      "symbol": "AVAX",
+      "candidate": "ema_trend_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798516800
+    },
+    {
+      "symbol": "AVAX",
+      "candidate": "donchian_breakout_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798516800
+    },
+    {
+      "symbol": "AVAX",
+      "candidate": "donchian_breakout_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798516800
+    },
+    {
+      "symbol": "XLM",
+      "candidate": "cci_rebound_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798437600
+    },
+    {
+      "symbol": "XLM",
+      "candidate": "stochastic_rebound_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798441200
+    },
+    {
+      "symbol": "XLM",
+      "candidate": "williams_rebound_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798441200
+    },
+    {
+      "symbol": "XLM",
+      "candidate": "cci_rebound_32",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798441200
+    },
+    {
+      "symbol": "XLM",
+      "candidate": "mfi_recovery_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798441200
+    },
+    {
+      "symbol": "XLM",
+      "candidate": "rsi_rebound_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798462800
+    },
+    {
+      "symbol": "XLM",
+      "candidate": "williams_rebound_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798462800
+    },
+    {
+      "symbol": "XLM",
+      "candidate": "rsi_rebound_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798484400
+    },
+    {
+      "symbol": "XLM",
+      "candidate": "macd_acceleration_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798484400
+    },
+    {
+      "symbol": "XLM",
+      "candidate": "macd_acceleration_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798484400
+    },
+    {
+      "symbol": "XLM",
+      "candidate": "macd_acceleration_32",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798484400
+    },
+    {
+      "symbol": "XLM",
+      "candidate": "adx_uptrend_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798488000
+    },
+    {
+      "symbol": "XLM",
+      "candidate": "roc_acceleration_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798488000
+    },
+    {
+      "symbol": "XLM",
+      "candidate": "williams_rebound_32",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798491600
+    },
+    {
+      "symbol": "XLM",
+      "candidate": "cci_trend_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798491600
+    },
+    {
+      "symbol": "XLM",
+      "candidate": "vwap_reclaim_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798491600
+    },
+    {
+      "symbol": "XLM",
+      "candidate": "rsi_trend_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798495200
+    },
+    {
+      "symbol": "XLM",
+      "candidate": "aroon_uptrend_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798495200
+    },
+    {
+      "symbol": "XLM",
+      "candidate": "obv_confirmation_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798498800
+    },
+    {
+      "symbol": "XLM",
+      "candidate": "low_vol_trend_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798498800
+    },
+    {
+      "symbol": "XLM",
+      "candidate": "momentum_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "XLM",
+      "candidate": "vol_target_momentum_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "XLM",
+      "candidate": "rsi_trend_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "XLM",
+      "candidate": "cci_trend_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "XLM",
+      "candidate": "obv_confirmation_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "XLM",
+      "candidate": "vwap_reclaim_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "XLM",
+      "candidate": "adx_uptrend_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "XLM",
+      "candidate": "squeeze_breakout_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "XLM",
+      "candidate": "efficiency_trend_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "XLM",
+      "candidate": "cmf_accumulation_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "XLM",
+      "candidate": "roc_acceleration_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "XLM",
+      "candidate": "low_vol_trend_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798502400
+    },
+    {
+      "symbol": "XLM",
+      "candidate": "sma_trend_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798509600
+    },
+    {
+      "symbol": "XLM",
+      "candidate": "vol_target_momentum_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798513200
+    },
+    {
+      "symbol": "XLM",
+      "candidate": "aroon_uptrend_16",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798513200
+    },
+    {
+      "symbol": "XLM",
+      "candidate": "ema_trend_8",
+      "reason": "MISSING_HOURLY_OBSERVATION",
+      "at": 1798524000,
+      "entry_ts": 1798516800
+    },
+    {
+      "symbol": "XLM",
+      "candidate": "rsi_rebound_32",
+      "reason": "MISSED_NEXT_HOUR_ENTRY",
+      "at": 1798524000,
+      "signal_ts": 1798516800
+    },
+    {
+      "symbol": "XLM",
+      "candidate": "mfi_recovery_32",
+      "reason": "MISSED_NEXT_HOUR_ENTRY",
+      "at": 1798524000,
+      "signal_ts": 1798516800
     }
   ],
-  "signals": 30005,
-  "successful_hourly_updates": 10476,
+  "signals": 30151,
+  "successful_hourly_updates": 10488,
   "duplicate_events": 0
 }
