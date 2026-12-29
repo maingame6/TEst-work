@@ -1,9 +1,9 @@
 {
   "schema": 2,
   "mode": "PAPER_ONLY",
-  "last_ts": 1798553700,
+  "last_ts": 1798568400,
   "first_ts": 1793488500,
-  "observed_candles": 13448,
+  "observed_candles": 13449,
   "signals": [],
   "open": [],
   "trades": [
@@ -20812,56 +20812,39 @@
   "censored_exits": 56,
   "diagnostics": {
     "V4_TAKER_STRICT": {
-      "bars": 13336,
-      "liquid_candidates": 129854,
-      "move_below_gate": 129442,
-      "volume_below_gate": 98593,
+      "bars": 13337,
+      "liquid_candidates": 129866,
+      "move_below_gate": 129454,
+      "volume_below_gate": 98599,
       "qualified": 259,
       "queued": 94
     },
     "COST_AWARE": {
-      "bars": 13336,
-      "liquid_candidates": 129854,
-      "move_below_gate": 129354,
-      "volume_below_gate": 97240,
+      "bars": 13337,
+      "liquid_candidates": 129866,
+      "move_below_gate": 129366,
+      "volume_below_gate": 97245,
       "qualified": 312,
       "queued": 119
     },
     "BALANCED_TEST": {
-      "bars": 13336,
-      "liquid_candidates": 129854,
-      "move_below_gate": 127372,
-      "volume_below_gate": 97240,
+      "bars": 13337,
+      "liquid_candidates": 129866,
+      "move_below_gate": 127384,
+      "volume_below_gate": 97245,
       "qualified": 1280,
       "queued": 566
     },
     "LOW_HURDLE_CONTROL": {
-      "bars": 13336,
-      "liquid_candidates": 129854,
-      "move_below_gate": 116797,
-      "volume_below_gate": 95797,
+      "bars": 13337,
+      "liquid_candidates": 129866,
+      "move_below_gate": 116809,
+      "volume_below_gate": 95802,
       "qualified": 4939,
       "queued": 2227
     }
   },
-  "horizon_open": [
-    {
-      "gate": "LOW_HURDLE_CONTROL",
-      "symbol": "ETH",
-      "signal_ts": 1798532400,
-      "entry_ts": 1798532700,
-      "entry_mid": 1557.0,
-      "hold_bars": 288
-    },
-    {
-      "gate": "LOW_HURDLE_CONTROL",
-      "symbol": "BTC",
-      "signal_ts": 1798532400,
-      "entry_ts": 1798532700,
-      "entry_mid": 48574.2,
-      "hold_bars": 288
-    }
-  ],
+  "horizon_open": [],
   "horizon_trades": [
     {
       "gate": "BALANCED_TEST",
@@ -40064,5 +40047,5 @@
       "stress_net_return": -0.0302106227
     }
   ],
-  "horizon_censored": 1031
+  "horizon_censored": 1033
 }
