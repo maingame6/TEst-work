@@ -2,7 +2,7 @@
 
 **PAPER ONLY; isolated shadow measurement, not the $210 portfolio.**
 
-Last observed closed candle: 1798607700; captured candles: 13580.
+Last observed closed candle: 1798608000; captured candles: 13581.
 Missed fills: 134; censored exits: 56.
 
 Base cost: **0.80% Kraken Tier-1 taker fee + 0.25% estimated slippage per side**; stress: 0.80% fee + 0.50% slippage per side.
@@ -11,16 +11,16 @@ Base cost: **0.80% Kraken Tier-1 taker fee + 0.25% estimated slippage per side**
 |---|---:|---:|---:|---:|---:|---:|---:|
 | V4_TAKER_STRICT | 2.322% | 59 | 4 | -2.0549% | -2.5434% | 22 | 0 |
 | COST_AWARE | 2.172% | 73 | 5 | -2.0060% | -2.4948% | 28 | 0 |
-| BALANCED_TEST | 1.200% | 334 | 15 | -2.1110% | -2.5992% | 129 | 0 |
+| BALANCED_TEST | 1.200% | 334 | 15 | -2.1110% | -2.5992% | 129 | 5 |
 | LOW_HURDLE_CONTROL | 0.500% | 1134 | 27 | -2.0555% | -2.5440% | 494 | 5 |
 
 ## V4 gate diagnostics (from instrumentation onward; never reconstructed)
 | Gate | Qualified candidates | Below move threshold | Below volume threshold | Queued signals | Heldout closes | Heldout avg net | Max drawdown (unit-stake) |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| V4_TAKER_STRICT | 259 | 130413 | 99331 | 94 | 59 | -2.0549% | 70.875% |
-| COST_AWARE | 312 | 130325 | 97961 | 119 | 73 | -2.0060% | 77.431% |
-| BALANCED_TEST | 1287 | 128335 | 97961 | 572 | 334 | -2.1110% | 99.922% |
-| LOW_HURDLE_CONTROL | 4976 | 117698 | 96507 | 2245 | 1134 | -2.0555% | 100.000% |
+| V4_TAKER_STRICT | 259 | 130424 | 99337 | 94 | 59 | -2.0549% | 70.875% |
+| COST_AWARE | 312 | 130336 | 97967 | 119 | 73 | -2.0060% | 77.431% |
+| BALANCED_TEST | 1287 | 128346 | 97967 | 572 | 334 | -2.1110% | 99.922% |
+| LOW_HURDLE_CONTROL | 4983 | 117700 | 96511 | 2245 | 1134 | -2.0555% | 100.000% |
 
 ## Fixed-duration counterfactual research (30m versus 4h and 24h)
 Only exact same-signal pairs are eligible; heldout begins at the frozen +72h timestamp.
@@ -35,7 +35,7 @@ Gaps censor long holds. Figures below are not independent across correlated symb
 | COST_AWARE | 24h | 21 | 8 | -6.078% | -4.063% |
 | BALANCED_TEST | 4h | 215 | 55 | -1.614% | +0.223% |
 | BALANCED_TEST | 24h | 78 | 12 | -2.930% | -0.888% |
-| LOW_HURDLE_CONTROL | 4h | 607 | 98 | -2.054% | +0.038% |
+| LOW_HURDLE_CONTROL | 4h | 608 | 98 | -2.054% | +0.038% |
 | LOW_HURDLE_CONTROL | 24h | 156 | 13 | -3.431% | -1.250% |
 
 A gate only places a *research candidate*, entered on a later observed candle.
