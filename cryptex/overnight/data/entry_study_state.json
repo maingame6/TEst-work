@@ -1,10 +1,23 @@
 {
   "schema": 2,
   "mode": "PAPER_ONLY",
-  "last_ts": 1798660200,
+  "last_ts": 1798660500,
   "first_ts": 1793488500,
-  "observed_candles": 13755,
-  "signals": [],
+  "observed_candles": 13756,
+  "signals": [
+    {
+      "gate": "V4_TAKER_STRICT",
+      "symbol": "NEAR",
+      "signal_ts": 1798660500,
+      "observed_move": 0.02656155
+    },
+    {
+      "gate": "COST_AWARE",
+      "symbol": "NEAR",
+      "signal_ts": 1798660500,
+      "observed_move": 0.02656155
+    }
+  ],
   "open": [
     {
       "gate": "BALANCED_TEST",
@@ -20845,35 +20858,35 @@
   "censored_exits": 56,
   "diagnostics": {
     "V4_TAKER_STRICT": {
-      "bars": 13643,
-      "liquid_candidates": 132464,
-      "move_below_gate": 132049,
-      "volume_below_gate": 100576,
-      "qualified": 261,
-      "queued": 95
+      "bars": 13644,
+      "liquid_candidates": 132478,
+      "move_below_gate": 132062,
+      "volume_below_gate": 100587,
+      "qualified": 262,
+      "queued": 96
     },
     "COST_AWARE": {
-      "bars": 13643,
-      "liquid_candidates": 132464,
-      "move_below_gate": 131961,
-      "volume_below_gate": 99183,
-      "qualified": 314,
-      "queued": 120
+      "bars": 13644,
+      "liquid_candidates": 132478,
+      "move_below_gate": 131974,
+      "volume_below_gate": 99194,
+      "qualified": 315,
+      "queued": 121
     },
     "BALANCED_TEST": {
-      "bars": 13643,
-      "liquid_candidates": 132464,
-      "move_below_gate": 129954,
-      "volume_below_gate": 99183,
-      "qualified": 1300,
+      "bars": 13644,
+      "liquid_candidates": 132478,
+      "move_below_gate": 129967,
+      "volume_below_gate": 99194,
+      "qualified": 1301,
       "queued": 579
     },
     "LOW_HURDLE_CONTROL": {
-      "bars": 13643,
-      "liquid_candidates": 132464,
-      "move_below_gate": 119202,
-      "volume_below_gate": 97709,
-      "qualified": 5025,
+      "bars": 13644,
+      "liquid_candidates": 132478,
+      "move_below_gate": 119214,
+      "volume_below_gate": 97720,
+      "qualified": 5026,
       "queued": 2268
     }
   },
