@@ -1,10 +1,23 @@
 {
   "schema": 2,
   "mode": "PAPER_ONLY",
-  "last_ts": 1798588800,
+  "last_ts": 1798589100,
   "first_ts": 1793488500,
-  "observed_candles": 13517,
-  "signals": [],
+  "observed_candles": 13518,
+  "signals": [
+    {
+      "gate": "BALANCED_TEST",
+      "symbol": "NEAR",
+      "signal_ts": 1798589100,
+      "observed_move": 0.01538867
+    },
+    {
+      "gate": "LOW_HURDLE_CONTROL",
+      "symbol": "NEAR",
+      "signal_ts": 1798589100,
+      "observed_move": 0.01538867
+    }
+  ],
   "open": [],
   "trades": [
     {
@@ -20812,36 +20825,36 @@
   "censored_exits": 56,
   "diagnostics": {
     "V4_TAKER_STRICT": {
-      "bars": 13405,
-      "liquid_candidates": 130384,
-      "move_below_gate": 129972,
-      "volume_below_gate": 99007,
+      "bars": 13406,
+      "liquid_candidates": 130392,
+      "move_below_gate": 129980,
+      "volume_below_gate": 99011,
       "qualified": 259,
       "queued": 94
     },
     "COST_AWARE": {
-      "bars": 13405,
-      "liquid_candidates": 130384,
-      "move_below_gate": 129884,
-      "volume_below_gate": 97647,
+      "bars": 13406,
+      "liquid_candidates": 130392,
+      "move_below_gate": 129892,
+      "volume_below_gate": 97650,
       "qualified": 312,
       "queued": 119
     },
     "BALANCED_TEST": {
-      "bars": 13405,
-      "liquid_candidates": 130384,
-      "move_below_gate": 127902,
-      "volume_below_gate": 97647,
-      "qualified": 1280,
-      "queued": 566
+      "bars": 13406,
+      "liquid_candidates": 130392,
+      "move_below_gate": 127909,
+      "volume_below_gate": 97650,
+      "qualified": 1281,
+      "queued": 567
     },
     "LOW_HURDLE_CONTROL": {
-      "bars": 13405,
-      "liquid_candidates": 130384,
-      "move_below_gate": 117306,
-      "volume_below_gate": 96198,
-      "qualified": 4948,
-      "queued": 2234
+      "bars": 13406,
+      "liquid_candidates": 130392,
+      "move_below_gate": 117313,
+      "volume_below_gate": 96201,
+      "qualified": 4949,
+      "queued": 2235
     }
   },
   "horizon_open": [
