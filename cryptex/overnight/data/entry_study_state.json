@@ -1,9 +1,9 @@
 {
   "schema": 2,
   "mode": "PAPER_ONLY",
-  "last_ts": 1798669200,
+  "last_ts": 1798669500,
   "first_ts": 1793488500,
-  "observed_candles": 13785,
+  "observed_candles": 13786,
   "signals": [],
   "open": [
     {
@@ -20909,47 +20909,39 @@
   "censored_exits": 56,
   "diagnostics": {
     "V4_TAKER_STRICT": {
-      "bars": 13673,
-      "liquid_candidates": 132778,
-      "move_below_gate": 132362,
-      "volume_below_gate": 100811,
+      "bars": 13674,
+      "liquid_candidates": 132791,
+      "move_below_gate": 132375,
+      "volume_below_gate": 100822,
       "qualified": 262,
       "queued": 96
     },
     "COST_AWARE": {
-      "bars": 13673,
-      "liquid_candidates": 132778,
-      "move_below_gate": 132272,
-      "volume_below_gate": 99413,
+      "bars": 13674,
+      "liquid_candidates": 132791,
+      "move_below_gate": 132285,
+      "volume_below_gate": 99424,
       "qualified": 317,
       "queued": 123
     },
     "BALANCED_TEST": {
-      "bars": 13673,
-      "liquid_candidates": 132778,
-      "move_below_gate": 130239,
-      "volume_below_gate": 99413,
+      "bars": 13674,
+      "liquid_candidates": 132791,
+      "move_below_gate": 130252,
+      "volume_below_gate": 99424,
       "qualified": 1319,
       "queued": 585
     },
     "LOW_HURDLE_CONTROL": {
-      "bars": 13673,
-      "liquid_candidates": 132778,
-      "move_below_gate": 119445,
-      "volume_below_gate": 97938,
+      "bars": 13674,
+      "liquid_candidates": 132791,
+      "move_below_gate": 119458,
+      "volume_below_gate": 97948,
       "qualified": 5063,
       "queued": 2278
     }
   },
   "horizon_open": [
-    {
-      "gate": "LOW_HURDLE_CONTROL",
-      "symbol": "XLM",
-      "signal_ts": 1798582800,
-      "entry_ts": 1798583100,
-      "entry_mid": 0.110204,
-      "hold_bars": 288
-    },
     {
       "gate": "BALANCED_TEST",
       "symbol": "NEAR",
@@ -21328,18 +21320,6 @@
     }
   ],
   "horizon_trades": [
-    {
-      "gate": "LOW_HURDLE_CONTROL",
-      "symbol": "TON",
-      "signal_ts": 1795234500,
-      "entry_ts": 1795234800,
-      "exit_ts": 1795249200,
-      "hold_bars": 48,
-      "paper": true,
-      "gross_return": 0.0043715847,
-      "net_return": -0.0165006427,
-      "stress_net_return": -0.0214059376
-    },
     {
       "gate": "LOW_HURDLE_CONTROL",
       "symbol": "XRP",
@@ -40527,6 +40507,18 @@
       "gross_return": 0.0857958288,
       "net_return": 0.0632314932,
       "stress_net_return": 0.0579285268
+    },
+    {
+      "gate": "LOW_HURDLE_CONTROL",
+      "symbol": "XLM",
+      "signal_ts": 1798582800,
+      "entry_ts": 1798583100,
+      "exit_ts": 1798669500,
+      "hold_bars": 288,
+      "paper": true,
+      "gross_return": -0.0197179776,
+      "net_return": -0.0400895907,
+      "stress_net_return": -0.0448772335
     }
   ],
   "horizon_censored": 1033
