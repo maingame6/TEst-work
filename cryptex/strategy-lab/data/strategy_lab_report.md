@@ -2,16 +2,16 @@
 
 **PAPER RESEARCH ONLY. No orders and no changes to the $210 experiment.**
 
-Recorded 10884 symbol-hours, 5820 missing.
+Recorded 10896 symbol-hours, 5820 missing.
 Research-only: 28 signal families x 3 windows = 84 fixed candidates across 12 symbols.
-Closed 14245 hypothetical outcomes; censored 16164.
+Closed 14250 hypothetical outcomes; censored 16164.
 Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 
 | Candidate | Closed | Wins after fees | Mean net % | Stress net % | Holdout |
 |---|---:|---:|---:|---:|---:|
 | adx_uptrend_16 | 198 | 49 | -2.7539 | -3.2389 | 198 |
 | adx_uptrend_32 | 117 | 26 | -2.1770 | -2.6650 | 117 |
-| adx_uptrend_8 | 252 | 59 | -2.4174 | -2.9041 | 252 |
+| adx_uptrend_8 | 253 | 59 | -2.4278 | -2.9144 | 253 |
 | aroon_uptrend_16 | 171 | 29 | -3.4005 | -3.8824 | 171 |
 | aroon_uptrend_32 | 125 | 16 | -2.9903 | -3.4741 | 125 |
 | aroon_uptrend_8 | 213 | 45 | -2.4758 | -2.9623 | 213 |
@@ -26,13 +26,13 @@ Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 | bollinger_rebound_8 | 37 | 10 | -1.5236 | -2.0148 | 37 |
 | cci_rebound_16 | 236 | 45 | -2.9093 | -3.3935 | 236 |
 | cci_rebound_32 | 188 | 38 | -2.8287 | -3.3134 | 188 |
-| cci_rebound_8 | 247 | 37 | -2.9992 | -3.4830 | 247 |
+| cci_rebound_8 | 248 | 37 | -2.9947 | -3.4785 | 248 |
 | cci_trend_16 | 185 | 35 | -3.0249 | -3.5085 | 185 |
 | cci_trend_32 | 144 | 22 | -2.5585 | -3.0445 | 144 |
 | cci_trend_8 | 218 | 39 | -2.5585 | -3.0445 | 218 |
 | cmf_accumulation_16 | 152 | 34 | -2.1156 | -2.6038 | 152 |
 | cmf_accumulation_32 | 84 | 16 | -2.9366 | -3.4207 | 84 |
-| cmf_accumulation_8 | 202 | 46 | -2.3746 | -2.8615 | 202 |
+| cmf_accumulation_8 | 203 | 46 | -2.3877 | -2.8746 | 203 |
 | donchian_breakout_16 | 118 | 20 | -2.7017 | -3.1870 | 118 |
 | donchian_breakout_32 | 85 | 12 | -3.4364 | -3.9181 | 85 |
 | donchian_breakout_8 | 149 | 26 | -2.7231 | -3.2083 | 149 |
@@ -65,13 +65,13 @@ Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 | obv_confirmation_8 | 234 | 51 | -2.4863 | -2.9726 | 234 |
 | roc_acceleration_16 | 200 | 46 | -2.7138 | -3.1990 | 200 |
 | roc_acceleration_32 | 177 | 35 | -2.3003 | -2.7876 | 177 |
-| roc_acceleration_8 | 232 | 46 | -2.5857 | -3.0716 | 232 |
+| roc_acceleration_8 | 233 | 46 | -2.5963 | -3.0821 | 233 |
 | rsi_rebound_16 | 215 | 46 | -2.9586 | -3.4426 | 215 |
 | rsi_rebound_32 | 162 | 32 | -3.0913 | -3.5746 | 162 |
 | rsi_rebound_8 | 230 | 41 | -3.2235 | -3.7062 | 230 |
 | rsi_trend_16 | 218 | 45 | -2.8057 | -3.2904 | 218 |
 | rsi_trend_32 | 176 | 36 | -2.4121 | -2.8988 | 176 |
-| rsi_trend_8 | 231 | 48 | -2.3075 | -2.7947 | 231 |
+| rsi_trend_8 | 232 | 48 | -2.3192 | -2.8064 | 232 |
 | sma_trend_16 | 165 | 21 | -2.7307 | -3.2159 | 165 |
 | sma_trend_32 | 112 | 15 | -3.1448 | -3.6279 | 112 |
 | sma_trend_8 | 201 | 47 | -3.0534 | -3.5370 | 201 |
