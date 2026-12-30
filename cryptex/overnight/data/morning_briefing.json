@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T05:50:49.316145+00:00",
+  "generated_at": "2026-12-30T05:55:53.533447+00:00",
   "session": "2026-12-29",
   "session_start": "2026-12-29T21:00:48.810774+00:00",
   "status": "IN_PROGRESS",
@@ -58,7 +58,7 @@
       "session_net": 0,
       "holding": null,
       "pending": null,
-      "decision": "HOLD XLM"
+      "decision": "HOLD XRP"
     },
     {
       "name": "HUMMINGBOT_FRICTION",
@@ -97,7 +97,7 @@
       "session_net": 0,
       "holding": null,
       "pending": null,
-      "decision": "HOLD BTC"
+      "decision": "HOLD UNI"
     },
     {
       "name": "GRAPH_COHERENCE",
@@ -110,7 +110,7 @@
       "session_net": 0,
       "holding": null,
       "pending": null,
-      "decision": "HOLD NEAR"
+      "decision": "HOLD UNI"
     },
     {
       "name": "QLIB_STYLE",
@@ -123,7 +123,7 @@
       "session_net": 0,
       "holding": null,
       "pending": null,
-      "decision": "HOLD NEAR"
+      "decision": "HOLD UNI"
     },
     {
       "name": "NAUTILUS_REGIME",
@@ -136,7 +136,7 @@
       "session_net": 0,
       "holding": null,
       "pending": null,
-      "decision": "HOLD AAVE"
+      "decision": "HOLD ADA"
     },
     {
       "name": "GEOMETRIC_DIVERSITY",
@@ -149,7 +149,7 @@
       "session_net": 0,
       "holding": null,
       "pending": null,
-      "decision": "HOLD NEAR"
+      "decision": "HOLD UNI"
     },
     {
       "name": "FLUID_VISCOSITY",
@@ -162,7 +162,7 @@
       "session_net": 0,
       "holding": null,
       "pending": null,
-      "decision": "HOLD NEAR"
+      "decision": "HOLD UNI"
     },
     {
       "name": "LEAN_EVENT",
@@ -175,7 +175,7 @@
       "session_net": 0,
       "holding": null,
       "pending": null,
-      "decision": "HOLD NEAR"
+      "decision": "HOLD UNI"
     },
     {
       "name": "FREQTRADE_STYLE",
@@ -188,7 +188,7 @@
       "session_net": 0,
       "holding": null,
       "pending": null,
-      "decision": "HOLD NEAR"
+      "decision": "HOLD UNI"
     },
     {
       "name": "ERROR_CODE_CONSENSUS",
@@ -201,7 +201,7 @@
       "session_net": 0,
       "holding": null,
       "pending": null,
-      "decision": "HOLD XLM"
+      "decision": "HOLD UNI"
     },
     {
       "name": "MEME HUNTER",
@@ -340,64 +340,57 @@
       "symbol": "WIF",
       "since": "2026-12-29T21:00:48.810774+00:00",
       "start": 0.1134,
-      "latest": 0.1222,
-      "change_pct": 7.7601
+      "latest": 0.1218,
+      "change_pct": 7.4074
     },
     {
       "symbol": "BONK",
       "since": "2026-12-29T21:00:48.810774+00:00",
       "start": 1.859e-06,
-      "latest": 1.947e-06,
-      "change_pct": 4.7337
+      "latest": 1.946e-06,
+      "change_pct": 4.6799
     },
     {
       "symbol": "DOT",
       "since": "2026-12-29T21:00:48.810774+00:00",
       "start": 0.5146,
-      "latest": 0.5303,
-      "change_pct": 3.0509
-    },
-    {
-      "symbol": "SUI",
-      "since": "2026-12-29T21:00:48.810774+00:00",
-      "start": 0.5451,
-      "latest": 0.5586,
-      "change_pct": 2.4766
+      "latest": 0.5296,
+      "change_pct": 2.9149
     },
     {
       "symbol": "PEPE",
       "since": "2026-12-29T21:00:48.810774+00:00",
       "start": 3.73e-06,
-      "latest": 3.822e-06,
-      "change_pct": 2.4665
-    },
-    {
-      "symbol": "ETH",
-      "since": "2026-12-29T21:00:48.810774+00:00",
-      "start": 1532.73,
-      "latest": 1570.34,
-      "change_pct": 2.4538
+      "latest": 3.826e-06,
+      "change_pct": 2.5737
     },
     {
       "symbol": "UNI",
       "since": "2026-12-29T21:00:48.810774+00:00",
       "start": 4.5145,
-      "latest": 4.6176,
-      "change_pct": 2.2838
+      "latest": 4.6298,
+      "change_pct": 2.554
+    },
+    {
+      "symbol": "ETH",
+      "since": "2026-12-29T21:00:48.810774+00:00",
+      "start": 1532.73,
+      "latest": 1571.42,
+      "change_pct": 2.5243
+    },
+    {
+      "symbol": "SUI",
+      "since": "2026-12-29T21:00:48.810774+00:00",
+      "start": 0.5451,
+      "latest": 0.5577,
+      "change_pct": 2.3115
     },
     {
       "symbol": "NEAR",
       "since": "2026-12-29T21:00:48.810774+00:00",
       "start": 2.2582,
-      "latest": 2.3071,
-      "change_pct": 2.1654
-    },
-    {
-      "symbol": "ADA",
-      "since": "2026-12-29T21:00:48.810774+00:00",
-      "start": 0.122092,
-      "latest": 0.124471,
-      "change_pct": 1.9485
+      "latest": 2.308,
+      "change_pct": 2.2053
     },
     {
       "symbol": "SOL",
@@ -407,11 +400,18 @@
       "change_pct": 1.8999
     },
     {
-      "symbol": "BCH",
+      "symbol": "ADA",
       "since": "2026-12-29T21:00:48.810774+00:00",
-      "start": 178.82,
-      "latest": 182.16,
-      "change_pct": 1.8678
+      "start": 0.122092,
+      "latest": 0.124354,
+      "change_pct": 1.8527
+    },
+    {
+      "symbol": "SHIB",
+      "since": "2026-12-29T21:00:48.810774+00:00",
+      "start": 3.035e-06,
+      "latest": 3.088e-06,
+      "change_pct": 1.7463
     },
     {
       "symbol": "FLOKI",
@@ -424,78 +424,78 @@
       "symbol": "LINK",
       "since": "2026-12-29T21:00:48.810774+00:00",
       "start": 7.36973,
-      "latest": 7.49002,
-      "change_pct": 1.6322
+      "latest": 7.48864,
+      "change_pct": 1.6135
     },
     {
-      "symbol": "SHIB",
+      "symbol": "BCH",
       "since": "2026-12-29T21:00:48.810774+00:00",
-      "start": 3.035e-06,
-      "latest": 3.083e-06,
-      "change_pct": 1.5815
+      "start": 178.82,
+      "latest": 181.56,
+      "change_pct": 1.5323
     },
     {
       "symbol": "AVAX",
       "since": "2026-12-29T21:00:48.810774+00:00",
       "start": 5.493,
-      "latest": 5.57,
-      "change_pct": 1.4018
+      "latest": 5.572,
+      "change_pct": 1.4382
     },
     {
       "symbol": "BTC",
       "since": "2026-12-29T21:00:48.810774+00:00",
       "start": 47906.3,
-      "latest": 48572.4,
-      "change_pct": 1.3904
-    },
-    {
-      "symbol": "XRP",
-      "since": "2026-12-29T21:00:48.810774+00:00",
-      "start": 0.7463,
-      "latest": 0.75583,
-      "change_pct": 1.277
+      "latest": 48589.2,
+      "change_pct": 1.4255
     },
     {
       "symbol": "DOGE",
       "since": "2026-12-29T21:00:48.810774+00:00",
       "start": 0.0460742,
-      "latest": 0.0466386,
-      "change_pct": 1.225
+      "latest": 0.0466971,
+      "change_pct": 1.3519
     },
     {
-      "symbol": "XLM",
+      "symbol": "XRP",
       "since": "2026-12-29T21:00:48.810774+00:00",
-      "start": 0.109419,
-      "latest": 0.11005,
-      "change_pct": 0.5767
+      "start": 0.7463,
+      "latest": 0.75588,
+      "change_pct": 1.2837
     },
     {
       "symbol": "LTC",
       "since": "2026-12-29T21:00:48.810774+00:00",
       "start": 39.5,
-      "latest": 39.71,
-      "change_pct": 0.5316
+      "latest": 39.77,
+      "change_pct": 0.6835
     },
     {
-      "symbol": "BNB",
+      "symbol": "XLM",
       "since": "2026-12-29T21:00:48.810774+00:00",
-      "start": 457.55,
-      "latest": 459.55,
-      "change_pct": 0.4371
+      "start": 0.109419,
+      "latest": 0.110085,
+      "change_pct": 0.6087
     },
     {
       "symbol": "AAVE",
       "since": "2026-12-29T21:00:48.810774+00:00",
       "start": 91.14,
-      "latest": 91.26,
-      "change_pct": 0.1317
+      "latest": 91.59,
+      "change_pct": 0.4937
+    },
+    {
+      "symbol": "BNB",
+      "since": "2026-12-29T21:00:48.810774+00:00",
+      "start": 457.55,
+      "latest": 459.73,
+      "change_pct": 0.4765
     },
     {
       "symbol": "TRX",
       "since": "2026-12-29T21:00:48.810774+00:00",
       "start": 0.286593,
-      "latest": 0.28579,
-      "change_pct": -0.2802
+      "latest": 0.28577,
+      "change_pct": -0.2872
     },
     {
       "symbol": "TON",
@@ -506,7 +506,7 @@
     }
   ],
   "equity_curve": {
-    "samples": 107,
+    "samples": 108,
     "low": 194.194439,
     "high": 194.194439,
     "observed_drawdown_pct": 0.0,
@@ -518,22 +518,22 @@
       "status": "PAPER_ONLY",
       "started_at": "2026-10-30T22:21:37.361980+00:00",
       "entry_mid": 76586.0,
-      "current_mid": 48572.4,
+      "current_mid": 48589.2,
       "start": 10.0,
-      "equity": 6.250711,
-      "pnl": -3.749289,
-      "return_pct": -37.4929,
+      "equity": 6.252873,
+      "pnl": -3.747127,
+      "return_pct": -37.4713,
       "holding": "buy-and-hold; hypothetical sale costs included"
     },
     "ETH": {
       "status": "PAPER_ONLY",
       "started_at": "2026-10-30T22:21:37.361980+00:00",
       "entry_mid": 2230.44,
-      "current_mid": 1570.34,
+      "current_mid": 1571.42,
       "start": 10.0,
-      "equity": 6.938928,
-      "pnl": -3.061072,
-      "return_pct": -30.6107,
+      "equity": 6.9437,
+      "pnl": -3.0563,
+      "return_pct": -30.563,
       "holding": "buy-and-hold; hypothetical sale costs included"
     },
     "SOL": {
@@ -891,50 +891,50 @@
     "requested": 72,
     "observed": 71,
     "confirmed": 71,
-    "polled_at": "2026-12-30T04:55:53.094260+00:00",
-    "age_minutes": 54.94,
+    "polled_at": "2026-12-30T05:55:53.533447+00:00",
+    "age_minutes": 0.0,
     "sectors": {
       "Majors": {
         "requested": 14,
         "available": 14,
-        "rising": 5,
-        "falling": 9,
-        "median_move_from_utc_open_pct": -0.2411
+        "rising": 13,
+        "falling": 1,
+        "median_move_from_utc_open_pct": 1.169
       },
       "Layer1 & infrastructure": {
         "requested": 15,
         "available": 15,
-        "rising": 5,
-        "falling": 10,
-        "median_move_from_utc_open_pct": -0.1823
+        "rising": 13,
+        "falling": 2,
+        "median_move_from_utc_open_pct": 0.8562
       },
       "DeFi & exchanges": {
         "requested": 13,
         "available": 12,
-        "rising": 7,
-        "falling": 5,
-        "median_move_from_utc_open_pct": 0.2839
+        "rising": 11,
+        "falling": 1,
+        "median_move_from_utc_open_pct": 1.974
       },
       "AI & data": {
         "requested": 6,
         "available": 6,
-        "rising": 3,
-        "falling": 2,
-        "median_move_from_utc_open_pct": 0.1926
+        "rising": 5,
+        "falling": 1,
+        "median_move_from_utc_open_pct": 2.1159
       },
       "Layer2 & gaming": {
         "requested": 11,
         "available": 11,
-        "rising": 2,
-        "falling": 9,
-        "median_move_from_utc_open_pct": -0.2553
+        "rising": 10,
+        "falling": 1,
+        "median_move_from_utc_open_pct": 1.7071
       },
       "Meme & speculative": {
         "requested": 5,
         "available": 5,
-        "rising": 2,
-        "falling": 2,
-        "median_move_from_utc_open_pct": 0.0
+        "rising": 5,
+        "falling": 0,
+        "median_move_from_utc_open_pct": 1.4862
       },
       "Stablecoins": {
         "requested": 3,
@@ -948,260 +948,260 @@
         "available": 2,
         "rising": 2,
         "falling": 0,
-        "median_move_from_utc_open_pct": 0.2884
+        "median_move_from_utc_open_pct": 0.6442
       },
       "Fiat references": {
         "requested": 3,
         "available": 3,
-        "rising": 1,
-        "falling": 2,
-        "median_move_from_utc_open_pct": -0.0056
+        "rising": 2,
+        "falling": 0,
+        "median_move_from_utc_open_pct": 0.0015
       }
     },
-    "breadth_pct": 38.1,
-    "up": 24,
-    "down": 37,
+    "breadth_pct": 90.48,
+    "up": 57,
+    "down": 6,
     "gainers": [
       {
         "symbol": "STRK",
         "sector": "Layer2 & gaming",
         "kraken_pair": "STRK/USD",
-        "observed_at": "2026-12-30T04:55:53.094260+00:00",
-        "last_trade_price": 0.06157,
-        "bid": 0.06156,
-        "ask": 0.06162,
-        "bid_ask_spread_bps": 9.74,
-        "move_from_utc_open_pct": 4.925,
-        "base_volume_last_24h": 40081893.89581,
-        "approx_turnover_24h_usd": 2467842.21,
-        "trades_last_24h": 10918,
+        "observed_at": "2026-12-30T05:55:53.533447+00:00",
+        "last_trade_price": 0.06501,
+        "bid": 0.06461,
+        "ask": 0.06465,
+        "bid_ask_spread_bps": 6.19,
+        "move_from_utc_open_pct": 10.7873,
+        "base_volume_last_24h": 42248530.51081,
+        "approx_turnover_24h_usd": 2746576.97,
+        "trades_last_24h": 11451,
         "watch_only": true
       },
       {
-        "symbol": "SNX",
-        "sector": "DeFi & exchanges",
-        "kraken_pair": "SNX/USD",
-        "observed_at": "2026-12-30T04:55:53.094260+00:00",
-        "last_trade_price": 0.1149,
-        "bid": 0.1152,
-        "ask": 0.1154,
-        "bid_ask_spread_bps": 17.35,
-        "move_from_utc_open_pct": 1.5018,
-        "base_volume_last_24h": 63863.832375,
-        "approx_turnover_24h_usd": 7337.95,
-        "trades_last_24h": 66,
+        "symbol": "TIA",
+        "sector": "Layer1 & infrastructure",
+        "kraken_pair": "TIA/USD",
+        "observed_at": "2026-12-30T05:55:53.533447+00:00",
+        "last_trade_price": 0.2468,
+        "bid": 0.2467,
+        "ask": 0.2469,
+        "bid_ask_spread_bps": 8.1,
+        "move_from_utc_open_pct": 4.4435,
+        "base_volume_last_24h": 580064.30283,
+        "approx_turnover_24h_usd": 143159.87,
+        "trades_last_24h": 2387,
         "watch_only": true
       },
       {
         "symbol": "WIF",
         "sector": "Meme & speculative",
         "kraken_pair": "WIF/USD",
-        "observed_at": "2026-12-30T04:55:53.094260+00:00",
-        "last_trade_price": 0.1187,
-        "bid": 0.1188,
-        "ask": 0.1189,
-        "bid_ask_spread_bps": 8.41,
-        "move_from_utc_open_pct": 1.1073,
-        "base_volume_last_24h": 2063795.04157,
-        "approx_turnover_24h_usd": 244972.47,
-        "trades_last_24h": 1275,
+        "observed_at": "2026-12-30T05:55:53.533447+00:00",
+        "last_trade_price": 0.122,
+        "bid": 0.1217,
+        "ask": 0.1219,
+        "bid_ask_spread_bps": 16.42,
+        "move_from_utc_open_pct": 3.9182,
+        "base_volume_last_24h": 2178973.53304,
+        "approx_turnover_24h_usd": 265834.77,
+        "trades_last_24h": 1382,
         "watch_only": true
       },
       {
-        "symbol": "AR",
-        "sector": "AI & data",
-        "kraken_pair": "AR/USD",
-        "observed_at": "2026-12-30T04:55:53.094260+00:00",
-        "last_trade_price": 2.07,
-        "bid": 2.067,
-        "ask": 2.07,
-        "bid_ask_spread_bps": 14.5,
-        "move_from_utc_open_pct": 0.9264,
-        "base_volume_last_24h": 11593.41709,
-        "approx_turnover_24h_usd": 23998.37,
-        "trades_last_24h": 168,
-        "watch_only": true
-      },
-      {
-        "symbol": "INJ",
+        "symbol": "ENA",
         "sector": "DeFi & exchanges",
-        "kraken_pair": "INJ/USD",
-        "observed_at": "2026-12-30T04:55:53.094260+00:00",
-        "last_trade_price": 4.969,
-        "bid": 4.968,
-        "ask": 4.97,
-        "bid_ask_spread_bps": 4.02,
-        "move_from_utc_open_pct": 0.8934,
-        "base_volume_last_24h": 159083.143986,
-        "approx_turnover_24h_usd": 790484.14,
-        "trades_last_24h": 3160,
-        "watch_only": true
-      },
-      {
-        "symbol": "ZRO",
-        "sector": "Layer2 & gaming",
-        "kraken_pair": "ZRO/USD",
-        "observed_at": "2026-12-30T04:55:53.094260+00:00",
-        "last_trade_price": 0.522,
-        "bid": 0.521,
-        "ask": 0.523,
-        "bid_ask_spread_bps": 38.31,
-        "move_from_utc_open_pct": 0.7722,
-        "base_volume_last_24h": 2079633.52947,
-        "approx_turnover_24h_usd": 1085568.7,
-        "trades_last_24h": 1729,
+        "kraken_pair": "ENA/USD",
+        "observed_at": "2026-12-30T05:55:53.533447+00:00",
+        "last_trade_price": 0.1207,
+        "bid": 0.1209,
+        "ask": 0.1211,
+        "bid_ask_spread_bps": 16.53,
+        "move_from_utc_open_pct": 3.339,
+        "base_volume_last_24h": 7779649.61804,
+        "approx_turnover_24h_usd": 939003.71,
+        "trades_last_24h": 3200,
         "watch_only": true
       },
       {
         "symbol": "DYDX",
         "sector": "DeFi & exchanges",
         "kraken_pair": "DYDX/USD",
-        "observed_at": "2026-12-30T04:55:53.094260+00:00",
-        "last_trade_price": 0.05344,
-        "bid": 0.05341,
-        "ask": 0.05349,
-        "bid_ask_spread_bps": 14.97,
-        "move_from_utc_open_pct": 0.7541,
-        "base_volume_last_24h": 294763.891099,
-        "approx_turnover_24h_usd": 15752.18,
+        "observed_at": "2026-12-30T05:55:53.533447+00:00",
+        "last_trade_price": 0.0547,
+        "bid": 0.05438,
+        "ask": 0.0545,
+        "bid_ask_spread_bps": 22.04,
+        "move_from_utc_open_pct": 3.1297,
+        "base_volume_last_24h": 291729.496336,
+        "approx_turnover_24h_usd": 15957.6,
         "trades_last_24h": 88,
         "watch_only": true
       },
       {
-        "symbol": "RUNE",
+        "symbol": "ZRO",
+        "sector": "Layer2 & gaming",
+        "kraken_pair": "ZRO/USD",
+        "observed_at": "2026-12-30T05:55:53.533447+00:00",
+        "last_trade_price": 0.534,
+        "bid": 0.531,
+        "ask": 0.533,
+        "bid_ask_spread_bps": 37.59,
+        "move_from_utc_open_pct": 3.0888,
+        "base_volume_last_24h": 2183850.1956,
+        "approx_turnover_24h_usd": 1166176.0,
+        "trades_last_24h": 1822,
+        "watch_only": true
+      },
+      {
+        "symbol": "INJ",
         "sector": "DeFi & exchanges",
-        "kraken_pair": "RUNE/USD",
-        "observed_at": "2026-12-30T04:55:53.094260+00:00",
-        "last_trade_price": 0.4817,
-        "bid": 0.4813,
-        "ask": 0.4818,
-        "bid_ask_spread_bps": 10.38,
-        "move_from_utc_open_pct": 0.7109,
-        "base_volume_last_24h": 272718.85074,
-        "approx_turnover_24h_usd": 131368.67,
-        "trades_last_24h": 1027,
+        "kraken_pair": "INJ/USD",
+        "observed_at": "2026-12-30T05:55:53.533447+00:00",
+        "last_trade_price": 5.075,
+        "bid": 5.081,
+        "ask": 5.083,
+        "bid_ask_spread_bps": 3.94,
+        "move_from_utc_open_pct": 3.0457,
+        "base_volume_last_24h": 174331.995943,
+        "approx_turnover_24h_usd": 884734.88,
+        "trades_last_24h": 3429,
+        "watch_only": true
+      },
+      {
+        "symbol": "WLD",
+        "sector": "AI & data",
+        "kraken_pair": "WLD/USD",
+        "observed_at": "2026-12-30T05:55:53.533447+00:00",
+        "last_trade_price": 0.2472,
+        "bid": 0.2472,
+        "ask": 0.2475,
+        "bid_ask_spread_bps": 12.13,
+        "move_from_utc_open_pct": 3.0429,
+        "base_volume_last_24h": 2970554.7464,
+        "approx_turnover_24h_usd": 734321.13,
+        "trades_last_24h": 2593,
         "watch_only": true
       }
     ],
     "losers": [
       {
-        "symbol": "ONDO",
-        "sector": "DeFi & exchanges",
-        "kraken_pair": "ONDO/USD",
-        "observed_at": "2026-12-30T04:55:53.094260+00:00",
-        "last_trade_price": 0.14329,
-        "bid": 0.14307,
-        "ask": 0.14319,
-        "bid_ask_spread_bps": 8.38,
-        "move_from_utc_open_pct": -2.2645,
-        "base_volume_last_24h": 4807752.49895,
-        "approx_turnover_24h_usd": 688902.86,
-        "trades_last_24h": 4644,
-        "watch_only": true
-      },
-      {
-        "symbol": "TON",
-        "sector": "Layer1 & infrastructure",
-        "kraken_pair": "TON/USD",
-        "observed_at": "2026-12-30T04:55:53.094260+00:00",
-        "last_trade_price": 0.671,
-        "bid": 0.671,
-        "ask": 0.673,
-        "bid_ask_spread_bps": 29.76,
-        "move_from_utc_open_pct": -1.9006,
-        "base_volume_last_24h": 481572.97455,
-        "approx_turnover_24h_usd": 323135.47,
-        "trades_last_24h": 1719,
-        "watch_only": true
-      },
-      {
-        "symbol": "NEAR",
-        "sector": "Layer1 & infrastructure",
-        "kraken_pair": "NEAR/USD",
-        "observed_at": "2026-12-30T04:55:53.094260+00:00",
-        "last_trade_price": 2.2378,
-        "bid": 2.2392,
-        "ask": 2.2401,
-        "bid_ask_spread_bps": 4.02,
-        "move_from_utc_open_pct": -1.8293,
-        "base_volume_last_24h": 2611371.525674,
-        "approx_turnover_24h_usd": 5843727.2,
-        "trades_last_24h": 16203,
+        "symbol": "TAO",
+        "sector": "AI & data",
+        "kraken_pair": "TAO/USD",
+        "observed_at": "2026-12-30T05:55:53.533447+00:00",
+        "last_trade_price": 171.963,
+        "bid": 172.0336,
+        "ask": 172.5242,
+        "bid_ask_spread_bps": 28.48,
+        "move_from_utc_open_pct": -2.9195,
+        "base_volume_last_24h": 32656.23165,
+        "approx_turnover_24h_usd": 5615663.56,
+        "trades_last_24h": 11820,
         "watch_only": true
       },
       {
         "symbol": "GALA",
         "sector": "Layer2 & gaming",
         "kraken_pair": "GALA/USD",
-        "observed_at": "2026-12-30T04:55:53.094260+00:00",
-        "last_trade_price": 0.00081,
-        "bid": 0.000811,
-        "ask": 0.000812,
-        "bid_ask_spread_bps": 12.32,
-        "move_from_utc_open_pct": -1.3398,
-        "base_volume_last_24h": 60294667.064249,
-        "approx_turnover_24h_usd": 48838.68,
-        "trades_last_24h": 913,
+        "observed_at": "2026-12-30T05:55:53.533447+00:00",
+        "last_trade_price": 0.000815,
+        "bid": 0.000815,
+        "ask": 0.000817,
+        "bid_ask_spread_bps": 24.51,
+        "move_from_utc_open_pct": -0.7308,
+        "base_volume_last_24h": 60407920.615276,
+        "approx_turnover_24h_usd": 49232.46,
+        "trades_last_24h": 933,
+        "watch_only": true
+      },
+      {
+        "symbol": "TON",
+        "sector": "Layer1 & infrastructure",
+        "kraken_pair": "TON/USD",
+        "observed_at": "2026-12-30T05:55:53.533447+00:00",
+        "last_trade_price": 0.681,
+        "bid": 0.679,
+        "ask": 0.681,
+        "bid_ask_spread_bps": 29.41,
+        "move_from_utc_open_pct": -0.4386,
+        "base_volume_last_24h": 513288.70596,
+        "approx_turnover_24h_usd": 349549.61,
+        "trades_last_24h": 1742,
+        "watch_only": true
+      },
+      {
+        "symbol": "ONDO",
+        "sector": "DeFi & exchanges",
+        "kraken_pair": "ONDO/USD",
+        "observed_at": "2026-12-30T05:55:53.533447+00:00",
+        "last_trade_price": 0.14629,
+        "bid": 0.14593,
+        "ask": 0.14611,
+        "bid_ask_spread_bps": 12.33,
+        "move_from_utc_open_pct": -0.2183,
+        "base_volume_last_24h": 3769644.99019,
+        "approx_turnover_24h_usd": 551461.37,
+        "trades_last_24h": 4378,
+        "watch_only": true
+      },
+      {
+        "symbol": "TRX",
+        "sector": "Majors",
+        "kraken_pair": "TRX/USD",
+        "observed_at": "2026-12-30T05:55:53.533447+00:00",
+        "last_trade_price": 0.28577,
+        "bid": 0.285763,
+        "ask": 0.285799,
+        "bid_ask_spread_bps": 1.26,
+        "move_from_utc_open_pct": -0.1077,
+        "base_volume_last_24h": 3907021.760323,
+        "approx_turnover_24h_usd": 1116509.61,
+        "trades_last_24h": 4051,
         "watch_only": true
       },
       {
         "symbol": "HBAR",
         "sector": "Layer1 & infrastructure",
         "kraken_pair": "HBAR/USD",
-        "observed_at": "2026-12-30T04:55:53.094260+00:00",
-        "last_trade_price": 0.04445,
-        "bid": 0.04445,
-        "ask": 0.04446,
-        "bid_ask_spread_bps": 2.25,
-        "move_from_utc_open_pct": -1.2661,
-        "base_volume_last_24h": 18949265.28738,
-        "approx_turnover_24h_usd": 842294.84,
-        "trades_last_24h": 3395,
+        "observed_at": "2026-12-30T05:55:53.533447+00:00",
+        "last_trade_price": 0.04501,
+        "bid": 0.045,
+        "ask": 0.04502,
+        "bid_ask_spread_bps": 4.44,
+        "move_from_utc_open_pct": -0.0222,
+        "base_volume_last_24h": 18390909.97218,
+        "approx_turnover_24h_usd": 827774.86,
+        "trades_last_24h": 3401,
         "watch_only": true
       },
       {
-        "symbol": "ETC",
+        "symbol": "ALGO",
         "sector": "Layer1 & infrastructure",
-        "kraken_pair": "ETC/USD",
-        "observed_at": "2026-12-30T04:55:53.094260+00:00",
-        "last_trade_price": 4.6,
-        "bid": 4.603,
-        "ask": 4.606,
-        "bid_ask_spread_bps": 6.52,
-        "move_from_utc_open_pct": -0.9475,
-        "base_volume_last_24h": 14452.712838,
-        "approx_turnover_24h_usd": 66482.48,
-        "trades_last_24h": 279,
+        "kraken_pair": "ALGO/USD",
+        "observed_at": "2026-12-30T05:55:53.533447+00:00",
+        "last_trade_price": 0.11367,
+        "bid": 0.11358,
+        "ask": 0.11367,
+        "bid_ask_spread_bps": 7.92,
+        "move_from_utc_open_pct": 0.0264,
+        "base_volume_last_24h": 44774659.352783,
+        "approx_turnover_24h_usd": 5089535.53,
+        "trades_last_24h": 11562,
         "watch_only": true
       },
       {
         "symbol": "XLM",
         "sector": "Majors",
         "kraken_pair": "XLM/USD",
-        "observed_at": "2026-12-30T04:55:53.094260+00:00",
-        "last_trade_price": 0.108923,
-        "bid": 0.108921,
-        "ask": 0.108923,
-        "bid_ask_spread_bps": 0.18,
-        "move_from_utc_open_pct": -0.9007,
-        "base_volume_last_24h": 40390023.416747,
-        "approx_turnover_24h_usd": 4399402.52,
-        "trades_last_24h": 9540,
-        "watch_only": true
-      },
-      {
-        "symbol": "AAVE",
-        "sector": "DeFi & exchanges",
-        "kraken_pair": "AAVE/USD",
-        "observed_at": "2026-12-30T04:55:53.094260+00:00",
-        "last_trade_price": 89.77,
-        "bid": 89.74,
-        "ask": 89.78,
-        "bid_ask_spread_bps": 4.46,
-        "move_from_utc_open_pct": -0.8942,
-        "base_volume_last_24h": 13342.840792,
-        "approx_turnover_24h_usd": 1197786.82,
-        "trades_last_24h": 4223,
+        "observed_at": "2026-12-30T05:55:53.533447+00:00",
+        "last_trade_price": 0.110062,
+        "bid": 0.11003,
+        "ask": 0.110062,
+        "bid_ask_spread_bps": 2.91,
+        "move_from_utc_open_pct": 0.1356,
+        "base_volume_last_24h": 43231691.939542,
+        "approx_turnover_24h_usd": 4758166.48,
+        "trades_last_24h": 9983,
         "watch_only": true
       }
     ],
@@ -1210,146 +1210,174 @@
         "symbol": "BTC",
         "sector": "Majors",
         "kraken_pair": "XBT/USD",
-        "observed_at": "2026-12-30T04:55:53.094260+00:00",
-        "last_trade_price": 47886.4,
-        "bid": 47886.3,
-        "ask": 47886.4,
+        "observed_at": "2026-12-30T05:55:53.533447+00:00",
+        "last_trade_price": 48577.4,
+        "bid": 48578.5,
+        "ask": 48578.6,
         "bid_ask_spread_bps": 0.02,
-        "move_from_utc_open_pct": -0.2844,
-        "base_volume_last_24h": 2784.956457,
-        "approx_turnover_24h_usd": 133361538.87,
-        "trades_last_24h": 124106,
+        "move_from_utc_open_pct": 1.1544,
+        "base_volume_last_24h": 3009.665213,
+        "approx_turnover_24h_usd": 146201710.93,
+        "trades_last_24h": 126561,
         "watch_only": true
       },
       {
         "symbol": "ETH",
         "sector": "Majors",
         "kraken_pair": "ETH/USD",
-        "observed_at": "2026-12-30T04:55:53.094260+00:00",
-        "last_trade_price": 1542.33,
-        "bid": 1541.78,
-        "ask": 1541.79,
-        "bid_ask_spread_bps": 0.06,
-        "move_from_utc_open_pct": 0.3997,
-        "base_volume_last_24h": 25153.104562,
-        "approx_turnover_24h_usd": 38794387.76,
-        "trades_last_24h": 37292,
-        "watch_only": true
-      },
-      {
-        "symbol": "SOL",
-        "sector": "Majors",
-        "kraken_pair": "SOL/USD",
-        "observed_at": "2026-12-30T04:55:53.094260+00:00",
-        "last_trade_price": 59.08,
-        "bid": 59.05,
-        "ask": 59.06,
-        "bid_ask_spread_bps": 1.69,
-        "move_from_utc_open_pct": -0.371,
-        "base_volume_last_24h": 260951.040799,
-        "approx_turnover_24h_usd": 15416987.49,
-        "trades_last_24h": 27436,
+        "observed_at": "2026-12-30T05:55:53.533447+00:00",
+        "last_trade_price": 1571.39,
+        "bid": 1571.39,
+        "ask": 1571.56,
+        "bid_ask_spread_bps": 1.08,
+        "move_from_utc_open_pct": 2.2914,
+        "base_volume_last_24h": 27789.034292,
+        "approx_turnover_24h_usd": 43667410.6,
+        "trades_last_24h": 39038,
         "watch_only": true
       },
       {
         "symbol": "XRP",
         "sector": "Majors",
         "kraken_pair": "XRP/USD",
-        "observed_at": "2026-12-30T04:55:53.094260+00:00",
-        "last_trade_price": 0.74809,
-        "bid": 0.74797,
-        "ask": 0.74804,
-        "bid_ask_spread_bps": 0.94,
-        "move_from_utc_open_pct": -0.2041,
-        "base_volume_last_24h": 20522468.504531,
-        "approx_turnover_24h_usd": 15352653.46,
-        "trades_last_24h": 20142,
+        "observed_at": "2026-12-30T05:55:53.533447+00:00",
+        "last_trade_price": 0.75584,
+        "bid": 0.75566,
+        "ask": 0.75567,
+        "bid_ask_spread_bps": 0.13,
+        "move_from_utc_open_pct": 0.8298,
+        "base_volume_last_24h": 23321236.298278,
+        "approx_turnover_24h_usd": 17627123.24,
+        "trades_last_24h": 21360,
+        "watch_only": true
+      },
+      {
+        "symbol": "SOL",
+        "sector": "Majors",
+        "kraken_pair": "SOL/USD",
+        "observed_at": "2026-12-30T05:55:53.533447+00:00",
+        "last_trade_price": 60.06,
+        "bid": 60.06,
+        "ask": 60.07,
+        "bid_ask_spread_bps": 1.66,
+        "move_from_utc_open_pct": 1.2816,
+        "base_volume_last_24h": 272257.27416,
+        "approx_turnover_24h_usd": 16351771.89,
+        "trades_last_24h": 28111,
         "watch_only": true
       },
       {
         "symbol": "NEAR",
         "sector": "Layer1 & infrastructure",
         "kraken_pair": "NEAR/USD",
-        "observed_at": "2026-12-30T04:55:53.094260+00:00",
-        "last_trade_price": 2.2378,
-        "bid": 2.2392,
-        "ask": 2.2401,
-        "bid_ask_spread_bps": 4.02,
-        "move_from_utc_open_pct": -1.8293,
-        "base_volume_last_24h": 2611371.525674,
-        "approx_turnover_24h_usd": 5843727.2,
-        "trades_last_24h": 16203,
-        "watch_only": true
-      },
-      {
-        "symbol": "ALGO",
-        "sector": "Layer1 & infrastructure",
-        "kraken_pair": "ALGO/USD",
-        "observed_at": "2026-12-30T04:55:53.094260+00:00",
-        "last_trade_price": 0.1138,
-        "bid": 0.11367,
-        "ask": 0.11377,
-        "bid_ask_spread_bps": 8.79,
-        "move_from_utc_open_pct": 0.1408,
-        "base_volume_last_24h": 45448335.533349,
-        "approx_turnover_24h_usd": 5172020.58,
-        "trades_last_24h": 11640,
+        "observed_at": "2026-12-30T05:55:53.533447+00:00",
+        "last_trade_price": 2.3104,
+        "bid": 2.3081,
+        "ask": 2.3095,
+        "bid_ask_spread_bps": 6.06,
+        "move_from_utc_open_pct": 1.3556,
+        "base_volume_last_24h": 2696593.738355,
+        "approx_turnover_24h_usd": 6230210.17,
+        "trades_last_24h": 16507,
         "watch_only": true
       },
       {
         "symbol": "TAO",
         "sector": "AI & data",
         "kraken_pair": "TAO/USD",
-        "observed_at": "2026-12-30T04:55:53.094260+00:00",
-        "last_trade_price": 176.3531,
-        "bid": 176.1659,
-        "ask": 176.3523,
-        "bid_ask_spread_bps": 10.58,
-        "move_from_utc_open_pct": -0.4411,
-        "base_volume_last_24h": 26232.71447,
-        "approx_turnover_24h_usd": 4626220.52,
-        "trades_last_24h": 9216,
+        "observed_at": "2026-12-30T05:55:53.533447+00:00",
+        "last_trade_price": 171.963,
+        "bid": 172.0336,
+        "ask": 172.5242,
+        "bid_ask_spread_bps": 28.48,
+        "move_from_utc_open_pct": -2.9195,
+        "base_volume_last_24h": 32656.23165,
+        "approx_turnover_24h_usd": 5615663.56,
+        "trades_last_24h": 11820,
+        "watch_only": true
+      },
+      {
+        "symbol": "ALGO",
+        "sector": "Layer1 & infrastructure",
+        "kraken_pair": "ALGO/USD",
+        "observed_at": "2026-12-30T05:55:53.533447+00:00",
+        "last_trade_price": 0.11367,
+        "bid": 0.11358,
+        "ask": 0.11367,
+        "bid_ask_spread_bps": 7.92,
+        "move_from_utc_open_pct": 0.0264,
+        "base_volume_last_24h": 44774659.352783,
+        "approx_turnover_24h_usd": 5089535.53,
+        "trades_last_24h": 11562,
         "watch_only": true
       },
       {
         "symbol": "XLM",
         "sector": "Majors",
         "kraken_pair": "XLM/USD",
-        "observed_at": "2026-12-30T04:55:53.094260+00:00",
-        "last_trade_price": 0.108923,
-        "bid": 0.108921,
-        "ask": 0.108923,
-        "bid_ask_spread_bps": 0.18,
-        "move_from_utc_open_pct": -0.9007,
-        "base_volume_last_24h": 40390023.416747,
-        "approx_turnover_24h_usd": 4399402.52,
-        "trades_last_24h": 9540,
+        "observed_at": "2026-12-30T05:55:53.533447+00:00",
+        "last_trade_price": 0.110062,
+        "bid": 0.11003,
+        "ask": 0.110062,
+        "bid_ask_spread_bps": 2.91,
+        "move_from_utc_open_pct": 0.1356,
+        "base_volume_last_24h": 43231691.939542,
+        "approx_turnover_24h_usd": 4758166.48,
+        "trades_last_24h": 9983,
         "watch_only": true
       }
     ],
     "global_market": {
       "status": "OK",
       "source": "CoinGecko /api/v3/global",
-      "observed_at": "2026-12-30T04:55:53.094260+00:00",
-      "total_crypto_market_cap_usd": 1778414483944.62,
-      "total_crypto_24h_volume_usd": 50542811846.25224,
-      "bitcoin_market_cap_dominance_pct": 54.09554021916381,
-      "global_market_cap_change_24h_pct": -4.602932795887844
+      "observed_at": "2026-12-30T05:55:53.533447+00:00",
+      "total_crypto_market_cap_usd": 1799296843785.429,
+      "total_crypto_24h_volume_usd": 53647792762.86313,
+      "bitcoin_market_cap_dominance_pct": 54.206283154244275,
+      "global_market_cap_change_24h_pct": -3.461760428981749
     },
     "monitor_only": true,
     "newly_tradable_pairs": 0
   },
   "news": {
-    "last_polled": "2026-12-30T04:55:47.035783+00:00",
+    "last_polled": "2026-12-30T05:55:47.298646+00:00",
     "sources_up": 7,
     "total_sources": 8,
-    "new_items": 36,
+    "new_items": 40,
     "weak_sentiment": {
-      "NEUTRAL": 31,
-      "NEGATIVE": 2,
+      "NEUTRAL": 34,
+      "NEGATIVE": 3,
       "POSITIVE": 3
     },
     "top_items": [
+      {
+        "title": "Here's how bitcoin and XRP bear markets keep getting deeper",
+        "url": "https://www.coindesk.com/markets/2026/12/30/here-s-how-bitcoin-and-xrp-bear-markets-have-become-progressively-worse",
+        "source": "CRYPTODESK",
+        "at": "2026-12-30T05:55:47.298646+00:00",
+        "weak_label": "NEUTRAL"
+      },
+      {
+        "title": "21Shares shuts dogecoin, ether and SOL ETFs as it cuts most of its U.S. lineup",
+        "url": "https://www.coindesk.com/markets/2026/12/30/21shares-shuts-dogecoin-ether-and-sol-etfs-as-it-cuts-most-of-its-u-s-lineup",
+        "source": "CRYPTODESK",
+        "at": "2026-12-30T05:55:47.298646+00:00",
+        "weak_label": "NEUTRAL"
+      },
+      {
+        "title": "Bitcoin heads for worst year since FTX collapse over encryption fears - Financial Times",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYWZZNmFZUDBmNVdLb2NfY0VDbmtYb2RZeGNYVmpDaEJzTjZyTGNaQzJ0NDNQbHZ0VUFrRldVM0g5TlFfUjhXam10RmRJYTZVR0NqV2tSekZXQTVPSkc3dmFQejF4Y1gyd3Fqdl9iZVNtOTVucTdZbWVIVHhlREdYbDA2emQ?oc=5",
+        "source": "SEARCH_RADAR",
+        "at": "2026-12-30T05:55:47.298646+00:00",
+        "weak_label": "NEGATIVE"
+      },
+      {
+        "title": "Cryptocurrencies Price Prediction: Ripple, Bitcoin & Ethereum – Asian Wrap 30 December - FXStreet",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNcHJ1Y3J3MVZodXpzZlFFUXh3aG5JLWo2eGRoOVhQd0E4STItNzdoM1hNMGdEV2F1a29BNE5RODlCVXliYnNaR3oyNmVvUXpkZUljT1dDVHhhMWhCT1BORjRHOUlnWjVha2laVzhNUzNqWnlRZnpTZDlnejhWT1lWSXc0U1FTLU1yLXBwamIzdlEtZk54dC00YWZuaHJ4LWl0NTZPX3dPX00zMnFPaXU3ZzB2Ni1XNUd3SEN2SmFpZUt0UFllVUthZ3h2UERKQURuUXdvcE9WNA?oc=5",
+        "source": "SEARCH_RADAR",
+        "at": "2026-12-30T05:55:47.298646+00:00",
+        "weak_label": "NEUTRAL"
+      },
       {
         "title": "Bitcoin and gold slide as Cuba fears lift yields, ZEC jumps 7%",
         "url": "https://www.coindesk.com/markets/2026/12/30/bitcoin-slips-under-usd48-000-with-gold-as-cuba-fears-lift-yields-zec-jumps-7",
@@ -1405,34 +1433,6 @@
         "source": "SEARCH_RADAR",
         "at": "2026-12-30T03:51:06.551169+00:00",
         "weak_label": "NEUTRAL"
-      },
-      {
-        "title": "SEC Charges Co-Founders, Former CFO, and Tennessee-Based Whiskey Company Uncle Nearest for Fraudulently Inflating Millions of Dollars of Revenue to Attract Private Investors",
-        "url": "https://www.sec.gov/newsroom/press-releases/2026-123-sec-charges-co-founders-former-cfo-tennessee-based-whiskey-company-uncle-nearest-fraudulently",
-        "source": "SEC_REGULATORY",
-        "at": "2026-12-30T02:50:56.446727+00:00",
-        "weak_label": "NEUTRAL"
-      },
-      {
-        "title": "Kazakhstan Is Stockpiling Crypto Through Its Coal-Powered Bitcoin Miners - Gizmodo",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZ2M3aW5CdWRUQlBpMDNEbl9VaDlGX1VpN2FqMzZCQmJOQzg5Y05BLWdpOHFsdFdndjc4VC1SaWhTWmxCaVJQREJUWk1SN2xjc0g1ZmV0X0k1aWo2ay1zMFgyQ09vU3haZERGSTE5SDBIM0pRdk1qQzRzeEFLUHlSaVNudHNMb1MzblJ2Y29QemFFOF94VEdxYVZFVlVTajRxVlVldkJ3?oc=5",
-        "source": "SEARCH_RADAR",
-        "at": "2026-12-30T01:50:45.509423+00:00",
-        "weak_label": "NEUTRAL"
-      },
-      {
-        "title": "Kazakhstan channels locally mined Bitcoin into state crypto reserve - Qazinform",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRU5hYjFHVEpGVnprTldCRFNIZXVtdXFkdFFCbXdnNl9oX3RJOXZIZlFPaThwYmF0UExzVjJHZWpqbUFLS1NncHNKZXltbVpUbmk1NG1uWVlEVklEaDZXeExGSXJicjJ2WURLTzhBMnlwb2RlNFV6bFpEVEJLRG1sNkNDbGktc0FSR0I3VVk1dzNST3c5X2VtWFZ5NEF5cEhBdUxV0gGjAUFVX3lxTE9wNFBTZXp3YXY5VFR1SW1MUjlqVE1QTEFxVHN3ejlZd0pxNzBBR29mV3ZBX3ktcHJWMmNDMmpoRFVuZHA0YkNaeGFmV0JJZmgxSjllWlRwVDgtVnMyMkRUSFpLTUhWZmEzSXVBcTBQZDdkNUhMZkNBQ2cxak5oNkNtN1A3b3lQX21UY",
-        "source": "SEARCH_RADAR",
-        "at": "2026-12-30T01:50:45.509423+00:00",
-        "weak_label": "NEUTRAL"
-      },
-      {
-        "title": "Brasil Bitcoin Hack: $6.7M Flagged, Platform Suspended - shattered.io",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZ1hnM3JMdGV6QnFXLTBFVFlOSjVEM0RQcDZWZnZ2VjlzbU5CWUx3MWdkcXlNblRmTmh4VlhBUmx2LW8zQ3hSUndoYzJ3MFZRSzJhTkU2Q1FhaVd5cFQ1RUh6T2pJNHBINVBVWXEteWl4T3NUSHZGekVwR24yMFplbGdSRnRSUVI0MV9ZdVJGQTM3TlFXb0JTazVSSG4?oc=5",
-        "source": "SEARCH_RADAR",
-        "at": "2026-12-30T01:50:45.509423+00:00",
-        "weak_label": "NEGATIVE"
       }
     ],
     "feed_errors": [
@@ -1443,63 +1443,63 @@
     "rule_based_review_capacity": 640,
     "latest": {
       "GAMBLER": {
-        "support": 28,
-        "opposition": 8,
+        "support": 29,
+        "opposition": 6,
         "vetoes": 0,
         "action": "HOLD"
       },
       "HOUSE": {
-        "support": 8,
-        "opposition": 28,
+        "support": 9,
+        "opposition": 26,
         "vetoes": 0,
         "action": "HOLD"
       },
       "SPY": {
-        "support": 30,
-        "opposition": 10,
+        "support": 28,
+        "opposition": 12,
         "vetoes": 0,
         "action": "HOLD"
       },
       "MEME HUNTER": {
-        "support": 28,
-        "opposition": 5,
-        "vetoes": 0,
+        "support": 29,
+        "opposition": 6,
+        "vetoes": 1,
         "action": "HOLD"
       },
       "BREAKOUT": {
-        "support": 28,
-        "opposition": 8,
+        "support": 29,
+        "opposition": 6,
         "vetoes": 0,
         "action": "HOLD"
       },
       "CONTRARIAN": {
-        "support": 8,
-        "opposition": 28,
+        "support": 9,
+        "opposition": 26,
         "vetoes": 0,
         "action": "HOLD"
       },
       "ROTATOR": {
-        "support": 28,
-        "opposition": 8,
+        "support": 29,
+        "opposition": 6,
         "vetoes": 0,
         "action": "HOLD"
       },
       "VORTEX": {
-        "support": 28,
-        "opposition": 8,
+        "support": 29,
+        "opposition": 6,
         "vetoes": 0,
         "action": "HOLD"
       },
       "FRACTAL": {
-        "support": 28,
-        "opposition": 8,
+        "support": 29,
+        "opposition": 6,
         "vetoes": 0,
         "action": "HOLD"
       },
       "SHOCKWAVE": {
-        "support": 28,
-        "opposition": 5,
-        "vetoes": 0,
+        "support": 29,
+        "opposition": 6,
+        "vetoes": 1,
         "action": "HOLD"
       }
     }
@@ -1512,7 +1512,7 @@
   "health": {
     "trigger": "workflow_dispatch",
     "cron_verified": true,
-    "run_id": "52689792705",
+    "run_id": "52690437575",
     "data": {
       "main_stale": false,
       "research_stale": false,
