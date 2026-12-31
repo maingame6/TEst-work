@@ -3,40 +3,40 @@
   "real_orders": false,
   "data_source": "Prospective hourly rotating exchange market snapshots only",
   "sample_frequency_note": "This is NOT every-five-minute cross-exchange execution.",
-  "last_observed_at": "2026-12-31T08:12:37.594986+00:00",
+  "last_observed_at": "2026-12-31T10:42:24.192074+00:00",
   "venues": {
     "kraken": {
-      "observations": 1289,
+      "observations": 1295,
       "markets_observed": 35,
       "completed": 2
     },
     "coinbase": {
-      "observations": 1493,
+      "observations": 1499,
       "markets_observed": 450,
       "completed": 0
     },
     "bitstamp": {
-      "observations": 1057,
+      "observations": 1062,
       "markets_observed": 12,
       "completed": 0
     },
     "okx": {
-      "observations": 693,
+      "observations": 696,
       "markets_observed": 66,
       "completed": 0
     },
     "kucoin": {
-      "observations": 791,
+      "observations": 794,
       "markets_observed": 164,
       "completed": 0
     }
   },
   "markets_observed": 727,
-  "forward_observations": 5323,
+  "forward_observations": 5346,
   "completed": 2,
   "benchmark_cash_pct": 0.0,
   "buy_hold_markets_with_two_observations": 23,
-  "buy_hold_mean_after_cost_pct": -34.27305,
+  "buy_hold_mean_after_cost_pct": -34.47563,
   "benchmark_caveat": "Cash benchmark is zero; buy-and-hold spans first-to-latest observations with differing entry times and is descriptive, not a matched risk benchmark.",
   "censored_entries": 119,
   "censored_exits": 0,
