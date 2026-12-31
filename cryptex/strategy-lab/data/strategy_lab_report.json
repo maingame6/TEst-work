@@ -4,7 +4,7 @@
   "real_orders": false,
   "independent_of_210_paper_wallets": true,
   "writer_access": false,
-  "generated_at": "2026-12-31T16:21:22.012277+00:00",
+  "generated_at": "2026-12-31T17:11:17.145807+00:00",
   "config_hash": "43936e93e138e0b1db1c2c09da43d7aa28bf38f33625589802fbccb6a9a65f5e",
   "family_count": 28,
   "candidate_count": 84,
@@ -23,29 +23,29 @@
     "XLM"
   ],
   "latest_observed_hour_ts_by_symbol": {
-    "BTC": 1798729200,
-    "ETH": 1798729200,
-    "SOL": 1798729200,
-    "XRP": 1798729200,
-    "ADA": 1798729200,
-    "DOGE": 1798729200,
-    "LTC": 1798729200,
-    "LINK": 1798729200,
-    "BCH": 1798729200,
-    "DOT": 1798729200,
-    "AVAX": 1798729200,
-    "XLM": 1798729200
+    "BTC": 1798732800,
+    "ETH": 1798732800,
+    "SOL": 1798732800,
+    "XRP": 1798732800,
+    "ADA": 1798732800,
+    "DOGE": 1798732800,
+    "LTC": 1798732800,
+    "LINK": 1798732800,
+    "BCH": 1798732800,
+    "DOT": 1798732800,
+    "AVAX": 1798732800,
+    "XLM": 1798732800
   },
   "indicator_count": 47,
-  "observed_symbol_hours": 11124,
+  "observed_symbol_hours": 11136,
   "missing_symbol_hours": 5820,
-  "observation_coverage_pct": 65.6516,
-  "closed_hypotheses": 14863,
+  "observation_coverage_pct": 65.6759,
+  "closed_hypotheses": 14869,
   "censored_hypotheses": 16164,
-  "open_hypotheses": 609,
-  "queued_hypotheses": 1,
+  "open_hypotheses": 604,
+  "queued_hypotheses": 0,
   "signals": 31637,
-  "days_observed": 58.782,
+  "days_observed": 58.816,
   "heldout_starts_at": "2026-11-10T00:00:00+00:00",
   "review_minimum_closes_per_candidate": 60,
   "review_minimum_days": 30,
@@ -69,12 +69,12 @@
       "eligible_to_promote": false
     },
     "sma_trend_16": {
-      "closed": 169,
-      "holdout_closed": 169,
+      "closed": 171,
+      "holdout_closed": 171,
       "wins_after_cost": 24,
-      "mean_after_cost_pct": -2.62772,
-      "mean_stress_pct": -3.11337,
-      "mean_heldout_pct": -2.62772,
+      "mean_after_cost_pct": -2.626,
+      "mean_stress_pct": -3.11166,
+      "mean_heldout_pct": -2.626,
       "eligible_to_promote": false
     },
     "sma_trend_32": {
@@ -213,12 +213,12 @@
       "eligible_to_promote": false
     },
     "rsi_trend_32": {
-      "closed": 180,
-      "holdout_closed": 180,
+      "closed": 181,
+      "holdout_closed": 181,
       "wins_after_cost": 39,
-      "mean_after_cost_pct": -2.32854,
-      "mean_stress_pct": -2.81569,
-      "mean_heldout_pct": -2.32854,
+      "mean_after_cost_pct": -2.32189,
+      "mean_stress_pct": -2.80907,
+      "mean_heldout_pct": -2.32189,
       "eligible_to_promote": false
     },
     "bollinger_rebound_8": {
@@ -699,12 +699,12 @@
       "eligible_to_promote": false
     },
     "aroon_uptrend_32": {
-      "closed": 127,
-      "holdout_closed": 127,
+      "closed": 129,
+      "holdout_closed": 129,
       "wins_after_cost": 16,
-      "mean_after_cost_pct": -2.95923,
-      "mean_stress_pct": -3.44323,
-      "mean_heldout_pct": -2.95923,
+      "mean_after_cost_pct": -2.93939,
+      "mean_stress_pct": -3.42349,
+      "mean_heldout_pct": -2.93939,
       "eligible_to_promote": false
     },
     "cmf_accumulation_8": {
@@ -807,12 +807,12 @@
       "eligible_to_promote": false
     },
     "low_vol_trend_32": {
-      "closed": 192,
-      "holdout_closed": 192,
+      "closed": 193,
+      "holdout_closed": 193,
       "wins_after_cost": 47,
-      "mean_after_cost_pct": -2.07056,
-      "mean_stress_pct": -2.55899,
-      "mean_heldout_pct": -2.07056,
+      "mean_after_cost_pct": -2.06566,
+      "mean_stress_pct": -2.55412,
+      "mean_heldout_pct": -2.06566,
       "eligible_to_promote": false
     }
   },
@@ -832,7 +832,7 @@
   ],
   "failed_symbols": {},
   "source": "Kraken public OHLC 60; no private APIs",
-  "archived_hourly_records": 11112,
-  "archive_hash_chain_head": "a573fb12d66cba4380aef196c857b9b08ec14d1e6945ec9cf2b239fa1b887d9c",
+  "archived_hourly_records": 11124,
+  "archive_hash_chain_head": "8cbd04a71139f8bb0655b0db06f11ccf2da3a8124862f763b8068078f5cb3e1b",
   "archive_begins_after_first_initial_run": true
 }

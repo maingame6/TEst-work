@@ -2,9 +2,9 @@
 
 **PAPER RESEARCH ONLY. No orders and no changes to the $210 experiment.**
 
-Recorded 11124 symbol-hours, 5820 missing.
+Recorded 11136 symbol-hours, 5820 missing.
 Research-only: 28 signal families x 3 windows = 84 fixed candidates across 12 symbols.
-Closed 14863 hypothetical outcomes; censored 16164.
+Closed 14869 hypothetical outcomes; censored 16164.
 Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 
 | Candidate | Closed | Wins after fees | Mean net % | Stress net % | Holdout |
@@ -13,7 +13,7 @@ Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 | adx_uptrend_32 | 119 | 27 | -2.1244 | -2.6125 | 119 |
 | adx_uptrend_8 | 262 | 66 | -2.2790 | -2.7664 | 262 |
 | aroon_uptrend_16 | 182 | 34 | -3.1965 | -3.6793 | 182 |
-| aroon_uptrend_32 | 127 | 16 | -2.9592 | -3.4432 | 127 |
+| aroon_uptrend_32 | 129 | 16 | -2.9394 | -3.4235 | 129 |
 | aroon_uptrend_8 | 223 | 51 | -2.3509 | -2.8379 | 223 |
 | atr_pullback_16 | 264 | 50 | -2.8413 | -3.3259 | 264 |
 | atr_pullback_32 | 243 | 53 | -2.7449 | -3.2300 | 243 |
@@ -46,7 +46,7 @@ Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 | keltner_breakout_32 | 102 | 14 | -3.1406 | -3.6237 | 102 |
 | keltner_breakout_8 | 24 | 2 | -4.9880 | -5.4619 | 24 |
 | low_vol_trend_16 | 231 | 58 | -2.5457 | -3.0318 | 231 |
-| low_vol_trend_32 | 192 | 47 | -2.0706 | -2.5590 | 192 |
+| low_vol_trend_32 | 193 | 47 | -2.0657 | -2.5541 | 193 |
 | low_vol_trend_8 | 239 | 64 | -2.1193 | -2.6075 | 239 |
 | macd_acceleration_16 | 177 | 36 | -2.5825 | -3.0684 | 177 |
 | macd_acceleration_32 | 177 | 36 | -2.5825 | -3.0684 | 177 |
@@ -70,9 +70,9 @@ Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 | rsi_rebound_32 | 168 | 33 | -3.0111 | -3.4948 | 168 |
 | rsi_rebound_8 | 237 | 45 | -3.1119 | -3.5952 | 237 |
 | rsi_trend_16 | 229 | 51 | -2.6269 | -3.1126 | 229 |
-| rsi_trend_32 | 180 | 39 | -2.3285 | -2.8157 | 180 |
+| rsi_trend_32 | 181 | 39 | -2.3219 | -2.8091 | 181 |
 | rsi_trend_8 | 242 | 57 | -2.1375 | -2.6256 | 242 |
-| sma_trend_16 | 169 | 24 | -2.6277 | -3.1134 | 169 |
+| sma_trend_16 | 171 | 24 | -2.6260 | -3.1117 | 171 |
 | sma_trend_32 | 112 | 15 | -3.1448 | -3.6279 | 112 |
 | sma_trend_8 | 212 | 53 | -2.8697 | -3.3542 | 212 |
 | squeeze_breakout_16 | 146 | 31 | -2.3803 | -2.8672 | 146 |
