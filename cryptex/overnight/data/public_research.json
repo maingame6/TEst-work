@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-31T14:20:45.140253+00:00",
+  "checked_at": "2026-12-31T15:26:02.082435+00:00",
   "scouts": [
     {
       "source": "CRYPTODESK",
@@ -17,7 +17,7 @@
       "source": "THE_BLOCK",
       "purpose": "crypto sector reporting",
       "status": "OK",
-      "items": 15
+      "items": 14
     },
     {
       "source": "EXCHANGE_BLOG",
@@ -40,8 +40,9 @@
     {
       "source": "SEARCH_RADAR",
       "purpose": "public indexed crypto headlines",
-      "status": "OK",
-      "items": 18
+      "status": "UNAVAILABLE",
+      "items": 0,
+      "error": "TimeoutError:The read operation timed out"
     },
     {
       "source": "PUBLIC_FORUM",
@@ -52,6 +53,39 @@
     }
   ],
   "articles": [
+    {
+      "id": "8ec83cc3788e1918",
+      "source": "CRYPTODESK",
+      "title": "Crypto's center of gravity moves to New York",
+      "url": "https://www.coindesk.com/tokenization/2026/12/30/crypto-s-center-of-gravity-moves-to-new-york",
+      "published_at": "2026-12-31T15:00:00+00:00",
+      "first_observed_at": "2026-12-31T15:26:02.082435+00:00",
+      "sentiment": "NEUTRAL",
+      "score": 0,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
+    {
+      "id": "17f5da51ca99a61e",
+      "source": "THE_BLOCK",
+      "title": "Fake Android VPN app gives hackers access to crypto wallet private keys: Kaspersky",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-31-fake-android-vpn-app-gives-hackers-access-to-crypto-wallet-private-keys-kaspersky-458087",
+      "published_at": "2026-12-31T14:54:45+00:00",
+      "first_observed_at": "2026-12-31T15:26:02.082435+00:00",
+      "sentiment": "NEUTRAL",
+      "score": 0,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
+    {
+      "id": "f5cbaac51c76e98a",
+      "source": "SEC_REGULATORY",
+      "title": "SEC Proposes Amendments to Modernize Investment Adviser Recordkeeping Rule and Address Off-Channel Communications by Investment Advisers, Broker-Dealers, and Other Registrants",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-127-sec-proposes-amendments-modernize-investment-adviser-recordkeeping-rule-address-channel",
+      "published_at": "2026-12-10T14:57:00+00:00",
+      "first_observed_at": "2026-12-31T15:26:02.082435+00:00",
+      "sentiment": "NEUTRAL",
+      "score": 0,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
     {
       "id": "ce68d74f32fadf48",
       "source": "SEARCH_RADAR",
@@ -2768,45 +2802,12 @@
       "sentiment": "NEGATIVE",
       "score": -1,
       "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "df54d8013850c11f",
-      "source": "COINTELEGRAPH",
-      "title": "Bitcoin faces $45K downside risk as US Treasury yields climb",
-      "url": "https://cointelegraph.com/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published_at": "2026-12-29T16:52:31+00:00",
-      "first_observed_at": "2026-12-29T18:27:18.207934+00:00",
-      "sentiment": "NEUTRAL",
-      "score": 0,
-      "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "edbe5656e8c3b047",
-      "source": "COINTELEGRAPH",
-      "title": "Metaplanet invests in Japanese fintech Nudge, plans Bitcoin rewards card",
-      "url": "https://cointelegraph.com/news/metaplanet-invests-fintech-nudge-bitcoin-rewards-card?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published_at": "2026-12-29T13:46:45+00:00",
-      "first_observed_at": "2026-12-29T18:27:18.207934+00:00",
-      "sentiment": "NEUTRAL",
-      "score": 0,
-      "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "8c2043b7a16fae0b",
-      "source": "THE_BLOCK",
-      "title": "Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum",
-      "url": "https://www.theblock.co/news/ecosystems/2026-12-29-initia-sunsets-blockchain-losing-6-8-million-string-exploits-migrates-token-ethereum-457994",
-      "published_at": "2026-12-29T16:17:58+00:00",
-      "first_observed_at": "2026-12-29T18:27:18.207934+00:00",
-      "sentiment": "NEUTRAL",
-      "score": 0,
-      "classifier": "transparent keyword baseline; uncalibrated"
     }
   ],
   "paper_only": true,
   "access": "public sources only; legal disclosures only",
   "policy": "News is research-only; no news-triggered real-money or paper trades",
   "classifier": "transparent untrained keyword baseline, NOT an AI model",
-  "sources_up": 7,
+  "sources_up": 6,
   "sources_total": 8
 }
