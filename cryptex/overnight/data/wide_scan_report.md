@@ -2,7 +2,7 @@
 
 **These are historic, per-venue 5-minute candle evaluations; no real orders and no changes to the original $210 PAPER ledger.**
 
-Last batch: 2026-12-31T02:36:07.084059+00:00; scanning cycles: 262.
+Last batch: 2026-12-31T08:12:37.594986+00:00; scanning cycles: 263.
 Discovered: 4247 distinct venue/pair listings.
 Selected in scan batches: **4247**.
 Checked against exchange metadata: **4247**.
@@ -20,10 +20,10 @@ Venue/pairs producing historical strategy samples: **258**.
 
 | Hypothesis | Historical examples | Net winners | Gross winners turned into losses | Weighted average net % |
 |---|---:|---:|---:|---:|
-| momentum_05 | 519 | 55 | 166 | -2.24435% |
-| cost_aware_momentum | 162 | 40 | 24 | -1.64361% |
-| breakout | 517 | 43 | 185 | -2.19246% |
-| dip_recovery | 157 | 27 | 56 | -1.70022% |
+| momentum_05 | 504 | 55 | 165 | -2.24741% |
+| cost_aware_momentum | 161 | 40 | 24 | -1.64557% |
+| breakout | 524 | 43 | 179 | -2.20102% |
+| dip_recovery | 145 | 27 | 49 | -1.67767% |
 
 **Fees:** each venue's rate and source/status is machine-readable in wide_scan_report.json. All entries and exits subtract fees AND slippage each way.
 **Caveat:** Coinbase and Bitstamp currently use high-cost unverified assumptions. OKX and KuCoin have varying jurisdictions/fee classes. No venue-specific profitability claim until tier/depth confirmed.
