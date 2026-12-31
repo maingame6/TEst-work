@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T23:15:44.124372+00:00",
-  "local_time": "2026-12-31T23:15:44.124372+00:00",
+  "generated_at": "2026-12-31T23:20:46.826414+00:00",
+  "local_time": "2026-12-31T23:20:46.826414+00:00",
   "mode": "PAPER_ONLY",
   "real_money": false,
   "initial": 210.0,
@@ -231,7 +231,7 @@
       "wins": 0,
       "position": null,
       "pending": null,
-      "last_decision": "HOLD UNI",
+      "last_decision": "HOLD SUI",
       "missing_quote": false
     },
     {
@@ -285,7 +285,7 @@
       "wins": 1,
       "position": null,
       "pending": null,
-      "last_decision": "HOLD ETH",
+      "last_decision": "HOLD LTC",
       "missing_quote": false
     },
     {
@@ -339,7 +339,7 @@
       "wins": 1,
       "position": null,
       "pending": null,
-      "last_decision": "HOLD ADA",
+      "last_decision": "HOLD LTC",
       "missing_quote": false
     },
     {
@@ -393,7 +393,7 @@
       "wins": 1,
       "position": null,
       "pending": null,
-      "last_decision": "HOLD XRP",
+      "last_decision": "HOLD LTC",
       "missing_quote": false
     },
     {
@@ -423,8 +423,8 @@
     "main_status": "HEALTHY: paper trading on completed Kraken candles",
     "research_status": "OK"
   },
-  "last_candle_main": 1798758600,
-  "last_candle_research": 1798758600,
+  "last_candle_main": 1798758900,
+  "last_candle_research": 1798758900,
   "total_open": 0,
   "total_queued": 0,
   "total_completed": 200,
@@ -464,7 +464,7 @@
   "actual_trigger_event": "workflow_dispatch",
   "schedule_confirmed": true,
   "last_schedule_run": "2026-12-29T18:27:23.843083+00:00",
-  "github_run_id": "53053997995",
+  "github_run_id": "53054565940",
   "valuation_note": "Simulated paper equity at closed-candle prices including hypothetical future sell fee and slippage, NOT an executable quote.",
   "overnight": {
     "date": "2026-12-31",
@@ -475,7 +475,7 @@
       "fills": 400
     },
     "morning": null,
-    "comparison_at": "2026-12-31T23:15:44.124372+00:00",
+    "comparison_at": "2026-12-31T23:20:46.826414+00:00",
     "change": 0.0,
     "fills_since_start": 0
   },
@@ -488,33 +488,33 @@
         "status": "PAPER_ONLY",
         "started_at": "2026-10-30T22:21:37.361980+00:00",
         "entry_mid": 76586.0,
-        "current_mid": 49255.0,
+        "current_mid": 49310.6,
         "start": 10.0,
-        "equity": 6.338554,
-        "pnl": -3.661446,
-        "return_pct": -36.6145,
+        "equity": 6.345709,
+        "pnl": -3.654291,
+        "return_pct": -36.5429,
         "holding": "buy-and-hold; hypothetical sale costs included"
       },
       "ETH": {
         "status": "PAPER_ONLY",
         "started_at": "2026-10-30T22:21:37.361980+00:00",
         "entry_mid": 2230.44,
-        "current_mid": 1595.58,
+        "current_mid": 1597.06,
         "start": 10.0,
-        "equity": 7.050457,
-        "pnl": -2.949543,
-        "return_pct": -29.4954,
+        "equity": 7.056997,
+        "pnl": -2.943003,
+        "return_pct": -29.43,
         "holding": "buy-and-hold; hypothetical sale costs included"
       },
       "SOL": {
         "status": "PAPER_ONLY",
         "started_at": "2026-10-30T22:21:37.361980+00:00",
         "entry_mid": 95.3,
-        "current_mid": 59.73,
+        "current_mid": 59.78,
         "start": 10.0,
-        "equity": 6.17716,
-        "pnl": -3.82284,
-        "return_pct": -38.2284,
+        "equity": 6.182331,
+        "pnl": -3.817669,
+        "return_pct": -38.1767,
         "holding": "buy-and-hold; hypothetical sale costs included"
       }
     },
@@ -534,22 +534,22 @@
       "ETH",
       "SOL"
     ],
-    "candle_utc": 1798758600,
-    "at": "2026-12-31T23:15:44.124372+00:00",
-    "balance": 19.566171,
-    "pnl": -10.433829,
+    "candle_utc": 1798758900,
+    "at": "2026-12-31T23:20:46.826414+00:00",
+    "balance": 19.585037,
+    "pnl": -10.414963,
     "coins": {
-      "BTC": 6.338554,
-      "ETH": 7.050457,
-      "SOL": 6.17716
+      "BTC": 6.345709,
+      "ETH": 7.056997,
+      "SOL": 6.182331
     },
     "entries": {
       "BTC": "2026-10-30T22:21:37.361980+00:00",
       "ETH": "2026-10-30T22:21:37.361980+00:00",
       "SOL": "2026-10-30T22:21:37.361980+00:00"
     },
-    "observations": 13592,
-    "last_move_usd": -0.00393
+    "observations": 13593,
+    "last_move_usd": 0.018866
   },
   "pilot_evidence": {
     "mode": "PAPER_ONLY",
