@@ -2,19 +2,19 @@
 
 **PAPER RESEARCH ONLY. No orders and no changes to the $210 experiment.**
 
-Recorded 10932 symbol-hours, 5820 missing.
+Recorded 10944 symbol-hours, 5820 missing.
 Research-only: 28 signal families x 3 windows = 84 fixed candidates across 12 symbols.
-Closed 14385 hypothetical outcomes; censored 16164.
+Closed 14403 hypothetical outcomes; censored 16164.
 Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 
 | Candidate | Closed | Wins after fees | Mean net % | Stress net % | Holdout |
 |---|---:|---:|---:|---:|---:|
 | adx_uptrend_16 | 198 | 49 | -2.7539 | -3.2389 | 198 |
 | adx_uptrend_32 | 118 | 26 | -2.1611 | -2.6491 | 118 |
-| adx_uptrend_8 | 254 | 59 | -2.4237 | -2.9104 | 254 |
+| adx_uptrend_8 | 256 | 61 | -2.3916 | -2.8784 | 256 |
 | aroon_uptrend_16 | 171 | 29 | -3.4005 | -3.8824 | 171 |
 | aroon_uptrend_32 | 125 | 16 | -2.9903 | -3.4741 | 125 |
-| aroon_uptrend_8 | 214 | 45 | -2.4808 | -2.9672 | 214 |
+| aroon_uptrend_8 | 216 | 47 | -2.4519 | -2.9384 | 216 |
 | atr_pullback_16 | 264 | 50 | -2.8413 | -3.3259 | 264 |
 | atr_pullback_32 | 243 | 53 | -2.7449 | -3.2300 | 243 |
 | atr_pullback_8 | 262 | 44 | -2.9808 | -3.4647 | 262 |
@@ -30,15 +30,15 @@ Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 | cci_trend_16 | 186 | 36 | -2.9986 | -3.4824 | 186 |
 | cci_trend_32 | 144 | 22 | -2.5585 | -3.0445 | 144 |
 | cci_trend_8 | 219 | 39 | -2.5666 | -3.0526 | 219 |
-| cmf_accumulation_16 | 152 | 34 | -2.1156 | -2.6038 | 152 |
+| cmf_accumulation_16 | 153 | 34 | -2.1087 | -2.5969 | 153 |
 | cmf_accumulation_32 | 84 | 16 | -2.9366 | -3.4207 | 84 |
-| cmf_accumulation_8 | 208 | 49 | -2.3239 | -2.8111 | 208 |
+| cmf_accumulation_8 | 209 | 50 | -2.3127 | -2.7999 | 209 |
 | donchian_breakout_16 | 118 | 20 | -2.7017 | -3.1870 | 118 |
 | donchian_breakout_32 | 85 | 12 | -3.4364 | -3.9181 | 85 |
 | donchian_breakout_8 | 149 | 26 | -2.7231 | -3.2083 | 149 |
 | efficiency_trend_16 | 97 | 13 | -2.9992 | -3.4830 | 97 |
 | efficiency_trend_32 | 32 | 3 | -3.7395 | -4.2196 | 32 |
-| efficiency_trend_8 | 185 | 40 | -2.3417 | -2.8288 | 185 |
+| efficiency_trend_8 | 186 | 40 | -2.3348 | -2.8219 | 186 |
 | ema_trend_16 | 152 | 26 | -2.6959 | -3.1812 | 152 |
 | ema_trend_32 | 107 | 14 | -3.5908 | -4.0717 | 107 |
 | ema_trend_8 | 188 | 44 | -2.4218 | -2.9085 | 188 |
@@ -48,9 +48,9 @@ Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 | low_vol_trend_16 | 221 | 52 | -2.6978 | -3.1831 | 221 |
 | low_vol_trend_32 | 187 | 42 | -2.1796 | -2.6675 | 187 |
 | low_vol_trend_8 | 229 | 55 | -2.3106 | -2.7979 | 229 |
-| macd_acceleration_16 | 169 | 28 | -2.8322 | -3.3168 | 169 |
-| macd_acceleration_32 | 169 | 28 | -2.8322 | -3.3168 | 169 |
-| macd_acceleration_8 | 169 | 28 | -2.8322 | -3.3168 | 169 |
+| macd_acceleration_16 | 170 | 29 | -2.7959 | -3.2807 | 170 |
+| macd_acceleration_32 | 170 | 29 | -2.7959 | -3.2807 | 170 |
+| macd_acceleration_8 | 170 | 29 | -2.7959 | -3.2807 | 170 |
 | macd_trend_16 | 178 | 32 | -2.4059 | -2.8926 | 178 |
 | macd_trend_32 | 178 | 32 | -2.4059 | -2.8926 | 178 |
 | macd_trend_8 | 178 | 32 | -2.4059 | -2.8926 | 178 |
@@ -61,17 +61,17 @@ Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 | momentum_32 | 154 | 36 | -2.1162 | -2.6044 | 154 |
 | momentum_8 | 178 | 41 | -2.4666 | -2.9530 | 178 |
 | obv_confirmation_16 | 214 | 46 | -2.6468 | -3.1324 | 214 |
-| obv_confirmation_32 | 186 | 43 | -2.4974 | -2.9837 | 186 |
+| obv_confirmation_32 | 188 | 44 | -2.4588 | -2.9453 | 188 |
 | obv_confirmation_8 | 235 | 51 | -2.4931 | -2.9794 | 235 |
 | roc_acceleration_16 | 201 | 46 | -2.7018 | -3.1871 | 201 |
-| roc_acceleration_32 | 177 | 35 | -2.3003 | -2.7876 | 177 |
-| roc_acceleration_8 | 234 | 46 | -2.5911 | -3.0770 | 234 |
+| roc_acceleration_32 | 178 | 36 | -2.2709 | -2.7584 | 178 |
+| roc_acceleration_8 | 236 | 48 | -2.5549 | -3.0409 | 236 |
 | rsi_rebound_16 | 218 | 47 | -2.9221 | -3.4062 | 218 |
 | rsi_rebound_32 | 166 | 33 | -3.0301 | -3.5137 | 166 |
 | rsi_rebound_8 | 234 | 43 | -3.1669 | -3.6499 | 234 |
-| rsi_trend_16 | 218 | 45 | -2.8057 | -3.2904 | 218 |
+| rsi_trend_16 | 219 | 46 | -2.7795 | -3.2644 | 219 |
 | rsi_trend_32 | 176 | 36 | -2.4121 | -2.8988 | 176 |
-| rsi_trend_8 | 233 | 48 | -2.3106 | -2.7978 | 233 |
+| rsi_trend_8 | 235 | 50 | -2.2714 | -2.7588 | 235 |
 | sma_trend_16 | 165 | 21 | -2.7307 | -3.2159 | 165 |
 | sma_trend_32 | 112 | 15 | -3.1448 | -3.6279 | 112 |
 | sma_trend_8 | 202 | 48 | -3.0291 | -3.5128 | 202 |
