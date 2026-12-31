@@ -2,7 +2,7 @@
 
 **PAPER ONLY; isolated shadow measurement, not the $210 portfolio.**
 
-Last observed closed candle: 1798738200; captured candles: 14015.
+Last observed closed candle: 1798738500; captured candles: 14016.
 Missed fills: 134; censored exits: 56.
 
 Base cost: **0.80% Kraken Tier-1 taker fee + 0.25% estimated slippage per side**; stress: 0.80% fee + 0.50% slippage per side.
@@ -17,10 +17,10 @@ Base cost: **0.80% Kraken Tier-1 taker fee + 0.25% estimated slippage per side**
 ## V4 gate diagnostics (from instrumentation onward; never reconstructed)
 | Gate | Qualified candidates | Below move threshold | Below volume threshold | Queued signals | Heldout closes | Heldout avg net | Max drawdown (unit-stake) |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| V4_TAKER_STRICT | 264 | 134826 | 102634 | 98 | 61 | -2.1247% | 73.246% |
-| COST_AWARE | 320 | 134735 | 101203 | 126 | 78 | -2.0807% | 80.780% |
-| BALANCED_TEST | 1342 | 132670 | 101203 | 596 | 345 | -2.0969% | 99.935% |
-| LOW_HURDLE_CONTROL | 5184 | 121682 | 99698 | 2319 | 1116 | -2.0452% | 100.000% |
+| V4_TAKER_STRICT | 264 | 134839 | 102646 | 98 | 61 | -2.1247% | 73.246% |
+| COST_AWARE | 320 | 134748 | 101215 | 126 | 78 | -2.0807% | 80.780% |
+| BALANCED_TEST | 1342 | 132683 | 101215 | 596 | 345 | -2.0969% | 99.935% |
+| LOW_HURDLE_CONTROL | 5184 | 121695 | 99710 | 2319 | 1116 | -2.0452% | 100.000% |
 
 ## Fixed-duration counterfactual research (30m versus 4h and 24h)
 Only exact same-signal pairs are eligible; heldout begins at the frozen +72h timestamp.
@@ -35,7 +35,7 @@ Gaps censor long holds. Figures below are not independent across correlated symb
 | COST_AWARE | 24h | 20 | 8 | -5.407% | -3.025% |
 | BALANCED_TEST | 4h | 220 | 56 | -1.802% | +0.016% |
 | BALANCED_TEST | 24h | 75 | 11 | -2.669% | -1.058% |
-| LOW_HURDLE_CONTROL | 4h | 598 | 94 | -1.935% | +0.144% |
+| LOW_HURDLE_CONTROL | 4h | 599 | 94 | -1.935% | +0.144% |
 | LOW_HURDLE_CONTROL | 24h | 145 | 12 | -3.591% | -1.398% |
 
 A gate only places a *research candidate*, entered on a later observed candle.
