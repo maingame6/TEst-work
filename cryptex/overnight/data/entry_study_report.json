@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-31T23:25:43.965478+00:00",
+  "generated_at": "2026-12-31T23:30:47.502949+00:00",
   "paper_only": true,
   "sample_status": "REVIEW_ONLY",
   "execution": "next observed completed candle only; six-bar exits",
   "first_candle_ts": 1793488500,
-  "last_candle_ts": 1798759200,
-  "observed_candles": 14085,
+  "last_candle_ts": 1798759500,
+  "observed_candles": 14086,
   "missed_fills": 134,
   "censored_exits": 56,
   "fees_slippage_per_side_pct": 1.05,
@@ -43,10 +43,10 @@
       "queued": 0,
       "threshold_move_pct": 2.322,
       "diagnostics_since_instrumentation": {
-        "bars": 13973,
-        "liquid_candidates": 136010,
-        "move_below_gate": 135592,
-        "volume_below_gate": 103220,
+        "bars": 13974,
+        "liquid_candidates": 136018,
+        "move_below_gate": 135600,
+        "volume_below_gate": 103227,
         "qualified": 264,
         "queued": 98
       },
@@ -72,10 +72,10 @@
       "queued": 0,
       "threshold_move_pct": 2.172,
       "diagnostics_since_instrumentation": {
-        "bars": 13973,
-        "liquid_candidates": 136010,
-        "move_below_gate": 135501,
-        "volume_below_gate": 101781,
+        "bars": 13974,
+        "liquid_candidates": 136018,
+        "move_below_gate": 135509,
+        "volume_below_gate": 101788,
         "qualified": 320,
         "queued": 126
       },
@@ -101,10 +101,10 @@
       "queued": 0,
       "threshold_move_pct": 1.2,
       "diagnostics_since_instrumentation": {
-        "bars": 13973,
-        "liquid_candidates": 136010,
-        "move_below_gate": 133436,
-        "volume_below_gate": 101781,
+        "bars": 13974,
+        "liquid_candidates": 136018,
+        "move_below_gate": 133444,
+        "volume_below_gate": 101788,
         "qualified": 1342,
         "queued": 596
       },
@@ -130,10 +130,10 @@
       "queued": 0,
       "threshold_move_pct": 0.5,
       "diagnostics_since_instrumentation": {
-        "bars": 13973,
-        "liquid_candidates": 136010,
-        "move_below_gate": 122386,
-        "volume_below_gate": 100271,
+        "bars": 13974,
+        "liquid_candidates": 136018,
+        "move_below_gate": 122394,
+        "volume_below_gate": 100278,
         "qualified": 5210,
         "queued": 2335
       },
@@ -239,8 +239,8 @@
       "LOW_HURDLE_CONTROL": {
         "48": {
           "duration_hours": 4.0,
-          "paired_observations": 594,
-          "heldout_pairs": 594,
+          "paired_observations": 595,
+          "heldout_pairs": 595,
           "heldout_nonoverlap_pairs": 94,
           "heldout_distinct_utc_days": 24,
           "mean_heldout_net_pct": -1.93613,
