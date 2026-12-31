@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-31T15:26:02.082435+00:00",
+  "checked_at": "2026-12-31T16:31:02.829602+00:00",
   "scouts": [
     {
       "source": "CRYPTODESK",
@@ -42,7 +42,7 @@
       "purpose": "public indexed crypto headlines",
       "status": "UNAVAILABLE",
       "items": 0,
-      "error": "TimeoutError:The read operation timed out"
+      "error": "HTTPError:HTTP Error 429: Too Many Requests"
     },
     {
       "source": "PUBLIC_FORUM",
@@ -53,6 +53,39 @@
     }
   ],
   "articles": [
+    {
+      "id": "8304d0b5b8ef505c",
+      "source": "CRYPTODESK",
+      "title": "'NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran strikes",
+      "url": "https://www.coindesk.com/markets/2026/12/31/nye-day-massacre-bond-market-melts-down-hitting-bitcoin-as-trump-approves-copper-tariffs-mulls-iran-strikes",
+      "published_at": "2026-12-31T16:02:46+00:00",
+      "first_observed_at": "2026-12-31T16:31:02.829602+00:00",
+      "sentiment": "NEUTRAL",
+      "score": 0,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
+    {
+      "id": "f81a3ece1ef9e2ce",
+      "source": "CRYPTODESK",
+      "title": "Crypto for Advisors: Crypto is about to get boring, and that's a good thing",
+      "url": "https://www.coindesk.com/coindesk-indices/2026/12/31/crypto-for-advisors-crypto-is-about-to-get-boring-and-that-s-a-good-thing",
+      "published_at": "2026-12-31T16:02:11+00:00",
+      "first_observed_at": "2026-12-31T16:31:02.829602+00:00",
+      "sentiment": "NEUTRAL",
+      "score": 0,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
+    {
+      "id": "8c2043b7a16fae0b",
+      "source": "THE_BLOCK",
+      "title": "Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-29-initia-sunsets-blockchain-losing-6-8-million-string-exploits-migrates-token-ethereum-457994",
+      "published_at": "2026-12-29T16:17:58+00:00",
+      "first_observed_at": "2026-12-31T16:31:02.829602+00:00",
+      "sentiment": "NEUTRAL",
+      "score": 0,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
     {
       "id": "8ec83cc3788e1918",
       "source": "CRYPTODESK",
@@ -2768,39 +2801,6 @@
       "first_observed_at": "2026-12-29T19:30:42.712254+00:00",
       "sentiment": "NEUTRAL",
       "score": 0,
-      "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "76f0f8b0e71e0fa3",
-      "source": "SEARCH_RADAR",
-      "title": "Glassnode: Bitcoin Tests $51K Ceiling as ETF Inflows Return - Bitbo",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBmSjg4dTY1ZUVLbjh3ME9zOEtUSnp4UGVGLUdXWlRKeVFnemliVENiSUpuc1VPWXRWbXRBLXA3TmhZRExqc0ZWQnRLcWVrVjlZNXltblpoWEJfUzhKcFFaSlR1a19vb0tO?oc=5",
-      "published_at": "2026-12-29T18:10:00+00:00",
-      "first_observed_at": "2026-12-29T19:30:42.712254+00:00",
-      "sentiment": "NEUTRAL",
-      "score": 0,
-      "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "ed006c62d1633c8a",
-      "source": "SEARCH_RADAR",
-      "title": "Current price of Bitcoin for December 29, 2026 - Fortune",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBmVFRscm5LYzBnYllIU2FzaUIyN1ByUWlod25sVDFnSEUxNXRsZDg2Uk5rNmxORTdCSG4xT2VJNGk4UHlaaGVTZFBhZWVKY1JxVWJPZEJSTFh4SEE1cEtBcFM1SzFsV2M?oc=5",
-      "published_at": "2026-12-29T14:00:00+00:00",
-      "first_observed_at": "2026-12-29T19:30:42.712254+00:00",
-      "sentiment": "NEUTRAL",
-      "score": 0,
-      "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "628ae919749a5329",
-      "source": "COINTELEGRAPH",
-      "title": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
-      "url": "https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published_at": "2026-12-29T17:41:49+00:00",
-      "first_observed_at": "2026-12-29T18:27:18.207934+00:00",
-      "sentiment": "NEGATIVE",
-      "score": -1,
       "classifier": "transparent keyword baseline; uncalibrated"
     }
   ],
