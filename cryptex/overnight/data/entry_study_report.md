@@ -2,7 +2,7 @@
 
 **PAPER ONLY; isolated shadow measurement, not the $210 portfolio.**
 
-Last observed closed candle: 1798722300; captured candles: 13962.
+Last observed closed candle: 1798722600; captured candles: 13963.
 Missed fills: 134; censored exits: 56.
 
 Base cost: **0.80% Kraken Tier-1 taker fee + 0.25% estimated slippage per side**; stress: 0.80% fee + 0.50% slippage per side.
@@ -11,16 +11,16 @@ Base cost: **0.80% Kraken Tier-1 taker fee + 0.25% estimated slippage per side**
 |---|---:|---:|---:|---:|---:|---:|---:|
 | V4_TAKER_STRICT | 2.322% | 61 | 4 | -2.1247% | -2.6128% | 21 | 0 |
 | COST_AWARE | 2.172% | 78 | 5 | -2.0807% | -2.5691% | 28 | 0 |
-| BALANCED_TEST | 1.200% | 344 | 16 | -2.0981% | -2.5865% | 131 | 1 |
-| LOW_HURDLE_CONTROL | 0.500% | 1117 | 27 | -2.0442% | -2.5327% | 496 | 2 |
+| BALANCED_TEST | 1.200% | 345 | 16 | -2.0969% | -2.5852% | 132 | 0 |
+| LOW_HURDLE_CONTROL | 0.500% | 1116 | 27 | -2.0446% | -2.5331% | 496 | 0 |
 
 ## V4 gate diagnostics (from instrumentation onward; never reconstructed)
 | Gate | Qualified candidates | Below move threshold | Below volume threshold | Queued signals | Heldout closes | Heldout avg net | Max drawdown (unit-stake) |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| V4_TAKER_STRICT | 264 | 134162 | 102163 | 98 | 61 | -2.1247% | 73.246% |
-| COST_AWARE | 320 | 134071 | 100740 | 126 | 78 | -2.0807% | 80.780% |
-| BALANCED_TEST | 1342 | 132006 | 100740 | 596 | 344 | -2.0981% | 99.934% |
-| LOW_HURDLE_CONTROL | 5180 | 121028 | 99243 | 2316 | 1117 | -2.0442% | 100.000% |
+| V4_TAKER_STRICT | 264 | 134172 | 102170 | 98 | 61 | -2.1247% | 73.246% |
+| COST_AWARE | 320 | 134081 | 100747 | 126 | 78 | -2.0807% | 80.780% |
+| BALANCED_TEST | 1342 | 132016 | 100747 | 596 | 345 | -2.0969% | 99.935% |
+| LOW_HURDLE_CONTROL | 5180 | 121038 | 99250 | 2316 | 1116 | -2.0446% | 100.000% |
 
 ## Fixed-duration counterfactual research (30m versus 4h and 24h)
 Only exact same-signal pairs are eligible; heldout begins at the frozen +72h timestamp.
@@ -35,7 +35,7 @@ Gaps censor long holds. Figures below are not independent across correlated symb
 | COST_AWARE | 24h | 19 | 7 | -6.222% | -3.934% |
 | BALANCED_TEST | 4h | 219 | 55 | -1.713% | +0.107% |
 | BALANCED_TEST | 24h | 74 | 11 | -2.669% | -1.058% |
-| LOW_HURDLE_CONTROL | 4h | 594 | 94 | -1.911% | +0.157% |
+| LOW_HURDLE_CONTROL | 4h | 592 | 94 | -1.938% | +0.134% |
 | LOW_HURDLE_CONTROL | 24h | 142 | 12 | -3.591% | -1.398% |
 
 A gate only places a *research candidate*, entered on a later observed candle.
