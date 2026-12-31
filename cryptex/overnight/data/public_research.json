@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-31T06:00:58.496503+00:00",
+  "checked_at": "2026-12-31T07:05:41.731301+00:00",
   "scouts": [
     {
       "source": "CRYPTODESK",
@@ -28,8 +28,9 @@
     {
       "source": "FED_MACRO",
       "purpose": "official monetary policy",
-      "status": "OK",
-      "items": 15
+      "status": "UNAVAILABLE",
+      "items": 0,
+      "error": "HTTPError:HTTP Error 406: Not Acceptable"
     },
     {
       "source": "SEC_REGULATORY",
@@ -52,6 +53,39 @@
     }
   ],
   "articles": [
+    {
+      "id": "e859bdae3271bad9",
+      "source": "THE_BLOCK",
+      "title": "South Korea to ease restrictions to promote blockchain adoption among financial institutions",
+      "url": "https://www.theblock.co/news/regulation/2026-12-29-south-korea-ease-regulations-promote-blockchain-457955",
+      "published_at": "2026-12-29T08:12:31+00:00",
+      "first_observed_at": "2026-12-31T07:05:41.731301+00:00",
+      "sentiment": "POSITIVE",
+      "score": 1,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
+    {
+      "id": "95eb026bc1ea5f51",
+      "source": "SEARCH_RADAR",
+      "title": "Bitcoin reclaims $51,000 as cryptocurrency market stages year-end rebound - Anadolu Ajansı",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbndlX0xFUklQZTlSVnM2dERXd2lPbGRjVDRMWVMycjZsTFp4WjRxLXY3VTUwTHF0cnR5Y3BVMnBBOGVRU21CcVFqOUhzVFpwbDJrcGgyZm1BRlVFUHVlWWJTdV9yWkVDVkRpdjB5ODRiMnBmRzdnWU1rN2w4bUtSd2dSMUVvUk1ZQ2FXYnJYdjYxZkQzcnplYU1LN3c5Q19tR0ZlVUtrd1JBaUJZZFU0M1IxQQ?oc=5",
+      "published_at": "2026-12-31T06:27:52+00:00",
+      "first_observed_at": "2026-12-31T07:05:41.731301+00:00",
+      "sentiment": "NEUTRAL",
+      "score": 0,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
+    {
+      "id": "b5186d708f9b578f",
+      "source": "SEARCH_RADAR",
+      "title": "Bitcoin Jumps 7% as Ether Keeps Pace in Year-End Rally - The Defiant",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZzJ3b2hiTF84ZmlFbDFvanNIRVlhR2FXLWJubUZoTHhBeVRzcW1neVI0d2QtUlVDa1dhb1J0SC16WDlVeUx0WnliLTYzbnJzY1l2Nk5rcXpBRDJfbkRNUUNDb0xVS2h0ZVNLbkg4TGFxOTI1eEZCckhuaGU4amlncm05RGhjekZ3OHBQenRJRmtqQQ?oc=5",
+      "published_at": "2026-12-31T05:11:15+00:00",
+      "first_observed_at": "2026-12-31T07:05:41.731301+00:00",
+      "sentiment": "POSITIVE",
+      "score": 1,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
     {
       "id": "3ed0974dadfefd8e",
       "source": "COINTELEGRAPH",
@@ -2768,45 +2802,12 @@
       "sentiment": "NEUTRAL",
       "score": 0,
       "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "182a47808a3d9a66",
-      "source": "SEARCH_RADAR",
-      "title": "LBank Review: Is It Safe & Legit to Buy Bitcoin and Crypto in 2026? - Decrypt",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNb2xtOER2S2xvSFoteF9RY2JJMHhFNUxJMTVnQkhQeHZjZkJaa3NZY0VuWWphRU9PTDlGamZ5NTlScGlMZ1V1NWxaalphUGRIelYyZjdyczlJNTlXMmxpVzB1R0JLcG5DdEpKaFluR003T3BwY3k2UXV4RW9iU21IODRNMXhwbGpTV1dlMmI5VmdheEk?oc=5",
-      "published_at": "2026-12-29T08:49:46+00:00",
-      "first_observed_at": "2026-12-29T11:15:50.085404+00:00",
-      "sentiment": "NEUTRAL",
-      "score": 0,
-      "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "0eaafa7429ace20d",
-      "source": "SEARCH_RADAR",
-      "title": "Bitcoin’s 2026 Price Prediction Misses — Here’s How Its Biggest Bulls Got It Wrong - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQcHg1emJGTDlkTzczUWRRUHpaWUpTQTN2SnJGN2lVR3dhOERVLVBHS3BBRHZraWdKTW1hUkhIamIxYWM3WTlacGJvZHZ3MWF0VUlydnQ1TW5RZzlNSHVKRGltSGppVFZ1by1lOEVOTUFhMTRFMTNmUWxLZEJILTZuc183ZHk2NkozVHQtUG9ZVlAzN25ZQm9FTGpxVGMtN1l4N2k3RW9SaV9oVE9ZYUJFS1lELXg5SGpmN2E4Skl1QjZBUHk1bk5MLVQ5TERBNjRIN0s5Y0I2eDE?oc=5",
-      "published_at": "2026-12-29T10:16:50+00:00",
-      "first_observed_at": "2026-12-29T11:15:50.085404+00:00",
-      "sentiment": "NEUTRAL",
-      "score": 0,
-      "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "57eecbbd7147db12",
-      "source": "THE_BLOCK",
-      "title": "Artemis shuts down crypto business following acquisition by Token Terminal",
-      "url": "https://www.theblock.co/news/business/2026-12-29-artemis-shuts-down-crypto-business-457964",
-      "published_at": "2026-12-29T09:17:57+00:00",
-      "first_observed_at": "2026-12-29T10:15:44.949788+00:00",
-      "sentiment": "NEUTRAL",
-      "score": 0,
-      "classifier": "transparent keyword baseline; uncalibrated"
     }
   ],
   "paper_only": true,
   "access": "public sources only; legal disclosures only",
   "policy": "News is research-only; no news-triggered real-money or paper trades",
   "classifier": "transparent untrained keyword baseline, NOT an AI model",
-  "sources_up": 7,
+  "sources_up": 6,
   "sources_total": 8
 }
