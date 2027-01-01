@@ -2,7 +2,7 @@
 
 **PAPER ONLY; isolated shadow measurement, not the $210 portfolio.**
 
-Last observed closed candle: 1798838400; captured candles: 14349.
+Last observed closed candle: 1798838700; captured candles: 14350.
 Missed fills: 134; censored exits: 56.
 
 Base cost: **0.80% Kraken Tier-1 taker fee + 0.25% estimated slippage per side**; stress: 0.80% fee + 0.50% slippage per side.
@@ -17,10 +17,10 @@ Base cost: **0.80% Kraken Tier-1 taker fee + 0.25% estimated slippage per side**
 ## V4 gate diagnostics (from instrumentation onward; never reconstructed)
 | Gate | Qualified candidates | Below move threshold | Below volume threshold | Queued signals | Heldout closes | Heldout avg net | Max drawdown (unit-stake) |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| V4_TAKER_STRICT | 264 | 137622 | 104782 | 98 | 60 | -2.1485% | 73.059% |
-| COST_AWARE | 320 | 137531 | 103326 | 126 | 76 | -2.0991% | 80.237% |
-| BALANCED_TEST | 1347 | 135455 | 103326 | 600 | 338 | -2.0967% | 99.924% |
-| LOW_HURDLE_CONTROL | 5251 | 124314 | 101788 | 2360 | 1126 | -2.0495% | 100.000% |
+| V4_TAKER_STRICT | 264 | 137635 | 104791 | 98 | 60 | -2.1485% | 73.059% |
+| COST_AWARE | 320 | 137544 | 103335 | 126 | 76 | -2.0991% | 80.237% |
+| BALANCED_TEST | 1347 | 135468 | 103335 | 600 | 338 | -2.0967% | 99.924% |
+| LOW_HURDLE_CONTROL | 5251 | 124327 | 101797 | 2360 | 1126 | -2.0495% | 100.000% |
 
 ## Fixed-duration counterfactual research (30m versus 4h and 24h)
 Only exact same-signal pairs are eligible; heldout begins at the frozen +72h timestamp.
@@ -36,7 +36,7 @@ Gaps censor long holds. Figures below are not independent across correlated symb
 | BALANCED_TEST | 4h | 216 | 55 | -1.820% | +0.025% |
 | BALANCED_TEST | 24h | 82 | 12 | -3.233% | -1.705% |
 | LOW_HURDLE_CONTROL | 4h | 605 | 95 | -1.934% | +0.135% |
-| LOW_HURDLE_CONTROL | 24h | 161 | 14 | -2.953% | -0.830% |
+| LOW_HURDLE_CONTROL | 24h | 162 | 14 | -2.953% | -0.830% |
 
 A gate only places a *research candidate*, entered on a later observed candle.
 No trade or price is backfilled. No automatic rollout to real or $210 paper strategies.
