@@ -4,7 +4,7 @@
   "real_orders": false,
   "independent_of_210_paper_wallets": true,
   "writer_access": false,
-  "generated_at": "2027-01-01T10:11:19.340973+00:00",
+  "generated_at": "2027-01-01T11:11:12.769519+00:00",
   "config_hash": "43936e93e138e0b1db1c2c09da43d7aa28bf38f33625589802fbccb6a9a65f5e",
   "family_count": 28,
   "candidate_count": 84,
@@ -23,29 +23,29 @@
     "XLM"
   ],
   "latest_observed_hour_ts_by_symbol": {
-    "BTC": 1798794000,
-    "ETH": 1798794000,
-    "SOL": 1798794000,
-    "XRP": 1798794000,
-    "ADA": 1798794000,
-    "DOGE": 1798794000,
-    "LTC": 1798794000,
-    "LINK": 1798794000,
-    "BCH": 1798794000,
-    "DOT": 1798794000,
-    "AVAX": 1798794000,
-    "XLM": 1798794000
+    "BTC": 1798797600,
+    "ETH": 1798797600,
+    "SOL": 1798797600,
+    "XRP": 1798797600,
+    "ADA": 1798797600,
+    "DOGE": 1798797600,
+    "LTC": 1798797600,
+    "LINK": 1798797600,
+    "BCH": 1798797600,
+    "DOT": 1798797600,
+    "AVAX": 1798797600,
+    "XLM": 1798797600
   },
   "indicator_count": 47,
-  "observed_symbol_hours": 11340,
+  "observed_symbol_hours": 11352,
   "missing_symbol_hours": 5820,
-  "observation_coverage_pct": 66.0839,
-  "closed_hypotheses": 15340,
+  "observation_coverage_pct": 66.1076,
+  "closed_hypotheses": 15364,
   "censored_hypotheses": 16164,
-  "open_hypotheses": 465,
-  "queued_hypotheses": 79,
-  "signals": 32048,
-  "days_observed": 59.525,
+  "open_hypotheses": 520,
+  "queued_hypotheses": 45,
+  "signals": 32093,
+  "days_observed": 59.566,
   "heldout_starts_at": "2026-11-10T00:00:00+00:00",
   "review_minimum_closes_per_candidate": 60,
   "review_minimum_days": 30,
@@ -69,39 +69,39 @@
       "eligible_to_promote": false
     },
     "sma_trend_16": {
-      "closed": 177,
-      "holdout_closed": 177,
+      "closed": 178,
+      "holdout_closed": 178,
       "wins_after_cost": 24,
-      "mean_after_cost_pct": -2.71962,
-      "mean_stress_pct": -3.20482,
-      "mean_heldout_pct": -2.71962,
+      "mean_after_cost_pct": -2.71439,
+      "mean_stress_pct": -3.19961,
+      "mean_heldout_pct": -2.71439,
       "eligible_to_promote": false
     },
     "sma_trend_32": {
-      "closed": 118,
-      "holdout_closed": 118,
+      "closed": 119,
+      "holdout_closed": 119,
       "wins_after_cost": 15,
-      "mean_after_cost_pct": -3.2824,
-      "mean_stress_pct": -3.76479,
-      "mean_heldout_pct": -3.2824,
+      "mean_after_cost_pct": -3.27796,
+      "mean_stress_pct": -3.76037,
+      "mean_heldout_pct": -3.27796,
       "eligible_to_promote": false
     },
     "ema_trend_8": {
-      "closed": 203,
-      "holdout_closed": 203,
+      "closed": 204,
+      "holdout_closed": 204,
       "wins_after_cost": 50,
-      "mean_after_cost_pct": -2.32625,
-      "mean_stress_pct": -2.81341,
-      "mean_heldout_pct": -2.32625,
+      "mean_after_cost_pct": -2.33663,
+      "mean_stress_pct": -2.82373,
+      "mean_heldout_pct": -2.33663,
       "eligible_to_promote": false
     },
     "ema_trend_16": {
-      "closed": 164,
-      "holdout_closed": 164,
+      "closed": 165,
+      "holdout_closed": 165,
       "wins_after_cost": 28,
-      "mean_after_cost_pct": -2.71584,
-      "mean_stress_pct": -3.20105,
-      "mean_heldout_pct": -2.71584,
+      "mean_after_cost_pct": -2.71678,
+      "mean_stress_pct": -3.20198,
+      "mean_heldout_pct": -2.71678,
       "eligible_to_promote": false
     },
     "ema_trend_32": {
@@ -123,21 +123,21 @@
       "eligible_to_promote": false
     },
     "momentum_16": {
-      "closed": 178,
-      "holdout_closed": 178,
+      "closed": 179,
+      "holdout_closed": 179,
       "wins_after_cost": 43,
-      "mean_after_cost_pct": -2.79885,
-      "mean_stress_pct": -3.28365,
-      "mean_heldout_pct": -2.79885,
+      "mean_after_cost_pct": -2.79985,
+      "mean_stress_pct": -3.28464,
+      "mean_heldout_pct": -2.79985,
       "eligible_to_promote": false
     },
     "momentum_32": {
-      "closed": 166,
-      "holdout_closed": 166,
+      "closed": 168,
+      "holdout_closed": 168,
       "wins_after_cost": 38,
-      "mean_after_cost_pct": -2.23107,
-      "mean_stress_pct": -2.7187,
-      "mean_heldout_pct": -2.23107,
+      "mean_after_cost_pct": -2.23286,
+      "mean_stress_pct": -2.72049,
+      "mean_heldout_pct": -2.23286,
       "eligible_to_promote": false
     },
     "vol_target_momentum_8": {
@@ -150,12 +150,12 @@
       "eligible_to_promote": false
     },
     "vol_target_momentum_16": {
-      "closed": 203,
-      "holdout_closed": 203,
+      "closed": 206,
+      "holdout_closed": 206,
       "wins_after_cost": 49,
-      "mean_after_cost_pct": -2.55564,
-      "mean_stress_pct": -3.04165,
-      "mean_heldout_pct": -2.55564,
+      "mean_after_cost_pct": -2.57105,
+      "mean_stress_pct": -3.05698,
+      "mean_heldout_pct": -2.57105,
       "eligible_to_promote": false
     },
     "vol_target_momentum_32": {
@@ -195,21 +195,21 @@
       "eligible_to_promote": false
     },
     "rsi_trend_8": {
-      "closed": 250,
-      "holdout_closed": 250,
+      "closed": 251,
+      "holdout_closed": 251,
       "wins_after_cost": 57,
-      "mean_after_cost_pct": -2.23045,
-      "mean_stress_pct": -2.71808,
-      "mean_heldout_pct": -2.23045,
+      "mean_after_cost_pct": -2.22905,
+      "mean_stress_pct": -2.7167,
+      "mean_heldout_pct": -2.22905,
       "eligible_to_promote": false
     },
     "rsi_trend_16": {
-      "closed": 238,
-      "holdout_closed": 238,
+      "closed": 239,
+      "holdout_closed": 239,
       "wins_after_cost": 51,
-      "mean_after_cost_pct": -2.72461,
-      "mean_stress_pct": -3.20978,
-      "mean_heldout_pct": -2.72461,
+      "mean_after_cost_pct": -2.72474,
+      "mean_stress_pct": -3.2099,
+      "mean_heldout_pct": -2.72474,
       "eligible_to_promote": false
     },
     "rsi_trend_32": {
@@ -330,30 +330,30 @@
       "eligible_to_promote": false
     },
     "macd_trend_8": {
-      "closed": 194,
-      "holdout_closed": 194,
+      "closed": 195,
+      "holdout_closed": 195,
       "wins_after_cost": 39,
-      "mean_after_cost_pct": -2.31618,
-      "mean_stress_pct": -2.80338,
-      "mean_heldout_pct": -2.31618,
+      "mean_after_cost_pct": -2.32794,
+      "mean_stress_pct": -2.81509,
+      "mean_heldout_pct": -2.32794,
       "eligible_to_promote": false
     },
     "macd_trend_16": {
-      "closed": 194,
-      "holdout_closed": 194,
+      "closed": 195,
+      "holdout_closed": 195,
       "wins_after_cost": 39,
-      "mean_after_cost_pct": -2.31618,
-      "mean_stress_pct": -2.80338,
-      "mean_heldout_pct": -2.31618,
+      "mean_after_cost_pct": -2.32794,
+      "mean_stress_pct": -2.81509,
+      "mean_heldout_pct": -2.32794,
       "eligible_to_promote": false
     },
     "macd_trend_32": {
-      "closed": 194,
-      "holdout_closed": 194,
+      "closed": 195,
+      "holdout_closed": 195,
       "wins_after_cost": 39,
-      "mean_after_cost_pct": -2.31618,
-      "mean_stress_pct": -2.80338,
-      "mean_heldout_pct": -2.31618,
+      "mean_after_cost_pct": -2.32794,
+      "mean_stress_pct": -2.81509,
+      "mean_heldout_pct": -2.32794,
       "eligible_to_promote": false
     },
     "macd_acceleration_8": {
@@ -492,12 +492,12 @@
       "eligible_to_promote": false
     },
     "obv_confirmation_8": {
-      "closed": 254,
-      "holdout_closed": 254,
+      "closed": 255,
+      "holdout_closed": 255,
       "wins_after_cost": 61,
-      "mean_after_cost_pct": -2.39407,
-      "mean_stress_pct": -2.88088,
-      "mean_heldout_pct": -2.39407,
+      "mean_after_cost_pct": -2.4021,
+      "mean_stress_pct": -2.88888,
+      "mean_heldout_pct": -2.4021,
       "eligible_to_promote": false
     },
     "obv_confirmation_16": {
@@ -510,12 +510,12 @@
       "eligible_to_promote": false
     },
     "obv_confirmation_32": {
-      "closed": 200,
-      "holdout_closed": 200,
+      "closed": 201,
+      "holdout_closed": 201,
       "wins_after_cost": 46,
-      "mean_after_cost_pct": -2.53207,
-      "mean_stress_pct": -3.0182,
-      "mean_heldout_pct": -2.53207,
+      "mean_after_cost_pct": -2.54376,
+      "mean_stress_pct": -3.02983,
+      "mean_heldout_pct": -2.54376,
       "eligible_to_promote": false
     },
     "volume_breakout_8": {
@@ -582,12 +582,12 @@
       "eligible_to_promote": false
     },
     "adx_uptrend_16": {
-      "closed": 218,
-      "holdout_closed": 218,
+      "closed": 219,
+      "holdout_closed": 219,
       "wins_after_cost": 56,
-      "mean_after_cost_pct": -2.67188,
-      "mean_stress_pct": -3.15732,
-      "mean_heldout_pct": -2.67188,
+      "mean_after_cost_pct": -2.6754,
+      "mean_stress_pct": -3.16081,
+      "mean_heldout_pct": -2.6754,
       "eligible_to_promote": false
     },
     "adx_uptrend_32": {
@@ -726,12 +726,12 @@
       "eligible_to_promote": false
     },
     "cmf_accumulation_32": {
-      "closed": 94,
-      "holdout_closed": 94,
+      "closed": 95,
+      "holdout_closed": 95,
       "wins_after_cost": 20,
-      "mean_after_cost_pct": -2.79516,
-      "mean_stress_pct": -3.27998,
-      "mean_heldout_pct": -2.79516,
+      "mean_after_cost_pct": -2.78554,
+      "mean_stress_pct": -3.27041,
+      "mean_heldout_pct": -2.78554,
       "eligible_to_promote": false
     },
     "mfi_recovery_8": {
@@ -780,12 +780,12 @@
       "eligible_to_promote": false
     },
     "roc_acceleration_32": {
-      "closed": 195,
-      "holdout_closed": 195,
+      "closed": 197,
+      "holdout_closed": 197,
       "wins_after_cost": 42,
-      "mean_after_cost_pct": -2.24847,
-      "mean_stress_pct": -2.73601,
-      "mean_heldout_pct": -2.24847,
+      "mean_after_cost_pct": -2.25709,
+      "mean_stress_pct": -2.74459,
+      "mean_heldout_pct": -2.25709,
       "eligible_to_promote": false
     },
     "low_vol_trend_8": {
@@ -798,21 +798,21 @@
       "eligible_to_promote": false
     },
     "low_vol_trend_16": {
-      "closed": 240,
-      "holdout_closed": 240,
+      "closed": 242,
+      "holdout_closed": 242,
       "wins_after_cost": 58,
-      "mean_after_cost_pct": -2.64649,
-      "mean_stress_pct": -3.13205,
-      "mean_heldout_pct": -2.64649,
+      "mean_after_cost_pct": -2.65022,
+      "mean_stress_pct": -3.13576,
+      "mean_heldout_pct": -2.65022,
       "eligible_to_promote": false
     },
     "low_vol_trend_32": {
-      "closed": 203,
-      "holdout_closed": 203,
+      "closed": 204,
+      "holdout_closed": 204,
       "wins_after_cost": 47,
-      "mean_after_cost_pct": -2.22853,
-      "mean_stress_pct": -2.71617,
-      "mean_heldout_pct": -2.22853,
+      "mean_after_cost_pct": -2.24153,
+      "mean_stress_pct": -2.72911,
+      "mean_heldout_pct": -2.24153,
       "eligible_to_promote": false
     }
   },
@@ -832,7 +832,7 @@
   ],
   "failed_symbols": {},
   "source": "Kraken public OHLC 60; no private APIs",
-  "archived_hourly_records": 11328,
-  "archive_hash_chain_head": "269f4da040d1b7e686fbedfdc67c60482a4328c09ecd065b5d92460327a6d75d",
+  "archived_hourly_records": 11340,
+  "archive_hash_chain_head": "6824491e16a4de9cc367aab09790a24f5ebbd9814e448cb37a3342d323c68f5d",
   "archive_begins_after_first_initial_run": true
 }
