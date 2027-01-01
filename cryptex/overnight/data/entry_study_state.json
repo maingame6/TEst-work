@@ -1,10 +1,23 @@
 {
   "schema": 2,
   "mode": "PAPER_ONLY",
-  "last_ts": 1798784700,
+  "last_ts": 1798785000,
   "first_ts": 1793488500,
-  "observed_candles": 14170,
-  "signals": [],
+  "observed_candles": 14171,
+  "signals": [
+    {
+      "gate": "BALANCED_TEST",
+      "symbol": "NEAR",
+      "signal_ts": 1798785000,
+      "observed_move": 0.01794441
+    },
+    {
+      "gate": "LOW_HURDLE_CONTROL",
+      "symbol": "LINK",
+      "signal_ts": 1798785000,
+      "observed_move": 0.00626974
+    }
+  ],
   "open": [
     {
       "gate": "LOW_HURDLE_CONTROL",
@@ -20821,36 +20834,36 @@
   "censored_exits": 56,
   "diagnostics": {
     "V4_TAKER_STRICT": {
-      "bars": 14058,
-      "liquid_candidates": 136652,
-      "move_below_gate": 136234,
-      "volume_below_gate": 103725,
+      "bars": 14059,
+      "liquid_candidates": 136660,
+      "move_below_gate": 136242,
+      "volume_below_gate": 103729,
       "qualified": 264,
       "queued": 98
     },
     "COST_AWARE": {
-      "bars": 14058,
-      "liquid_candidates": 136652,
-      "move_below_gate": 136143,
-      "volume_below_gate": 102280,
+      "bars": 14059,
+      "liquid_candidates": 136660,
+      "move_below_gate": 136151,
+      "volume_below_gate": 102284,
       "qualified": 320,
       "queued": 126
     },
     "BALANCED_TEST": {
-      "bars": 14058,
-      "liquid_candidates": 136652,
-      "move_below_gate": 134078,
-      "volume_below_gate": 102280,
-      "qualified": 1342,
-      "queued": 596
+      "bars": 14059,
+      "liquid_candidates": 136660,
+      "move_below_gate": 134085,
+      "volume_below_gate": 102284,
+      "qualified": 1343,
+      "queued": 597
     },
     "LOW_HURDLE_CONTROL": {
-      "bars": 14058,
-      "liquid_candidates": 136652,
-      "move_below_gate": 123018,
-      "volume_below_gate": 100763,
-      "qualified": 5214,
-      "queued": 2338
+      "bars": 14059,
+      "liquid_candidates": 136660,
+      "move_below_gate": 123023,
+      "volume_below_gate": 100767,
+      "qualified": 5216,
+      "queued": 2339
     }
   },
   "horizon_open": [
