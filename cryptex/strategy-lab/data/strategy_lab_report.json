@@ -4,7 +4,7 @@
   "real_orders": false,
   "independent_of_210_paper_wallets": true,
   "writer_access": false,
-  "generated_at": "2027-01-01T15:11:18.378781+00:00",
+  "generated_at": "2027-01-01T16:11:18.431301+00:00",
   "config_hash": "43936e93e138e0b1db1c2c09da43d7aa28bf38f33625589802fbccb6a9a65f5e",
   "family_count": 28,
   "candidate_count": 84,
@@ -23,29 +23,29 @@
     "XLM"
   ],
   "latest_observed_hour_ts_by_symbol": {
-    "BTC": 1798812000,
-    "ETH": 1798812000,
-    "SOL": 1798812000,
-    "XRP": 1798812000,
-    "ADA": 1798812000,
-    "DOGE": 1798812000,
-    "LTC": 1798812000,
-    "LINK": 1798812000,
-    "BCH": 1798812000,
-    "DOT": 1798812000,
-    "AVAX": 1798812000,
-    "XLM": 1798812000
+    "BTC": 1798815600,
+    "ETH": 1798815600,
+    "SOL": 1798815600,
+    "XRP": 1798815600,
+    "ADA": 1798815600,
+    "DOGE": 1798815600,
+    "LTC": 1798815600,
+    "LINK": 1798815600,
+    "BCH": 1798815600,
+    "DOT": 1798815600,
+    "AVAX": 1798815600,
+    "XLM": 1798815600
   },
   "indicator_count": 47,
-  "observed_symbol_hours": 11400,
+  "observed_symbol_hours": 11412,
   "missing_symbol_hours": 5820,
-  "observation_coverage_pct": 66.2021,
-  "closed_hypotheses": 15466,
+  "observation_coverage_pct": 66.2256,
+  "closed_hypotheses": 15472,
   "censored_hypotheses": 16164,
-  "open_hypotheses": 553,
-  "queued_hypotheses": 4,
-  "signals": 32187,
-  "days_observed": 59.733,
+  "open_hypotheses": 551,
+  "queued_hypotheses": 15,
+  "signals": 32202,
+  "days_observed": 59.775,
   "heldout_starts_at": "2026-11-10T00:00:00+00:00",
   "review_minimum_closes_per_candidate": 60,
   "review_minimum_days": 30,
@@ -78,12 +78,12 @@
       "eligible_to_promote": false
     },
     "sma_trend_32": {
-      "closed": 120,
-      "holdout_closed": 120,
+      "closed": 122,
+      "holdout_closed": 122,
       "wins_after_cost": 15,
-      "mean_after_cost_pct": -3.2957,
-      "mean_stress_pct": -3.77802,
-      "mean_heldout_pct": -3.2957,
+      "mean_after_cost_pct": -3.28901,
+      "mean_stress_pct": -3.77136,
+      "mean_heldout_pct": -3.28901,
       "eligible_to_promote": false
     },
     "ema_trend_8": {
@@ -105,12 +105,12 @@
       "eligible_to_promote": false
     },
     "ema_trend_32": {
-      "closed": 117,
-      "holdout_closed": 117,
+      "closed": 118,
+      "holdout_closed": 118,
       "wins_after_cost": 16,
-      "mean_after_cost_pct": -3.6442,
-      "mean_stress_pct": -4.12479,
-      "mean_heldout_pct": -3.6442,
+      "mean_after_cost_pct": -3.62732,
+      "mean_stress_pct": -4.10799,
+      "mean_heldout_pct": -3.62732,
       "eligible_to_promote": false
     },
     "momentum_8": {
@@ -123,12 +123,12 @@
       "eligible_to_promote": false
     },
     "momentum_16": {
-      "closed": 184,
-      "holdout_closed": 184,
+      "closed": 186,
+      "holdout_closed": 186,
       "wins_after_cost": 43,
-      "mean_after_cost_pct": -2.83259,
-      "mean_stress_pct": -3.31722,
-      "mean_heldout_pct": -2.83259,
+      "mean_after_cost_pct": -2.82664,
+      "mean_stress_pct": -3.3113,
+      "mean_heldout_pct": -2.82664,
       "eligible_to_promote": false
     },
     "momentum_32": {
@@ -681,12 +681,12 @@
       "eligible_to_promote": false
     },
     "aroon_uptrend_8": {
-      "closed": 230,
-      "holdout_closed": 230,
+      "closed": 231,
+      "holdout_closed": 231,
       "wins_after_cost": 51,
-      "mean_after_cost_pct": -2.4531,
-      "mean_stress_pct": -2.93962,
-      "mean_heldout_pct": -2.4531,
+      "mean_after_cost_pct": -2.44665,
+      "mean_stress_pct": -2.93321,
+      "mean_heldout_pct": -2.44665,
       "eligible_to_promote": false
     },
     "aroon_uptrend_16": {
@@ -832,7 +832,7 @@
   ],
   "failed_symbols": {},
   "source": "Kraken public OHLC 60; no private APIs",
-  "archived_hourly_records": 11388,
-  "archive_hash_chain_head": "46dd65d91fdf2e0d1c1dd71ec296993585f4c1634a19ff492a25a5bfbf3164b3",
+  "archived_hourly_records": 11400,
+  "archive_hash_chain_head": "6b60995813efc1bd338b0c0c32f5e77de7db872c12c232dffbee7239215ff245",
   "archive_begins_after_first_initial_run": true
 }
