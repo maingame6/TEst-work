@@ -2,7 +2,7 @@
 
 **PAPER ONLY. All balances, profits and orders are simulated; no exchange execution.**
 
-Recorded: 2027-01-01T18:35:45.285422+00:00 | Dublin overnight session: 2026-12-31
+Recorded: 2027-01-01T18:40:45.494893+00:00 | Dublin overnight session: 2026-12-31
 Morning checkpoint: **MORNING_RECORDED**. A fresh after-08:00 snapshot has been captured.
 
 ## 1. The money
@@ -66,42 +66,42 @@ Positive gross trades 0 versus after-cost winners 0. Trading frequently is NOT p
 
 | Asset | Actual baseline time | First price | Latest price | Observed change |
 |---|---|---:|---:|---:|
-| NEAR | 2026-12-31T21:00:49.886857+00:00 | 2.5191 | 2.6873 | +6.68% |
+| NEAR | 2026-12-31T21:00:49.886857+00:00 | 2.5191 | 2.6919 | +6.86% |
 | WIF | 2026-12-31T21:00:49.886857+00:00 | 0.1142 | 0.1192 | +4.38% |
-| ADA | 2026-12-31T21:00:49.886857+00:00 | 0.123415 | 0.128257 | +3.92% |
-| AAVE | 2026-12-31T21:00:49.886857+00:00 | 93.58 | 96.57 | +3.20% |
-| AVAX | 2026-12-31T21:00:49.886857+00:00 | 5.48 | 5.648 | +3.07% |
-| DOT | 2026-12-31T21:00:49.886857+00:00 | 0.5197 | 0.5345 | +2.85% |
-| TON | 2026-12-31T21:00:49.886857+00:00 | 0.686 | 0.703 | +2.48% |
-| SHIB | 2026-12-31T21:00:49.886857+00:00 | 2.94e-06 | 3.01e-06 | +2.38% |
-| SUI | 2026-12-31T21:00:49.886857+00:00 | 0.5479 | 0.5605 | +2.30% |
-| SOL | 2026-12-31T21:00:49.886857+00:00 | 59.45 | 60.72 | +2.14% |
-| LINK | 2026-12-31T21:00:49.886857+00:00 | 7.3961 | 7.54018 | +1.95% |
-| LTC | 2026-12-31T21:00:49.886857+00:00 | 39.69 | 40.42 | +1.84% |
-| ETH | 2026-12-31T21:00:49.886857+00:00 | 1585.13 | 1613.95 | +1.82% |
-| UNI | 2026-12-31T21:00:49.886857+00:00 | 4.7677 | 4.8473 | +1.67% |
+| ADA | 2026-12-31T21:00:49.886857+00:00 | 0.123415 | 0.128067 | +3.77% |
+| AAVE | 2026-12-31T21:00:49.886857+00:00 | 93.58 | 96.56 | +3.18% |
+| AVAX | 2026-12-31T21:00:49.886857+00:00 | 5.48 | 5.644 | +2.99% |
+| DOT | 2026-12-31T21:00:49.886857+00:00 | 0.5197 | 0.5343 | +2.81% |
+| TON | 2026-12-31T21:00:49.886857+00:00 | 0.686 | 0.704 | +2.62% |
+| SHIB | 2026-12-31T21:00:49.886857+00:00 | 2.94e-06 | 3.012e-06 | +2.45% |
+| SUI | 2026-12-31T21:00:49.886857+00:00 | 0.5479 | 0.56 | +2.21% |
+| SOL | 2026-12-31T21:00:49.886857+00:00 | 59.45 | 60.67 | +2.05% |
+| ETH | 2026-12-31T21:00:49.886857+00:00 | 1585.13 | 1614.44 | +1.85% |
+| LTC | 2026-12-31T21:00:49.886857+00:00 | 39.69 | 40.38 | +1.74% |
+| LINK | 2026-12-31T21:00:49.886857+00:00 | 7.3961 | 7.52369 | +1.73% |
 | XRP | 2026-12-31T21:00:49.886857+00:00 | 0.73904 | 0.75042 | +1.54% |
+| UNI | 2026-12-31T21:00:49.886857+00:00 | 4.7677 | 4.8337 | +1.38% |
 | FLOKI | 2026-12-31T21:00:49.886857+00:00 | 1.44e-05 | 1.458e-05 | +1.25% |
-| XLM | 2026-12-31T21:00:49.886857+00:00 | 0.106375 | 0.107598 | +1.15% |
-| BNB | 2026-12-31T21:00:49.886857+00:00 | 460.06 | 463.7 | +0.79% |
+| XLM | 2026-12-31T21:00:49.886857+00:00 | 0.106375 | 0.107523 | +1.08% |
+| BNB | 2026-12-31T21:00:49.886857+00:00 | 460.06 | 463.72 | +0.80% |
 | BONK | 2026-12-31T21:00:49.886857+00:00 | 1.894e-06 | 1.907e-06 | +0.69% |
-| BCH | 2026-12-31T21:00:49.886857+00:00 | 183.77 | 184.88 | +0.60% |
-| DOGE | 2026-12-31T21:00:49.886857+00:00 | 0.0458928 | 0.0461116 | +0.48% |
-| TRX | 2026-12-31T21:00:49.886857+00:00 | 0.286461 | 0.286633 | +0.06% |
-| BTC | 2026-12-31T21:00:49.886857+00:00 | 49200.4 | 49033.4 | -0.34% |
+| BCH | 2026-12-31T21:00:49.886857+00:00 | 183.77 | 184.99 | +0.66% |
+| DOGE | 2026-12-31T21:00:49.886857+00:00 | 0.0458928 | 0.0460937 | +0.44% |
+| TRX | 2026-12-31T21:00:49.886857+00:00 | 0.286461 | 0.286697 | +0.08% |
+| BTC | 2026-12-31T21:00:49.886857+00:00 | 49200.4 | 49014 | -0.38% |
 | PEPE | 2026-12-31T21:00:49.886857+00:00 | 3.71e-06 | 3.663e-06 | -1.27% |
 
-Observed paper equity samples: 260. Observed range $194.194439–$194.194439, sampled maximum drawdown 0.0%, largest recorded gap 5.4 minutes.
+Observed paper equity samples: 261. Observed range $194.194439–$194.194439, sampled maximum drawdown 0.0%, largest recorded gap 5.4 minutes.
 
 Benchmarks are comparison-only and excluded from the $210 bankroll.
-- BTC: $10 fake reference now $6.3100; since 2026-10-30T22:21:37.361980+00:00, including estimated buy and sale costs.
-- ETH: $10 fake reference now $7.1316; since 2026-10-30T22:21:37.361980+00:00, including estimated buy and sale costs.
-- SOL: $10 fake reference now $6.2795; since 2026-10-30T22:21:37.361980+00:00, including estimated buy and sale costs.
+- BTC: $10 fake reference now $6.3075; since 2026-10-30T22:21:37.361980+00:00, including estimated buy and sale costs.
+- ETH: $10 fake reference now $7.1338; since 2026-10-30T22:21:37.361980+00:00, including estimated buy and sale costs.
+- SOL: $10 fake reference now $6.2744; since 2026-10-30T22:21:37.361980+00:00, including estimated buy and sale costs.
 
 ## 5. Broad market radar — monitoring only, NOT new trades
 
 Kraken USD spot market discovery covers majors, L1, DeFi, AI/data, L2/gaming, memes, stablecoin pairs, tokenised-gold proxies and FX references.
-Status FRESH; requested 72, confirmed 71, observed 71; source polled 2027-01-01T17:40:46.198890+00:00; age 54.98 minutes.
+Status FRESH; requested 72, confirmed 71, observed 71; source polled 2027-01-01T17:40:46.198890+00:00; age 59.99 minutes.
 **This does not expand the bounded 24-asset simulated execution universe.**
 Mover percentages compare with Kraken's **UTC opening price**, not a rolling 24-hour change. 24h turnover is an approximation of last price multiplied by 24h base volume.
 
@@ -219,22 +219,22 @@ Validated direct USD market quotes: 624; source status OK. One Kraken public fet
 
 ## 6. Public news and research findings
 
-Last public-source poll: 2027-01-01T17:40:40.122444+00:00. Available 7/8 research scouts.
-63 headline(s) first observed within the session. Weak **keyword-only**, uncalibrated sentiment: {'NEUTRAL': 55, 'NEGATIVE': 3, 'POSITIVE': 5}.
+Last public-source poll: 2027-01-01T18:40:40.211596+00:00. Available 7/8 research scouts.
+71 headline(s) first observed within the session. Weak **keyword-only**, uncalibrated sentiment: {'NEUTRAL': 62, 'NEGATIVE': 4, 'POSITIVE': 5}.
 These are unverified third-party headlines, NOT insider information or automatic trade triggers.
 
+- [South Korea blocks Naver’s $11.3 billion takeover of crypto exchange Upbit’s parent](https://www.coindesk.com/business/2026/12/30/south-korea-blocks-naver-s-usd11-3-billion-takeover-of-crypto-exchange-upbit-s-parent) — CRYPTODESK (seen 2027-01-01T18:40:40.211596+00:00, keyword NEUTRAL)
+- [New year, new Congress poised to crash crypto’s party as Warren, Waters and Brown take charge](https://www.theblock.co/news/regulation/2027-01-01-new-year-new-congress-crash-cryptos-party-warren-waters-brown-take-charge-455986) — THE_BLOCK (seen 2027-01-01T18:40:40.211596+00:00, keyword NEGATIVE)
+- [Could Ethereum Reach $2,000 After Reclaiming Its 50-Day Average? - 24/7 Wall St.](https://news.google.com/rss/articles/CBMivAFBVV95cUxNRkFWVkIyYm9KT2lLUFdMRGFLMDZ2YklpTG9nQy1XeWFFcEFQSk16TExXUi1SUG1CaTVzOEdnbFlJNzN2SmxZdDctQTVRZThMSUZMVVFhc2dUcHFPWHo5RmNkX3Z5a1dKVUZwSl83cjM2SlF3WWREcXhVb0FaOGwzR3VXZDhOeWlsYTlmMnBmdkVWVGQ2MTFCYUlCbXdTTmpycEY4NkQtcmNmblN4emlkT3V2Z1lNZFZVVC1KRQ?oc=5) — SEARCH_RADAR (seen 2027-01-01T18:40:40.211596+00:00, keyword NEUTRAL)
+- [Satoshi-Era Wallets Keep Waking Up. Here's Who Moved Their Bitcoin in 2026 - Decrypt](https://news.google.com/rss/articles/CBMihAFBVV95cUxPRENxdkpDUWRZTVF4UEZGSUtJb1RQM0IwV3Z1a2VVR3JjTmc4d1JhaWJ5VzZrZ1BNTjMzemc0aUVrYlBkOWFSUW1TLURqS20xcHVNRUhSc3pzQTMzeWZVeTNLTEIzeGxnVV9MTUdNcENKMTNUSHdFb2pkY0wxZ1g4V2YzVGY?oc=5) — SEARCH_RADAR (seen 2027-01-01T18:40:40.211596+00:00, keyword NEUTRAL)
+- [Bitcoin options price a near-equal move for the week after US jobs and CPI data - PrimeXBT](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRG5ubjRpRjNGLUh2bHFITi15TFN2RHlheUhzV0pQME5LbHFUWExTZGRTa2dsZzQ5VVFLZHRsb2MxbjBFV25hRkJCRzNXUVFEaFZad21sT3NWWkY2dnVZTDVjbW1zSzFjczRlb1dVN29TVzhDLVpwQXEwOVUtWG55aXlKX3M5UUc0ZlpvQUFKSWRpQlRwNHVZZjh5T3pCelBoRk90bkVoSnc?oc=5) — SEARCH_RADAR (seen 2027-01-01T18:40:40.211596+00:00, keyword NEUTRAL)
+- [Has Buying Bitcoin on New Year’s Day Historically Paid Off? - Yahoo Finance](https://news.google.com/rss/articles/CBMiowFBVV95cUxQOGRLVGlXOU9wWUZldVB2bXN0S0tYdXRadDlzYWJ4QTVZZzFvcFdfRnBkOE9EZVNXdHQxVUFSSVBlV1AtMnNwU1FiVFBSVUFNRmtUZVNiRXNFdDRnRlhZSWJUQmJTaUhJRGFmOUIxNTZWbGNXRFVFcXNPYW0wa1p4R0xpWlRkdmpNMzBxdmtodTE2UEs4YTJ4WmRSZ1VoWjluTW5r?oc=5) — SEARCH_RADAR (seen 2027-01-01T18:40:40.211596+00:00, keyword NEUTRAL)
+- [North Carolina’s New Law Targets Bitcoin ATM Scams - WSOC TV](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUndqU3RjUlFjb1pjcFdDNTdNVl9vVVA0RVZ3bURnV1pjMC10NTRoY0RrM1RfV3Z5Y2FhcHNYcGJYNnB0UGdQTFZDMDVHdVp1bWZnMWw2NnRuMlNldVpxbnlDOEk0V1RsNldXRTBmR1dEVFBMZ3U5ZFNxRU5JOHBPMmd2Q2tldnB0RU43TWNKQW9JbDNXQkZKeWF6NTlXeGJnd2dSSG8yZ1g?oc=5) — SEARCH_RADAR (seen 2027-01-01T18:40:40.211596+00:00, keyword NEUTRAL)
+- [Has Buying Bitcoin on New Year’s Day Historically Paid Off? - 24/7 Wall St.](https://news.google.com/rss/articles/CBMitwFBVV95cUxNdmJxOU9tUkVzQXg4dWk5dzZBZW0wRmFLMkVKR3NTa3R1U2dINXFiU2JxbHRhc090cEZTV3cyTk9DY0Q3c0V3NFRSNUUtdVlCaEk3Nzd3ZlllZS1idTY4Zm9LUTBQcDNaOURQMDB2ck56S2ZtRlVKZUpuREx5QXpSS0tINmFnVmtDb1ZaZXRYZ3JTbWtBUWF1Vkh5WjBwdjJHV0ZWclZ0NXY3azVqeWlBaHl5dzJ3aE0?oc=5) — SEARCH_RADAR (seen 2027-01-01T18:40:40.211596+00:00, keyword NEUTRAL)
 - [Where crypto’s biggest predictions went wrong in 2026](https://cointelegraph.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) — COINTELEGRAPH (seen 2027-01-01T17:40:40.122444+00:00, keyword NEUTRAL)
 - [Crypto hack losses hit a record $9 billion in 2026, more than tripling 2025 levels: DefiLlama](https://www.theblock.co/news/web3/2026-12-30-record-crypto-hack-in-2026-defillama-454701) — THE_BLOCK (seen 2027-01-01T17:40:40.122444+00:00, keyword NEGATIVE)
 - [Bitcoin Is Almost 18. It’s Having a Midlife Crisis. | What’s News for Dec. 30 - WSJ](https://news.google.com/rss/articles/CBMiigFBVV95cUxQY05oRWdsMmV0c2k2aWIzN0RfRlFBamxiMEpPallmdGR2bVlQTU9mOGtWX1RNclNXdzdaOFJ6MjFaTUJNMl9HMUFBd09SMXR3czgwMjFlTHE3ODRLNkNReDROMW5uTmVCdFdmZHlZTVl6Q3hQMWJEOGtocy1ISkh3RFBYSDdkeEZhRWc?oc=5) — SEARCH_RADAR (seen 2027-01-01T17:40:40.122444+00:00, keyword NEUTRAL)
 - [New North Carolina law cracks down on Bitcoin ATM scams - WSOC TV](https://news.google.com/rss/articles/CBMitAFBVV95cUxOUm9sdVJJVzNocDF2bmJCc19UVVRhbzlzTXo5bkJFckFkcHVTSFY5NUJoRTVfZjFvaDlSY3ZFM0NEUFIwd0FCSnBOWXRIMzBKZ3VIYmVKaENQUTI5VDFfYkdaak9KZTBTN1Y1Q09TbURjTzMxdGQyd2VuRFBMdHVGU0F5TkZxVVREdXg0SHNNUmpidzJnNk5SNVJ1YUo1ZFM3NGt1LU9lSFU3bGRlTGdpb24yTTfSAcgBQVVfeXFMTV9LUmh4TVAtZWdkTkVHX2NJNUtGY2N3dlhBTEh6Y294TURKWllUa2xhdHFwdEtaSXZBWGxZdHlpdndReW5jWGZwT0FpX0dwU0lBcTZXaW82TlNTRWpjQ0tJRVBoUHFPeEF1WmtsMTFFb0dobUVwV2lib) — SEARCH_RADAR (seen 2027-01-01T17:40:40.122444+00:00, keyword NEUTRAL)
-- [‘I Buy Bitcoin on Every Floor,’ Says Michael Saylor. Strategy Stock Plunged 58% in 2026 as Bitcoin’s Slide Weighed on MSTR - Yahoo Finance](https://news.google.com/rss/articles/CBMimAFBVV95cUxQSGVfdEJwSldxVThKTjVBeEtZZldwclFCczNmVlB5cmtOM2hpTVZ1RkN6ekVYekVNbk5hWUFqZkNXME0xc0hjaG5hS0szdnhpY2pBYS1aUTRxM3hUSnZkeFd3bmUwX2NQOFNaNkU3NTIxbVd6OEEtVXFaVVhiUnktWVNWamFCOTFTeFRwNnVjdzd5M0RUMXJ4eg?oc=5) — SEARCH_RADAR (seen 2027-01-01T17:40:40.122444+00:00, keyword NEUTRAL)
-- [Is Your Bitcoin Exposed to Quantum Computers? Here's How to Check - Decrypt](https://news.google.com/rss/articles/CBMihwFBVV95cUxPSk5pYnBCb1VwRU5BNDlOT1NVeUdNM1JiZlEwdjM0TWpfdkRWVlN1blFNdGhobl96QlRzUHZ1X3Z4MC0xbUcyUVlWdlR4bFBySi0ycTl0TjBYSElIQ0FQZ0M5VzJGUWV0VWNXZHMxb1NsMmFFQ2JBY0V3ZDdjT2NvVWlvcFVVT2c?oc=5) — SEARCH_RADAR (seen 2027-01-01T17:40:40.122444+00:00, keyword NEUTRAL)
-- [Bitcoin’s Quantum Crisis: Held Hostage by $50B Ghost Wallets - The Times of Israel](https://news.google.com/rss/articles/CBMilAFBVV95cUxOaXpGLUltanJMMUVwSnZnSmxORlV5TkZqMnljc2lMN2VSSDE2Rnl4bjBRZUsya24yN1BacUdnaW11cnd1RVNzMDFPNHdxQVFQcWdPQjh5c3FobldYSVdlSzJRZ244bDhlZHFyWU1TYXU5cUl5N3pFQUNYOU9KVUF3dkRmN0tMU0YyMHA3NkY2UXM0YjZR?oc=5) — SEARCH_RADAR (seen 2027-01-01T17:40:40.122444+00:00, keyword NEUTRAL)
-- ['I Buy Bitcoin on Every Floor,' Says Michael Saylor. Strategy Stock Plunged 58% in 2026 as Bitcoin's Slide Weighed on MSTR - 24/7 Wall St.](https://news.google.com/rss/articles/CBMioAJBVV95cUxQTHhBeERjcHpqUTAycHl4YWh5UjQwVzF1VWU4Nl9nOGRINEJrbGFoTXZoWTVZTWZWNW5kRjk2OGdQLUlvQVJ6WkU5NTdCa2xrbzhicmJZamI1VVkyRF9MZVVUVkVrWVd5NWw5MTFvcjJsaDdyZHg0V0NIWmJNZkRMbUlPMkZ6RXAzaXUzY1dRUEk4X0s5UHQ1dTUwS2cwNzJrbDNoNDB3dnBoRWJlZUtZZWVLSkFoM0N1SG9lajRqRzZ2aHFRcG53dElxT213Q0lSLWZsc09xNmhfWThFT3hkQ0ZvczhmaVVIOHE5cFYtWkd2X2lZV3hfdGdxODg4bE1oaU1aOEhjelpkcm91N0swcXY5NHlWYmNMMVFKc1hMRE4?oc=5) — SEARCH_RADAR (seen 2027-01-01T17:40:40.122444+00:00, keyword NEUTRAL)
-- [Bitcoin Forecast 2027: BTC Will Make a Comeback This Year If History Repeats - FXEmpire](https://news.google.com/rss/articles/CBMixAFBVV95cUxQdVNWcU9rNFc1STk4aG5GUnJaMVVZc2x4azNGRk9EMklLWEhMNHNpbmd1alk2R0MzWXpYWXF2VXMxdXZXMHlxWlZDSnlzZnV6MVNWYU1aVmZuM2hoVXR0V2M1MHJSalZLY1hOS0dmelloQ0U2anBqSUJkeHRGeGpkOVR3ajFUbWhIUzhyMEk3TVlGd2pZSzZRZEJ1ZTJXVWZtZHBobHhEazlmcFRpUzRHREQzYXlfRFB4WURTMVYxRW14V19h?oc=5) — SEARCH_RADAR (seen 2027-01-01T17:40:40.122444+00:00, keyword NEUTRAL)
-- [‘I Buy Bitcoin on Every Floor,’ Says Michael Saylor. Strategy Stock Plunged 58% in 2026 as Bitcoin’s Slide Weighed on MSTR - The Globe and Mail](https://news.google.com/rss/articles/CBMiqAJBVV95cUxQVk9CbmNQWDl4bGpFR0JSYTFsUlh4X2poSDdqRmVXeGJUWnIyYlJKXzdIV0dMNHN4WmJoU2xicE9vOW9wNWthS3hmSGJFSGFFdnZGWFdJT09yaFBMVDRkYjJIRGxzNGpxNTVtcUJMbDc2ekFlUEU2ZldfSGtZNFA0bWtHekc0c1dUUkZCenJObGNOUnkxNVA2ZldQb3hPOFVvSmsyZzdpSWhlaUhLYWh0NXFXam1wZ0FkMHdfeFlaV1Y0RDI1bHhiZExISVZCUV9XNEpJdWRRSFByRXp5UUwwTmROUUVDaGtic1lsdTcycllSekJBTlNYZUtmR1h3REtYQkFSLVVwYWxVRkQ1WUFmcndIMEFRYkRIek9vaFNDLXRvTGw5MnVRTg?oc=5) — SEARCH_RADAR (seen 2027-01-01T17:40:40.122444+00:00, keyword NEUTRAL)
-- [Opinion: Bitcoin Won’t “Ever Hit an All-Time High Again,” per Jason Calacanis. Strategy Holders Have the Most at Stake - Yahoo Finance](https://news.google.com/rss/articles/CBMilgFBVV95cUxPU0plRmFpZzlPLTlFUDlaQmVJa003VnZlZkg1U0QxVElrZzdiYW52algyQnRFNG5rMS1oOGdPTEhoampmV2IzVkpxczBxZVFMMFRuMWYwaDhKOVI3LUxOUUd6M1o2bzBZTkc3TGJKM1BDTWQ1bUZaSHZUTnhJZ2ZpZV85T05lS1RPQ1c0R0VGaGQtWXRuZ0E?oc=5) — SEARCH_RADAR (seen 2027-01-01T17:40:40.122444+00:00, keyword NEUTRAL)
-- [New North Carolina law cracks down on Bitcoin ATM scams - WSOC TV](https://news.google.com/rss/articles/CBMiugFBVV95cUxNSkRkcXM3NVFqZmN2Yy0wczEtNEdyU2FMdmFRZ2FJd2djNjJfeG9oZ0RVWUpfQ1Q4SlhUbS12NzFlVEJ2c3k2VzVGeFZOd3JaVTY1cVNMcnhXdGdQdTIwRzRIb2VpZ0IyY0VOMkFueWVqUXl6NFVHWVNxUWhoTFF6Qkk0RzNMMkp0V0c5Z3E3Y3pjdUlFSWVydEI5amJjakc2R3NCV3g5ZkhZQlUySjVhQy1QSV9wQ1hGVUE?oc=5) — SEARCH_RADAR (seen 2027-01-01T17:40:40.122444+00:00, keyword NEUTRAL)
 Unavailable feeds: PUBLIC_FORUM
 
 ## 7. Specialist consensus and risk
@@ -242,19 +242,19 @@ Unavailable feeds: PUBLIC_FORUM
 The 640 specialists are correlated, transparent rule reviews across the ten parent traders, not separately trained language models.
 | Parent | Action | Support | Opposition | Vetoes |
 |---|---|---:|---:|---:|
-| GAMBLER | HOLD | 8 | 24 | 0 |
-| HOUSE | HOLD | 23 | 9 | 0 |
-| SPY | HOLD | 7 | 22 | 0 |
-| MEME HUNTER | HOLD | 9 | 26 | 1 |
-| BREAKOUT | HOLD | 8 | 24 | 0 |
-| CONTRARIAN | HOLD | 23 | 9 | 0 |
-| ROTATOR | HOLD | 8 | 24 | 0 |
-| VORTEX | HOLD | 8 | 24 | 0 |
-| FRACTAL | HOLD | 8 | 24 | 0 |
-| SHOCKWAVE | HOLD | 9 | 26 | 1 |
+| GAMBLER | HOLD | 7 | 22 | 0 |
+| HOUSE | HOLD | 26 | 3 | 0 |
+| SPY | HOLD | 11 | 22 | 0 |
+| MEME HUNTER | HOLD | 9 | 28 | 2 |
+| BREAKOUT | HOLD | 7 | 22 | 0 |
+| CONTRARIAN | HOLD | 26 | 3 | 0 |
+| ROTATOR | HOLD | 7 | 22 | 0 |
+| VORTEX | HOLD | 7 | 22 | 0 |
+| FRACTAL | HOLD | 7 | 22 | 0 |
+| SHOCKWAVE | HOLD | 9 | 28 | 2 |
 
 Main paper risk limit: HALTED. Shadow risk limit: not triggered.
-Last trigger workflow_dispatch; run 53181488883. Native 5-minute cron independently verified: YES.
+Last trigger workflow_dispatch; run 53182098597. Native 5-minute cron independently verified: YES.
 Market-data flags: {'main_stale': False, 'research_stale': False, 'missing_quotes': False, 'time_misaligned': False, 'main_status': 'HEALTHY: paper trading on completed Kraken candles', 'research_status': 'OK'}. Missing 5-minute candles cannot be manufactured. GitHub jobs can be late or skipped.
 
 ## 8. Research distillation gate — do not deploy a winner yet
