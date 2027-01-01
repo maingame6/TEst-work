@@ -2,16 +2,16 @@
 
 **PAPER RESEARCH ONLY. No orders and no changes to the $210 experiment.**
 
-Recorded 11268 symbol-hours, 5820 missing.
+Recorded 11280 symbol-hours, 5820 missing.
 Research-only: 28 signal families x 3 windows = 84 fixed candidates across 12 symbols.
-Closed 15205 hypothetical outcomes; censored 16164.
+Closed 15217 hypothetical outcomes; censored 16164.
 Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 
 | Candidate | Closed | Wins after fees | Mean net % | Stress net % | Holdout |
 |---|---:|---:|---:|---:|---:|
 | adx_uptrend_16 | 210 | 56 | -2.5754 | -3.0613 | 210 |
-| adx_uptrend_32 | 119 | 27 | -2.1244 | -2.6125 | 119 |
-| adx_uptrend_8 | 268 | 66 | -2.3575 | -2.8445 | 268 |
+| adx_uptrend_32 | 120 | 27 | -2.1656 | -2.6535 | 120 |
+| adx_uptrend_8 | 270 | 66 | -2.3840 | -2.8709 | 270 |
 | aroon_uptrend_16 | 182 | 34 | -3.1965 | -3.6793 | 182 |
 | aroon_uptrend_32 | 132 | 16 | -2.9756 | -3.4595 | 132 |
 | aroon_uptrend_8 | 230 | 51 | -2.4531 | -2.9396 | 230 |
@@ -37,7 +37,7 @@ Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 | donchian_breakout_32 | 95 | 13 | -3.4864 | -3.9678 | 95 |
 | donchian_breakout_8 | 160 | 34 | -2.4694 | -2.9559 | 160 |
 | efficiency_trend_16 | 102 | 15 | -2.9273 | -3.4115 | 102 |
-| efficiency_trend_32 | 33 | 3 | -3.7861 | -4.2660 | 33 |
+| efficiency_trend_32 | 34 | 3 | -3.8600 | -4.3395 | 34 |
 | efficiency_trend_8 | 198 | 46 | -2.2046 | -2.6923 | 198 |
 | ema_trend_16 | 162 | 28 | -2.6860 | -3.1714 | 162 |
 | ema_trend_32 | 113 | 16 | -3.5957 | -4.0765 | 113 |
@@ -47,7 +47,7 @@ Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 | keltner_breakout_8 | 30 | 2 | -5.2292 | -5.7019 | 30 |
 | low_vol_trend_16 | 233 | 58 | -2.5711 | -3.0570 | 233 |
 | low_vol_trend_32 | 201 | 47 | -2.1958 | -2.6836 | 201 |
-| low_vol_trend_8 | 243 | 64 | -2.1765 | -2.6644 | 243 |
+| low_vol_trend_8 | 245 | 64 | -2.2072 | -2.6949 | 245 |
 | macd_acceleration_16 | 181 | 36 | -2.6568 | -3.1423 | 181 |
 | macd_acceleration_32 | 181 | 36 | -2.6568 | -3.1423 | 181 |
 | macd_acceleration_8 | 181 | 36 | -2.6568 | -3.1423 | 181 |
@@ -62,9 +62,9 @@ Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 | momentum_8 | 189 | 47 | -2.3744 | -2.8613 | 189 |
 | obv_confirmation_16 | 226 | 52 | -2.5587 | -3.0447 | 226 |
 | obv_confirmation_32 | 199 | 46 | -2.5197 | -3.0059 | 199 |
-| obv_confirmation_8 | 250 | 61 | -2.3393 | -2.8264 | 250 |
-| roc_acceleration_16 | 213 | 54 | -2.5145 | -3.0008 | 213 |
-| roc_acceleration_32 | 188 | 42 | -2.1504 | -2.6385 | 188 |
+| obv_confirmation_8 | 251 | 61 | -2.3550 | -2.8421 | 251 |
+| roc_acceleration_16 | 214 | 54 | -2.5341 | -3.0202 | 214 |
+| roc_acceleration_32 | 189 | 42 | -2.1704 | -2.6583 | 189 |
 | roc_acceleration_8 | 248 | 53 | -2.5259 | -3.0120 | 248 |
 | rsi_rebound_16 | 225 | 50 | -2.8261 | -3.3107 | 225 |
 | rsi_rebound_32 | 169 | 33 | -3.0063 | -3.4901 | 169 |
@@ -72,7 +72,7 @@ Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 | rsi_trend_16 | 231 | 51 | -2.6509 | -3.1364 | 231 |
 | rsi_trend_32 | 188 | 39 | -2.4517 | -2.9382 | 188 |
 | rsi_trend_8 | 245 | 57 | -2.1800 | -2.6679 | 245 |
-| sma_trend_16 | 175 | 24 | -2.6778 | -3.1632 | 175 |
+| sma_trend_16 | 176 | 24 | -2.7027 | -3.1880 | 176 |
 | sma_trend_32 | 116 | 15 | -3.2299 | -3.7126 | 116 |
 | sma_trend_8 | 214 | 53 | -2.8990 | -3.3833 | 214 |
 | squeeze_breakout_16 | 148 | 31 | -2.4253 | -2.9119 | 148 |
@@ -87,9 +87,9 @@ Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 | volume_breakout_16 | 130 | 31 | -2.2625 | -2.7500 | 130 |
 | volume_breakout_32 | 124 | 21 | -2.8136 | -3.2983 | 124 |
 | volume_breakout_8 | 116 | 29 | -2.0682 | -2.5567 | 116 |
-| vwap_reclaim_16 | 227 | 61 | -2.2096 | -2.6973 | 227 |
+| vwap_reclaim_16 | 228 | 61 | -2.2293 | -2.7169 | 228 |
 | vwap_reclaim_32 | 196 | 46 | -1.8740 | -2.3634 | 196 |
-| vwap_reclaim_8 | 260 | 67 | -2.2677 | -2.7551 | 260 |
+| vwap_reclaim_8 | 261 | 67 | -2.2832 | -2.7705 | 261 |
 | williams_rebound_16 | 271 | 47 | -2.9261 | -3.4102 | 271 |
 | williams_rebound_32 | 241 | 44 | -2.8958 | -3.3801 | 241 |
 | williams_rebound_8 | 269 | 40 | -2.9820 | -3.4659 | 269 |
