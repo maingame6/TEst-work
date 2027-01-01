@@ -1,5 +1,5 @@
 {
-  "checked_at": "2027-01-01T15:35:40.651986+00:00",
+  "checked_at": "2027-01-01T16:35:49.797189+00:00",
   "scouts": [
     {
       "source": "CRYPTODESK",
@@ -40,8 +40,9 @@
     {
       "source": "SEARCH_RADAR",
       "purpose": "public indexed crypto headlines",
-      "status": "OK",
-      "items": 18
+      "status": "UNAVAILABLE",
+      "items": 0,
+      "error": "TimeoutError:The read operation timed out"
     },
     {
       "source": "PUBLIC_FORUM",
@@ -52,6 +53,28 @@
     }
   ],
   "articles": [
+    {
+      "id": "0d1b5f5be0596023",
+      "source": "CRYPTODESK",
+      "title": "If Senate Banking Committee returns to crypto gatekeeping, here's who the industry faces",
+      "url": "https://www.coindesk.com/policy/2027/01/01/if-senate-banking-committee-returns-to-crypto-gatekeeping-here-s-who-the-industry-faces",
+      "published_at": "2027-01-01T16:13:16+00:00",
+      "first_observed_at": "2027-01-01T16:35:49.797189+00:00",
+      "sentiment": "NEUTRAL",
+      "score": 0,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
+    {
+      "id": "d1e9b5abdff6baef",
+      "source": "COINTELEGRAPH",
+      "title": "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry",
+      "url": "https://cointelegraph.com/magazine/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published_at": "2027-01-01T16:14:13+00:00",
+      "first_observed_at": "2027-01-01T16:35:49.797189+00:00",
+      "sentiment": "NEUTRAL",
+      "score": 0,
+      "classifier": "transparent keyword baseline; uncalibrated"
+    },
     {
       "id": "5149b00bb01ce283",
       "source": "SEARCH_RADAR",
@@ -2779,34 +2802,12 @@
       "sentiment": "NEUTRAL",
       "score": 0,
       "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "33659d5cf1351472",
-      "source": "THE_BLOCK",
-      "title": "Crypto hack losses hit a record $9 billion in 2026, more than tripling 2025 levels: DefiLlama",
-      "url": "https://www.theblock.co/news/web3/2026-12-30-record-crypto-hack-in-2026-defillama-454701",
-      "published_at": "2026-12-30T09:01:02+00:00",
-      "first_observed_at": "2026-12-30T10:05:46.171433+00:00",
-      "sentiment": "NEGATIVE",
-      "score": -1,
-      "classifier": "transparent keyword baseline; uncalibrated"
-    },
-    {
-      "id": "c14d0eaec1073221",
-      "source": "SEARCH_RADAR",
-      "title": "The boldest bitcoin predictions for 2027 are in — from $25,000 to $150,000 - CNBC",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ybm9TZjFYNjAycHd4c0gtcVc5c2ZzOWk1UW45bGZVLVp4NXBSVjJsNHdyQ2tiZ2hIZW9PUWduQ05nbEJjNVdRbGZfSDljcDgyc04yQ3o4anRjT01KTW5yV1R2R1Z3amJlS253Q3VxMjlxb1FyQ3fSAXtBVV95cUxNZnlqVC1WYVA0eG5XcGptUnJBUUlGR3g5dHVmaDFoQll4eXFzQkszNGFlcHVGRm1veW1JcDQ3LXRHSkpESXIzTzdWSlhKUTNveFdlUFVkQ0U0LUpWQkR0UDlxRXFOdnhzekRkc2RXRm03MUp5Njc0SzlPWDA?oc=5",
-      "published_at": "2026-12-30T06:06:23+00:00",
-      "first_observed_at": "2026-12-30T10:05:46.171433+00:00",
-      "sentiment": "NEUTRAL",
-      "score": 0,
-      "classifier": "transparent keyword baseline; uncalibrated"
     }
   ],
   "paper_only": true,
   "access": "public sources only; legal disclosures only",
   "policy": "News is research-only; no news-triggered real-money or paper trades",
   "classifier": "transparent untrained keyword baseline, NOT an AI model",
-  "sources_up": 7,
+  "sources_up": 6,
   "sources_total": 8
 }
