@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T08:10:11.582317+00:00",
+  "generated_at": "2027-01-01T16:40:14.904288+00:00",
   "mode": "PAPER_ONLY",
   "scanner": "CCXT FIVE VENUE CLOSED-CANDLE HISTORY",
   "not_real_orders": true,
@@ -11,7 +11,7 @@
   "unique_ohlcv_validated_pairs": 4197,
   "markets_with_any_historical_signal": 256,
   "coverage_pct": 100.0,
-  "batches": 269,
+  "batches": 270,
   "venues": {
     "kraken": {
       "discovered": 1197,
@@ -21,7 +21,7 @@
       "validated_ohlcv_distinct": 1197,
       "last_attempt_valid": 1197,
       "latest_failed": 0,
-      "next_cursor": 330
+      "next_cursor": 336
     },
     "coinbase": {
       "discovered": 849,
@@ -29,9 +29,9 @@
       "metadata_checked_distinct": 849,
       "ohlcv_requested_distinct": 849,
       "validated_ohlcv_distinct": 798,
-      "last_attempt_valid": 797,
-      "latest_failed": 52,
-      "next_cursor": 674
+      "last_attempt_valid": 796,
+      "latest_failed": 53,
+      "next_cursor": 731
     },
     "bitstamp": {
       "discovered": 237,
@@ -41,7 +41,7 @@
       "validated_ohlcv_distinct": 237,
       "last_attempt_valid": 237,
       "latest_failed": 0,
-      "next_cursor": 95
+      "next_cursor": 100
     },
     "okx": {
       "discovered": 1086,
@@ -51,7 +51,7 @@
       "validated_ohlcv_distinct": 1086,
       "last_attempt_valid": 1086,
       "latest_failed": 0,
-      "next_cursor": 725
+      "next_cursor": 728
     },
     "kucoin": {
       "discovered": 879,
@@ -61,16 +61,16 @@
       "validated_ohlcv_distinct": 879,
       "last_attempt_valid": 879,
       "latest_failed": 0,
-      "next_cursor": 243
+      "next_cursor": 246
     }
   },
   "strategies": {
     "momentum_05": {
-      "historical_samples": 471,
+      "historical_samples": 455,
       "net_winners": 53,
-      "gross_up_net_down": 136,
-      "weighted_mean_net_pct": -2.323739,
-      "markets_with_samples": 210
+      "gross_up_net_down": 132,
+      "weighted_mean_net_pct": -2.34551,
+      "markets_with_samples": 200
     },
     "cost_aware_momentum": {
       "historical_samples": 153,
@@ -80,18 +80,18 @@
       "markets_with_samples": 76
     },
     "breakout": {
-      "historical_samples": 466,
+      "historical_samples": 456,
       "net_winners": 39,
-      "gross_up_net_down": 150,
-      "weighted_mean_net_pct": -2.382134,
+      "gross_up_net_down": 157,
+      "weighted_mean_net_pct": -2.393185,
       "markets_with_samples": 224
     },
     "dip_recovery": {
-      "historical_samples": 150,
+      "historical_samples": 159,
       "net_winners": 29,
-      "gross_up_net_down": 49,
-      "weighted_mean_net_pct": -1.639811,
-      "markets_with_samples": 93
+      "gross_up_net_down": 58,
+      "weighted_mean_net_pct": -1.611488,
+      "markets_with_samples": 101
     }
   },
   "fees": {
@@ -126,16 +126,16 @@
   "fee_limitations": "Per venue fee tiers and per-pair categories vary. Published base/EEA or CONSERVATIVE PLACEHOLDERS as labelled. Not the user's actual tier. Candle-only slippage is assumed, not measured depth.",
   "simulation_limitations": "Signals use historical closed 5m bars, next completed-bar simulated entries, six-bar holds, no missing candles. Overlapping venues/correlated assets and historical-only evaluation do not prove profitability. No funding, FX-conversion, withdrawal, price-impact or exchange outage guarantee. This is not real-time execution.",
   "last_batch": {
-    "attempted": 76,
-    "validated": 24,
-    "unavailable": 52
+    "attempted": 74,
+    "validated": 21,
+    "unavailable": 53
   },
-  "latest_unavailable_pairs": 52,
-  "current_spread_snapshots": 151,
+  "latest_unavailable_pairs": 53,
+  "current_spread_snapshots": 150,
   "spread_usage": "Spread snapshots are contemporary diagnostics only; never retroactively applied to historical candles.",
   "forward_observation_lab": {
     "markets_observed": 734,
-    "forward_observations": 5444,
+    "forward_observations": 5465,
     "completed": 2,
     "sample_frequency_note": "This is NOT every-five-minute cross-exchange execution."
   }
