@@ -2,28 +2,28 @@
 
 **These are historic, per-venue 5-minute candle evaluations; no real orders and no changes to the original $210 PAPER ledger.**
 
-Last batch: 2027-01-01T00:26:15.630208+00:00; scanning cycles: 268.
+Last batch: 2027-01-01T08:10:11.582317+00:00; scanning cycles: 269.
 Discovered: 4248 distinct venue/pair listings.
 Selected in scan batches: **4248**.
 Checked against exchange metadata: **4248**.
 Real 5m OHLCV requests attempted: **4248**.
-Validated recent closed-candle histories: **4195**.
-Venue/pairs producing historical strategy samples: **259**.
+Validated recent closed-candle histories: **4197**.
+Venue/pairs producing historical strategy samples: **256**.
 
 | Venue | Discovered | Attempted | Valid OHLCV | Last attempts failed |
 |---|---:|---:|---:|---:|
 | kraken | 1197 | 1197 | 1197 | 0 |
-| coinbase | 849 | 849 | 796 | 53 |
+| coinbase | 849 | 849 | 798 | 52 |
 | bitstamp | 237 | 237 | 237 | 0 |
 | okx | 1086 | 1086 | 1086 | 0 |
 | kucoin | 879 | 879 | 879 | 0 |
 
 | Hypothesis | Historical examples | Net winners | Gross winners turned into losses | Weighted average net % |
 |---|---:|---:|---:|---:|
-| momentum_05 | 487 | 53 | 143 | -2.32355% |
-| cost_aware_momentum | 154 | 41 | 22 | -1.53594% |
-| breakout | 476 | 40 | 151 | -2.38440% |
-| dip_recovery | 157 | 29 | 50 | -1.67376% |
+| momentum_05 | 471 | 53 | 136 | -2.32374% |
+| cost_aware_momentum | 153 | 41 | 21 | -1.54282% |
+| breakout | 466 | 39 | 150 | -2.38213% |
+| dip_recovery | 150 | 29 | 49 | -1.63981% |
 
 **Fees:** each venue's rate and source/status is machine-readable in wide_scan_report.json. All entries and exits subtract fees AND slippage each way.
 **Caveat:** Coinbase and Bitstamp currently use high-cost unverified assumptions. OKX and KuCoin have varying jurisdictions/fee classes. No venue-specific profitability claim until tier/depth confirmed.
