@@ -2,9 +2,9 @@
 
 **PAPER RESEARCH ONLY. No orders and no changes to the $210 experiment.**
 
-Recorded 11388 symbol-hours, 5820 missing.
+Recorded 11400 symbol-hours, 5820 missing.
 Research-only: 28 signal families x 3 windows = 84 fixed candidates across 12 symbols.
-Closed 15461 hypothetical outcomes; censored 16164.
+Closed 15466 hypothetical outcomes; censored 16164.
 Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 
 | Candidate | Closed | Wins after fees | Mean net % | Stress net % | Holdout |
@@ -27,20 +27,20 @@ Frozen holdout starts 2026-11-10T00:00:00+00:00. No strategy can auto-promote.
 | cci_rebound_16 | 250 | 45 | -2.8289 | -3.3135 | 250 |
 | cci_rebound_32 | 200 | 39 | -2.7414 | -3.2264 | 200 |
 | cci_rebound_8 | 266 | 38 | -2.9517 | -3.4357 | 266 |
-| cci_trend_16 | 199 | 43 | -2.8552 | -3.3397 | 199 |
-| cci_trend_32 | 157 | 24 | -2.6149 | -3.1007 | 157 |
+| cci_trend_16 | 200 | 43 | -2.8509 | -3.3354 | 200 |
+| cci_trend_32 | 158 | 24 | -2.6111 | -3.0968 | 158 |
 | cci_trend_8 | 234 | 46 | -2.4683 | -2.9548 | 234 |
 | cmf_accumulation_16 | 170 | 41 | -2.0694 | -2.5578 | 170 |
 | cmf_accumulation_32 | 95 | 20 | -2.7855 | -3.2704 | 95 |
 | cmf_accumulation_8 | 223 | 54 | -2.3748 | -2.8617 | 223 |
 | donchian_breakout_16 | 129 | 26 | -2.4856 | -2.9720 | 129 |
 | donchian_breakout_32 | 95 | 13 | -3.4864 | -3.9678 | 95 |
-| donchian_breakout_8 | 160 | 34 | -2.4694 | -2.9559 | 160 |
+| donchian_breakout_8 | 161 | 34 | -2.4665 | -2.9530 | 161 |
 | efficiency_trend_16 | 109 | 15 | -3.0380 | -3.5216 | 109 |
 | efficiency_trend_32 | 34 | 3 | -3.8600 | -4.3395 | 34 |
-| efficiency_trend_8 | 200 | 46 | -2.2378 | -2.7254 | 200 |
+| efficiency_trend_8 | 201 | 46 | -2.2460 | -2.7336 | 201 |
 | ema_trend_16 | 167 | 28 | -2.7241 | -3.2093 | 167 |
-| ema_trend_32 | 116 | 16 | -3.6422 | -4.1228 | 116 |
+| ema_trend_32 | 117 | 16 | -3.6442 | -4.1248 | 117 |
 | ema_trend_8 | 205 | 50 | -2.3536 | -2.8407 | 205 |
 | keltner_breakout_16 | 110 | 11 | -3.5021 | -3.9834 | 110 |
 | keltner_breakout_32 | 111 | 14 | -3.3354 | -3.8176 | 111 |
