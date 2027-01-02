@@ -1,22 +1,17 @@
 {
-  "generated_at": "2027-01-01T23:35:43.333085+00:00",
+  "generated_at": "2027-01-02T07:19:28.434214+00:00",
   "mode": "PAPER_ONLY",
   "live_orders": false,
   "policy": "COST_GATE_V4_KRAKEN_TAKER",
   "first_observed_at": "2026-10-31T23:24:36.636109+00:00",
   "first_candle_ts": 1793488500,
-  "last_candle_ts": 1798846200,
-  "expected_candles": 17860,
-  "observed_candles": 14375,
-  "missing_intervals": 3485,
-  "coverage_pct": 80.487,
+  "last_candle_ts": 1798873800,
+  "expected_candles": 17952,
+  "observed_candles": 14376,
+  "missing_intervals": 3576,
+  "coverage_pct": 80.08,
   "max_gap_minutes": 740.0,
   "latest_gaps": [
-    {
-      "previous_candle_ts": 1798499100,
-      "next_candle_ts": 1798499700,
-      "missing_intervals": 1
-    },
     {
       "previous_candle_ts": 1798501500,
       "next_candle_ts": 1798502100,
@@ -61,9 +56,14 @@
       "previous_candle_ts": 1798553700,
       "next_candle_ts": 1798568400,
       "missing_intervals": 48
+    },
+    {
+      "previous_candle_ts": 1798846200,
+      "next_candle_ts": 1798873800,
+      "missing_intervals": 91
     }
   ],
-  "days_observed": 62.01,
+  "days_observed": 62.33,
   "main_new_closed_trades": {
     "GAMBLER": 2,
     "HOUSE": 4,
