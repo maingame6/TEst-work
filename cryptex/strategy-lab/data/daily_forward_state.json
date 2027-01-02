@@ -1570,9 +1570,43 @@
       "base_net_liquidation_nav": 100.0,
       "stress_net_liquidation_nav": 100.0,
       "btc_buy_hold_net_liquidation_nav": 74.640857
+    },
+    {
+      "date": "2027-01-02",
+      "quote_observed_at": "2027-01-02T06:03:10.061606+00:00",
+      "last_completed_candle": "2027-01-01",
+      "target_if_due": "NOT_DUE",
+      "missing_prior_days": 0,
+      "is_rebalance_day": false,
+      "trade_allowed": false,
+      "actual_bid_ask": {
+        "BTC": {
+          "bid": 46815.2,
+          "ask": 46815.3,
+          "source": "KRAKEN_PUBLIC_TICKER",
+          "observed_at": "2027-01-02T06:03:09.921480+00:00"
+        },
+        "ETH": {
+          "bid": 1525.43,
+          "ask": 1525.44,
+          "source": "KRAKEN_PUBLIC_TICKER",
+          "observed_at": "2027-01-02T06:03:09.996132+00:00"
+        },
+        "SOL": {
+          "bid": 57.33,
+          "ask": 57.34,
+          "source": "KRAKEN_PUBLIC_TICKER",
+          "observed_at": "2027-01-02T06:03:10.061588+00:00"
+        }
+      },
+      "base_paper_actions": [],
+      "stress_paper_actions": [],
+      "base_net_liquidation_nav": 100.0,
+      "stress_net_liquidation_nav": 100.0,
+      "btc_buy_hold_net_liquidation_nav": 70.857708
     }
   ],
   "missed_days": 0,
-  "last_day": "2027-01-01",
-  "last_observed_close_ts": 1798675200
+  "last_day": "2027-01-02",
+  "last_observed_close_ts": 1798761600
 }
