@@ -13,6 +13,8 @@ on:
     branches: [main]
     paths:
       - '.github/workflows/cryptex-paper.yml'
+      - 'cryptex/ops/rotate_specialists.py'
+      - 'cryptex/ops/tests/test_rotate_specialists.py'
   schedule:
     - cron: '1,6,11,16,21,26,31,36,41,46,51,56 * * * *'
   workflow_dispatch:
@@ -145,6 +147,14 @@ jobs:
           python3 -m unittest discover -s cryptex/overnight/tests -p test_market_radar.py -v
           python3 -m unittest discover -s cryptex/overnight/tests -p test_ccxt_universe.py -v
 
+      # Trim a near-limit decision journal BEFORE the runner reads/rewrites it.
+      # A fresh authorized checkout is the only workspace mutated; no archive
+      # or active tail is published unless the later accounting/fence passes.
+      - name: Preflight lossless decision-journal rotation
+        if: steps.writer_preflight.outputs.authorized == 'true'
+        run: |
+          python3 authority-snapshot/cryptex/ops/rotate_specialists.py --data cryptex/overnight/data --all
+
       - name: Trade on completed paper candles and verify 21 account balances
         if: steps.writer_preflight.outputs.authorized == 'true'
         env:
@@ -171,10 +181,10 @@ jobs:
       # Every decision remains on GitHub, but no single CSV may exceed the
       # GitHub 100 MB file limit. Archives and live tail are committed together.
       # Fail before publishing any state when archival validation fails.
-      - name: Archive oversized specialist decisions without losing rows
+      - name: Archive oversized decision journals without losing rows
         if: success() && steps.writer_commit.outputs.authorized == 'true'
         run: |
-          python3 authority-snapshot/cryptex/ops/rotate_specialists.py --data cryptex/overnight/data
+          python3 authority-snapshot/cryptex/ops/rotate_specialists.py --data cryptex/overnight/data --all
 
       - name: Save paper state, entries, exits and equity to GitHub
         if: success() && steps.writer_commit.outputs.authorized == 'true'
@@ -196,6 +206,10 @@ jobs:
           git add -f cryptex/overnight/data/shadow_state.json
           git add -f cryptex/overnight/data/shadow_trades.csv
           git add -f cryptex/overnight/data/shadow_decisions.csv
+          if test -f cryptex/overnight/data/shadow_decisions_archive_manifest.json; then
+            git add -f cryptex/overnight/data/shadow_decisions_archive_manifest.json
+            git add -f cryptex/overnight/data/shadow_decisions_archive/
+          fi
           git add -f cryptex/overnight/data/shadow_review.json
           git add -f cryptex/overnight/data/shadow_review.md
           git add -f cryptex/overnight/data/portfolio_report.json
@@ -242,6 +256,17 @@ jobs:
             echo "No journal updates."
             exit 0
           fi
+          # Check exact staged blob sizes before investing in a rejected push.
+          # A different journal reaching the cap fails closed with its actual path.
+          python3 - <<'PY'
+          import subprocess
+          paths=subprocess.check_output(["git","diff","--cached","--name-only","--diff-filter=ACMRT","-z"]).split(b"\0")
+          for raw in filter(None, paths):
+              path=raw.decode("utf-8")
+              size=int(subprocess.check_output(["git","cat-file","-s",":"+path],text=True))
+              if size>=96*1024*1024:
+                  raise SystemExit(f"Staged decision/data blob exceeds safe limit: {path} ({size} bytes); no paper state published")
+          PY
           git commit -m "research: append CRYPTEX market observation and simulated results [skip ci]"
           # If a human updates documentation or experiments while a run is
           # executing, retry by replaying the commit without force-pushing.
@@ -256,7 +281,7 @@ jobs:
           # Refuse a non-fast-forward. Rebase of independent paper decisions
           # could silently introduce an invalid or duplicated money history.
           if ! git push origin HEAD:cryptex-paper-trading-preview; then
-            echo "::error::Paper ledger advanced concurrently; refuse rebase, do not overwrite."
+            echo "::error::Paper ledger push rejected; inspect Git remote error above. Refuse force or rebase; no remote ledger overwrite."
             exit 1
           fi
 
