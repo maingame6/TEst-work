@@ -1,34 +1,12 @@
 {
   "schema": 2,
   "mode": "PAPER_ONLY",
-  "last_ts": 1798891500,
+  "last_ts": 1798891800,
   "first_ts": 1793488500,
-  "observed_candles": 14435,
+  "observed_candles": 14436,
   "signals": [],
-  "open": [
-    {
-      "gate": "LOW_HURDLE_CONTROL",
-      "symbol": "NEAR",
-      "signal_ts": 1798889700,
-      "entry_ts": 1798890000,
-      "entry_mid": 2.4737,
-      "exit_ts": 1798891800
-    }
-  ],
+  "open": [],
   "trades": [
-    {
-      "gate": "BALANCED_TEST",
-      "symbol": "BCH",
-      "signal_ts": 1796292300,
-      "entry_ts": 1796292600,
-      "exit_ts": 1796294400,
-      "gross_return": -0.0043864072,
-      "net_return": -0.0250766315,
-      "fee_drag": 0.0157245705,
-      "slippage_drag": 0.0049656538,
-      "stress_net_return": -0.0299391528,
-      "paper": true
-    },
     {
       "gate": "LOW_HURDLE_CONTROL",
       "symbol": "BCH",
@@ -20815,40 +20793,53 @@
       "slippage_drag": 0.0049840621,
       "stress_net_return": -0.0263430251,
       "paper": true
+    },
+    {
+      "gate": "LOW_HURDLE_CONTROL",
+      "symbol": "NEAR",
+      "signal_ts": 1798889700,
+      "entry_ts": 1798890000,
+      "exit_ts": 1798891800,
+      "gross_return": -0.0005255286,
+      "net_return": -0.0212959872,
+      "fee_drag": 0.0157855486,
+      "slippage_drag": 0.0049849101,
+      "stress_net_return": -0.0261773649,
+      "paper": true
     }
   ],
   "missed_fills": 134,
   "censored_exits": 57,
   "diagnostics": {
     "V4_TAKER_STRICT": {
-      "bars": 14323,
-      "liquid_candidates": 138948,
-      "move_below_gate": 138530,
-      "volume_below_gate": 105488,
+      "bars": 14324,
+      "liquid_candidates": 138956,
+      "move_below_gate": 138538,
+      "volume_below_gate": 105494,
       "qualified": 264,
       "queued": 98
     },
     "COST_AWARE": {
-      "bars": 14323,
-      "liquid_candidates": 138948,
-      "move_below_gate": 138439,
-      "volume_below_gate": 104021,
+      "bars": 14324,
+      "liquid_candidates": 138956,
+      "move_below_gate": 138447,
+      "volume_below_gate": 104026,
       "qualified": 320,
       "queued": 126
     },
     "BALANCED_TEST": {
-      "bars": 14323,
-      "liquid_candidates": 138948,
-      "move_below_gate": 136363,
-      "volume_below_gate": 104021,
+      "bars": 14324,
+      "liquid_candidates": 138956,
+      "move_below_gate": 136371,
+      "volume_below_gate": 104026,
       "qualified": 1347,
       "queued": 600
     },
     "LOW_HURDLE_CONTROL": {
-      "bars": 14323,
-      "liquid_candidates": 138948,
-      "move_below_gate": 125185,
-      "volume_below_gate": 102473,
+      "bars": 14324,
+      "liquid_candidates": 138956,
+      "move_below_gate": 125193,
+      "volume_below_gate": 102478,
       "qualified": 5256,
       "queued": 2365
     }
@@ -20860,30 +20851,10 @@
       "signal_ts": 1798877100,
       "entry_ts": 1798877400,
       "entry_mid": 2.4302,
-      "hold_bars": 48
-    },
-    {
-      "gate": "LOW_HURDLE_CONTROL",
-      "symbol": "NEAR",
-      "signal_ts": 1798877100,
-      "entry_ts": 1798877400,
-      "entry_mid": 2.4302,
       "hold_bars": 288
     }
   ],
   "horizon_trades": [
-    {
-      "gate": "BALANCED_TEST",
-      "symbol": "LTC",
-      "signal_ts": 1795404000,
-      "entry_ts": 1795404300,
-      "exit_ts": 1795418700,
-      "hold_bars": 48,
-      "paper": true,
-      "gross_return": 0.0052122115,
-      "net_return": -0.0156774854,
-      "stress_net_return": -0.0205868858
-    },
     {
       "gate": "LOW_HURDLE_CONTROL",
       "symbol": "SUI",
@@ -40071,6 +40042,18 @@
       "gross_return": -0.0417311098,
       "net_return": -0.0616452596,
       "stress_net_return": -0.0663253915
+    },
+    {
+      "gate": "LOW_HURDLE_CONTROL",
+      "symbol": "NEAR",
+      "signal_ts": 1798877100,
+      "entry_ts": 1798877400,
+      "exit_ts": 1798891800,
+      "hold_bars": 48,
+      "paper": true,
+      "gross_return": 0.0173648259,
+      "net_return": -0.003777419,
+      "stress_net_return": -0.0087461721
     }
   ],
   "horizon_censored": 1045
