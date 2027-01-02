@@ -7,6 +7,7 @@ GitHub Actions. It cannot guarantee five-minute uptime. Never backfill candles.
 import argparse
 import datetime as dt
 import json
+import math
 import pathlib
 import subprocess
 
@@ -17,6 +18,7 @@ WARNING_SECONDS = 8 * 60
 RECOVERY_SECONDS = 11 * 60
 CRITICAL_SECONDS = 22 * 60
 MAX_CANDLE_SECONDS = 16 * 60
+PAPER_DISPATCH_COOLDOWN_SECONDS = 5 * 60
 WIDE_RECOVERY_SECONDS = 120 * 60
 WIDE_DISPATCH_COOLDOWN_SECONDS = 75 * 60
 DEPTH_RECOVERY_SECONDS = 45 * 60
@@ -34,26 +36,39 @@ def parse_utc(value):
 
 
 def examine(state, continuity, now):
-    if state.get("mode") != "PAPER_ONLY":
+    if not isinstance(state, dict) or state.get("mode") != "PAPER_ONLY":
         raise ValueError("Unexpected account mode: no dispatch permitted")
-    if not isinstance(continuity, dict) or continuity.get("mode") != "PAPER_ONLY":
-        raise ValueError("Missing PAPER_ONLY continuity evidence")
+    if (not isinstance(continuity, dict) or continuity.get("mode") != "PAPER_ONLY"
+            or continuity.get("live_orders") is not False):
+        raise ValueError("Missing explicit PAPER_ONLY continuity evidence")
+    guardrails = state.get("guardrails")
+    if not isinstance(guardrails, dict) or guardrails.get("live_orders_enabled") is not False:
+        raise ValueError("Missing explicit PAPER_ONLY state guardrail")
     observed = parse_utc(state.get("last_run"))
     age = (now - observed).total_seconds()
     if age < -60:
         raise ValueError("State heartbeat is implausibly in the future")
     candle_ts = state.get("last_ts")
-    if not isinstance(candle_ts, (int, float)) or candle_ts <= 0:
-        raise ValueError("Missing completed candle timestamp")
+    if (type(candle_ts) not in (int, float) or not math.isfinite(candle_ts)
+            or candle_ts <= 0 or candle_ts % 300):
+        raise ValueError("Missing or unaligned completed candle timestamp")
+    if "last_candle_ts" in continuity and continuity["last_candle_ts"] != candle_ts:
+        raise ValueError("State and continuity disagree about the latest candle")
     candle_age = now.timestamp() - float(candle_ts) - 300
     if candle_age < -60:
         raise ValueError("Candle is implausibly in the future")
     coverage = continuity.get("coverage_pct")
-    if not isinstance(coverage, (int, float)) or not 0 <= coverage <= 100:
+    if type(coverage) not in (int, float) or not math.isfinite(coverage) or not 0 <= coverage <= 100:
         raise ValueError("Missing prospective coverage")
     gaps = continuity.get("missing_intervals")
-    if not isinstance(gaps, int) or gaps < 0:
+    if type(gaps) is not int or gaps < 0:
         raise ValueError("Missing prospective candle-gap count")
+    if "expected_candles" in continuity or "observed_candles" in continuity:
+        expected, observed_count = continuity.get("expected_candles"), continuity.get("observed_candles")
+        if (type(expected) is not int or type(observed_count) is not int or expected <= 0
+                or not 0 <= observed_count <= expected or observed_count + gaps != expected
+                or abs(coverage - 100 * observed_count / expected) > 0.001):
+            raise ValueError("Inconsistent prospective coverage counters")
     severity = ("CRITICAL" if age >= CRITICAL_SECONDS or candle_age >= 30 * 60
                 else "STALE" if age >= RECOVERY_SECONDS or candle_age >= MAX_CANDLE_SECONDS
                 else "WARN" if age >= WARNING_SECONDS
@@ -116,6 +131,28 @@ def depth_recovery_due(depth, now, runs):
     return True
 
 
+def paper_recovery_due(now, runs):
+    """Do not race queued/long-running jobs or retry just-finished failures."""
+    if now >= PILOT_END:
+        return False, "Bounded PAPER_ONLY recovery window ended"
+    if not isinstance(runs, list):
+        return False, "Unverified workflow run list"
+    for r in runs:
+        if not isinstance(r, dict) or r.get("status") != "completed":
+            return False, "Active or unknown paper workflow"
+        try:
+            created = parse_utc(r.get("created_at"))
+            updated = parse_utc(r["updated_at"]) if r.get("updated_at") else created
+            age = (now - updated).total_seconds()
+        except (TypeError, ValueError):
+            return False, "Unverified workflow timestamp"
+        if updated < created or age < -60:
+            return False, "Inconsistent workflow timestamp"
+        if age <= PAPER_DISPATCH_COOLDOWN_SECONDS:
+            return False, "Recent paper workflow; wait for persisted state or cooldown"
+    return True, "No active or recent paper workflow"
+
+
 def paper_recovery_authorized(authority):
     """A watchdog can restart Github only if Github still owns the ledger."""
     return (isinstance(authority,dict)
@@ -126,7 +163,8 @@ def paper_recovery_authorized(authority):
             and authority.get("approved_server_droplet_id")=="610231290"
             and authority.get("protected_csgorisky_droplet_id")=="612199466")
 
-def main():
+def main(argv=None, now_fn=None):
+    clock = now_fn or (lambda: dt.datetime.now(UTC))
     p = argparse.ArgumentParser()
     p.add_argument("--state", required=True)
     p.add_argument("--authority")
@@ -138,8 +176,8 @@ def main():
     p.add_argument("--recover-wide", action="store_true")
     p.add_argument("--depth")
     p.add_argument("--recover-depth", action="store_true")
-    args = p.parse_args()
-    now = dt.datetime.now(UTC)
+    args = p.parse_args(argv)
+    now = clock()
     data = {"heartbeat_at": now.isoformat(), "mode": "PAPER_ONLY"}
     try:
         state = json.loads(pathlib.Path(args.state).read_text())
@@ -154,27 +192,42 @@ def main():
         if args.recover and not data["github_writer_authorized"]:
             data["github_recovery_skip_reason"] = "Writer is not Github or authority not verified"
         if args.recover and data["recovery_requested"] and data["github_writer_authorized"]:
+            data["dispatch_attempted"] = False
             # Prevent stampedes: GitHub concurrency also serializes paper runs.
-            check = subprocess.run(
-                ["gh", "api", f"repos/{args.repo}/actions/workflows/cryptex-paper.yml/runs",
-                 "-f", "per_page=10", "-X", "GET"],
-                text=True, capture_output=True, timeout=25, check=True)
-            runs = json.loads(check.stdout).get("workflow_runs", [])
-            active = [r for r in runs if r.get("status") in ("queued", "in_progress")
-                      and r.get("head_branch") == "main"
-                      and (now - parse_utc(r.get("created_at"))).total_seconds() < 9 * 60]
-            data["recent_active_run_count"] = len(active)
-            if not active:
-                subprocess.run(
-                    ["gh", "api", "-X", "POST",
-                     f"repos/{args.repo}/actions/workflows/cryptex-paper.yml/dispatches",
-                     "-f", "ref=main", "-f", "inputs[autopilot]=true",
-                     "-f", "inputs[hop]=0"], check=True, capture_output=True,
-                    text=True, timeout=25)
-                data["dispatch_attempted"] = True
+            if now >= PILOT_END:
+                data["dispatch_skip_reason"] = "Bounded PAPER_ONLY recovery window ended"
             else:
-                data["dispatch_attempted"] = False
-                data["dispatch_skip_reason"] = "active paper workflow"
+                check = subprocess.run(
+                    ["gh", "api", f"repos/{args.repo}/actions/workflows/cryptex-paper.yml/runs",
+                     "-f", "per_page=20", "-X", "GET"],
+                    text=True, capture_output=True, timeout=25, check=True)
+                runs = json.loads(check.stdout).get("workflow_runs")
+                due, reason = paper_recovery_due(now, runs)
+                if due:
+                    # A drain/takeover during the API check must not dispatch a writer.
+                    # Re-read current main authority, never overwrite the saved ledger.
+                    current = subprocess.run(["gh", "api", "-X", "GET",
+                      f"repos/{args.repo}/contents/cryptex/ops/writer_authority.json",
+                      "-f", "ref=main", "--jq", ".content"], text=True,
+                      capture_output=True, timeout=25, check=True)
+                    import base64
+                    latest = json.loads(base64.b64decode(current.stdout))
+                    if (paper_recovery_authorized(latest)
+                            and type(latest.get("epoch")) is int
+                            and latest["epoch"] == authority.get("epoch")
+                            and clock() < PILOT_END):
+                        data["dispatch_attempted"] = True
+                        subprocess.run(
+                            ["gh", "api", "-X", "POST",
+                             f"repos/{args.repo}/actions/workflows/cryptex-paper.yml/dispatches",
+                             "-f", "ref=main", "-f", "inputs[autopilot]=true",
+                             "-f", "inputs[hop]=0"], check=True, capture_output=True,
+                            text=True, timeout=25)
+                        data["dispatch_accepted"] = True
+                    else:
+                        data["dispatch_skip_reason"] = "Authority or recovery window changed during check"
+                else:
+                    data["dispatch_skip_reason"] = reason
         if args.wide:
             wide = json.loads(pathlib.Path(args.wide).read_text())
             if wide.get("mode") != "PAPER_ONLY" or wide.get("not_real_orders") is not True:
