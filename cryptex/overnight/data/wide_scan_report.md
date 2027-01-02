@@ -2,7 +2,7 @@
 
 **These are historic, per-venue 5-minute candle evaluations; no real orders and no changes to the original $210 PAPER ledger.**
 
-Last batch: 2027-01-02T07:19:20.082826+00:00; scanning cycles: 273.
+Last batch: 2027-01-02T09:58:56.423766+00:00; scanning cycles: 274.
 Discovered: 4248 distinct venue/pair listings.
 Selected in scan batches: **4248**.
 Checked against exchange metadata: **4248**.
@@ -22,7 +22,7 @@ Venue/pairs producing historical strategy samples: **258**.
 |---|---:|---:|---:|---:|
 | momentum_05 | 455 | 53 | 128 | -2.34323% |
 | cost_aware_momentum | 153 | 41 | 21 | -1.54282% |
-| breakout | 427 | 39 | 133 | -2.43418% |
+| breakout | 428 | 39 | 133 | -2.43790% |
 | dip_recovery | 175 | 29 | 61 | -1.67722% |
 
 **Fees:** each venue's rate and source/status is machine-readable in wide_scan_report.json. All entries and exits subtract fees AND slippage each way.
